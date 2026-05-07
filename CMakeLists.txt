@@ -16,7 +16,14 @@ endif()
 list(APPEND CMAKE_PREFIX_PATH "/opt/homebrew/opt/postgresql@14")
 find_package(PostgreSQL REQUIRED)
 
+# ── Find OpenSSL ──────────────────────────────────────────────────────────
+# Required by the RIBLT library (include/riblt/Crypto.h uses SHA256).
+# Install on Ubuntu/Debian:  sudo apt install libssl-dev
+# Install on macOS:          brew install openssl
+find_package(OpenSSL REQUIRED)
+
 # ── Source files ──────────────────────────────────────────────────────────
+
 add_executable(bench
     core_code/main.cpp
     core_code/harness.cpp
@@ -26,6 +33,12 @@ add_executable(bench
     methods/iblt/iblt_source.cpp
     methods/cpi/cpi_source.cpp
     methods/rbsr/rbsr_source.cpp
+    methods/merkle_tree/merkle_source.cpp
+    methods/pinsketch/pinsketch_source.cpp
+    methods/PBS/pbs_source.cpp
+    methods/bloom/bloom_source.cpp
+    methods/RIBLT/riblt_source.cpp
+    methods/XOR/xor_source.cpp
 )
 
 # ── Include paths ─────────────────────────────────────────────────────────
@@ -35,9 +48,16 @@ target_include_directories(bench PRIVATE
     ${PostgreSQL_INCLUDE_DIRS}
 )
 
+target_include_directories(bench PUBLIC ./include)
+
 # ── Link libraries ────────────────────────────────────────────────────────
+target_link_directories(bench PUBLIC ./lib ./include)
+
 target_link_libraries(bench PRIVATE
     ${PostgreSQL_LIBRARIES}
+    minisketch
+    xxhash
+    OpenSSL::Crypto
 )
 
 # ── Compiler flags ────────────────────────────────────────────────────────
