@@ -4,6 +4,7 @@
 #include "logger.hpp"
 #include "../methods/hashtable/hashtable_agents.hpp"
 #include "../methods/iblt/iblt_agents.hpp"
+#include "../methods/cpi/cpi_agents.hpp"
 
 int main() {
     // ── Connection string ─────────────────────────────────────────────────
@@ -98,23 +99,46 @@ int main() {
     //               << "\n";
     // }
 
-    // ── IBLT runs ─────────────────────────────────────────────────────────
-    // IBLT excels when the symmetric difference d is small relative to n.
-    // For reliable peeling you need numCells >= ~1.5 * d.  If d is large
-    // (as with customer_vs_orders where every row differs), peeling will fail
-    // and "__IBLT_PEELING_FAILED__" will appear as the last reported key.
-    // Tune the numCells constructor argument to match your expected d.
+    // // ── IBLT runs ─────────────────────────────────────────────────────────
+    // // IBLT excels when the symmetric difference d is small relative to n.
+    // // For reliable peeling you need numCells >= ~1.5 * d.  If d is large
+    // // (as with customer_vs_orders where every row differs), peeling will fail
+    // // and "__IBLT_PEELING_FAILED__" will appear as the last reported key.
+    // // Tune the numCells constructor argument to match your expected d.
+    // for (const auto& ds : datasets) {
+    //     std::cout << "Running dataset [IBLT]: " << ds.name << " ...\n";
+
+    //     IBLTSource   ibltSrc(5000, 4);   // 200 cells, 3 hash functions (default)
+    //     IBLTVerifier ibltVer(5000, 4);  // the two values must be the same
+
+    //     BenchmarkResult r = harness.run(ibltSrc, ibltVer, ds);
+
+    //     Logger ibltLogger(ds.name + "_iblt");
+    //     ibltLogger.log("Dataset: " + ds.name + " [IBLT]");
+    //     ibltLogger.logResult(r);
+
+    //     std::cout << "  Done. TP=" << r.truePositives
+    //               << " FP=" << r.falsePositives
+    //               << " FN=" << r.falseNegatives
+    //               << "  Differing rows: " << r.differingKeys.size()
+    //               << "\n";
+    // }
+
+    // ── CPI runs ──────────────────────────────────────────────────────────────
+    // maxDiff must be ≥ |src △ ver|.  For nation_vs_nation: 0 differences,
+    // but we set 10 as a safe lower bound.  For nation_vs_region: all rows
+    // differ so maxDiff should be ≥ |nation| + |region| ≈ 25+5 = 30.
     for (const auto& ds : datasets) {
-        std::cout << "Running dataset [IBLT]: " << ds.name << " ...\n";
+        std::cout << "Running dataset [CPI]: " << ds.name << " ...\n";
 
-        IBLTSource   ibltSrc(5000, 4);   // 200 cells, 3 hash functions (default)
-        IBLTVerifier ibltVer(5000, 4);  // the two values must be the same
+        CPISource   cpiSrc(40);
+        CPIVerifier cpiVer;
 
-        BenchmarkResult r = harness.run(ibltSrc, ibltVer, ds);
+        BenchmarkResult r = harness.run(cpiSrc, cpiVer, ds);
 
-        Logger ibltLogger(ds.name + "_iblt");
-        ibltLogger.log("Dataset: " + ds.name + " [IBLT]");
-        ibltLogger.logResult(r);
+        Logger cpiLogger(ds.name + "_cpi");
+        cpiLogger.log("Dataset: " + ds.name + " [CPI maxDiff=50]");
+        cpiLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
                   << " FP=" << r.falsePositives
