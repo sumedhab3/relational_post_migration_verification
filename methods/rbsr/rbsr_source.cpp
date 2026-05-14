@@ -122,15 +122,16 @@ static size_t hiIdx(const std::vector<std::string>& elems, const std::string& hi
         std::lower_bound(elems.begin(), elems.end(), hi_str) - elems.begin());
 }
 
-static Fingerprint fingerprint(const std::vector<std::string>& elems,
+// O(1) range fingerprint using precomputed prefix-XOR tables.
+// prefix_lo[i] = XOR of fnv(elem, SEED1) for elems[0..i).
+// fingerprint(lo, hi).lo = prefix_lo[hi] XOR prefix_lo[lo], which cancels
+// everything outside [lo, hi) and leaves exactly the XOR over that range.
+static Fingerprint fingerprint(const std::vector<uint64_t>& prefix_lo,
+                               const std::vector<uint64_t>& prefix_hi,
                                size_t lo, size_t hi) {
-    Fingerprint fp;
-    fp.count = hi - lo;
-    for (size_t i = lo; i < hi; i++) {
-        fp.lo ^= fnv1a64(elems[i], RBSR_SEED1);
-        fp.hi ^= fnv1a64(elems[i], RBSR_SEED2);
-    }
-    return fp;
+    return { prefix_lo[hi] ^ prefix_lo[lo],
+             prefix_hi[hi] ^ prefix_hi[lo],
+             hi - lo };
 }
 
 // ── Sub-range splitting ───────────────────────────────────────────────────────
@@ -145,6 +146,8 @@ struct SubRange {
 // so both parties can reproduce the same boundaries via binary search.
 static std::vector<SubRange> splitRange(
         const std::vector<std::string>& elems,
+        const std::vector<uint64_t>& prefix_lo,
+        const std::vector<uint64_t>& prefix_hi,
         const std::string& lo_str, const std::string& hi_str, int n) {
 
     size_t lo = loIdx(elems, lo_str);
@@ -171,7 +174,7 @@ static std::vector<SubRange> splitRange(
         std::string cur_hi = (b == buckets) ? hi_str : elems[cur_hi_idx];
 
         subs.push_back({ cur_lo, cur_hi,
-                         fingerprint(elems, cur_lo_idx, cur_hi_idx) });
+                         fingerprint(prefix_lo, prefix_hi, cur_lo_idx, cur_hi_idx) });
 
         cur_lo     = cur_hi;
         cur_lo_idx = cur_hi_idx;
@@ -189,6 +192,14 @@ void RBSRSource::init(const DbConfig& cfg) {
     stream.forEach([&](const Row& row) { elements_.push_back(rowKey(row)); });
     std::sort(elements_.begin(), elements_.end());
     elements_.erase(std::unique(elements_.begin(), elements_.end()), elements_.end());
+
+    // Build prefix-XOR tables so every range fingerprint is O(1).
+    prefix_lo_.resize(elements_.size() + 1, 0);
+    prefix_hi_.resize(elements_.size() + 1, 0);
+    for (size_t i = 0; i < elements_.size(); i++) {
+        prefix_lo_[i+1] = prefix_lo_[i] ^ fnv1a64(elements_[i], RBSR_SEED1);
+        prefix_hi_[i+1] = prefix_hi_[i] ^ fnv1a64(elements_[i], RBSR_SEED2);
+    }
 
     pending_.push_back({ "", "", false });  // full range, send fingerprint first
 }
@@ -212,7 +223,7 @@ Message RBSRSource::nextMessage() {
             wU8(msg, T_FINGERPRINT);
             wStr(msg, pr.lo);
             wStr(msg, pr.hi);
-            wFP(msg, fingerprint(elements_, lo, hi));
+            wFP(msg, fingerprint(prefix_lo_, prefix_hi_, lo, hi));
         } else {
             wU8(msg, T_ELEMENTS);
             wStr(msg, pr.lo);
@@ -253,7 +264,7 @@ void RBSRSource::handleResponse(const Message& feedback) {
 
                 size_t slo = loIdx(elements_, sub_lo);
                 size_t shi = hiIdx(elements_, sub_hi);
-                Fingerprint my_fp = fingerprint(elements_, slo, shi);
+                Fingerprint my_fp = fingerprint(prefix_lo_, prefix_hi_, slo, shi);
 
                 if (!(my_fp == their_fp)) {
                     size_t cnt = shi - slo;
@@ -278,6 +289,14 @@ void RBSRVerifier::init(const DbConfig& cfg) {
     stream.forEach([&](const Row& row) { elements_.push_back(rowKey(row)); });
     std::sort(elements_.begin(), elements_.end());
     elements_.erase(std::unique(elements_.begin(), elements_.end()), elements_.end());
+
+    // Build prefix-XOR tables so every range fingerprint is O(1).
+    prefix_lo_.resize(elements_.size() + 1, 0);
+    prefix_hi_.resize(elements_.size() + 1, 0);
+    for (size_t i = 0; i < elements_.size(); i++) {
+        prefix_lo_[i+1] = prefix_lo_[i] ^ fnv1a64(elements_[i], RBSR_SEED1);
+        prefix_hi_[i+1] = prefix_hi_[i] ^ fnv1a64(elements_[i], RBSR_SEED2);
+    }
 }
 
 std::optional<Message> RBSRVerifier::process(const Message& msg) {
@@ -304,7 +323,7 @@ std::optional<Message> RBSRVerifier::process(const Message& msg) {
             size_t vlo = loIdx(elements_, lo);
             size_t vhi = hiIdx(elements_, hi);
             Fingerprint their_fp = rFP(msg, pos);
-            Fingerprint my_fp    = fingerprint(elements_, vlo, vhi);
+            Fingerprint my_fp    = fingerprint(prefix_lo_, prefix_hi_, vlo, vhi);
 
             if (my_fp == their_fp) {
                 wU8(resp, T_SKIP);
@@ -320,7 +339,7 @@ std::optional<Message> RBSRVerifier::process(const Message& msg) {
                     needs_more++;
                 } else {
                     // Large range: split on our side and send sub-fingerprints.
-                    auto subs = splitRange(elements_, lo, hi, splitFactor_);
+                    auto subs = splitRange(elements_, prefix_lo_, prefix_hi_, lo, hi, splitFactor_);
                     wU8(resp, T_SPLIT);
                     wStr(resp, lo);
                     wStr(resp, hi);
