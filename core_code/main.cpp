@@ -5,6 +5,7 @@
 #include "../methods/hashtable/hashtable_agents.hpp"
 #include "../methods/iblt/iblt_agents.hpp"
 #include "../methods/cpi/cpi_agents.hpp"
+#include "../methods/rbsr/rbsr_agents.hpp"
 
 int main() {
     // ── Connection string ─────────────────────────────────────────────────
@@ -124,21 +125,44 @@ int main() {
     //               << "\n";
     // }
 
-    // ── CPI runs ──────────────────────────────────────────────────────────────
-    // maxDiff must be ≥ |src △ ver|.  For nation_vs_nation: 0 differences,
-    // but we set 10 as a safe lower bound.  For nation_vs_region: all rows
-    // differ so maxDiff should be ≥ |nation| + |region| ≈ 25+5 = 30.
+    // // ── CPI runs ──────────────────────────────────────────────────────────────
+    // // maxDiff must be ≥ |src △ ver|.  For nation_vs_nation: 0 differences,
+    // // but we set 10 as a safe lower bound.  For nation_vs_region: all rows
+    // // differ so maxDiff should be ≥ |nation| + |region| ≈ 25+5 = 30.
+    // for (const auto& ds : datasets) {
+    //     std::cout << "Running dataset [CPI]: " << ds.name << " ...\n";
+
+    //     CPISource   cpiSrc(40);
+    //     CPIVerifier cpiVer;
+
+    //     BenchmarkResult r = harness.run(cpiSrc, cpiVer, ds);
+
+    //     Logger cpiLogger(ds.name + "_cpi");
+    //     cpiLogger.log("Dataset: " + ds.name + " [CPI maxDiff=50]");
+    //     cpiLogger.logResult(r);
+
+    //     std::cout << "  Done. TP=" << r.truePositives
+    //               << " FP=" << r.falsePositives
+    //               << " FN=" << r.falseNegatives
+    //               << "  Differing rows: " << r.differingKeys.size()
+    //               << "\n";
+    // }
+
+    // ── RBSR runs ─────────────────────────────────────────────────────────────
+    // splitFactor=16 and leafThreshold=16 match the negentropy defaults.
+    // These parameters trade rounds vs. message size; defaults work well for
+    // both small and large datasets.
     for (const auto& ds : datasets) {
-        std::cout << "Running dataset [CPI]: " << ds.name << " ...\n";
+        std::cout << "Running dataset [RBSR]: " << ds.name << " ...\n";
 
-        CPISource   cpiSrc(40);
-        CPIVerifier cpiVer;
+        RBSRSource   rbsrSrc(16, 16);
+        RBSRVerifier rbsrVer(16, 16);
 
-        BenchmarkResult r = harness.run(cpiSrc, cpiVer, ds);
+        BenchmarkResult r = harness.run(rbsrSrc, rbsrVer, ds);
 
-        Logger cpiLogger(ds.name + "_cpi");
-        cpiLogger.log("Dataset: " + ds.name + " [CPI maxDiff=50]");
-        cpiLogger.logResult(r);
+        Logger rbsrLogger(ds.name + "_rbsr");
+        rbsrLogger.log("Dataset: " + ds.name + " [RBSR splitFactor=16 leafThreshold=16]");
+        rbsrLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
                   << " FP=" << r.falsePositives

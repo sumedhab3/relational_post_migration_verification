@@ -25,6 +25,7 @@ add_executable(bench
     methods/hashtable/hashtable_source.cpp
     methods/iblt/iblt_source.cpp
     methods/cpi/cpi_source.cpp
+    methods/rbsr/rbsr_source.cpp
 )
 
 # ── Include paths ─────────────────────────────────────────────────────────
