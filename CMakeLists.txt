@@ -23,6 +23,7 @@ add_executable(bench
     core_code/measure.cpp
     core_code/logger.cpp
     methods/hashtable/hashtable_source.cpp
+    methods/iblt/iblt_source.cpp
 )
 
 # ── Include paths ─────────────────────────────────────────────────────────

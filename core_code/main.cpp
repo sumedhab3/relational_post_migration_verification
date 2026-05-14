@@ -3,6 +3,7 @@
 #include "harness.hpp"
 #include "logger.hpp"
 #include "../methods/hashtable/hashtable_agents.hpp"
+#include "../methods/iblt/iblt_agents.hpp"
 
 int main() {
     // ── Connection string ─────────────────────────────────────────────────
@@ -28,15 +29,37 @@ int main() {
     // To add a new dataset: copy one block, set a unique name, and supply
     // the two SQL queries.  See DEVELOPING.md for the full guide.
     std::vector<DatasetConfig> datasets = {
+        // {
+        //     .name             = "customer_vs_orders",
+        //     // No ORDER BY here — HashTable uses unordered_set so row order
+        //     // does not matter.  Add ORDER BY only for methods whose algorithm
+        //     // requires sorted input (e.g. sorted-merge, streaming diff).
+        //     .source           = { conn, "SELECT * FROM customer" },
+        //     .verifier         = { conn, "SELECT * FROM orders"   },
+        //     .groundTruthSource   = { conn, "SELECT * FROM customer" },
+        //     .groundTruthVerifier = { conn, "SELECT * FROM orders"   },
+        // },
+
         {
-            .name             = "customer_vs_orders",
+            .name             = "nation_vs_nation",
             // No ORDER BY here — HashTable uses unordered_set so row order
             // does not matter.  Add ORDER BY only for methods whose algorithm
             // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM customer" },
-            .verifier         = { conn, "SELECT * FROM orders"   },
-            .groundTruthSource   = { conn, "SELECT * FROM customer" },
-            .groundTruthVerifier = { conn, "SELECT * FROM orders"   },
+            .source           = { conn, "SELECT * FROM nation" },
+            .verifier         = { conn, "SELECT * FROM nation"   },
+            .groundTruthSource   = { conn, "SELECT * FROM nation" },
+            .groundTruthVerifier = { conn, "SELECT * FROM nation"   },
+        },
+
+        {
+            .name             = "nation_vs_region",
+            // No ORDER BY here — HashTable uses unordered_set so row order
+            // does not matter.  Add ORDER BY only for methods whose algorithm
+            // requires sorted input (e.g. sorted-merge, streaming diff).
+            .source           = { conn, "SELECT * FROM nation" },
+            .verifier         = { conn, "SELECT * FROM region"   },
+            .groundTruthSource   = { conn, "SELECT * FROM nation" },
+            .groundTruthVerifier = { conn, "SELECT * FROM region"   },
         },
         // ── Add more datasets here ────────────────────────────────────────
         // {
@@ -51,19 +74,47 @@ int main() {
     // ── Run each dataset ──────────────────────────────────────────────────
     Harness harness;
 
+
+
+    // ── Hashtable runs ─────────────────────────────────────────────────────────
+    // for (const auto& ds : datasets) {
+    //     std::cout << "Running dataset: " << ds.name << " ...\n";
+
+    //     // Agents are stateful — construct a fresh pair for every run.
+    //     HashTableSource   src;
+    //     HashTableVerifier ver;
+
+    //     BenchmarkResult r = harness.run(src, ver, ds);
+
+    //     // Write results to logs/<datasetName>_YYYYMMDD_HHMMSS.log
+    //     Logger logger(ds.name);
+    //     logger.log("Dataset: " + ds.name);
+    //     logger.logResult(r);
+
+    //     std::cout << "  Done. TP=" << r.truePositives
+    //               << " FP=" << r.falsePositives
+    //               << " FN=" << r.falseNegatives
+    //               << "  Differing rows: " << r.differingKeys.size()
+    //               << "\n";
+    // }
+
+    // ── IBLT runs ─────────────────────────────────────────────────────────
+    // IBLT excels when the symmetric difference d is small relative to n.
+    // For reliable peeling you need numCells >= ~1.5 * d.  If d is large
+    // (as with customer_vs_orders where every row differs), peeling will fail
+    // and "__IBLT_PEELING_FAILED__" will appear as the last reported key.
+    // Tune the numCells constructor argument to match your expected d.
     for (const auto& ds : datasets) {
-        std::cout << "Running dataset: " << ds.name << " ...\n";
+        std::cout << "Running dataset [IBLT]: " << ds.name << " ...\n";
 
-        // Agents are stateful — construct a fresh pair for every run.
-        HashTableSource   src;
-        HashTableVerifier ver;
+        IBLTSource   ibltSrc(5000, 4);   // 200 cells, 3 hash functions (default)
+        IBLTVerifier ibltVer(5000, 4);  // the two values must be the same
 
-        BenchmarkResult r = harness.run(src, ver, ds);
+        BenchmarkResult r = harness.run(ibltSrc, ibltVer, ds);
 
-        // Write results to logs/<datasetName>_YYYYMMDD_HHMMSS.log
-        Logger logger(ds.name);
-        logger.log("Dataset: " + ds.name);
-        logger.logResult(r);
+        Logger ibltLogger(ds.name + "_iblt");
+        ibltLogger.log("Dataset: " + ds.name + " [IBLT]");
+        ibltLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
                   << " FP=" << r.falsePositives

@@ -1,0 +1,7 @@
+{
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.arguments": [
+        "--query-driver=/Library/Developer/CommandLineTools/usr/bin/clang++",
+        "--include-cleaner-stdlib=off"
+    ]
+}
