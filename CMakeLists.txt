@@ -4,7 +4,7 @@ project(DATA_VERIFICATION VERSION 1.0)
 
 set(CMAKE_CXX_STANDARD 11)
 
-add_executable(main src/demo.cpp)
+add_executable(main src/test_pinsketch.cpp)
 
 target_include_directories(main PUBLIC ./include)
 target_link_directories(main PUBLIC ./lib)
