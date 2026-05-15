@@ -26,6 +26,7 @@ add_executable(bench
     methods/iblt/iblt_source.cpp
     methods/cpi/cpi_source.cpp
     methods/rbsr/rbsr_source.cpp
+    methods/cuckoo/cuckoo_source.cpp
 )
 
 # ── Include paths ─────────────────────────────────────────────────────────
