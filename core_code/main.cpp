@@ -432,28 +432,6 @@ int main() {
     // ── XOR filter runs ───────────────────────────────────────────────────────
     // Two-round protocol identical in structure to Bloom but using xor8 (~0.3%
     // FP rate, ~9.84 bits/key) instead of a Bloom filter (~1% FP, 10 bits/key).
-    // for (const auto& ds : datasets) {
-    //     std::cout << "Running dataset [RBSR]: " << ds.name << " ...\n";
-
-    //     RBSRSource   rbsrSrc(16, 16);
-    //     RBSRVerifier rbsrVer(16, 16);
-
-    //     BenchmarkResult r = harness.run(rbsrSrc, rbsrVer, ds);
-
-    //     Logger rbsrLogger(ds.name + "_rbsr");
-    //     rbsrLogger.log("Dataset: " + ds.name + " [RBSR splitFactor=16 leafThreshold=16]");
-    //     rbsrLogger.logResult(r);
-
-    //     std::cout << "  Done. TP=" << r.truePositives
-    //               << " FP=" << r.falsePositives
-    //               << " FN=" << r.falseNegatives
-    //               << "  Differing rows: " << r.differingKeys.size()
-    //               << "\n";
-    // }
-
-    // ── Cuckoo Filter runs ────────────────────────────────────────────────────
-    // bitsPerFP=16 → FPR ≈ 2*4/65536 ≈ 0.006 % during the intermediate round.
-    // The final result is exact (FP correction performed by the source).
     for (const auto& ds : datasets) {
         std::cout << "Running dataset [XorFilter]: " << ds.name << " ...\n";
 
@@ -465,6 +443,28 @@ int main() {
         Logger xorLogger(ds.name + "_xor", "xor");
         xorLogger.log("Dataset: " + ds.name + " [XorFilter xor8 ~0.3% FP]");
         xorLogger.logResult(r);
+
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
+
+    // ── Cuckoo Filter runs ────────────────────────────────────────────────────
+    // bitsPerFP=16 → FPR ≈ 2*4/65536 ≈ 0.006 % during the intermediate round.
+    // The final result is exact (FP correction performed by the source).
+    for (const auto& ds : datasets) {
+        std::cout << "Running dataset [CuckooFilter]: " << ds.name << " ...\n";
+
+        CuckooFilterSource   cfSrc(16, 4);
+        CuckooFilterVerifier cfVer(16, 4);
+
+        BenchmarkResult r = harness.run(cfSrc, cfVer, ds);
+
+        Logger cfLogger(ds.name + "_cuckoo");
+        cfLogger.log("Dataset: " + ds.name + " [CuckooFilter bitsPerFP=16 bucketSize=4]");
+        cfLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
                   << " FP=" << r.falsePositives
