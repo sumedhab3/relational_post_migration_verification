@@ -462,7 +462,7 @@ int main() {
 
         BenchmarkResult r = harness.run(cfSrc, cfVer, ds);
 
-        Logger cfLogger(ds.name + "_cuckoo");
+        Logger cfLogger(ds.name + "_cuckoo", "cuckoo");
         cfLogger.log("Dataset: " + ds.name + " [CuckooFilter bitsPerFP=16 bucketSize=4]");
         cfLogger.logResult(r);
 
