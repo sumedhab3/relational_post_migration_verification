@@ -56,8 +56,11 @@ struct Hash {
     }
 
     PRNG getPRNG() const {
-        static_assert(sizeof(h) >= sizeof(uint64_t));
-        return PRNG(*((uint64_t*)h)); // FIXME: byteswap if big-endian
+        static_assert(sizeof(h) >= 2 * sizeof(uint64_t));
+        uint64_t hi, lo;
+        std::memcpy(&hi, h, sizeof(hi));
+        std::memcpy(&lo, h + sizeof(hi), sizeof(lo));
+        return PRNG(hi ^ lo);
     }
 
     bool operator==(const Hash &o) const {
@@ -72,7 +75,9 @@ namespace std {
     template<> struct hash<riblet::Hash> {
         std::size_t operator()(riblet::Hash const &p) const {
             static_assert(sizeof(p.h) >= sizeof(size_t));
-            return *((size_t*)&p.h);
+            std::size_t result;
+            std::memcpy(&result, p.h, sizeof(result));
+            return result;
         }
     };
 }

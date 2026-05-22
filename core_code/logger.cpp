@@ -6,9 +6,9 @@
 #include <stdexcept>
 #include <ctime>
 
-Logger::Logger(const std::string& datasetName) {
-    std::filesystem::create_directories("logs");
-    std::string path = "logs/" + datasetName + "_" + timestamp() + ".log";
+Logger::Logger(const std::string& datasetName, const std::string& methodName) {
+    std::filesystem::create_directories("logs/" + methodName);
+    std::string path = "logs/" + methodName + "/" + datasetName + "_" + timestamp() + ".log";
     file_.open(path);
     if (!file_.is_open())
         throw std::runtime_error("Logger: cannot open " + path);
@@ -56,9 +56,9 @@ void Logger::logResult(const BenchmarkResult& r) {
     if (r.differingKeys.empty()) {
         file_ << "\n  No differing rows reported.\n";
     } else {
-        file_ << "\n  Differing rows (" << r.differingKeys.size() << "):\n";
-        for (const auto& k : r.differingKeys)
-            file_ << "    " << k << "\n";
+        file_ << "\n  Differing rows (" << r.differingKeys.size() << ")\n";
+        // for (const auto& k : r.differingKeys)
+        //     file_ << "    " << k << "\n";
     }
 
     file_.flush();

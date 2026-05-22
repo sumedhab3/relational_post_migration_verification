@@ -11,7 +11,7 @@
 class Logger {
 public:
     /// Opens the log file.  Throws std::runtime_error if the file cannot be created.
-    explicit Logger(const std::string& datasetName);
+    explicit Logger(const std::string& datasetName, const std::string& methodName);
 
     /// Writes the full formatted result block (costs, communication,
     /// correctness, and the list of differing row keys) to the log file.

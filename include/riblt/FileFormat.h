@@ -71,7 +71,7 @@ struct FileWriter {
     }
 
     ~FileWriter() {
-        if (f) {
+        if (f && f != ::stdout) {
             fclose(f);
             f = nullptr;
         }
@@ -200,7 +200,7 @@ struct FileReader {
 
         auto v = std::string_view(buffer);
         size_t n = getUint32LE(v);
-        if (n > maxReadSize) throw std::runtime_error("riblet record read too big: " + n);
+        if (n > maxReadSize) throw std::runtime_error("riblet record read too big: " + std::to_string(n));
         return n;
     }
 };

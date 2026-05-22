@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstring>
 #include <stdexcept>
 #include <string_view>
 #include <string>
@@ -16,9 +17,9 @@ inline std::string_view to_sv(const T &v) {
 
 template<typename T>
 inline T from_sv(std::string_view v) {
-    if (v.size() != sizeof(T)) throw herr("from_sv");
+    if (v.size() != sizeof(T)) throw std::runtime_error("from_sv size mismatch");
     T ret;
-    std::memcpy(&ret, const_cast<char*>(v.data()), sizeof(T));
+    std::memcpy(&ret, v.data(), sizeof(T));
     return ret;
 }
 
@@ -87,8 +88,8 @@ inline std::string encodeVarIntZ(int64_t n) {
 
 
 inline uint32_t getUint32LE(std::string_view &encoded) {
-    std::string_view s = getBytes(encoded, 4);
-    uint32_t v = from_sv<uint32_t>(s);
+    std::string s = getBytes(encoded, 4);
+    uint32_t v = from_sv<uint32_t>(std::string_view(s));
     // FIXME: byteswap on big-endian
     return v;
 }

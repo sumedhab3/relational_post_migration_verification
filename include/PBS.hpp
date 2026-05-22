@@ -1,3 +1,4 @@
+#include <cmath>
 #include <iostream>
 #include <queue>
 #include <set>
@@ -7,7 +8,7 @@
 #include "minisketch.h"
 #include "xxhash.h"
 
-uint myhash(uint key, uint seed) { return XXH32(&key, sizeof(key), seed); }
+inline uint myhash(uint key, uint seed) { return XXH32(&key, sizeof(key), seed); }
 
 // The side which will initiate set reconciliation and get the set difference.
 // It sends the sketch to remote and receives the xor sums from remote.

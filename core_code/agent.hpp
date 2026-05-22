@@ -14,6 +14,8 @@
 #include <string>
 #include "result.hpp"
 #include "datasource.hpp"
+#include <type_traits>
+#include <typeinfo>
 
 /// A serialized message exchanged between source and verifier.
 using Message = std::vector<std::byte>;

@@ -13,6 +13,8 @@ struct DatasetConfig {
     DbConfig source;     // connStr + query for the source agent
     DbConfig verifier;   // connStr + query for the verifier agent
 
+    int d = 0; // parameter d for some methods
+
     /// Queries used ONLY for ground-truth TP/FP/FN computation — never
     /// passed to the agents.  Typically identical to source/verifier unless
     /// the agents transform rows (e.g. hashing) before storing them.

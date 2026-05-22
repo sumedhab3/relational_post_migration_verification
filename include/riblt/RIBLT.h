@@ -57,7 +57,9 @@ struct CodedSymbol {
 
     bool isZero() const {
         static const Hash emptyHash;
-        return count == 0 && hash == emptyHash;
+        if (count != 0 || !(hash == emptyHash)) return false;
+        for (unsigned char c : val) if (c != 0) return false;
+        return true;
     }
 
     std::string getVal() const {
@@ -83,7 +85,7 @@ struct CodedSymbol {
     std::optional<std::string_view> decodeVal() const {
         auto v = std::string_view(val);
 
-        if (v.size() < 4) throw std::runtime_error("val unexpectedly small");
+        if (v.size() < 4) return std::nullopt;
         auto size = from_sv<uint32_t>(v.substr(0, 4));
         v = v.substr(4);
         if (size > v.size()) return {};
@@ -189,13 +191,13 @@ struct RIBLT {
         queue.clear();
     }
 
-    void add(CodedSymbol &&sym, const std::function<void(size_t)> &onSym = [](...){}) {
+    void add(CodedSymbol &&sym, const std::function<void(size_t)> &onSym = [](size_t){}) {
         IndexGenerator gen(sym);
         diffuseSymbol(sym, gen, onSym);
         if (!doneExpanding) queue.enqueue(std::move(sym), gen);
     }
 
-    void peel(const std::function<void(const CodedSymbol &sym)> &onSym) {
+    bool peel(const std::function<void(const CodedSymbol &sym)> &onSym) {
         std::vector<size_t> decodeable;
 
         for (; nextPeel < codedSymbols.size(); nextPeel++) {
@@ -217,10 +219,16 @@ struct RIBLT {
                 });
             }
         }
+
+        return isBalanced();
     }
 
-    bool isBalanced() {
-        return codedSymbols.size() > 0 && codedSymbols[0].isZero();
+    bool isBalanced() const {
+        if (codedSymbols.empty()) return false;
+        for (const auto &sym : codedSymbols) {
+            if (!sym.isZero()) return false;
+        }
+        return true;
     }
 
   private:
