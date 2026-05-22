@@ -39,6 +39,7 @@ add_executable(bench
     methods/bloom/bloom_source.cpp
     methods/RIBLT/riblt_source.cpp
     methods/XOR/xor_source.cpp
+    methods/cuckoo/cuckoo_source.cpp
 )
 
 # ── Include paths ─────────────────────────────────────────────────────────

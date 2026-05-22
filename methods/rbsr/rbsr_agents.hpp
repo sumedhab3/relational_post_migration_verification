@@ -38,7 +38,9 @@ public:
 private:
     int leafThreshold_;
 
-    std::vector<std::string> elements_;  // sorted lexicographically
+    std::vector<std::string> elements_;   // sorted lexicographically
+    std::vector<uint64_t>    prefix_lo_;  // prefix XOR of fnv(elem, SEED1); size = N+1
+    std::vector<uint64_t>    prefix_hi_;  // prefix XOR of fnv(elem, SEED2); size = N+1
 
     struct PendingRange {
         std::string lo, hi;   // "" = start-of-set / end-of-set sentinel
@@ -61,7 +63,10 @@ private:
     int splitFactor_;
     int leafThreshold_;
 
-    std::vector<std::string> elements_;      // sorted lexicographically
+    std::vector<std::string> elements_;   // sorted lexicographically
+    std::vector<uint64_t>    prefix_lo_;  // prefix XOR of fnv(elem, SEED1); size = N+1
+    std::vector<uint64_t>    prefix_hi_;  // prefix XOR of fnv(elem, SEED2); size = N+1
+
     std::vector<std::string> differences_;   // symmetric difference found so far
     bool done_ = false;
 };

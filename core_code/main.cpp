@@ -6,6 +6,7 @@
 #include "../methods/iblt/iblt_agents.hpp"
 #include "../methods/cpi/cpi_agents.hpp"
 #include "../methods/rbsr/rbsr_agents.hpp"
+#include "../methods/cuckoo/cuckoo_agents.hpp"
 
 int main() {
     // ── Connection string ─────────────────────────────────────────────────
@@ -148,21 +149,43 @@ int main() {
     //               << "\n";
     // }
 
-    // ── RBSR runs ─────────────────────────────────────────────────────────────
-    // splitFactor=16 and leafThreshold=16 match the negentropy defaults.
-    // These parameters trade rounds vs. message size; defaults work well for
-    // both small and large datasets.
+    // // ── RBSR runs ─────────────────────────────────────────────────────────────
+    // // splitFactor=16 and leafThreshold=16 match the negentropy defaults.
+    // // These parameters trade rounds vs. message size; defaults work well for
+    // // both small and large datasets.
+    // for (const auto& ds : datasets) {
+    //     std::cout << "Running dataset [RBSR]: " << ds.name << " ...\n";
+
+    //     RBSRSource   rbsrSrc(16, 16);
+    //     RBSRVerifier rbsrVer(16, 16);
+
+    //     BenchmarkResult r = harness.run(rbsrSrc, rbsrVer, ds);
+
+    //     Logger rbsrLogger(ds.name + "_rbsr");
+    //     rbsrLogger.log("Dataset: " + ds.name + " [RBSR splitFactor=16 leafThreshold=16]");
+    //     rbsrLogger.logResult(r);
+
+    //     std::cout << "  Done. TP=" << r.truePositives
+    //               << " FP=" << r.falsePositives
+    //               << " FN=" << r.falseNegatives
+    //               << "  Differing rows: " << r.differingKeys.size()
+    //               << "\n";
+    // }
+
+    // ── Cuckoo Filter runs ────────────────────────────────────────────────────
+    // bitsPerFP=16 → FPR ≈ 2*4/65536 ≈ 0.006 % during the intermediate round.
+    // The final result is exact (FP correction performed by the source).
     for (const auto& ds : datasets) {
-        std::cout << "Running dataset [RBSR]: " << ds.name << " ...\n";
+        std::cout << "Running dataset [CuckooFilter]: " << ds.name << " ...\n";
 
-        RBSRSource   rbsrSrc(16, 16);
-        RBSRVerifier rbsrVer(16, 16);
+        CuckooFilterSource   cfSrc(16, 4);
+        CuckooFilterVerifier cfVer(16, 4);
 
-        BenchmarkResult r = harness.run(rbsrSrc, rbsrVer, ds);
+        BenchmarkResult r = harness.run(cfSrc, cfVer, ds);
 
-        Logger rbsrLogger(ds.name + "_rbsr");
-        rbsrLogger.log("Dataset: " + ds.name + " [RBSR splitFactor=16 leafThreshold=16]");
-        rbsrLogger.logResult(r);
+        Logger cfLogger(ds.name + "_cuckoo");
+        cfLogger.log("Dataset: " + ds.name + " [CuckooFilter bitsPerFP=16 bucketSize=4]");
+        cfLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
                   << " FP=" << r.falsePositives
