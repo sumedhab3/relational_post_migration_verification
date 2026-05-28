@@ -36,7 +36,7 @@ int main() {
         " dbname=" + env("PGDATABASE", "nyc_taxi")   +
         " user="   + env("PGUSER",     "postgresdv") +
         " password=" + env("PGPASSWORD", "postgresdv") +
-        " port=" + env("PGPORT", "5432");1
+        " port=" + env("PGPORT", "5432");
 
     // const std::string conn =
     //     "host="    + env("PGHOST",     "localhost") +
