@@ -1,39 +1,40 @@
 // methods/hashtable/hashtable_source.cpp
 #include "agent.hpp"
 #include "datasource.hpp"
+#include "measure.hpp"
 #include "hashtable_agents.hpp"
-#include <unordered_set>
+#include <unordered_map>
 #include <sstream>
 
 // ── Serialization helpers (source and verifier share these) ───────────────
 //
-// Format: length-prefixed strings, one per entry.
-//   [4 bytes: N entries][4 bytes: len1][len1 bytes: key1][4 bytes: len2]...
+// Format: count-map with occurrence counts per key.
+//   [4 bytes: N entries][4 bytes: count][4 bytes: len][len bytes: key]...
 //
-// We use a simple hand-rolled format so we control the byte cost exactly.
-// In a real method you might use protobuf or msgpack — the principle is the same.
+// Storing counts allows the verifier to detect duplicate-count mismatches,
+// not just presence/absence differences.
 
-static std::vector<std::byte> serializeSet(const std::unordered_set<std::string>& s) {
+static std::vector<std::byte> serializeMap(const std::unordered_map<std::string, int>& m) {
     std::vector<std::byte> buf;
 
-    // Helper: append a uint32 in little-endian
     auto appendU32 = [&](uint32_t v) {
         for (int i = 0; i < 4; i++)
             buf.push_back(std::byte((v >> (8*i)) & 0xFF));
     };
 
-    appendU32(static_cast<uint32_t>(s.size())); // number of entries
+    appendU32(static_cast<uint32_t>(m.size()));
 
-    for (const auto& key : s) {
-        appendU32(static_cast<uint32_t>(key.size())); // string length
+    for (const auto& [key, cnt] : m) {
+        appendU32(static_cast<uint32_t>(cnt));
+        appendU32(static_cast<uint32_t>(key.size()));
         for (char c : key)
-            buf.push_back(std::byte(c));              // string bytes
+            buf.push_back(std::byte(c));
     }
     return buf;
 }
 
-static std::unordered_set<std::string> deserializeSet(const std::vector<std::byte>& buf) {
-    std::unordered_set<std::string> s;
+static std::unordered_map<std::string, int> deserializeMap(const std::vector<std::byte>& buf) {
+    std::unordered_map<std::string, int> m;
     size_t pos = 0;
 
     auto readU32 = [&]() -> uint32_t {
@@ -43,26 +44,27 @@ static std::unordered_set<std::string> deserializeSet(const std::vector<std::byt
         return v;
     };
 
-    uint32_t count = readU32();
-    for (uint32_t i = 0; i < count; i++) {
+    uint32_t n = readU32();
+    for (uint32_t i = 0; i < n; i++) {
+        uint32_t cnt = readU32();
         uint32_t len = readU32();
         std::string key(len, '\0');
         for (char& c : key) c = static_cast<char>(buf[pos++]);
-        s.insert(std::move(key));
+        m[std::move(key)] = static_cast<int>(cnt);
     }
-    return s;
+    return m;
 }
 
 // ── Source ────────────────────────────────────────────────────────────────
 void HashTableSource::init(const DbConfig& cfg) {
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
-        table_.insert(rowKey(row));
+        table_[rowKey(row)]++;
     });
 }
 
 Message HashTableSource::nextMessage() {
-    msg_ = serializeSet(table_);
+    msg_ = serializeMap(table_);
     done_ = true;
     return msg_;
 }
@@ -73,22 +75,21 @@ bool HashTableSource::done() const { return done_; }
 void HashTableVerifier::init(const DbConfig& cfg) {
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
-        localTable_.insert(rowKey(row));
+        localTable_[rowKey(row)]++;
     });
 }
 
 std::optional<Message> HashTableVerifier::process(const Message& msg) {
-    auto sourceTable = deserializeSet(msg);
-    // Both localTable_ and sourceTable are unordered_sets, so each key appears
-    // at most once in each loop — no deduplication needed here.
-    // IMPORTANT for multi-round methods: if you accumulate differences_ across
-    // rounds using a plain std::vector, you MUST deduplicate before result()
-    // returns, otherwise repeated keys inflate false-positive counts.
-    for (const auto& key : localTable_) {
-        if (sourceTable.find(key) == sourceTable.end())
+    auto sourceTable = deserializeMap(msg);
+
+    // Keys in verifier-local that are absent or have a different count in source.
+    for (const auto& [key, cnt] : localTable_) {
+        auto it = sourceTable.find(key);
+        if (it == sourceTable.end() || it->second != cnt)
             differences_.push_back(key);
     }
-    for (const auto& key : sourceTable) {
+    // Keys present only in source (not in verifier-local).
+    for (const auto& [key, cnt] : sourceTable) {
         if (localTable_.find(key) == localTable_.end())
             differences_.push_back(key);
     }

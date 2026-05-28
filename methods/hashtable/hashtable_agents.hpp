@@ -18,9 +18,9 @@ public:
 
 
 private:
-    std::unordered_set<std::string> table_;
+    std::unordered_map<std::string, int> table_;
     Message msg_;
-    bool done_ = false;    
+    bool done_ = false;
 };
 
 class HashTableVerifier : public VerifierAgent {
@@ -31,7 +31,7 @@ public:
     ReconciliationResult     result()  const                 override;
 
 private:
-    std::unordered_set<std::string> localTable_;
+    std::unordered_map<std::string, int> localTable_;
     std::vector<std::string> differences_;
     bool done_ = false;
 };

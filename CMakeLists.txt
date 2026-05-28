@@ -40,6 +40,12 @@ add_executable(bench
     methods/RIBLT/riblt_source.cpp
     methods/XOR/xor_source.cpp
     methods/cuckoo/cuckoo_source.cpp
+    methods/mbt/mbt_source.cpp
+    methods/aggregates/aggregate_source.cpp
+    methods/checksum/checksum_source.cpp
+    methods/row_level_hashing/rlh_source.cpp
+    methods/certainsync/certainsync_source.cpp
+    include/certainsync/certainsync.cpp
 )
 
 # ── Include paths ─────────────────────────────────────────────────────────
@@ -66,3 +72,7 @@ target_link_libraries(bench PRIVATE
 # -Wall      : catch common mistakes
 # -Wextra    : catch more
 target_compile_options(bench PRIVATE -O2 -Wall -Wextra)
+
+set_target_properties(bench PROPERTIES
+    LINK_FLAGS "-Wl,-rpath,\$ORIGIN/lib"
+)

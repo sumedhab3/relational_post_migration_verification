@@ -4,32 +4,44 @@
 #include <string>
 #include <vector>
 #include "../../core_code/agent.hpp"
+#include <riblt/RIBLT.h>
 
-// RIBLTSource builds a Rateless IBLT over its dataset and sends the coded
-// symbols in one message.  RIBLTVerifier loads those symbols, subtracts its
-// own keys, and peels the difference.
+// Multi-round rateless IBLT reconciliation.
 //
-// numSymbols controls sketch size.  For reliable decoding you need roughly
-// numSymbols >= 1.5 * d where d is the expected symmetric-difference size.
-// If peeling fails, "__RIBLT_PEELING_FAILED__" is appended to reported keys.
+// Each round the source sends the next chunkSize coded symbols (a delta).
+// The verifier accumulates them, applies local-key cancellation incrementally,
+// and attempts to peel the difference IBLT from a read-only copy.
+// If peeling succeeds the verifier signals done; otherwise it returns a 1-byte
+// "need more" feedback and the source expands for the next round.
+// Reconciliation fails (and "__RIBLT_PEELING_FAILED__" is appended) only when
+// the total symbols sent reaches maxSymbols without a successful decode.
+
+struct RIBLTLocalEntry {
+    riblet::CodedSymbol      negSym;
+    riblet::IndexGenerator   gen;
+};
 
 class RIBLTSource : public SourceAgent {
 public:
-    explicit RIBLTSource(size_t numSymbols = 300);
+    explicit RIBLTSource(size_t chunkSize = 100, size_t maxSymbols = 10000);
 
     void    init(const DbConfig& cfg) override;
     Message nextMessage()             override;
+    void    handleResponse(const Message& feedback) override;
     bool    done() const              override;
 
 private:
-    size_t  numSymbols_;
-    Message msg_;
-    bool    done_ = false;
+    size_t  chunkSize_;
+    size_t  maxSymbols_;
+    RIBLT   riblt_;
+    size_t  totalExpanded_ = 0;
+    size_t  symbolsSent_   = 0;
+    bool    done_          = false;
 };
 
 class RIBLTVerifier : public VerifierAgent {
 public:
-    explicit RIBLTVerifier(size_t numSymbols = 300);
+    explicit RIBLTVerifier(size_t chunkSize = 100, size_t maxSymbols = 10000);
 
     void                   init(const DbConfig& cfg)   override;
     std::optional<Message> process(const Message& msg) override;
@@ -37,8 +49,10 @@ public:
     ReconciliationResult   result() const              override;
 
 private:
-    size_t                   numSymbols_;
-    std::vector<std::string> localKeys_;
-    std::vector<std::string> differences_;
-    bool                     done_ = false;
+    size_t                             chunkSize_;
+    size_t                             maxSymbols_;
+    std::vector<RIBLTLocalEntry>       localEntries_;
+    std::vector<riblet::CodedSymbol>   diffSymbols_;
+    std::vector<std::string>           differences_;
+    bool                               done_ = false;
 };

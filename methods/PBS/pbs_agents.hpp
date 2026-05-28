@@ -85,7 +85,7 @@ private:
     bool     done_        = false;
     bool     sketchPhase_ = true;
 
-    std::unordered_map<uint32_t, std::string> hashToKey_;
+    std::unordered_map<uint64_t, std::string> hashToKey_;
 
     uint32_t nextId_ = 0;
 
@@ -101,8 +101,8 @@ private:
     std::vector<PBSSplitEvent> splitEvents_;
 
     // Lists so each push_back is one new node — no reallocation across scopes.
-    std::list<uint32_t> mineHashes_;
-    std::list<uint32_t> otherHashes_;
+    std::list<uint64_t> mineHashes_;
+    std::list<uint64_t> otherHashes_;
 };
 
 // ── PBSVerifier ───────────────────────────────────────────────────────────────
@@ -124,7 +124,7 @@ private:
     uint32_t logn_, t_, groupNum_, splitNum_, seed_;
     bool     done_ = false;
 
-    std::unordered_map<uint32_t, std::string> hashToKey_;
+    std::unordered_map<uint64_t, std::string> hashToKey_;
 
     // remotes_ is reserved at init() and NEVER erased during measurement.
     // Done and split IDs are tracked in doneIds_ so they are skipped without

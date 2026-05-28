@@ -8,81 +8,84 @@
 #include "minisketch.h"
 #include "xxhash.h"
 
-inline uint myhash(uint key, uint seed) { return XXH32(&key, sizeof(key), seed); }
+// Bucket index from a 64-bit item hash.
+inline uint32_t myhash(uint64_t key, uint32_t seed) { return XXH32(&key, sizeof(key), seed); }
 
 // The side which will initiate set reconciliation and get the set difference.
 // It sends the sketch to remote and receives the xor sums from remote.
 // It then retrieve the distinct items and check the checksum.
 class Host {
    public:
-    uint t_ = 0;
-    uint logn_ = 0;
-    uint n_ = 0;
-    uint checksum_ = 0;
+    uint32_t t_ = 0;
+    uint32_t logn_ = 0;
+    uint32_t n_ = 0;
+    uint64_t checksum_ = 0;
     minisketch* sketch_ = nullptr;
-    std::unordered_set<uint> items_ = {};
-    std::vector<uint> xor_sums_ = {};
-    std::set<uint> mines_ = {};
-    std::set<uint> others_ = {};
-    Host(uint logn, uint t) {
+    std::unordered_set<uint64_t> items_ = {};
+    std::vector<uint64_t> xor_sums_ = {};
+    std::set<uint64_t> mines_ = {};
+    std::set<uint64_t> others_ = {};
+    Host(uint32_t logn, uint32_t t) {
         logn_ = logn;
         n_ = (1 << logn_) - 1;
         t_ = t;
     }
 
     void init_checksum() {
-        for (const uint& item : items_) {
+        for (const uint64_t& item : items_) {
             checksum_ += item;
         }
     }
 
-    void create_sketch(uint seed) {
+    void create_sketch(uint32_t seed) {
         xor_sums_.assign(n_, 0);
         sketch_ = minisketch_create(logn_, 0, t_);
-        for (const uint& item : items_) {
-            uint i = myhash(item, seed) % n_;
+        for (const uint64_t& item : items_) {
+            uint32_t i = myhash(item, seed) % n_;
             minisketch_add_uint64(sketch_, i + 1);
             xor_sums_[i] ^= item;
         }
     }
 
     // split when too many bit errors occurred
-    std::vector<Host> split(uint n, uint seed) {
+    std::vector<Host> split(uint32_t n, uint32_t seed) {
         auto hosts = std::vector<Host>(n, Host(logn_, t_));
-        for (const uint& item : items_) {
-            uint i = myhash(item, seed) % n;
+        for (const uint64_t& item : items_) {
+            uint32_t i = myhash(item, seed) % n;
             hosts[i].items_.insert(item);
             hosts[i].checksum_ += item;
         }
-        for (const uint& mine : mines_) {
-            uint i = myhash(mine, seed) % n;
+        for (const uint64_t& mine : mines_) {
+            uint32_t i = myhash(mine, seed) % n;
             hosts[i].mines_.insert(mine);
         }
-        for (const uint& other : others_) {
-            uint i = myhash(other, seed) % n;
+        for (const uint64_t& other : others_) {
+            uint32_t i = myhash(other, seed) % n;
             hosts[i].others_.insert(other);
         }
         return hosts;
     }
 
     unsigned char* encode() {
-        static size_t buffer_size = minisketch_serialized_size(sketch_);
+        size_t buffer_size = minisketch_serialized_size(sketch_);
         unsigned char* buffer = new unsigned char[buffer_size];
         minisketch_serialize(sketch_, buffer);
         minisketch_destroy(sketch_);
         return buffer;
     }
 
-    // Process the xor sums received from remote
-    int reconcile(std::vector<uint>& results) {
-        if (results[0] == t_ + 1) {  // too many distinct items case
+    // Process the xor sums received from remote.
+    // results layout: [count, bucket0, xorsum0, bucket1, xorsum1, ..., checksum]
+    int reconcile(std::vector<uint64_t>& results) {
+        if (results[0] == static_cast<uint64_t>(t_) + 1) {  // too many distinct items case
             return -1;
         }
-        auto end = results[0] << 1;
+        uint64_t end = results[0] << 1;
         // update A ^ D1 ^ D2...... and D1 ^ D2
-        for (uint i = 1; i <= end; i += 2) {
-            auto d = xor_sums_[results[i]] ^ results[i + 1];
-            xor_sums_[results[i]] ^= d;
+        for (uint64_t i = 1; i <= end; i += 2) {
+            uint32_t bucket = static_cast<uint32_t>(results[i]);
+            auto d = xor_sums_[bucket] ^ results[i + 1];
+            xor_sums_[bucket] ^= d;
             if (items_.find(d) != items_.end()) {
                 items_.erase(d);
                 checksum_ -= d;
@@ -113,57 +116,58 @@ class Host {
 // It decode the sketch and send the xor sums to host.
 class Remote {
    public:
-    uint t_ = 0;
-    uint logn_ = 0;
-    uint n_ = 0;
-    uint checksum_ = 0;
+    uint32_t t_ = 0;
+    uint32_t logn_ = 0;
+    uint32_t n_ = 0;
+    uint64_t checksum_ = 0;
     minisketch* sketch_ = nullptr;
-    std::unordered_set<uint> items_ = {};
-    std::vector<uint> xor_sums_ = {};
-    std::set<uint> mines_ = {};
-    std::set<uint> others_ = {};
-    Remote(uint logn, uint t) {
+    std::unordered_set<uint64_t> items_ = {};
+    std::vector<uint64_t> xor_sums_ = {};
+    std::set<uint64_t> mines_ = {};
+    std::set<uint64_t> others_ = {};
+    Remote(uint32_t logn, uint32_t t) {
         logn_ = logn;
         n_ = (1 << logn_) - 1;
         t_ = t;
     }
 
     void init_checksum() {
-        for (const uint& item : items_) {
+        for (const uint64_t& item : items_) {
             checksum_ += item;
         }
     }
 
-    void create_sketch(uint seed) {
+    void create_sketch(uint32_t seed) {
         xor_sums_.assign(n_, 0);
         sketch_ = minisketch_create(logn_, 0, t_);
-        for (const uint& item : items_) {
-            uint i = myhash(item, seed) % n_;
+        for (const uint64_t& item : items_) {
+            uint32_t i = myhash(item, seed) % n_;
             minisketch_add_uint64(sketch_, i + 1);
             xor_sums_[i] ^= item;
         }
     }
 
     // split when too many bit errors occurred
-    std::vector<Remote> split(uint n, uint seed) {
+    std::vector<Remote> split(uint32_t n, uint32_t seed) {
         auto remotes = std::vector<Remote>(n, Remote(logn_, t_));
-        for (const uint& item : items_) {
-            uint i = myhash(item, seed) % n;
+        for (const uint64_t& item : items_) {
+            uint32_t i = myhash(item, seed) % n;
             remotes[i].items_.insert(item);
             remotes[i].checksum_ += item;
         }
-        for (const uint& mine : mines_) {
-            uint i = myhash(mine, seed) % n;
+        for (const uint64_t& mine : mines_) {
+            uint32_t i = myhash(mine, seed) % n;
             remotes[i].mines_.insert(mine);
         }
-        for (const uint& other : others_) {
-            uint i = myhash(other, seed) % n;
+        for (const uint64_t& other : others_) {
+            uint32_t i = myhash(other, seed) % n;
             remotes[i].others_.insert(other);
         }
         return remotes;
     }
 
-    std::vector<uint> decode(unsigned char* buffer) {
+    // Returns results layout: [count, bucket0, xorsum0, ..., checksum]
+    std::vector<uint64_t> decode(unsigned char* buffer) {
         auto sketch = minisketch_create(logn_, 0, t_);
         minisketch_deserialize(sketch, buffer);
         delete[] buffer;
@@ -173,14 +177,14 @@ class Remote {
 
         ssize_t num = minisketch_decode(sketch_, t_, differences);
         minisketch_destroy(sketch_);
-        std::vector<uint> results = {};
+        std::vector<uint64_t> results = {};
         if (num < 0) {  // too many bit errors
-            results.push_back(t_ + 1);
+            results.push_back(static_cast<uint64_t>(t_) + 1);
         } else {  // decode success, find the positions and xor sums
-            results.push_back(num);
+            results.push_back(static_cast<uint64_t>(num));
             for (int i = 0; i < num; ++i) {
-                results.push_back(static_cast<uint>(differences[i] - 1));
-                results.push_back(xor_sums_[differences[i] - 1]);
+                results.push_back(static_cast<uint64_t>(differences[i] - 1));
+                results.push_back(xor_sums_[static_cast<uint32_t>(differences[i] - 1)]);
             }
             results.push_back(checksum_);
         }
@@ -191,15 +195,15 @@ class Remote {
 
 class PBS {
    public:
-    const std::vector<uint> host_items_;
-    const std::vector<uint> remote_items_;
-    std::vector<uint> host_uniques_ = {};    // The unique items on host side
-    std::vector<uint> remote_uniques_ = {};  // The unique items on remote side
-    uint host_unique_checksum_ = 0;
-    uint remote_unique_checksum_ = 0;
+    const std::vector<uint64_t> host_items_;
+    const std::vector<uint64_t> remote_items_;
+    std::vector<uint64_t> host_uniques_ = {};    // The unique items on host side
+    std::vector<uint64_t> remote_uniques_ = {};  // The unique items on remote side
+    uint64_t host_unique_checksum_ = 0;
+    uint64_t remote_unique_checksum_ = 0;
     std::queue<Host> hosts_ = {};
     std::queue<Remote> remotes_ = {};
-    PBS(std::vector<uint> host_items, std::vector<uint> remote_items)
+    PBS(std::vector<uint64_t> host_items, std::vector<uint64_t> remote_items)
         : host_items_(std::move(host_items)),
           remote_items_(std::move(remote_items)) {}
 
@@ -214,15 +218,15 @@ class PBS {
         remote_unique_checksum_ = 0;
     }
     // split the items into multiple groups, so d in each group is small
-    void split(uint group_num, uint logn, uint t, uint seed) {
+    void split(uint32_t group_num, uint32_t logn, uint32_t t, uint32_t seed) {
         auto hosts = std::vector<Host>(group_num, Host(logn, t));
         auto remotes = std::vector<Remote>(group_num, Remote(logn, t));
-        for (const uint& host_item : host_items_) {
-            uint i = myhash(host_item, seed) % group_num;
+        for (const uint64_t& host_item : host_items_) {
+            uint32_t i = myhash(host_item, seed) % group_num;
             hosts[i].items_.insert(host_item);
         }
-        for (const uint& remote_item : remote_items_) {
-            uint i = myhash(remote_item, seed) % group_num;
+        for (const uint64_t& remote_item : remote_items_) {
+            uint32_t i = myhash(remote_item, seed) % group_num;
             remotes[i].items_.insert(remote_item);
         }
         for (auto& host : hosts) {
@@ -235,25 +239,25 @@ class PBS {
         }
     }
 
-    void reconcile(uint group_num, uint logn, uint t, uint seed,
-                   uint split_num) {
+    void reconcile(uint32_t group_num, uint32_t logn, uint32_t t, uint32_t seed,
+                   uint32_t split_num) {
         auto sketch = minisketch_create(logn, 0, t);
         size_t bch_size = minisketch_serialized_size(sketch) << 3;
         minisketch_destroy(sketch);
         size_t group_index_size = ceil(log2(group_num));
-        size_t xor_sum_size = (sizeof(uint) << 3) + logn;
+        size_t xor_sum_size = (sizeof(uint64_t) << 3) + logn;
         size_t difference_size = ceil(log2(t + 2));
-        size_t checksum_size = sizeof(uint) << 3;
+        size_t checksum_size = sizeof(uint64_t) << 3;
 
-        uint bch_num = 0;
-        uint group_index_num = 0;
-        uint xor_sum_num = 0;
-        uint difference_num = 0;
-        uint checksum_num = 0;
+        uint32_t bch_num = 0;
+        uint32_t group_index_num = 0;
+        uint32_t xor_sum_num = 0;
+        uint32_t difference_num = 0;
+        uint32_t checksum_num = 0;
 
         // Split the items to fall into the 'PBS for small d' case
         split(group_num, logn, t, seed);
-        uint round = 1;
+        uint32_t round = 1;
         while (not hosts_.empty()) {
             group_num = hosts_.size();
             bch_num += group_num;

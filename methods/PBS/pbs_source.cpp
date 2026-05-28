@@ -9,7 +9,7 @@
 //   4. Source reconciles; groups that overflow (t_+1) are split into sub-groups.
 //      New group IDs are communicated to the verifier in the next sketch header.
 //   5. When all groups reconcile, source sends a final message with
-//      source-unique string keys and verifier-unique uint32 hashes.
+//      source-unique string keys and verifier-unique uint64 hashes.
 //   6. Verifier maps those hashes to its keys and reports all differences.
 //
 // Memory measurement correctness:
@@ -36,6 +36,11 @@ static void w32(Message& buf, uint32_t v) {
         buf.push_back(std::byte((v >> (8 * i)) & 0xFF));
 }
 
+static void w64(Message& buf, uint64_t v) {
+    for (int i = 0; i < 8; ++i)
+        buf.push_back(std::byte((v >> (8 * i)) & 0xFF));
+}
+
 static void wStr(Message& buf, const std::string& s) {
     w32(buf, static_cast<uint32_t>(s.size()));
     for (char c : s) buf.push_back(std::byte(static_cast<uint8_t>(c)));
@@ -58,6 +63,13 @@ struct Reader {
         return v;
     }
 
+    uint64_t r64() {
+        uint64_t v = 0;
+        for (int i = 0; i < 8; ++i)
+            v |= (static_cast<uint64_t>(buf[pos++]) << (8 * i));
+        return v;
+    }
+
     std::string rStr() {
         uint32_t len = r32();
         std::string s(len, '\0');
@@ -76,9 +88,9 @@ struct Reader {
 
 // ── Item hash ─────────────────────────────────────────────────────────────────
 
-// Hash a row key to a 32-bit item for PBS. XXH32 is available via PBS.hpp.
-static uint32_t itemHash(const std::string& key) {
-    return XXH32(key.data(), key.size(), 0xDEADBEEFU);
+// Hash a row key to a 64-bit item for PBS. XXH64 is available via PBS.hpp.
+static uint64_t itemHash(const std::string& key) {
+    return XXH64(key.data(), key.size(), 0xDEADBEEFDEADBEEFULL);
 }
 
 // ── Disposition wire helpers ──────────────────────────────────────────────────
@@ -140,7 +152,7 @@ void PBSSource::init(const DbConfig& cfg) {
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
         std::string key = rowKey(row);
-        uint32_t h      = itemHash(key);
+        uint64_t h      = itemHash(key);
         hashToKey_[h]   = key;
     });
 
@@ -176,12 +188,12 @@ Message PBSSource::nextMessage() {
         splitEvents_.clear();
 
         w32(msg, static_cast<uint32_t>(mineHashes_.size()));
-        for (uint32_t h : mineHashes_) {
+        for (uint64_t h : mineHashes_) {
             auto it = hashToKey_.find(h);
             wStr(msg, it != hashToKey_.end() ? it->second : std::string{});
         }
         w32(msg, static_cast<uint32_t>(otherHashes_.size()));
-        for (uint32_t h : otherHashes_) w32(msg, h);
+        for (uint64_t h : otherHashes_) w64(msg, h);
 
         done_ = true;
         return msg;
@@ -222,9 +234,9 @@ void PBSSource::handleResponse(const Message& feedback) {
     for (uint32_t gi = 0; gi < numGroups; ++gi) {
         uint32_t gid        = r.r32();
         uint32_t numResults = r.r32();
-        std::vector<uint> results(numResults);
+        std::vector<uint64_t> results(numResults);
         for (uint32_t i = 0; i < numResults; ++i)
-            results[i] = r.r32();
+            results[i] = r.r64();
 
         auto jt = std::find_if(pending_.begin(), pending_.end(),
                                [gid](const PBSHostEntry& e) { return e.id == gid; });
@@ -252,8 +264,8 @@ void PBSSource::handleResponse(const Message& feedback) {
         } else {
             int ret = jt->host.reconcile(results);
             if (ret == 0) {
-                for (uint32_t h : jt->host.mines_)  mineHashes_.push_back(h);
-                for (uint32_t h : jt->host.others_) otherHashes_.push_back(h);
+                for (uint64_t h : jt->host.mines_)  mineHashes_.push_back(h);
+                for (uint64_t h : jt->host.others_) otherHashes_.push_back(h);
                 doneIds_.push_back(jt->id);
                 graveyard_.splice(graveyard_.end(), pending_, jt);
             } else {
@@ -283,7 +295,7 @@ void PBSVerifier::init(const DbConfig& cfg) {
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
         std::string key = rowKey(row);
-        uint32_t h      = itemHash(key);
+        uint64_t h      = itemHash(key);
         hashToKey_[h]   = key;
     });
 
@@ -320,7 +332,7 @@ std::optional<Message> PBSVerifier::process(const Message& msg) {
         }
         uint32_t numOthers = r.r32();
         for (uint32_t i = 0; i < numOthers; ++i) {
-            uint32_t h  = r.r32();
+            uint64_t h  = r.r64();
             auto it = hashToKey_.find(h);
             if (it != hashToKey_.end())
                 differences_.push_back(it->second);
@@ -354,7 +366,7 @@ std::optional<Message> PBSVerifier::process(const Message& msg) {
         if (it == remotes_.end() || doneIds_.count(gid)) {
             delete[] buf;
             w32(reply, 1);
-            w32(reply, t_ + 1);
+            w64(reply, static_cast<uint64_t>(t_) + 1);
             continue;
         }
         Remote& remote = it->second;
@@ -362,7 +374,7 @@ std::optional<Message> PBSVerifier::process(const Message& msg) {
         auto results = remote.decode(buf);  // buf deleted inside decode()
 
         w32(reply, static_cast<uint32_t>(results.size()));
-        for (uint v : results) w32(reply, static_cast<uint32_t>(v));
+        for (uint64_t v : results) w64(reply, v);
     }
 
     return reply;

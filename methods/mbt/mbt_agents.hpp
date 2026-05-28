@@ -1,0 +1,100 @@
+// methods/mbt/mbt_agents.hpp
+#pragma once
+#include <algorithm>
+#include <cstdint>
+#include <cstring>
+#include <optional>
+#include <string>
+#include <vector>
+#include "../../core_code/agent.hpp"
+
+// ── MerkleBucketTree ──────────────────────────────────────────────────────
+//
+// Complete binary tree with exactly b leaves (buckets).
+// Each key is assigned to bucket (hashKey(key) % b).
+// Each leaf stores the XOR of hashed keys in its bucket (order-independent).
+// Internal nodes are hashed pairwise bottom-up (BFS order, root = 0).
+// Leaves occupy indices [cap-1 .. cap-1+b-1]; cap = next power-of-2 >= b.
+// Unused leaf slots (b < cap) remain zero so internal hashes are deterministic.
+
+class MerkleBucketTree {
+public:
+    explicit MerkleBucketTree(uint32_t b) : b_(b), cap_(1) {
+        while (cap_ < b_) cap_ <<= 1;
+        buckets_.resize(b_);
+    }
+
+    void insert(std::string key) {
+        uint32_t bkt = static_cast<uint32_t>(hashKey(key) % b_);
+        buckets_[bkt].push_back(std::move(key));
+    }
+
+    void build() {
+        for (auto& bkt : buckets_) std::sort(bkt.begin(), bkt.end());
+
+        nodes_.assign(2 * cap_ - 1, 0ULL);
+        for (uint32_t i = 0; i < b_; i++) {
+            uint64_t h = 0;
+            for (const auto& k : buckets_[i]) h ^= hashKey(k);
+            nodes_[cap_ - 1 + i] = h;
+        }
+        for (int i = (int)cap_ - 2; i >= 0; i--)
+            nodes_[i] = hashPair(nodes_[2*i+1], nodes_[2*i+2]);
+    }
+
+    uint64_t root() const { return nodes_.empty() ? 0ULL : nodes_[0]; }
+    uint32_t b()    const { return b_; }
+    uint32_t cap()  const { return cap_; }
+    const std::vector<uint64_t>&                 nodes()   const { return nodes_; }
+    const std::vector<std::vector<std::string>>& buckets() const { return buckets_; }
+
+    static uint64_t hashKey(const std::string& s) {
+        uint64_t h = 14695981039346656037ULL;
+        for (unsigned char c : s) { h ^= c; h *= 1099511628211ULL; }
+        return h;
+    }
+
+    static uint64_t hashPair(uint64_t a, uint64_t b) {
+        uint8_t buf[16];
+        std::memcpy(buf,     &a, 8);
+        std::memcpy(buf + 8, &b, 8);
+        uint64_t h = 14695981039346656037ULL;
+        for (int i = 0; i < 16; i++) { h ^= buf[i]; h *= 1099511628211ULL; }
+        return h;
+    }
+
+private:
+    uint32_t b_, cap_;
+    std::vector<std::vector<std::string>> buckets_;
+    std::vector<uint64_t>                 nodes_;
+};
+
+// ── Agents ────────────────────────────────────────────────────────────────
+
+class MerkleBucketTreeSource : public SourceAgent {
+public:
+    explicit MerkleBucketTreeSource(uint32_t b) : tree_(b) {}
+
+    void    init(const DbConfig& cfg) override;
+    Message nextMessage()             override;
+    bool    done()    const           override;
+
+private:
+    MerkleBucketTree tree_;
+    bool done_ = false;
+};
+
+class MerkleBucketTreeVerifier : public VerifierAgent {
+public:
+    explicit MerkleBucketTreeVerifier(uint32_t b) : tree_(b) {}
+
+    void                   init(const DbConfig& cfg)   override;
+    std::optional<Message> process(const Message& msg) override;
+    bool                   done()   const              override;
+    ReconciliationResult   result() const              override;
+
+private:
+    MerkleBucketTree         tree_;
+    std::vector<std::string> differences_;
+    bool done_ = false;
+};

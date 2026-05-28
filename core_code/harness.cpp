@@ -67,6 +67,8 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
         result.rounds.push_back(rr);
     }
 
+    // if (1 == 1) return result;
+
     // ── Phase 3: Correctness evaluation ──────────────────────────────────
     // We can't do set operations on in-memory datasets anymore — the harness
     // never held them. Instead we run two fresh ground-truth queries here,
@@ -74,15 +76,15 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
     //
     // groundTruthSource and groundTruthVerifier should select exactly the
     // columns that rowKey() uses, so the keys are comparable.
-    auto srcKeys = loadKeys(cfg.groundTruthSource);
-    auto verKeys = loadKeys(cfg.groundTruthVerifier);
+    auto srcCounts = loadKeyCounts(cfg.groundTruthSource);
+    auto verCounts = loadKeyCounts(cfg.groundTruthVerifier);
 
-    // Symmetric difference = real differences between the two datasets
+    // A key is differing if its occurrence count differs between the two sides.
     std::unordered_set<std::string> groundTruth;
-    for (const auto& k : srcKeys)
-        if (!verKeys.count(k)) groundTruth.insert(k);
-    for (const auto& k : verKeys)
-        if (!srcKeys.count(k)) groundTruth.insert(k);
+    for (const auto& [k, cnt] : srcCounts)
+        if (verCounts[k] != cnt) groundTruth.insert(k);
+    for (const auto& [k, cnt] : verCounts)
+        if (srcCounts[k] != cnt) groundTruth.insert(k);
 
     // Compare against what the verifier actually reported
     const auto& reported = ver.result().reportedKeys;
@@ -100,11 +102,11 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
     return result;
 }
 
-std::unordered_set<std::string> Harness::loadKeys(const DbConfig& cfg) {
-    std::unordered_set<std::string> keys;
+std::unordered_map<std::string, int> Harness::loadKeyCounts(const DbConfig& cfg) {
+    std::unordered_map<std::string, int> counts;
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
-        keys.insert(rowKey(row));
+        counts[rowKey(row)]++;
     });
-    return keys;
+    return counts;
 }

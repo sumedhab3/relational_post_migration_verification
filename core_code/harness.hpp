@@ -28,7 +28,7 @@ public:
                         const DatasetConfig& cfg);
 
 private:
-    // Streams a full dataset from PG into an unordered_set of row keys.
+    // Streams a full dataset from PG into a count map of row keys.
     // Used only for ground truth computation — not part of any measurement.
-    std::unordered_set<std::string> loadKeys(const DbConfig& cfg);
+    std::unordered_map<std::string, int> loadKeyCounts(const DbConfig& cfg);
 };
