@@ -68,10 +68,11 @@ target_link_libraries(bench PRIVATE
 )
 
 # ── Compiler flags ────────────────────────────────────────────────────────
-# -O2        : optimize (important for meaningful timing benchmarks)
-# -Wall      : catch common mistakes
-# -Wextra    : catch more
-target_compile_options(bench PRIVATE -O2 -Wall -Wextra)
+# -O2          : optimize (important for meaningful timing benchmarks)
+# -march=native: enable auto-vectorization and SIMD
+# -Wall        : catch common mistakes
+# -Wextra      : catch more
+target_compile_options(bench PRIVATE -O3 -march=native -Wall -Wextra)
 
 set_target_properties(bench PROPERTIES
     LINK_FLAGS "-Wl,-rpath,\$ORIGIN/lib"

@@ -22,13 +22,13 @@ void Logger::log(const std::string& line) {
 void Logger::logResult(const BenchmarkResult& r) {
     file_ << "\n=== SOURCE COST ===\n"
           << "  CPU time      : " << r.source.cpuNs / 1e6 << " ms\n"
-          << "  Peak C++ heap : " << fmtBytes(r.source.peakCppBytes)  << "\n"
-          << "  RSS growth    : " << fmtBytes(r.source.totalRssGrowth) << "\n";
+          << "  Heap growth   : " << fmtBytes(r.source.totalGlibcGrowth) << "\n"
+          << "  RSS growth    : " << fmtBytes(r.source.totalRssGrowth)   << "\n";
 
     file_ << "\n=== VERIFIER COST ===\n"
           << "  CPU time      : " << r.verifier.cpuNs / 1e6 << " ms\n"
-          << "  Peak C++ heap : " << fmtBytes(r.verifier.peakCppBytes)  << "\n"
-          << "  RSS growth    : " << fmtBytes(r.verifier.totalRssGrowth) << "\n";
+          << "  Heap growth   : " << fmtBytes(r.verifier.totalGlibcGrowth) << "\n"
+          << "  RSS growth    : " << fmtBytes(r.verifier.totalRssGrowth)   << "\n";
 
     file_ << "\n=== COMMUNICATION ===\n"
           << "  Rounds        : " << r.rounds.size() << "\n"
@@ -78,7 +78,8 @@ std::string Logger::timestamp() {
 }
 
 std::string Logger::fmtBytes(std::size_t b) {
-    if (b < 1024)            return std::to_string(b) + " B";
-    if (b < 1024 * 1024)     return std::to_string(b / 1024) + " KB";
-    return                          std::to_string(b / (1024 * 1024)) + " MB";
+    // if (b < 1024)
+    return std::to_string(b) + " B";
+    // if (b < 1024 * 1024)     return std::to_string(b / 1024) + " KB";
+    // return                          std::to_string(b / (1024 * 1024)) + " MB";
 }

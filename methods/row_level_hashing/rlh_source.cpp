@@ -4,19 +4,18 @@
 #include "rlh_agents.hpp"
 #include <xxhash.h>
 #include <cstdint>
-#include <unordered_set>
+#include <algorithm>
 
 // ── Wire format ───────────────────────────────────────────────────────────
 //
-// Hash+count set (round 1): [4B: N][8B: hash_0][4B: count_0]...
-//   N = number of unique row hashes; count = occurrence count in the dataset.
-//   Duplicate rows produce the same hash, so count > 1 represents duplicates.
+// Sorted hash array (round 1): [4B: N][8B: hash_0]...[8B: hash_N-1]
+//   N row hashes in ascending order; duplicates preserved so count mismatches
+//   are handled naturally by the two-pointer merge on the verifier side.
 //
 // Hash request (verifier feedback): [4B: M][8B: hash_0]...
-//   Only hashes that are completely absent from the verifier (not just a count
-//   mismatch).  Count-mismatch rows are already known to the verifier by key.
+//   Hashes present on the source but absent from the verifier.
 //
-// Key list (round 2): [4B: K][4B: len_0][bytes_0]...
+// Row string list (round 2): [4B: K][4B: len_0][bytes_0]...
 
 static void pushU32(Message& buf, uint32_t v) {
     for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
@@ -38,64 +37,44 @@ static uint64_t readU64(const Message& buf, size_t& pos) {
     return v;
 }
 
-// Serialize the hash+count map: [4B: N][(8B hash)(4B count)]...
-static Message serializeHashCounts(
-    const std::unordered_map<uint64_t, std::pair<std::string, int>>& hashData)
-{
+static Message serializeU64List(const std::vector<uint64_t>& values) {
     Message buf;
-    pushU32(buf, static_cast<uint32_t>(hashData.size()));
-    for (const auto& [h, kc] : hashData) {
-        pushU64(buf, h);
-        pushU32(buf, static_cast<uint32_t>(kc.second));
+    pushU32(buf, static_cast<uint32_t>(values.size()));
+    for (uint64_t v : values) pushU64(buf, v);
+    return buf;
+}
+
+static std::vector<uint64_t> deserializeU64List(const Message& msg) {
+    size_t pos = 0;
+    uint32_t n = readU32(msg, pos);
+    std::vector<uint64_t> values;
+    values.reserve(n);
+    for (uint32_t i = 0; i < n; i++) values.push_back(readU64(msg, pos));
+    return values;
+}
+
+static Message serializeRows(const std::vector<std::string>& rows) {
+    Message buf;
+    pushU32(buf, static_cast<uint32_t>(rows.size()));
+    for (const auto& row : rows) {
+        pushU32(buf, static_cast<uint32_t>(row.size()));
+        for (char c : row) buf.push_back(std::byte(c));
     }
     return buf;
 }
 
-// Deserialize hash+count pairs into a plain count map (verifier side).
-static std::unordered_map<uint64_t, int> deserializeHashCounts(const Message& msg) {
+static std::vector<std::string> deserializeRows(const Message& msg) {
     size_t pos = 0;
     uint32_t n = readU32(msg, pos);
-    std::unordered_map<uint64_t, int> out;
-    out.reserve(n);
-    for (uint32_t i = 0; i < n; i++) {
-        uint64_t h   = readU64(msg, pos);
-        uint32_t cnt = readU32(msg, pos);
-        out[h] = static_cast<int>(cnt);
-    }
-    return out;
-}
-
-static std::vector<uint64_t> deserializeHashList(const Message& msg) {
-    size_t pos = 0;
-    uint32_t n = readU32(msg, pos);
-    std::vector<uint64_t> hashes;
-    hashes.reserve(n);
-    for (uint32_t i = 0; i < n; i++) hashes.push_back(readU64(msg, pos));
-    return hashes;
-}
-
-static Message serializeKeys(const std::vector<std::string>& keys) {
-    Message buf;
-    pushU32(buf, static_cast<uint32_t>(keys.size()));
-    for (const auto& key : keys) {
-        pushU32(buf, static_cast<uint32_t>(key.size()));
-        for (char c : key) buf.push_back(std::byte(c));
-    }
-    return buf;
-}
-
-static std::vector<std::string> deserializeKeys(const Message& msg) {
-    size_t pos = 0;
-    uint32_t n = readU32(msg, pos);
-    std::vector<std::string> keys;
-    keys.reserve(n);
+    std::vector<std::string> rows;
+    rows.reserve(n);
     for (uint32_t i = 0; i < n; i++) {
         uint32_t len = readU32(msg, pos);
-        std::string key(len, '\0');
-        for (char& c : key) c = static_cast<char>(msg[pos++]);
-        keys.push_back(std::move(key));
+        std::string row(len, '\0');
+        for (char& c : row) c = static_cast<char>(msg[pos++]);
+        rows.push_back(std::move(row));
     }
-    return keys;
+    return rows;
 }
 
 // ── RLHSource ─────────────────────────────────────────────────────────────
@@ -105,31 +84,30 @@ void RLHSource::init(const DbConfig& cfg) {
     stream.forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
-        auto& [k, cnt] = hashData_[h];
-        if (cnt == 0) k = std::move(key);
-        cnt++;
+        hashToRow_.try_emplace(h, key);
+        sortedHashes_.push_back(h);
     });
+    std::sort(sortedHashes_.begin(), sortedHashes_.end());
 }
 
 Message RLHSource::nextMessage() {
     if (!sentRound1_) {
         sentRound1_ = true;
-        return serializeHashCounts(hashData_);
+        return serializeU64List(sortedHashes_);
     }
     done_ = true;
     return round2Msg_;
 }
 
 void RLHSource::handleResponse(const Message& feedback) {
-    // Verifier requests keys for hashes completely absent on its side.
-    auto requested = deserializeHashList(feedback);
-    std::vector<std::string> keys;
-    keys.reserve(requested.size());
+    auto requested = deserializeU64List(feedback);
+    std::vector<std::string> rows;
+    rows.reserve(requested.size());
     for (uint64_t h : requested) {
-        auto it = hashData_.find(h);
-        if (it != hashData_.end()) keys.push_back(it->second.first);
+        auto it = hashToRow_.find(h);
+        if (it != hashToRow_.end()) rows.push_back(it->second);
     }
-    round2Msg_ = serializeKeys(keys);
+    round2Msg_ = serializeRows(rows);
 }
 
 bool RLHSource::done() const { return done_; }
@@ -141,39 +119,38 @@ void RLHVerifier::init(const DbConfig& cfg) {
     stream.forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
-        auto& [k, cnt] = hashData_[h];
-        if (cnt == 0) k = std::move(key);
-        cnt++;
+        hashToRow_.try_emplace(h, key);
+        sortedHashes_.push_back(h);
     });
+    std::sort(sortedHashes_.begin(), sortedHashes_.end());
 }
 
 std::optional<Message> RLHVerifier::process(const Message& msg) {
     if (round_++ == 0) {
-        // Round 1: receive source hash+count pairs
-        auto srcCounts = deserializeHashCounts(msg);
+        auto srcHashes = deserializeU64List(msg);
 
-        // Verifier-only rows and count mismatches — key is known locally
-        for (const auto& [h, kc] : hashData_) {
-            auto it = srcCounts.find(h);
-            if (it == srcCounts.end() || it->second != kc.second)
-                differences_.push_back(kc.first);
+        std::vector<uint64_t> sourceOnly;
+        size_t i = 0, j = 0;
+        while (i < srcHashes.size() && j < sortedHashes_.size()) {
+            if (srcHashes[i] == sortedHashes_[j]) {
+                i++; j++;
+            } else if (srcHashes[i] < sortedHashes_[j]) {
+                // Source has this hash, verifier does not — request the row string
+                sourceOnly.push_back(srcHashes[i++]);
+            } else {
+                // Verifier has this hash, source does not — already know the row string
+                differences_.push_back(hashToRow_[sortedHashes_[j++]]);
+            }
         }
+        while (i < srcHashes.size())    sourceOnly.push_back(srcHashes[i++]);
+        while (j < sortedHashes_.size()) differences_.push_back(hashToRow_[sortedHashes_[j++]]);
 
-        // Source-only rows — hash absent locally, need to request the key
-        std::vector<uint64_t> missing;
-        for (const auto& [h, cnt] : srcCounts) {
-            if (!hashData_.count(h)) missing.push_back(h);
-        }
-
-        Message reply;
-        pushU32(reply, static_cast<uint32_t>(missing.size()));
-        for (uint64_t h : missing) pushU64(reply, h);
-        return reply;
+        return serializeU64List(sourceOnly);
     }
 
-    // Round 2: receive actual row keys for source-only rows
-    auto srcOnlyKeys = deserializeKeys(msg);
-    for (auto& key : srcOnlyKeys) differences_.push_back(std::move(key));
+    // Round 2: receive row strings for source-only hashes
+    auto srcOnlyRows = deserializeRows(msg);
+    for (auto& row : srcOnlyRows) differences_.push_back(std::move(row));
     done_ = true;
     return std::nullopt;
 }

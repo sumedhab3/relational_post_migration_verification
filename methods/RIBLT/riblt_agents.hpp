@@ -9,17 +9,13 @@
 // Multi-round rateless IBLT reconciliation.
 //
 // Each round the source sends the next chunkSize coded symbols (a delta).
-// The verifier accumulates them, applies local-key cancellation incrementally,
-// and attempts to peel the difference IBLT from a read-only copy.
-// If peeling succeeds the verifier signals done; otherwise it returns a 1-byte
-// "need more" feedback and the source expands for the next round.
+// The verifier accumulates them into a live difference RIBLT that already
+// holds all local keys (negated).  expand() applies parked local-key
+// cancellations to new positions in sorted position order (cache-friendly).
+// Peeling is destructive in place: decoded symbols are re-enqueued (negated)
+// for future positions by the library, so no copy of the table is needed.
 // Reconciliation fails (and "__RIBLT_PEELING_FAILED__" is appended) only when
 // the total symbols sent reaches maxSymbols without a successful decode.
-
-struct RIBLTLocalEntry {
-    riblet::CodedSymbol      negSym;
-    riblet::IndexGenerator   gen;
-};
 
 class RIBLTSource : public SourceAgent {
 public:
@@ -41,7 +37,7 @@ private:
 
 class RIBLTVerifier : public VerifierAgent {
 public:
-    explicit RIBLTVerifier(size_t chunkSize = 100, size_t maxSymbols = 10000);
+    explicit RIBLTVerifier(size_t maxSymbols = 10000);
 
     void                   init(const DbConfig& cfg)   override;
     std::optional<Message> process(const Message& msg) override;
@@ -49,10 +45,9 @@ public:
     ReconciliationResult   result() const              override;
 
 private:
-    size_t                             chunkSize_;
-    size_t                             maxSymbols_;
-    std::vector<RIBLTLocalEntry>       localEntries_;
-    std::vector<riblet::CodedSymbol>   diffSymbols_;
-    std::vector<std::string>           differences_;
-    bool                               done_ = false;
+    size_t                   maxSymbols_;
+    RIBLT                    diffRiblt_;
+    size_t                   symbolsSeen_ = 0;
+    std::vector<std::string> differences_;
+    bool                     done_ = false;
 };

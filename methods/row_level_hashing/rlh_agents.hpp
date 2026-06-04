@@ -4,17 +4,19 @@
 #include <string>
 #include <vector>
 #include <unordered_map>
-#include <unordered_set>
 #include <cstdint>
 #include "../../core_code/agent.hpp"
 
 // Two-round row-level hashing reconciliation:
-//   Round 1 — source hashes all row keys (XXH64) and sends the full hash set.
-//   Verifier hashes its own rows, identifies:
-//     - verifier-only hashes (not in source set) → already known as diffs
-//     - source-only hashes (in source set but not local) → sends these back to source
-//   Round 2 — source maps the requested hashes back to actual row keys and sends them.
-//   Verifier appends those source-only keys to its diff list and is done.
+//   Round 1 — source hashes all rows (XXH64), stores them in a sorted array,
+//   and serializes it to send to the verifier.  An unordered_map keeps the
+//   hash→rowString mapping for round-2 lookups.
+//   Verifier builds the same structures locally, then uses a two-pointer merge
+//   on the two sorted arrays to find differences:
+//     - verifier-only hashes → row string looked up in local hashToRow_ map
+//     - source-only hashes   → hash list sent back to source as a request
+//   Round 2 — source maps the requested hashes to row strings and sends them.
+//   Verifier appends those strings to its diff list and is done.
 
 class RLHSource : public SourceAgent {
 public:
@@ -24,8 +26,8 @@ public:
     bool    done()          const                   override;
 
 private:
-    // hash → {rowKey, occurrence count}
-    std::unordered_map<uint64_t, std::pair<std::string, int>> hashData_;
+    std::vector<uint64_t>                    sortedHashes_;
+    std::unordered_map<uint64_t, std::string> hashToRow_;
     Message round2Msg_;
     bool    sentRound1_ = false;
     bool    done_       = false;
@@ -39,8 +41,8 @@ public:
     ReconciliationResult   result()  const             override;
 
 private:
-    // hash → {rowKey, occurrence count}
-    std::unordered_map<uint64_t, std::pair<std::string, int>> hashData_;
+    std::vector<uint64_t>                    sortedHashes_;
+    std::unordered_map<uint64_t, std::string> hashToRow_;
     std::vector<std::string> differences_;
     int  round_ = 0;
     bool done_  = false;

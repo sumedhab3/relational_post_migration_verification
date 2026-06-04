@@ -33,7 +33,7 @@ int main() {
     
     const std::string conn =
         "host="    + env("PGHOST",     "130.63.92.140") +
-        " dbname=" + env("PGDATABASE", "nyc_taxi")   +
+        " dbname=" + env("PGDATABASE", "tpch_scale1")   +
         " user="   + env("PGUSER",     "postgresdv") +
         " password=" + env("PGPASSWORD", "postgresdv") +
         " port=" + env("PGPORT", "5432");
@@ -55,175 +55,86 @@ int main() {
     // the two SQL queries.  See DEVELOPING.md for the full guide.
     std::vector<DatasetConfig> datasets = {
 
-        // {
-        //     .name             = "nyctaxismall_vs_nyctaxismaller",
-        //     // No ORDER BY here — HashTable uses unordered_set so row order
-        //     // does not matter.  Add ORDER BY only for methods whose algorithm
-        //     // requires sorted input (e.g. sorted-merge, streaming diff).
-        //     .source           = { conn, "SELECT * FROM nyctaxi_small" },
-        //     .verifier         = { conn, "SELECT * FROM nyctaxi_smaller"   },
-        //     .d = 10000,
-        //     .groundTruthSource   = { conn, "SELECT * FROM nyctaxi_small" },
-        //     .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_smaller"   },
-        // },
-
         {
-            .name             = "nyctaxi_vs_nyctaxi",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi"   },
+            .name             = "lineitem_vs_lineitem",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem"   },
             .d = 100,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi"   },
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_clustered_duprows_size0",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size0"   },
-            .d = 1300,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size0"   },
+            .name             = "LI_vs_LI_C_duprows_size0",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size0"   },
+            .d = 700,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size0"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_clustered_duprows_size1",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size1"   },
-            .d = 13000,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size1"   },
+            .name             = "LI_vs_LI_C_duprows_size2",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size2"   },
+            .d = 70000,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size2"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_clustered_duprows_size2",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size2"   },
-            .d = 130000,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size2"   },
-        },
-        
-        {
-            .name             = "nyctaxi_vs_nyctaxi_clustered_duprows_size3",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size3"   },
-            .d = 640000,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size3"   },
+            .name             = "LI_vs_LI_C_duprows_size4",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size4"   },
+            .d = 700000 ,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size4"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_clustered_duprows_size4",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size4"   },
-            .d = 1300000,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size4"   },
+            .name             = "LI_vs_LI_C_duprows_size5",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size5"   },
+            .d = 2000000 ,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size5"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_clustered_duprows_size5",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size5"   },
-            .d = 3900000,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_clustered_duprows_size5"   },
+            .name             = "LI_vs_LI_R_duprows_size0",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size0"   },
+            .d = 700 ,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size0"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_rand_duprows_size0",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_rand_duprows_size0"   },
-            .d = 1300 ,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_rand_duprows_size0"   },
+            .name             = "LI_vs_LI_R_duprows_size2",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size2"   },
+            .d = 70000 ,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size2"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_rand_duprows_size1",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_rand_duprows_size1"   },
-            .d = 13000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_rand_duprows_size1"   },
+            .name             = "LI_vs_LI_R_duprows_size4",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size4"   },
+            .d = 700000 ,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size4"   },
         },
 
         {
-            .name             = "nyctaxi_vs_nyctaxi_rand_duprows_size2",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_rand_duprows_size2"   },
-            .d = 130000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_rand_duprows_size2"   },
+            .name             = "LI_vs_LI_R_duprows_size5",
+            .source           = { conn, "SELECT * FROM lineitem" },
+            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size5"   },
+            .d = 2000000 ,
+            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
+            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size5"   },
         },
-
-        {
-            .name             = "nyctaxi_vs_nyctaxi_rand_duprows_size3",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_rand_duprows_size3"   },
-            .d = 640000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_rand_duprows_size3"   },
-        },
-
-        {
-            .name             = "nyctaxi_vs_nyctaxi_rand_duprows_size4",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_rand_duprows_size4"   },
-            .d = 1300000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_rand_duprows_size4"   },
-        },
-
-        {
-            .name             = "nyctaxi_vs_nyctaxi_rand_duprows_size5",
-            // No ORDER BY here — HashTable uses unordered_set so row order
-            // does not matter.  Add ORDER BY only for methods whose algorithm
-            // requires sorted input (e.g. sorted-merge, streaming diff).
-            .source           = { conn, "SELECT * FROM nyctaxi" },
-            .verifier         = { conn, "SELECT * FROM nyctaxi_rand_duprows_size5"   },
-            .d = 3900000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM nyctaxi" },
-            .groundTruthVerifier = { conn, "SELECT * FROM nyctaxi_rand_duprows_size5"   },
-        },
-
-        
     };
 
     // ── Run each dataset ──────────────────────────────────────────────────
@@ -232,30 +143,32 @@ int main() {
     // ── PBS runs ─────────────────────────────────────────────────────────
     // logn=8 → 255 sketch positions per group; t=10 → 10 diffs per group.
     // Tune groupNum and t so expected diffs per group < t.
-    // for (const auto& ds : datasets) {
-    //     if (ds.d > 500000) continue;
+    
+    for (const auto& ds : datasets) {
+        if (ds.d > 500000) continue;
 
-    //     std::cout << "Running dataset [PBS]: " << ds.name << " ...\n";
+        std::cout << "Running dataset [PBS]: " << ds.name << " ...\n";
 
-    //     uint32_t t        = (uint32_t)std::sqrt(ds.d);
-    //     uint32_t groupNum = std::max(1u, (uint32_t)std::ceil(1.5 * ds.d / t));
-    //     PBSSource   pbsSrc(16, t, groupNum, 2, 42);
-    //     PBSVerifier pbsVer(16, t, groupNum, 2, 42);
+        uint32_t t        = (uint32_t)std::sqrt(ds.d);
+        uint32_t groupNum = std::max(1u, (uint32_t)std::ceil(1.5 * ds.d / t));
+        PBSSource   pbsSrc(16, t, groupNum, 2, 42);
+        PBSVerifier pbsVer(16, t, groupNum, 2, 42);
 
-    //     BenchmarkResult r = harness.run(pbsSrc, pbsVer, ds);
+        BenchmarkResult r = harness.run(pbsSrc, pbsVer, ds);
 
-    //     Logger pbsLogger(ds.name + "_pbs", "pbs");
-    //     pbsLogger.log("Dataset: " + ds.name + " [PBS logn=16 t=" + std::to_string(t) + " groups="+ std::to_string(groupNum) + " split=2]");
-    //     pbsLogger.logResult(r);
+        Logger pbsLogger(ds.name + "_pbs", "pbs");
+        pbsLogger.log("Dataset: " + ds.name + " [PBS logn=16 t=" + std::to_string(t) + " groups="+ std::to_string(groupNum) + " split=2]");
+        pbsLogger.logResult(r);
 
-    //     std::cout << "  Done. TP=" << r.truePositives
-    //               << " FP=" << r.falsePositives
-    //               << " FN=" << r.falseNegatives
-    //               << "  Differing rows: " << r.differingKeys.size()
-    //               << "\n";
-    // }
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
 
     // // ── Hashtable runs ─────────────────────────────────────────────────────────
+
     for (const auto& ds : datasets) {
         std::cout << "Running dataset: [hash_table]" << ds.name << " ...\n";
 
@@ -307,6 +220,7 @@ int main() {
     // // maxDiff must be ≥ |src △ ver|.  For nation_vs_nation: 0 differences,
     // // but we set 10 as a safe lower bound.  For nation_vs_region: all rows
     // // differ so maxDiff should be ≥ |nation| + |region| ≈ 25+5 = 30.
+    
     for (const auto& ds : datasets) {
         if (ds.d > 10000) continue;
         std::cout << "Running dataset [CPI]: " << ds.name << " ...\n";
@@ -351,29 +265,6 @@ int main() {
                   << "\n";
     }
 
-    // ── Merkle tree runs ──────────────────────────────────────────────────────
-    // One-shot: source sends the full sorted Merkle tree (node hashes + leaf
-    // keys). Verifier compares root hashes for a fast identical-set check,
-    // then falls back to a sorted merge for the symmetric difference.
-    for (const auto& ds : datasets) {
-        std::cout << "Running dataset [MerkleTree]: " << ds.name << " ...\n";
-
-        MerkleTreeSource   mtSrc;
-        MerkleTreeVerifier mtVer;
-
-        BenchmarkResult r = harness.run(mtSrc, mtVer, ds);
-
-        Logger mtLogger(ds.name + "_mt", "merkle_tree");
-        mtLogger.log("Dataset: " + ds.name + " [MerkleTree]");
-        mtLogger.logResult(r);
-
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
-                  << " FN=" << r.falseNegatives
-                  << "  Differing rows: " << r.differingKeys.size()
-                  << "\n";
-    }
-
     // ── Bloom filter runs ─────────────────────────────────────────────────────
     // Two-round protocol: source sends BF, verifier finds verifier-only diffs
     // and replies with its own BF; source sends source-only keys in round 2.
@@ -409,7 +300,7 @@ int main() {
         size_t ribltChunk = std::max(size_t(50), static_cast<size_t>(ds.d / 4));
         size_t ribltMax   = static_cast<size_t>(ds.d * 10);
         RIBLTSource   ribltSrc(ribltChunk, ribltMax);
-        RIBLTVerifier ribltVer(ribltChunk, ribltMax);
+        RIBLTVerifier ribltVer(ribltMax);
 
         BenchmarkResult r = harness.run(ribltSrc, ribltVer, ds);
 
@@ -470,32 +361,6 @@ int main() {
     //               << "\n";
     // }
 
-    // ── Merkle Bucket Tree runs ───────────────────────────────────────────────
-    // b buckets (leaves); keys are assigned via hashKey(key) % b.
-    // Tune b to trade granularity vs. message size: larger b localizes diffs
-    // to smaller buckets but grows the serialized node array.
-    
-    for (const auto& ds : datasets) {
-        std::cout << "Running dataset [MerkleBucketTree b=1024]: " << ds.name << " ...\n";
-
-        uint32_t size = 32768;
-
-        MerkleBucketTreeSource   mbtSrc(size);
-        MerkleBucketTreeVerifier mbtVer(size);
-
-        BenchmarkResult r = harness.run(mbtSrc, mbtVer, ds);
-
-        Logger mbtLogger(ds.name + "_mbt", "mbt");
-        mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree b="+ std::to_string(size) + "]");
-        mbtLogger.logResult(r);
-
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
-                  << " FN=" << r.falseNegatives
-                  << "  Differing rows: " << r.differingKeys.size()
-                  << "\n";
-    }
-
     // ── Pinsketch runs ────────────────────────────────────────────────
 
     for (const auto& ds : datasets) {
@@ -524,6 +389,7 @@ int main() {
     // Detection-only: compares row count and per-column min/max/sum/nulls.
     // Reports "__AGGREGATE_MISMATCH__" as the sole key when any aggregate differs.
     // TP/FP/FN metrics are not meaningful for this method; treat as a pass/fail check.
+   
     for (const auto& ds : datasets) {
         std::cout << "Running dataset [Aggregate]: " << ds.name << " ...\n";
 
@@ -547,6 +413,7 @@ int main() {
     // Detection-only: XORs XXH64(rowKey) for every row into a 64-bit fingerprint.
     // Reports "__CHECKSUM_MISMATCH__" when fingerprints differ, empty when equal.
     // No row-level identification — O(n) time, O(1) memory, 8 bytes on the wire.
+    
     for (const auto& ds : datasets) {
         std::cout << "Running dataset [Checksum]: " << ds.name << " ...\n";
 
@@ -556,7 +423,7 @@ int main() {
         BenchmarkResult r = harness.run(csSrc, csVer, ds);
 
         Logger csLogger(ds.name + "_checksum", "checksum");
-        csLogger.log("Dataset: " + ds.name + " [Checksum XOR-XXH64]");
+        csLogger.log("Dataset: " + ds.name + " [Column Checksum XOR-XXH64]");
         csLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
@@ -572,6 +439,7 @@ int main() {
     // source resolves hashes to row keys and sends them back.
     // Exact (no FP/FN from hashing), O(n) time and memory, 8 bytes per row on
     // the wire in round 1.
+    
     for (const auto& ds : datasets) {
         std::cout << "Running dataset [RLH]: " << ds.name << " ...\n";
 
@@ -599,17 +467,67 @@ int main() {
     for (const auto& ds : datasets) {
         std::cout << "Running dataset [CertainSync-OLS]: " << ds.name << " ...\n";
 
-        uint64_t csOrder   = 262147;
+        uint64_t csOrder   = 36116771;
         uint64_t csMaxIter = std::max(uint64_t(10),
-                                 static_cast<uint64_t>(std::ceil(2.0 * ds.d / csOrder)));
+                                 static_cast<uint64_t>(std::ceil(1.5 * ds.d / csOrder)));
         CertainSyncOLSSource   csSrc(csOrder, csMaxIter);
         CertainSyncOLSVerifier csVer(csOrder, csMaxIter);
 
         BenchmarkResult r = harness.run(csSrc, csVer, ds);
 
         Logger csLogger(ds.name + "_cs_ols", "certainsync_ols");
-        csLogger.log("Dataset: " + ds.name + " [CertainSync-OLS order=65537]");
+        csLogger.log("Dataset: " + ds.name + " [CertainSync-OLS order=" + std::to_string(csOrder) + "]");
         csLogger.logResult(r);
+
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
+
+    // ── Merkle tree runs ──────────────────────────────────────────────────────
+    // One-shot: source sends the full sorted Merkle tree (node hashes + leaf
+    // keys). Verifier compares root hashes for a fast identical-set check,
+    // then falls back to a sorted merge for the symmetric difference.
+    
+    for (const auto& ds : datasets) {
+        std::cout << "Running dataset [MerkleTree]: " << ds.name << " ...\n";
+
+        MerkleTreeSource   mtSrc;
+        MerkleTreeVerifier mtVer;
+
+        BenchmarkResult r = harness.run(mtSrc, mtVer, ds);
+
+        Logger mtLogger(ds.name + "_mt", "merkle_tree");
+        mtLogger.log("Dataset: " + ds.name + " [MerkleTree]");
+        mtLogger.logResult(r);
+
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
+
+    // ── Merkle Bucket Tree runs ───────────────────────────────────────────────
+    // b buckets (leaves); keys are assigned via hashKey(key) % b.
+    // Tune b to trade granularity vs. message size: larger b localizes diffs
+    // to smaller buckets but grows the serialized node array.
+    
+    for (const auto& ds : datasets) {
+        std::cout << "Running dataset [MerkleBucketTree b=1024]: " << ds.name << " ...\n";
+
+        uint32_t size = 32768;
+
+        MerkleBucketTreeSource   mbtSrc(size);
+        MerkleBucketTreeVerifier mbtVer(size);
+
+        BenchmarkResult r = harness.run(mbtSrc, mbtVer, ds);
+
+        Logger mbtLogger(ds.name + "_mbt", "mbt");
+        mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree b="+ std::to_string(size) + "]");
+        mbtLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
                   << " FP=" << r.falsePositives

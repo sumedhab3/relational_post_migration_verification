@@ -1,31 +1,32 @@
 // methods/mbt/mbt_source.cpp
 //
-// Merkle Bucket Tree reconciliation.
+// Merkle Bucket Tree reconciliation — two-round protocol.
 //
-// Protocol (one-shot, source → verifier):
+// Round 1 (source → verifier): bucket hashes only
+//   Source sends the full Merkle tree of bucket hashes:
+//     [4 bytes LE: b]
+//     [4 bytes LE: cap]
+//     [(2*cap-1) * 8 bytes LE: all node hashes, BFS order]
 //
-//   Source assigns each key to bucket (hashKey(key) % b), hashes each bucket
-//   as XOR of its key hashes (order-independent), and builds a Merkle tree
-//   over the b bucket hashes.  It serializes the tree (all node hashes) and
-//   the full key list for every bucket, then sends it in one message.
+//   Verifier compares root hashes.  If equal, sets are identical — done.
+//   Otherwise it identifies which leaf (bucket) hashes differ and replies:
+//     [4 bytes LE: count]
+//     [count * 4 bytes LE: differing bucket indices, sorted]
 //
-//   Verifier builds its own MBT with the same b, then:
-//     1. Compares root hashes — if equal the sets are identical, done.
-//     2. Otherwise walks each leaf: for buckets whose leaf hashes differ,
-//        computes the symmetric difference via a sorted merge of the two
-//        bucket key lists.
+// Round 2 (source → verifier): differing bucket keys only
+//   Source sends the keys for each requested bucket:
+//     [4 bytes LE: count]         number of buckets
+//     [for each bucket:
+//         [4 bytes LE: bucket_idx]
+//         [4 bytes LE: key_count]
+//         [for each key:
+//             [4 bytes LE: key_len]
+//             [key_len bytes: key]
+//         ]
+//     ]
 //
-// Serialization format:
-//   [4 bytes LE: b]              number of buckets
-//   [4 bytes LE: cap]            tree capacity (next power-of-2 >= b)
-//   [(2*cap-1) * 8 bytes LE]     all node hashes in BFS order (root first)
-//   [for each of b buckets:
-//       [4 bytes LE: count]      number of keys in this bucket
-//       [for each key:
-//           [4 bytes LE: key_len]
-//           [key_len bytes: key]
-//       ]
-//   ]
+//   Verifier does a sorted merge per differing bucket to compute the
+//   symmetric difference.  Both bucket key lists are sorted by build().
 
 #include "agent.hpp"
 #include "datasource.hpp"
@@ -33,7 +34,7 @@
 
 // ── Serialization helpers ─────────────────────────────────────────────────
 
-static Message serializeMBT(const MerkleBucketTree& t) {
+static Message serializeTreeHashes(const MerkleBucketTree& t) {
     Message buf;
     auto appendU32 = [&](uint32_t v) {
         for (int i = 0; i < 4; i++)
@@ -47,7 +48,21 @@ static Message serializeMBT(const MerkleBucketTree& t) {
     appendU32(t.b());
     appendU32(t.cap());
     for (uint64_t h : t.nodes()) appendU64(h);
-    for (const auto& bkt : t.buckets()) {
+    return buf;
+}
+
+static Message serializeBucketKeys(const MerkleBucketTree& t,
+                                   const std::vector<uint32_t>& indices) {
+    Message buf;
+    auto appendU32 = [&](uint32_t v) {
+        for (int i = 0; i < 4; i++)
+            buf.push_back(std::byte((v >> (8*i)) & 0xFF));
+    };
+
+    appendU32(static_cast<uint32_t>(indices.size()));
+    for (uint32_t idx : indices) {
+        const auto& bkt = t.buckets()[idx];
+        appendU32(idx);
         appendU32(static_cast<uint32_t>(bkt.size()));
         for (const auto& key : bkt) {
             appendU32(static_cast<uint32_t>(key.size()));
@@ -57,14 +72,13 @@ static Message serializeMBT(const MerkleBucketTree& t) {
     return buf;
 }
 
-struct ParsedMBT {
+struct ParsedTreeHashes {
     uint32_t b, cap;
-    std::vector<uint64_t>                 nodes;
-    std::vector<std::vector<std::string>> buckets;
+    std::vector<uint64_t> nodes;
 };
 
-static ParsedMBT deserializeMBT(const Message& buf) {
-    ParsedMBT t;
+static ParsedTreeHashes deserializeTreeHashes(const Message& buf) {
+    ParsedTreeHashes t;
     size_t pos = 0;
     auto readU32 = [&]() -> uint32_t {
         uint32_t v = 0;
@@ -83,18 +97,21 @@ static ParsedMBT deserializeMBT(const Message& buf) {
     uint32_t num_nodes = 2 * t.cap - 1;
     t.nodes.resize(num_nodes);
     for (uint32_t i = 0; i < num_nodes; i++) t.nodes[i] = readU64();
-
-    t.buckets.resize(t.b);
-    for (uint32_t i = 0; i < t.b; i++) {
-        uint32_t count = readU32();
-        t.buckets[i].resize(count);
-        for (auto& key : t.buckets[i]) {
-            uint32_t len = readU32();
-            key.resize(len);
-            for (char& c : key) c = static_cast<char>(buf[pos++]);
-        }
-    }
     return t;
+}
+
+static std::vector<uint32_t> deserializeBucketRequests(const Message& buf) {
+    size_t pos = 0;
+    auto readU32 = [&]() -> uint32_t {
+        uint32_t v = 0;
+        for (int i = 0; i < 4; i++) v |= uint32_t(buf[pos++]) << (8*i);
+        return v;
+    };
+
+    uint32_t count = readU32();
+    std::vector<uint32_t> indices(count);
+    for (auto& idx : indices) idx = readU32();
+    return indices;
 }
 
 // ── Source ────────────────────────────────────────────────────────────────
@@ -108,8 +125,16 @@ void MerkleBucketTreeSource::init(const DbConfig& cfg) {
 }
 
 Message MerkleBucketTreeSource::nextMessage() {
+    if (!round1_done_) {
+        round1_done_ = true;
+        return serializeTreeHashes(tree_);
+    }
     done_ = true;
-    return serializeMBT(tree_);
+    return serializeBucketKeys(tree_, pending_buckets_);
+}
+
+void MerkleBucketTreeSource::handleResponse(const Message& feedback) {
+    pending_buckets_ = deserializeBucketRequests(feedback);
 }
 
 bool MerkleBucketTreeSource::done() const { return done_; }
@@ -125,26 +150,58 @@ void MerkleBucketTreeVerifier::init(const DbConfig& cfg) {
 }
 
 std::optional<Message> MerkleBucketTreeVerifier::process(const Message& msg) {
-    auto src = deserializeMBT(msg);
+    if (round_++ == 0) {
+        auto src = deserializeTreeHashes(msg);
 
-    // Fast path: matching root hashes → sets are identical.
-    if (src.nodes[0] == tree_.root()) {
-        done_ = true;
-        return std::nullopt;
+        // Fast path: matching roots → sets are identical.
+        if (src.nodes[0] == tree_.root()) {
+            done_ = true;
+            return std::nullopt;
+        }
+
+        // Identify differing buckets and request their keys.
+        const uint32_t cap         = tree_.cap();
+        const auto&    local_nodes = tree_.nodes();
+
+        std::vector<uint32_t> diff_buckets;
+        for (uint32_t i = 0; i < src.b; i++) {
+            if (src.nodes[cap - 1 + i] != local_nodes[cap - 1 + i])
+                diff_buckets.push_back(i);
+        }
+
+        Message reply;
+        auto appendU32 = [&](uint32_t v) {
+            for (int i = 0; i < 4; i++)
+                reply.push_back(std::byte((v >> (8*i)) & 0xFF));
+        };
+        appendU32(static_cast<uint32_t>(diff_buckets.size()));
+        for (uint32_t idx : diff_buckets) appendU32(idx);
+        return reply;
     }
 
-    const uint32_t cap          = tree_.cap();
-    const auto&    local_nodes   = tree_.nodes();
-    const auto&    local_buckets = tree_.buckets();
+    // Round 2: receive differing bucket keys, compute symmetric difference.
+    size_t pos = 0;
+    auto readU32 = [&]() -> uint32_t {
+        uint32_t v = 0;
+        for (int i = 0; i < 4; i++) v |= uint32_t(msg[pos++]) << (8*i);
+        return v;
+    };
 
-    // Walk each leaf; for buckets that differ, compute symmetric difference.
-    for (uint32_t i = 0; i < src.b; i++) {
-        uint32_t leaf_idx = cap - 1 + i;
-        if (src.nodes[leaf_idx] == local_nodes[leaf_idx]) continue;
+    const auto& local_buckets = tree_.buckets();
 
-        // Both bucket key lists are sorted (guaranteed by MerkleBucketTree::build()).
-        const auto& sv = src.buckets[i];
-        const auto& lv = local_buckets[i];
+    uint32_t count = readU32();
+    for (uint32_t b = 0; b < count; b++) {
+        uint32_t idx       = readU32();
+        uint32_t key_count = readU32();
+
+        std::vector<std::string> sv(key_count);
+        for (auto& key : sv) {
+            uint32_t len = readU32();
+            key.resize(len);
+            for (char& c : key) c = static_cast<char>(msg[pos++]);
+        }
+
+        const auto& lv = local_buckets[idx];
         size_t si = 0, li = 0;
         while (si < sv.size() && li < lv.size()) {
             if      (sv[si] == lv[li]) { ++si; ++li; }

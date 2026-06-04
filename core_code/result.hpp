@@ -9,19 +9,17 @@
 // Covers everything that runs on one "machine": init + all round work.
 // Time is summed across all phases; memory is the global peak across all phases.
 struct AgentCost {
-    double cpuNs          = 0;
-    size_t peakCppBytes   = 0;  // peak C++ heap across all calls
-    size_t totalRssGrowth = 0;  // sum of RSS deltas across all calls
+    double cpuNs              = 0;
+    size_t totalGlibcGrowth   = 0;  // sum of glibc heap deltas across all calls
+    size_t totalRssGrowth     = 0;  // sum of RSS deltas across all calls
 
     void record(const MeasureResult& r) {
-        cpuNs         += r.cpuNs;
-        if (r.peakCppBytes > peakCppBytes) peakCppBytes = r.peakCppBytes;
-        // RSS growth is summed, not max'd.
-        // Rationale: RSS doesn't drop between calls the way heap does —
-        // the OS keeps pages mapped even after free(). So the delta per
-        // call is how much NEW physical memory was committed, and summing
-        // across calls gives total new memory committed for this agent.
-        totalRssGrowth += r.rssGrowthBytes;
+        cpuNs            += r.cpuNs;
+        totalGlibcGrowth += r.glibcHeapGrowthBytes;
+        // Both heap and RSS growth are summed, not max'd: the delta per call
+        // is how much NEW memory was committed, and summing gives the total
+        // committed across all phases for this agent.
+        totalRssGrowth   += r.rssGrowthBytes;
     }
 };
 

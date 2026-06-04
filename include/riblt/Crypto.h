@@ -3,7 +3,7 @@
 #include <cstring>
 #include <string_view>
 
-#include <openssl/sha.h>
+#include <xxhash.h>
 
 #include <stdexcept>
 
@@ -34,16 +34,14 @@ struct PRNG {
 };
 
 struct Hash {
-    uint8_t h[16];
+    uint8_t h[8];
 
     Hash() : h{0} {
     }
 
     Hash(std::string_view val) {
-        uint8_t tmp[32];
-        SHA256(reinterpret_cast<const unsigned char*>(val.data()), val.size(), tmp);
-        static_assert(sizeof(h) <= sizeof(tmp));
-        std::memcpy(h, tmp, sizeof(h));
+        uint64_t v = XXH64(val.data(), val.size(), 0);
+        std::memcpy(h, &v, sizeof(h));
     }
 
     static Hash raw(std::string_view s) {
@@ -56,11 +54,9 @@ struct Hash {
     }
 
     PRNG getPRNG() const {
-        static_assert(sizeof(h) >= 2 * sizeof(uint64_t));
-        uint64_t hi, lo;
-        std::memcpy(&hi, h, sizeof(hi));
-        std::memcpy(&lo, h + sizeof(hi), sizeof(lo));
-        return PRNG(hi ^ lo);
+        uint64_t seed;
+        std::memcpy(&seed, h, sizeof(seed));
+        return PRNG(seed);
     }
 
     bool operator==(const Hash &o) const {

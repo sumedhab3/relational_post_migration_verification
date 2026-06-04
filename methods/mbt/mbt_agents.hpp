@@ -75,13 +75,16 @@ class MerkleBucketTreeSource : public SourceAgent {
 public:
     explicit MerkleBucketTreeSource(uint32_t b) : tree_(b) {}
 
-    void    init(const DbConfig& cfg) override;
-    Message nextMessage()             override;
-    bool    done()    const           override;
+    void    init(const DbConfig& cfg)              override;
+    Message nextMessage()                          override;
+    void    handleResponse(const Message& feedback) override;
+    bool    done()    const                        override;
 
 private:
-    MerkleBucketTree tree_;
-    bool done_ = false;
+    MerkleBucketTree         tree_;
+    std::vector<uint32_t>    pending_buckets_;
+    bool round1_done_ = false;
+    bool done_        = false;
 };
 
 class MerkleBucketTreeVerifier : public VerifierAgent {
@@ -96,5 +99,6 @@ public:
 private:
     MerkleBucketTree         tree_;
     std::vector<std::string> differences_;
-    bool done_ = false;
+    int  round_ = 0;
+    bool done_  = false;
 };

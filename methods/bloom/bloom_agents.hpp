@@ -22,7 +22,6 @@ public:
     Message nextMessage()                           override;
     void    handleResponse(const Message& feedback) override;
     bool    done()          const                   override;
-    double  pgLoadNs()      const                   override { return pgLoadNs_; }
 
 private:
     size_t bitsPerEntry_;
@@ -31,7 +30,6 @@ private:
     Message round2Msg_;
     bool    sentRound1_ = false;
     bool    done_       = false;
-    double  pgLoadNs_   = 0.0;
 };
 
 class BloomVerifier : public VerifierAgent {
@@ -42,7 +40,6 @@ public:
     std::optional<Message> process(const Message& msg) override;
     bool                   done()    const             override;
     ReconciliationResult   result()  const             override;
-    double                 pgLoadNs() const            override { return pgLoadNs_; }
 
 private:
     size_t bitsPerEntry_;
@@ -51,5 +48,4 @@ private:
     std::vector<std::string> differences_;
     int    round_     = 0;
     bool   done_      = false;
-    double pgLoadNs_  = 0.0;
 };

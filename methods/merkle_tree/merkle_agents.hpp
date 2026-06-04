@@ -41,6 +41,12 @@ public:
     uint32_t n()   const { return (uint32_t)n_; }
     uint32_t cap() const { return cap_; }
 
+    // Returns the cap_ leaf hash slots (nodes_[cap_-1 .. 2*cap_-2]), zero-padded.
+    std::vector<uint64_t> leafHashes() const {
+        if (nodes_.empty()) return std::vector<uint64_t>(cap_, 0ULL);
+        return { nodes_.begin() + (cap_ - 1), nodes_.end() };
+    }
+
     static uint64_t hashKey(const std::string& s) {
         uint64_t h = 14695981039346656037ULL;
         for (unsigned char c : s) { h ^= c; h *= 1099511628211ULL; }
@@ -67,13 +73,16 @@ private:
 
 class MerkleTreeSource : public SourceAgent {
 public:
-    void    init(const DbConfig& cfg) override;
-    Message nextMessage()             override;
-    bool    done()    const           override;
+    void    init(const DbConfig& cfg)               override;
+    Message nextMessage()                           override;
+    void    handleResponse(const Message& feedback) override;
+    bool    done()    const                         override;
 
 private:
-    MerkleTree tree_;
-    bool done_ = false;
+    MerkleTree            tree_;
+    std::vector<uint32_t> pending_leaves_;
+    bool round1_done_ = false;
+    bool done_        = false;
 };
 
 class MerkleTreeVerifier : public VerifierAgent {
@@ -85,6 +94,8 @@ public:
 
 private:
     MerkleTree               tree_;
+    std::vector<uint32_t>    candidates_;
     std::vector<std::string> differences_;
-    bool done_ = false;
+    int  round_ = 0;
+    bool done_  = false;
 };

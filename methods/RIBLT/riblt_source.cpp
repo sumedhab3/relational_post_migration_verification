@@ -3,9 +3,10 @@
 // Rateless IBLT (RIBLT) set-reconciliation — multi-round streaming protocol.
 //
 // Each round the source sends chunkSize new coded symbols (delta).  The
-// verifier accumulates them, subtracts its own keys via parked IndexGenerators
-// (applied only to new positions each round), then peels a read-only copy of
-// the accumulated difference IBLT.  Rounds continue until peeling succeeds or
+// verifier expands its live difference RIBLT (which holds all local keys
+// negated in its internal queue), XORs in the source delta, then peels in
+// place.  Decoded symbols are re-enqueued negated for future rounds, so no
+// copy of the table is needed.  Rounds continue until peeling succeeds or
 // the total symbol count reaches maxSymbols.
 
 #include "agent.hpp"
@@ -14,7 +15,7 @@
 
 #include <riblt/RIBLT.h>
 
-#include <algorithm>
+#include <cstring>
 #include <cstdint>
 #include <iostream>
 #include <stdexcept>
@@ -26,7 +27,7 @@
 // Wire format (source → verifier, one delta per round):
 //   [4B num_symbols]
 //   For each CodedSymbol:
-//     [16B hash.h][8B count (int64_t LE)][4B val_size][val_size bytes val]
+//     [8B hash.h][8B count (int64_t LE)][4B val_size][val_size bytes val]
 //
 // Verifier → source feedback: single byte 0x01 ("send more").
 
@@ -55,14 +56,22 @@ static int64_t readI64(const Message& buf, size_t& pos) {
     return static_cast<int64_t>(v);
 }
 
-static Message serializeSymbols(const std::vector<riblet::CodedSymbol>& syms) {
+static Message serializeSymbols(const std::vector<riblet::CodedSymbol>& syms,
+                                 size_t from, size_t to) {
+    // Pre-compute exact wire size: 4B header + per symbol (8B hash + 8B count + 4B val_size + val bytes)
+    size_t cap = 4;
+    for (size_t i = from; i < to; i++) cap += 20 + syms[i].val.size();
     Message buf;
-    writeU32(buf, static_cast<uint32_t>(syms.size()));
-    for (const auto& s : syms) {
-        for (uint8_t b : s.hash.h) buf.push_back(std::byte(b));
+    buf.reserve(cap);
+    writeU32(buf, static_cast<uint32_t>(to - from));
+    for (size_t i = from; i < to; i++) {
+        const auto& s = syms[i];
+        const auto* hp = reinterpret_cast<const std::byte*>(s.hash.h);
+        buf.insert(buf.end(), hp, hp + sizeof(s.hash.h));
         writeI64(buf, s.count);
         writeU32(buf, static_cast<uint32_t>(s.val.size()));
-        for (char c : s.val) buf.push_back(std::byte(static_cast<uint8_t>(c)));
+        const auto* vp = reinterpret_cast<const std::byte*>(s.val.data());
+        buf.insert(buf.end(), vp, vp + s.val.size());
     }
     return buf;
 }
@@ -73,15 +82,16 @@ static std::vector<riblet::CodedSymbol> deserializeSymbols(const Message& msg) {
     uint32_t n = readU32(msg, pos);
     std::vector<riblet::CodedSymbol> syms(n);
     for (auto& s : syms) {
-        if (pos + 16 + 8 + 4 > msg.size())
+        if (pos + 8 + 8 + 4 > msg.size())
             throw std::runtime_error("RIBLT deserialize: truncated symbol header");
-        for (auto& b : s.hash.h) b = static_cast<uint8_t>(msg[pos++]);
+        std::memcpy(s.hash.h, &msg[pos], sizeof(s.hash.h));
+        pos += sizeof(s.hash.h);
         s.count = readI64(msg, pos);
         uint32_t vsz = readU32(msg, pos);
         if (pos + vsz > msg.size())
             throw std::runtime_error("RIBLT deserialize: truncated val");
-        s.val.resize(vsz);
-        for (char& c : s.val) c = static_cast<char>(static_cast<uint8_t>(msg[pos++]));
+        s.val.assign(reinterpret_cast<const char*>(&msg[pos]), vsz);
+        pos += vsz;
     }
     return syms;
 }
@@ -103,12 +113,7 @@ void RIBLTSource::init(const DbConfig& cfg) {
 }
 
 Message RIBLTSource::nextMessage() {
-    // Serialize the delta: coded symbols in [symbolsSent_, totalExpanded_).
-    std::vector<riblet::CodedSymbol> delta(
-        riblt_.codedSymbols.begin() + static_cast<std::ptrdiff_t>(symbolsSent_),
-        riblt_.codedSymbols.begin() + static_cast<std::ptrdiff_t>(totalExpanded_)
-    );
-    Message msg = serializeSymbols(delta);
+    Message msg = serializeSymbols(riblt_.codedSymbols, symbolsSent_, totalExpanded_);
     symbolsSent_ = totalExpanded_;
     return msg;
 }
@@ -128,62 +133,52 @@ bool RIBLTSource::done() const { return done_; }
 
 // ── Verifier ──────────────────────────────────────────────────────────────
 
-RIBLTVerifier::RIBLTVerifier(size_t chunkSize, size_t maxSymbols)
-    : chunkSize_(chunkSize), maxSymbols_(maxSymbols) {}
+RIBLTVerifier::RIBLTVerifier(size_t maxSymbols)
+    : maxSymbols_(maxSymbols) {}
 
 void RIBLTVerifier::init(const DbConfig& cfg) {
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
         riblet::CodedSymbol sym(rowKey(row));
         sym.negate();
-        // IndexGenerator uses only hash (unchanged by negate), so it mirrors
-        // the source's generator for the same key — positions match exactly.
-        localEntries_.push_back({sym, riblet::IndexGenerator(sym)});
+        diffRiblt_.add(std::move(sym));
     });
 }
 
 std::optional<Message> RIBLTVerifier::process(const Message& msg) {
-    // 1. Append incoming delta to the accumulated difference array.
     auto delta = deserializeSymbols(msg);
-    diffSymbols_.insert(diffSymbols_.end(), delta.begin(), delta.end());
-    size_t newSize = diffSymbols_.size();
+    size_t n = delta.size();
 
-    // 2. Apply each local key to only the new positions using parked generators.
-    //    Each generator's curr points to the first unapplied position for its key.
-    for (auto& entry : localEntries_) {
-        while (entry.gen.curr < newSize) {
-            diffSymbols_[entry.gen.curr].add(entry.negSym);
-            entry.gen.jump();
-        }
-    }
+    // Expand the difference IBLT.  The internal priority queue applies all
+    // parked local-key cancellations to the new positions in position order,
+    // which is both correct and cache-friendly.
+    diffRiblt_.expand(n);
 
-    // 3. Peel a read-only copy so diffSymbols_ stays unmodified for future rounds.
-    std::vector<riblet::CodedSymbol> peelCopy = diffSymbols_;
-    RIBLT tempRiblt;
-    tempRiblt.codedSymbols = std::move(peelCopy);
-    tempRiblt.setDoneExpanding();
+    // XOR in the source's coded symbols for the new positions.
+    for (size_t i = 0; i < n; i++)
+        diffRiblt_.codedSymbols[symbolsSeen_ + i].add(delta[i]);
+    symbolsSeen_ += n;
 
-    std::vector<std::string> decoded;
-    bool balanced = tempRiblt.peel([&](const riblet::CodedSymbol& sym) {
-        decoded.push_back(sym.getVal());
+    // Peel in place.  When a symbol is decoded its negation is re-enqueued
+    // (doneExpanding is false) so future expand() calls will cancel it from
+    // incoming source symbols automatically — no copy of the table needed.
+    bool balanced = diffRiblt_.peel([&](const riblet::CodedSymbol& sym) {
+        differences_.push_back(sym.getVal());
     });
 
     if (balanced) {
-        differences_ = std::move(decoded);
         done_ = true;
         return std::nullopt;
     }
 
-    if (newSize >= maxSymbols_) {
-        std::cerr << "[RIBLT] Peeling failed after " << newSize << " symbols: decoded "
-                  << decoded.size() << " differing keys; some remain non-decodable.\n";
-        differences_ = std::move(decoded);
+    if (symbolsSeen_ >= maxSymbols_) {
+        std::cerr << "[RIBLT] Peeling failed after " << symbolsSeen_ << " symbols: decoded "
+                  << differences_.size() << " differing keys; some remain non-decodable.\n";
         differences_.emplace_back("__RIBLT_PEELING_FAILED__");
         done_ = true;
         return std::nullopt;
     }
 
-    // Signal the source to send the next chunk.
     return Message{std::byte(0x01)};
 }
 
