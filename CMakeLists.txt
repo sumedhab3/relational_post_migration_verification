@@ -38,6 +38,7 @@ add_executable(bench
     methods/PBS/pbs_source.cpp
     methods/bloom/bloom_source.cpp
     methods/RIBLT/riblt_source.cpp
+    methods/old_RIBLT/old_riblt_source.cpp
     methods/XOR/xor_source.cpp
     methods/cuckoo/cuckoo_source.cpp
     methods/mbt/mbt_source.cpp
@@ -46,6 +47,7 @@ add_executable(bench
     methods/row_level_hashing/rlh_source.cpp
     methods/certainsync/certainsync_source.cpp
     include/certainsync/certainsync.cpp
+    methods/PSR/psr_source.cpp
 )
 
 # ── Include paths ─────────────────────────────────────────────────────────

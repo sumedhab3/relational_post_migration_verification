@@ -2,6 +2,7 @@
 #pragma once
 #include <optional>
 #include <string>
+#include <unordered_map>
 #include <vector>
 #include "../../core_code/agent.hpp"
 #include <riblt/RIBLT.h>
@@ -14,6 +15,12 @@
 // cancellations to new positions in sorted position order (cache-friendly).
 // Peeling is destructive in place: decoded symbols are re-enqueued (negated)
 // for future positions by the library, so no copy of the table is needed.
+//
+// Coded symbols carry only a hash and count (no raw val).  Each agent keeps
+// a hashMap_ (hash → rowKey) built during init().  After peeling succeeds:
+//   count == -1  →  verifier-only key  →  looked up in verifier's hashMap_
+//   count == +1  →  source-only key    →  requested from source via 0x02 msg
+// Source responds with a 0x03 message containing the actual key strings.
 // Reconciliation fails (and "__RIBLT_PEELING_FAILED__" is appended) only when
 // the total symbols sent reaches maxSymbols without a successful decode.
 
@@ -33,6 +40,10 @@ private:
     size_t  totalExpanded_ = 0;
     size_t  symbolsSent_   = 0;
     bool    done_          = false;
+    bool    inLookupPhase_ = false;
+
+    std::unordered_map<riblet::Hash, std::string>           hashMap_;
+    std::vector<std::pair<riblet::Hash, std::string>>       pendingLookups_;
 };
 
 class RIBLTVerifier : public VerifierAgent {
@@ -45,9 +56,12 @@ public:
     ReconciliationResult   result() const              override;
 
 private:
-    size_t                   maxSymbols_;
-    RIBLT                    diffRiblt_;
-    size_t                   symbolsSeen_ = 0;
-    std::vector<std::string> differences_;
-    bool                     done_ = false;
+    size_t                           maxSymbols_;
+    RIBLT                            diffRiblt_;
+    size_t                           symbolsSeen_ = 0;
+    std::vector<std::string>         differences_;
+    std::vector<riblet::Hash>        pendingLookups_;
+    bool                             done_ = false;
+
+    std::unordered_map<riblet::Hash, std::string> hashMap_;
 };

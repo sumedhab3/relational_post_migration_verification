@@ -1,6 +1,10 @@
 // core_code/main.cpp
+#include <algorithm>
 #include <cmath>
+#include <fstream>
 #include <iostream>
+#include <unordered_set>
+#include <json.hpp>
 #include "harness.hpp"
 #include "logger.hpp"
 #include "../methods/hashtable/hashtable_agents.hpp"
@@ -12,6 +16,7 @@
 #include "../methods/PBS/pbs_agents.hpp"
 #include "../methods/bloom/bloom_agents.hpp"
 #include "../methods/RIBLT/riblt_agents.hpp"
+#include "../methods/old_RIBLT/old_riblt_agents.hpp"
 #include "../methods/XOR/xor_agents.hpp"
 #include "../methods/cuckoo/cuckoo_agents.hpp"
 #include "../methods/mbt/mbt_agents.hpp"
@@ -19,145 +24,136 @@
 #include "../methods/checksum/checksum_agents.hpp"
 #include "../methods/row_level_hashing/rlh_agents.hpp"
 #include "../methods/certainsync/certainsync_agents.hpp"
+#include "../methods/PSR/psr_agents.hpp"
 
-int main() {
-    // ── Connection string ─────────────────────────────────────────────────
-    // Reads host, database, and user from environment variables with fallbacks.
-    // Set PGPASSWORD in your shell — libpq picks it up automatically so it
-    // never needs to appear in source code.
-    //   export PGHOST=localhost PGDATABASE=tpchnew PGUSER=sumedha. PGPASSWORD=secret
-    auto env = [](const char* var, const char* fallback) -> std::string {
+static const std::unordered_set<std::string> kValidMethods = {
+    "iblt", "rbsr", "bloom", "riblt", "xor",
+    "pinsketch", "aggregate", "checksum", "rlh",
+    "certainsync", "merkle", "mbt",
+    "pbs", "hashtable", "cpi", "cuckoo", "old_riblt", "psr"
+};
+
+int main(int argc, char* argv[]) {
+    // ── Parse CLI args ────────────────────────────────────────────────────
+    // --config / -c  path to the JSON config file
+    // --method / -m  run only the named method (omit to run all active methods)
+    //
+    // Priority for config path: --config arg > PMDIV_CONFIG env var > config.json
+    // Connection fields in the JSON can be further overridden by the standard
+    // PG* env vars (PGHOST, PGDATABASE, PGUSER, PGPASSWORD, PGPORT).
+    std::string configPath = "config.json";
+    std::string method;   // empty = run all active methods
+    std::string dataset;  // empty = run all datasets
+    for (int i = 1; i < argc; ++i) {
+        std::string arg = argv[i];
+        if ((arg == "--config" || arg == "-c") && i + 1 < argc) {
+            configPath = argv[++i];
+        } else if ((arg == "--method" || arg == "-m") && i + 1 < argc) {
+            method = argv[++i];
+            if (!kValidMethods.count(method)) {
+                std::cerr << "Unknown method: " << method << "\n"
+                          << "Valid methods: iblt rbsr bloom riblt xor pinsketch aggregate"
+                             " checksum rlh certainsync merkle mbt pbs hashtable cpi cuckoo old_riblt psr\n";
+                return 1;
+            }
+        } else if ((arg == "--dataset" || arg == "-d") && i + 1 < argc) {
+            dataset = argv[++i];
+        } else {
+            std::cerr << "Usage: " << argv[0]
+                      << " [--config <path>] [--method <name>] [--dataset <name>]\n"
+                      << "Methods: iblt rbsr bloom riblt xor pinsketch aggregate"
+                         " checksum rlh certainsync merkle mbt pbs hashtable cpi cuckoo old_riblt psr\n";
+            return 1;
+        }
+    }
+    if (configPath == "config.json") {
+        if (const char* env = std::getenv("PMDIV_CONFIG")) configPath = env;
+    }
+
+    // ── Load config file ──────────────────────────────────────────────────
+    std::ifstream configFile(configPath);
+    if (!configFile.is_open()) {
+        std::cerr << "Error: could not open config file: " << configPath << "\n";
+        return 1;
+    }
+
+    nlohmann::json cfg;
+    try {
+        configFile >> cfg;
+    } catch (const nlohmann::json::parse_error& e) {
+        std::cerr << "Error: failed to parse " << configPath << ": " << e.what() << "\n";
+        return 1;
+    }
+
+    // ── Build connection string ───────────────────────────────────────────
+    // PG* env vars take precedence over config.json values.
+    auto envOr = [](const char* var, const std::string& fallback) -> std::string {
         const char* v = std::getenv(var);
         return v ? v : fallback;
     };
-    
+
+    const auto& cc = cfg.at("connection");
     const std::string conn =
-        "host="    + env("PGHOST",     "130.63.92.140") +
-        " dbname=" + env("PGDATABASE", "tpch_scale1")   +
-        " user="   + env("PGUSER",     "postgresdv") +
-        " password=" + env("PGPASSWORD", "postgresdv") +
-        " port=" + env("PGPORT", "5432");
+        "host="      + envOr("PGHOST",     cc.at("host").get<std::string>()) +
+        " dbname="   + envOr("PGDATABASE", cc.at("dbname").get<std::string>()) +
+        " user="     + envOr("PGUSER",     cc.at("user").get<std::string>()) +
+        " password=" + envOr("PGPASSWORD", cc.at("password").get<std::string>()) +
+        " port="     + envOr("PGPORT",     cc.at("port").get<std::string>());
 
-    // const std::string conn =
-    //     "host="    + env("PGHOST",     "localhost") +
-    //     " dbname=" + env("PGDATABASE", "evals")   +
-    //     " user="   + env("PGUSER",     "postgres") +
-    //     " password=" + env("PGPASSWORD", "postgres") +
-    //     " port=" + env("PGPORT", "5432");
+    // ── Build dataset list ────────────────────────────────────────────────
+    // To add a new dataset: add an entry to config.json.  See DEVELOPING.md.
+    std::vector<DatasetConfig> datasets;
+    for (const auto& ds : cfg.at("datasets")) {
+        datasets.push_back({
+            .name             = ds.at("name").get<std::string>(),
+            .source           = { conn, ds.at("source_query").get<std::string>() },
+            .verifier         = { conn, ds.at("verifier_query").get<std::string>() },
+            .d                = ds.at("d").get<int>(),
+            .groundTruthSource   = { conn, ds.at("ground_truth_source_query").get<std::string>() },
+            .groundTruthVerifier = { conn, ds.at("ground_truth_verifier_query").get<std::string>() },
+        });
+    }
 
-    // ── Dataset configurations ────────────────────────────────────────────
-    // Each entry defines one benchmark run.  Both sides must return the same
-    // columns (or at least comparable rowKey() output) for reconciliation to
-    // be meaningful.  groundTruth queries can mirror source/verifier exactly
-    // unless your agents transform rows before storing (e.g. hashing).
-    //
-    // To add a new dataset: copy one block, set a unique name, and supply
-    // the two SQL queries.  See DEVELOPING.md for the full guide.
-    std::vector<DatasetConfig> datasets = {
-
-        {
-            .name             = "lineitem_vs_lineitem",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem"   },
-            .d = 100,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_C_duprows_size0",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size0"   },
-            .d = 700,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size0"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_C_duprows_size2",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size2"   },
-            .d = 70000,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size2"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_C_duprows_size4",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size4"   },
-            .d = 700000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size4"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_C_duprows_size5",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_clustered_duprows_size5"   },
-            .d = 2000000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_clustered_duprows_size5"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_R_duprows_size0",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size0"   },
-            .d = 700 ,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size0"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_R_duprows_size2",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size2"   },
-            .d = 70000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size2"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_R_duprows_size4",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size4"   },
-            .d = 700000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size4"   },
-        },
-
-        {
-            .name             = "LI_vs_LI_R_duprows_size5",
-            .source           = { conn, "SELECT * FROM lineitem" },
-            .verifier         = { conn, "SELECT * FROM lineitem_rand_duprows_size5"   },
-            .d = 2000000 ,
-            .groundTruthSource   = { conn, "SELECT * FROM lineitem" },
-            .groundTruthVerifier = { conn, "SELECT * FROM lineitem_rand_duprows_size5"   },
-        },
-    };
+    // ── Filter datasets ───────────────────────────────────────────────────
+    if (!dataset.empty()) {
+        auto it = std::find_if(datasets.begin(), datasets.end(),
+                               [&](const DatasetConfig& ds) { return ds.name == dataset; });
+        if (it == datasets.end()) {
+            std::cerr << "Unknown dataset: " << dataset << "\n"
+                      << "Available datasets:";
+            for (const auto& ds : datasets) std::cerr << " " << ds.name;
+            std::cerr << "\n";
+            return 1;
+        }
+        datasets = { *it };
+    }
 
     // ── Run each dataset ──────────────────────────────────────────────────
     Harness harness;
 
+    // Returns true when the named method should run.
+    auto run = [&](const std::string& name) { return method.empty() || method == name; };
+
     // ── PBS runs ─────────────────────────────────────────────────────────
     // logn=8 → 255 sketch positions per group; t=10 → 10 diffs per group.
     // Tune groupNum and t so expected diffs per group < t.
-    
-    for (const auto& ds : datasets) {
-        if (ds.d > 500000) continue;
+
+    if (run("pbs")) for (const auto& ds : datasets) {
+        // if (ds.d > 500000) continue;
 
         std::cout << "Running dataset [PBS]: " << ds.name << " ...\n";
 
         uint32_t t        = (uint32_t)std::sqrt(ds.d);
-        uint32_t groupNum = std::max(1u, (uint32_t)std::ceil(1.5 * ds.d / t));
-        PBSSource   pbsSrc(16, t, groupNum, 2, 42);
-        PBSVerifier pbsVer(16, t, groupNum, 2, 42);
+        uint32_t logn     = std::max(10u, (uint32_t)std::ceil(log2(t)) + 3);
+        uint32_t groupNum = std::max(1u,  (uint32_t)std::ceil(1.5 * ds.d / t));
+        PBSSource   pbsSrc(logn, t, groupNum, t, 42);
+        PBSVerifier pbsVer(logn, t, groupNum, t, 42);
 
         BenchmarkResult r = harness.run(pbsSrc, pbsVer, ds);
 
         Logger pbsLogger(ds.name + "_pbs", "pbs");
-        pbsLogger.log("Dataset: " + ds.name + " [PBS logn=16 t=" + std::to_string(t) + " groups="+ std::to_string(groupNum) + " split=2]");
+        pbsLogger.log("Dataset: " + ds.name + " [PBS logn=16 t=" + std::to_string(t) +
+                      " groups=" + std::to_string(groupNum) + " split=2]");
         pbsLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
@@ -167,18 +163,16 @@ int main() {
                   << "\n";
     }
 
-    // // ── Hashtable runs ─────────────────────────────────────────────────────────
+    // ── Hashtable runs ────────────────────────────────────────────────────
 
-    for (const auto& ds : datasets) {
-        std::cout << "Running dataset: [hash_table]" << ds.name << " ...\n";
+    if (run("hashtable")) for (const auto& ds : datasets) {
+        std::cout << "Running dataset [HashTable]: " << ds.name << " ...\n";
 
-        // Agents are stateful — construct a fresh pair for every run.
         HashTableSource   src;
         HashTableVerifier ver;
 
         BenchmarkResult r = harness.run(src, ver, ds);
 
-        // Write results to logs/<datasetName>_YYYYMMDD_HHMMSS.log
         Logger logger(ds.name + "_HT", "hash_table");
         logger.log("Dataset: " + ds.name);
         logger.logResult(r);
@@ -196,12 +190,12 @@ int main() {
     // (as with customer_vs_orders where every row differs), peeling will fail
     // and "__IBLT_PEELING_FAILED__" will appear as the last reported key.
     // Tune the numCells constructor argument to match your expected d.
-    
-    for (const auto& ds : datasets) {
+
+    if (run("iblt")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [IBLT]: " << ds.name << " ...\n";
 
-        IBLTSource   ibltSrc(ds.d * 1.5, 3);   // 200 cells, 3 hash functions (default)
-        IBLTVerifier ibltVer(ds.d * 1.5, 3);  // the two values must be the same
+        IBLTSource   ibltSrc(ds.d * 2, 3);
+        IBLTVerifier ibltVer(ds.d * 2, 3);
 
         BenchmarkResult r = harness.run(ibltSrc, ibltVer, ds);
 
@@ -216,13 +210,14 @@ int main() {
                   << "\n";
     }
 
-    // // ── CPI runs ──────────────────────────────────────────────────────────────
-    // // maxDiff must be ≥ |src △ ver|.  For nation_vs_nation: 0 differences,
-    // // but we set 10 as a safe lower bound.  For nation_vs_region: all rows
-    // // differ so maxDiff should be ≥ |nation| + |region| ≈ 25+5 = 30.
-    
-    for (const auto& ds : datasets) {
+    // ── CPI runs ──────────────────────────────────────────────────────────────
+    // maxDiff must be ≥ |src △ ver|.  For nation_vs_nation: 0 differences,
+    // but we set 10 as a safe lower bound.  For nation_vs_region: all rows
+    // differ so maxDiff should be ≥ |nation| + |region| ≈ 25+5 = 30.
+
+    if (run("cpi")) for (const auto& ds : datasets) {
         if (ds.d > 10000) continue;
+
         std::cout << "Running dataset [CPI]: " << ds.name << " ...\n";
 
         CPISource   cpiSrc(ds.d);
@@ -231,7 +226,7 @@ int main() {
         BenchmarkResult r = harness.run(cpiSrc, cpiVer, ds);
 
         Logger cpiLogger(ds.name + "_cpi", "cpi");
-        cpiLogger.log("Dataset: " + ds.name + " [CPI maxDiff=50]");
+        cpiLogger.log("Dataset: " + ds.name + " [CPI maxDiff=" + std::to_string(ds.d) + "]");
         cpiLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
@@ -241,12 +236,12 @@ int main() {
                   << "\n";
     }
 
-    // // ── RBSR runs ─────────────────────────────────────────────────────────────
-    // // splitFactor=16 and leafThreshold=16 match the negentropy defaults.
-    // // These parameters trade rounds vs. message size; defaults work well for
-    // // both small and large datasets.
-    
-    for (const auto& ds : datasets) {
+    // ── RBSR runs ─────────────────────────────────────────────────────────────
+    // splitFactor=16 and leafThreshold=16 match the negentropy defaults.
+    // These parameters trade rounds vs. message size; defaults work well for
+    // both small and large datasets.
+
+    if (run("rbsr")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [RBSR]: " << ds.name << " ...\n";
 
         RBSRSource   rbsrSrc(16, 16);
@@ -270,8 +265,8 @@ int main() {
     // and replies with its own BF; source sends source-only keys in round 2.
     // bitsPerEntry=10 / numHashes=7 → ~0.32% false-positive rate per lookup.
     // False positives suppress true diffs, so expect some FN at high d.
-    
-    for (const auto& ds : datasets) {
+
+    if (run("bloom")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [Bloom]: " << ds.name << " ...\n";
 
         BloomSource   bloomSrc(12, 8);
@@ -293,12 +288,38 @@ int main() {
     // ── RIBLT runs ────────────────────────────────────────────────────────────
     // Multi-round: source sends chunkSize symbols per round until the verifier
     // decodes or maxSymbols is reached.  chunkSize = ceil(d/2), maxSymbols = 10*d.
-    
-    for (const auto& ds : datasets) {
+
+    if (run("old_riblt")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [RIBLT]: " << ds.name << " ...\n";
 
         size_t ribltChunk = std::max(size_t(50), static_cast<size_t>(ds.d / 4));
-        size_t ribltMax   = static_cast<size_t>(ds.d * 10);
+        size_t ribltMax   = static_cast<size_t>(15 * ds.d);
+        OldRIBLTSource   ribltSrc(ribltChunk, ribltMax);
+        OldRIBLTVerifier ribltVer(ribltMax);
+
+        BenchmarkResult r = harness.run(ribltSrc, ribltVer, ds);
+
+        Logger ribltLogger(ds.name + "_riblt", "riblt");
+        ribltLogger.log("Dataset: " + ds.name + " [RIBLT chunkSize=" + std::to_string(ribltChunk) +
+                        " maxSymbols=" + std::to_string(ribltMax) + "]");
+        ribltLogger.logResult(r);
+
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
+
+    // ── RIBLT runs ────────────────────────────────────────────────────────────
+    // Multi-round: source sends chunkSize symbols per round until the verifier
+    // decodes or maxSymbols is reached.  chunkSize = ceil(d/2), maxSymbols = 10*d.
+
+    if (run("riblt")) for (const auto& ds : datasets) {
+        std::cout << "Running dataset [RIBLT]: " << ds.name << " ...\n";
+
+        size_t ribltChunk = std::max(size_t(50), static_cast<size_t>(ds.d / 4));
+        size_t ribltMax   = static_cast<size_t>(15 * ds.d);
         RIBLTSource   ribltSrc(ribltChunk, ribltMax);
         RIBLTVerifier ribltVer(ribltMax);
 
@@ -319,8 +340,8 @@ int main() {
     // ── XOR filter runs ───────────────────────────────────────────────────────
     // Two-round protocol identical in structure to Bloom but using xor8 (~0.3%
     // FP rate, ~9.84 bits/key) instead of a Bloom filter (~1% FP, 10 bits/key).
-    
-    for (const auto& ds : datasets) {
+
+    if (run("xor")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [XorFilter]: " << ds.name << " ...\n";
 
         XorFilterSource   xorSrc;
@@ -342,28 +363,29 @@ int main() {
     // ── Cuckoo Filter runs ────────────────────────────────────────────────────
     // bitsPerFP=16 → FPR ≈ 2*4/65536 ≈ 0.006 % during the intermediate round.
     // The final result is exact (FP correction performed by the source).
-    // for (const auto& ds : datasets) {
-    //     std::cout << "Running dataset [CuckooFilter]: " << ds.name << " ...\n";
 
-    //     CuckooFilterSource   cfSrc(16, 4);
-    //     CuckooFilterVerifier cfVer(16, 4);
+    if (run("cuckoo")) for (const auto& ds : datasets) {
+        std::cout << "Running dataset [CuckooFilter]: " << ds.name << " ...\n";
 
-    //     BenchmarkResult r = harness.run(cfSrc, cfVer, ds);
+        CuckooFilterSource   cfSrc(16, 4);
+        CuckooFilterVerifier cfVer(16, 4);
 
-    //     Logger cfLogger(ds.name + "_cuckoo", "cuckoo");
-    //     cfLogger.log("Dataset: " + ds.name + " [CuckooFilter bitsPerFP=16 bucketSize=4]");
-    //     cfLogger.logResult(r);
+        BenchmarkResult r = harness.run(cfSrc, cfVer, ds);
 
-    //     std::cout << "  Done. TP=" << r.truePositives
-    //               << " FP=" << r.falsePositives
-    //               << " FN=" << r.falseNegatives
-    //               << "  Differing rows: " << r.differingKeys.size()
-    //               << "\n";
-    // }
+        Logger cfLogger(ds.name + "_cuckoo", "cuckoo");
+        cfLogger.log("Dataset: " + ds.name + " [CuckooFilter bitsPerFP=16 bucketSize=4]");
+        cfLogger.logResult(r);
 
-    // ── Pinsketch runs ────────────────────────────────────────────────
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
 
-    for (const auto& ds : datasets) {
+    // ── Pinsketch runs ────────────────────────────────────────────────────────
+
+    if (run("pinsketch")) for (const auto& ds : datasets) {
         if (ds.d > 10000) continue;
 
         std::cout << "Running dataset [pinsketch]: " << ds.name << " ...\n";
@@ -373,7 +395,6 @@ int main() {
 
         BenchmarkResult r = harness.run(src, ver, ds);
 
-        // Write results to logs/<datasetName>_YYYYMMDD_HHMMSS.log
         Logger logger(ds.name + "_PS", "pinsketch");
         logger.log("Dataset: " + ds.name);
         logger.logResult(r);
@@ -389,8 +410,8 @@ int main() {
     // Detection-only: compares row count and per-column min/max/sum/nulls.
     // Reports "__AGGREGATE_MISMATCH__" as the sole key when any aggregate differs.
     // TP/FP/FN metrics are not meaningful for this method; treat as a pass/fail check.
-   
-    for (const auto& ds : datasets) {
+
+    if (run("aggregate")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [Aggregate]: " << ds.name << " ...\n";
 
         AggregateSource   aggSrc;
@@ -413,8 +434,8 @@ int main() {
     // Detection-only: XORs XXH64(rowKey) for every row into a 64-bit fingerprint.
     // Reports "__CHECKSUM_MISMATCH__" when fingerprints differ, empty when equal.
     // No row-level identification — O(n) time, O(1) memory, 8 bytes on the wire.
-    
-    for (const auto& ds : datasets) {
+
+    if (run("checksum")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [Checksum]: " << ds.name << " ...\n";
 
         ChecksumSource   csSrc;
@@ -439,8 +460,8 @@ int main() {
     // source resolves hashes to row keys and sends them back.
     // Exact (no FP/FN from hashing), O(n) time and memory, 8 bytes per row on
     // the wire in round 1.
-    
-    for (const auto& ds : datasets) {
+
+    if (run("rlh")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [RLH]: " << ds.name << " ...\n";
 
         RLHSource   rlhSrc;
@@ -464,7 +485,7 @@ int main() {
     // order=65537 (F4 prime) → 65537 cells/round at ~1.57 MB/round.
     // Tune order and maxIter to match expected d: need ceil(1.5·d / order) rounds.
 
-    for (const auto& ds : datasets) {
+    if (run("certainsync")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [CertainSync-OLS]: " << ds.name << " ...\n";
 
         uint64_t csOrder   = 36116771;
@@ -475,7 +496,7 @@ int main() {
 
         BenchmarkResult r = harness.run(csSrc, csVer, ds);
 
-        Logger csLogger(ds.name + "_cs_ols", "certainsync_ols");
+        Logger csLogger(ds.name + "_CSOLS", "certainsync_ols");
         csLogger.log("Dataset: " + ds.name + " [CertainSync-OLS order=" + std::to_string(csOrder) + "]");
         csLogger.logResult(r);
 
@@ -490,8 +511,8 @@ int main() {
     // One-shot: source sends the full sorted Merkle tree (node hashes + leaf
     // keys). Verifier compares root hashes for a fast identical-set check,
     // then falls back to a sorted merge for the symmetric difference.
-    
-    for (const auto& ds : datasets) {
+
+    if (run("merkle")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [MerkleTree]: " << ds.name << " ...\n";
 
         MerkleTreeSource   mtSrc;
@@ -514,11 +535,11 @@ int main() {
     // b buckets (leaves); keys are assigned via hashKey(key) % b.
     // Tune b to trade granularity vs. message size: larger b localizes diffs
     // to smaller buckets but grows the serialized node array.
-    
-    for (const auto& ds : datasets) {
+
+    if (run("mbt")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [MerkleBucketTree b=1024]: " << ds.name << " ...\n";
 
-        uint32_t size = 32768;
+        uint32_t size = 32768 * 4;
 
         MerkleBucketTreeSource   mbtSrc(size);
         MerkleBucketTreeVerifier mbtVer(size);
@@ -526,8 +547,36 @@ int main() {
         BenchmarkResult r = harness.run(mbtSrc, mbtVer, ds);
 
         Logger mbtLogger(ds.name + "_mbt", "mbt");
-        mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree b="+ std::to_string(size) + "]");
+        mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree b=" + std::to_string(size) + "]");
         mbtLogger.logResult(r);
+
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
+
+    // ── PSR (Practical Set Reconciliation) runs ───────────────────────────────
+    // Partitions the element space into ceil(2·d / mbar) groups of ≤ mbar
+    // expected differences each, then applies CPI independently to each partition.
+    // Arithmetic cost is O(d·mbar) vs O(d²) for plain CPI; with mbar = ⌈√d⌉
+    // total work is O(d^1.5).  Skip very large datasets where d > 100 000.
+
+    if (run("psr")) for (const auto& ds : datasets) {
+        // if (ds.d > 100000) continue;
+
+        std::cout << "Running dataset [PSR]: " << ds.name << " ...\n";
+
+        int mbar = std::max(5, static_cast<int>(std::ceil(std::sqrt(ds.d))));
+        PSRSource   psrSrc(ds.d, mbar);
+        PSRVerifier psrVer;
+
+        BenchmarkResult r = harness.run(psrSrc, psrVer, ds);
+
+        Logger psrLogger(ds.name + "_psr", "psr");
+        psrLogger.log("Dataset: " + ds.name + " [PSR mbar=" + std::to_string(mbar) + "]");
+        psrLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
                   << " FP=" << r.falsePositives

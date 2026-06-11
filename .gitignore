@@ -7,4 +7,5 @@ Makefile
 *.d
 bench
 .DS_Store
-extra_ds.dataset
+logs
+config.json

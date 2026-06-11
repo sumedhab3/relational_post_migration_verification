@@ -12,7 +12,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /src
 COPY . .
 
+# Override -march=native so the image runs on any x86-64 host, not just the
+# build machine.  Remove the override if you want maximum perf on a fixed host.
 RUN cmake -S . -B build -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_CXX_FLAGS="-march=x86-64-v2" \
     && cmake --build build --parallel
 
 # ── Runtime stage ─────────────────────────────────────────────────────────────
@@ -26,8 +29,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /app
 COPY --from=builder /src/build/bench ./bench
 COPY --from=builder /src/lib ./lib
+COPY list_datasets.sh ./list_datasets.sh
+COPY config.json ./config.json
 
-RUN mkdir -p logs
+RUN chmod +x list_datasets.sh && mkdir -p logs
+
+# Mount a host directory here to persist benchmark logs across runs:
+#   docker run -v $(pwd)/logs:/app/logs ...
+VOLUME /app/logs
 
 ENV LD_LIBRARY_PATH=/app/lib
 
@@ -39,4 +48,4 @@ ENV PGHOST=130.63.92.140 \
     PGPASSWORD=postgresdv \
     PGPORT=5432
 
-ENTRYPOINT ["./bench"]
+ENTRYPOINT ["./list_datasets.sh"]

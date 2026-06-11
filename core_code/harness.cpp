@@ -1,7 +1,6 @@
 // harness.cpp
 #include "harness.hpp"
 #include "measure.hpp"
-#include <unordered_set>
 #include <algorithm>
 
 BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
@@ -79,24 +78,40 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
     auto srcCounts = loadKeyCounts(cfg.groundTruthSource);
     auto verCounts = loadKeyCounts(cfg.groundTruthVerifier);
 
-    // A key is differing if its occurrence count differs between the two sides.
-    std::unordered_set<std::string> groundTruth;
-    for (const auto& [k, cnt] : srcCounts)
-        if (verCounts[k] != cnt) groundTruth.insert(k);
-    for (const auto& [k, cnt] : verCounts)
-        if (srcCounts[k] != cnt) groundTruth.insert(k);
+    // Ground truth: number of row-level differences per key (|srcCount - verCount|).
+    // Using counts rather than a set correctly handles duplicate rows — a key that
+    // appears 3× on source and 1× on verifier contributes 2 to the total, not 1.
+    std::unordered_map<std::string, int> gtCounts;
+    for (const auto& [k, srcCnt] : srcCounts) {
+        int verCnt = verCounts.count(k) ? verCounts.at(k) : 0;
+        int diff = std::abs(srcCnt - verCnt);
+        if (diff > 0) gtCounts[k] = diff;
+    }
+    for (const auto& [k, verCnt] : verCounts) {
+        if (!srcCounts.count(k)) gtCounts[k] = verCnt;
+    }
 
-    // Compare against what the verifier actually reported
+    // Count how many times each key appears in the reported list.
     const auto& reported = ver.result().reportedKeys;
-    std::unordered_set<std::string> repSet(reported.begin(), reported.end());
+    std::unordered_map<std::string, int> repCounts;
+    for (const auto& k : reported) repCounts[k]++;
 
-    int tp = 0;
-    for (const auto& k : repSet)
-        if (groundTruth.count(k)) tp++;
+    // Compute TP, FP, FN at the row level so multiplicity is respected.
+    int tp = 0, fp = 0, fn = 0;
+    for (const auto& [k, gtCnt] : gtCounts) {
+        int repCnt = repCounts.count(k) ? repCounts.at(k) : 0;
+        int matched = std::min(gtCnt, repCnt);
+        tp += matched;
+        fn += gtCnt - matched;
+    }
+    for (const auto& [k, repCnt] : repCounts) {
+        int gtCnt = gtCounts.count(k) ? gtCounts.at(k) : 0;
+        if (repCnt > gtCnt) fp += repCnt - gtCnt;
+    }
 
     result.truePositives  = tp;
-    result.falsePositives = static_cast<int>(repSet.size()) - tp;
-    result.falseNegatives = static_cast<int>(groundTruth.size()) - tp;
+    result.falsePositives = fp;
+    result.falseNegatives = fn;
     result.differingKeys  = reported;
 
     return result;

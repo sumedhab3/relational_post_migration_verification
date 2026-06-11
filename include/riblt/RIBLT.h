@@ -11,25 +11,24 @@
 // #include "golpe.h"
 
 #include "Crypto.h"
-#include "ParseUtils.h"
 
 
 namespace riblet {
 
 struct CodedSymbol {
     Hash hash;
+    Hash hashCheck;   // XOR of H(H(val)) per symbol; equals H(hash) iff cell is truly pure
     int64_t count = 0;
-    std::string val;
 
     CodedSymbol() {
     }
 
     CodedSymbol(std::string_view valRaw, int64_t count = 1) : hash(valRaw), count(count) {
-        val += to_sv<uint32_t>((uint32_t) valRaw.size()); // FIXME: check this size is reasonable, byteswap on big-endian
-        val += valRaw;
+        hashCheck = Hash(std::string_view(reinterpret_cast<const char*>(hash.h), sizeof(hash.h)));
     }
 
-    CodedSymbol(std::string_view val, Hash hash, int64_t count) : hash(hash), count(count), val(val) {
+    CodedSymbol(Hash hash, int64_t count) : hash(hash), count(count) {
+        hashCheck = Hash(std::string_view(reinterpret_cast<const char*>(hash.h), sizeof(hash.h)));
     }
 
     void add(const CodedSymbol &other) {
@@ -45,27 +44,18 @@ struct CodedSymbol {
     }
 
     bool isPure() const {
-        if (count == 1 || count == -1) {
-            auto v = decodeVal();
-            if (!v) return false;
-
-            return Hash(*v) == hash;
-        }
-
-        return false;
+        if (count != 1 && count != -1) return false;
+        Hash expected(std::string_view(reinterpret_cast<const char*>(hash.h), sizeof(hash.h)));
+        return hashCheck == expected;
     }
 
     bool isZero() const {
         static const Hash emptyHash;
-        if (count != 0 || !(hash == emptyHash)) return false;
-        for (unsigned char c : val) if (c != 0) return false;
-        return true;
+        return count == 0 && (hash == emptyHash) && (hashCheck == emptyHash);
     }
 
-    std::string getVal() const {
-        auto v = decodeVal();
-        if (!v) throw std::runtime_error("val not decodeable (not pure?)");
-        return std::string(*v);
+    const Hash& getHash() const {
+        return hash;
     }
 
     std::string_view getHashSV() const {
@@ -74,23 +64,11 @@ struct CodedSymbol {
 
   private:
     void update(const CodedSymbol &other, int64_t inc) {
-        if (other.val.size() > val.size()) val.resize(other.val.size(), '\0');
-        for (size_t i = 0; i < other.val.size(); i++) val[i] ^= other.val[i];
-
-        for (size_t i = 0; i < sizeof(hash.h); i++) hash.h[i] ^= other.hash.h[i];
-
+        for (size_t i = 0; i < sizeof(hash.h); i++) {
+            hash.h[i] ^= other.hash.h[i];
+            hashCheck.h[i] ^= other.hashCheck.h[i];
+        }
         count += inc;
-    }
-
-    std::optional<std::string_view> decodeVal() const {
-        auto v = std::string_view(val);
-
-        if (v.size() < 4) return std::nullopt;
-        auto size = from_sv<uint32_t>(v.substr(0, 4));
-        v = v.substr(4);
-        if (size > v.size()) return {};
-
-        return v.substr(0, size);
     }
 };
 

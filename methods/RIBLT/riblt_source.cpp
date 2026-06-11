@@ -2,12 +2,31 @@
 //
 // Rateless IBLT (RIBLT) set-reconciliation — multi-round streaming protocol.
 //
-// Each round the source sends chunkSize new coded symbols (delta).  The
-// verifier expands its live difference RIBLT (which holds all local keys
-// negated in its internal queue), XORs in the source delta, then peels in
-// place.  Decoded symbols are re-enqueued negated for future rounds, so no
-// copy of the table is needed.  Rounds continue until peeling succeeds or
-// the total symbol count reaches maxSymbols.
+// Coded symbols carry only a hash + count; the raw key string is never sent
+// over the wire during the RIBLT exchange.  Instead, each agent keeps a local
+// hashMap_ (hash → rowKey) populated during init().  After peeling succeeds:
+//
+//   count == -1  →  verifier-only key  →  resolved from verifier's hashMap_
+//   count == +1  →  source-only key    →  verifier sends a 0x02 lookup request
+//
+// Source responds with a 0x03 message containing the actual key strings, then
+// both sides are done.
+//
+// ── Wire format ───────────────────────────────────────────────────────────
+//
+// Source → verifier (coded symbols, type 0x00):
+//   [1B=0x00][4B num_symbols]
+//   For each CodedSymbol: [8B hash.h][8B hashCheck.h][8B count (int64_t LE)]
+//
+// Verifier → source (send more, type 0x01):
+//   [1B=0x01]
+//
+// Verifier → source (hash lookup request, type 0x02):
+//   [1B=0x02][4B num_hashes][8B hash] * num_hashes
+//
+// Source → verifier (hash lookup response, type 0x03):
+//   [1B=0x03][4B num_entries]
+//   For each entry: [8B hash][4B key_len][key_len bytes]
 
 #include "agent.hpp"
 #include "datasource.hpp"
@@ -22,14 +41,7 @@
 #include <string>
 #include <vector>
 
-// ── Serialization ─────────────────────────────────────────────────────────
-//
-// Wire format (source → verifier, one delta per round):
-//   [4B num_symbols]
-//   For each CodedSymbol:
-//     [8B hash.h][8B count (int64_t LE)][4B val_size][val_size bytes val]
-//
-// Verifier → source feedback: single byte 0x01 ("send more").
+// ── Serialization helpers ─────────────────────────────────────────────────
 
 static void writeU32(Message& buf, uint32_t v) {
     for (int i = 0; i < 4; i++)
@@ -56,44 +68,100 @@ static int64_t readI64(const Message& buf, size_t& pos) {
     return static_cast<int64_t>(v);
 }
 
+// Coded symbols: [1B=0x00][4B n][8B hash + 8B hashCheck + 8B count] * n
 static Message serializeSymbols(const std::vector<riblet::CodedSymbol>& syms,
                                  size_t from, size_t to) {
-    // Pre-compute exact wire size: 4B header + per symbol (8B hash + 8B count + 4B val_size + val bytes)
-    size_t cap = 4;
-    for (size_t i = from; i < to; i++) cap += 20 + syms[i].val.size();
     Message buf;
-    buf.reserve(cap);
+    buf.reserve(1 + 4 + (to - from) * 24);
+    buf.push_back(std::byte(0x00));
     writeU32(buf, static_cast<uint32_t>(to - from));
     for (size_t i = from; i < to; i++) {
         const auto& s = syms[i];
         const auto* hp = reinterpret_cast<const std::byte*>(s.hash.h);
         buf.insert(buf.end(), hp, hp + sizeof(s.hash.h));
+        const auto* hcp = reinterpret_cast<const std::byte*>(s.hashCheck.h);
+        buf.insert(buf.end(), hcp, hcp + sizeof(s.hashCheck.h));
         writeI64(buf, s.count);
-        writeU32(buf, static_cast<uint32_t>(s.val.size()));
-        const auto* vp = reinterpret_cast<const std::byte*>(s.val.data());
-        buf.insert(buf.end(), vp, vp + s.val.size());
     }
     return buf;
 }
 
 static std::vector<riblet::CodedSymbol> deserializeSymbols(const Message& msg) {
-    if (msg.size() < 4) throw std::runtime_error("RIBLT deserialize: message too short");
-    size_t pos = 0;
+    size_t pos = 1; // skip type byte
+    if (pos + 4 > msg.size()) throw std::runtime_error("RIBLT deserialize: message too short");
     uint32_t n = readU32(msg, pos);
     std::vector<riblet::CodedSymbol> syms(n);
     for (auto& s : syms) {
-        if (pos + 8 + 8 + 4 > msg.size())
-            throw std::runtime_error("RIBLT deserialize: truncated symbol header");
+        if (pos + 24 > msg.size())
+            throw std::runtime_error("RIBLT deserialize: truncated symbol");
         std::memcpy(s.hash.h, &msg[pos], sizeof(s.hash.h));
         pos += sizeof(s.hash.h);
+        std::memcpy(s.hashCheck.h, &msg[pos], sizeof(s.hashCheck.h));
+        pos += sizeof(s.hashCheck.h);
         s.count = readI64(msg, pos);
-        uint32_t vsz = readU32(msg, pos);
-        if (pos + vsz > msg.size())
-            throw std::runtime_error("RIBLT deserialize: truncated val");
-        s.val.assign(reinterpret_cast<const char*>(&msg[pos]), vsz);
-        pos += vsz;
     }
     return syms;
+}
+
+// Lookup request: [1B=0x02][4B n][8B hash] * n
+static Message serializeLookupRequest(const std::vector<riblet::Hash>& hashes) {
+    Message buf;
+    buf.reserve(1 + 4 + hashes.size() * 8);
+    buf.push_back(std::byte(0x02));
+    writeU32(buf, static_cast<uint32_t>(hashes.size()));
+    for (const auto& h : hashes) {
+        const auto* hp = reinterpret_cast<const std::byte*>(h.h);
+        buf.insert(buf.end(), hp, hp + sizeof(h.h));
+    }
+    return buf;
+}
+
+static std::vector<riblet::Hash> deserializeLookupRequest(const Message& msg) {
+    size_t pos = 1; // skip type byte
+    if (pos + 4 > msg.size()) throw std::runtime_error("RIBLT lookup request: too short");
+    uint32_t n = readU32(msg, pos);
+    std::vector<riblet::Hash> hashes(n);
+    for (auto& h : hashes) {
+        if (pos + 8 > msg.size()) throw std::runtime_error("RIBLT lookup request: truncated hash");
+        std::memcpy(h.h, &msg[pos], sizeof(h.h));
+        pos += sizeof(h.h);
+    }
+    return hashes;
+}
+
+// Lookup response: [1B=0x03][4B n][8B hash + 4B keylen + key bytes] * n
+static Message serializeLookupResponse(
+        const std::vector<std::pair<riblet::Hash, std::string>>& entries) {
+    size_t cap = 1 + 4;
+    for (const auto& [h, key] : entries) cap += 8 + 4 + key.size();
+    Message buf;
+    buf.reserve(cap);
+    buf.push_back(std::byte(0x03));
+    writeU32(buf, static_cast<uint32_t>(entries.size()));
+    for (const auto& [h, key] : entries) {
+        const auto* hp = reinterpret_cast<const std::byte*>(h.h);
+        buf.insert(buf.end(), hp, hp + sizeof(h.h));
+        writeU32(buf, static_cast<uint32_t>(key.size()));
+        const auto* kp = reinterpret_cast<const std::byte*>(key.data());
+        buf.insert(buf.end(), kp, kp + key.size());
+    }
+    return buf;
+}
+
+static void deserializeLookupResponse(const Message& msg,
+        const std::function<void(const std::string&)>& cb) {
+    size_t pos = 1; // skip type byte
+    if (pos + 4 > msg.size()) throw std::runtime_error("RIBLT lookup response: too short");
+    uint32_t n = readU32(msg, pos);
+    for (uint32_t i = 0; i < n; i++) {
+        if (pos + 12 > msg.size()) throw std::runtime_error("RIBLT lookup response: truncated entry");
+        pos += 8; // skip hash (we don't need it on the verifier side)
+        uint32_t keylen = readU32(msg, pos);
+        if (pos + keylen > msg.size()) throw std::runtime_error("RIBLT lookup response: truncated key");
+        std::string key(reinterpret_cast<const char*>(&msg[pos]), keylen);
+        pos += keylen;
+        cb(key);
+    }
 }
 
 // ── Source ────────────────────────────────────────────────────────────────
@@ -104,22 +172,39 @@ RIBLTSource::RIBLTSource(size_t chunkSize, size_t maxSymbols)
 void RIBLTSource::init(const DbConfig& cfg) {
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
-        riblt_.add(riblet::CodedSymbol(rowKey(row)));
+        std::string key = rowKey(row);
+        riblet::Hash h(key);
+        hashMap_[h] = key;
+        riblt_.add(riblet::CodedSymbol(key));
     });
-    // Expand for the first round; keep doneExpanding=false so we can grow later.
     size_t first = std::min(chunkSize_, maxSymbols_);
     riblt_.expand(first);
     totalExpanded_ = first;
 }
 
 Message RIBLTSource::nextMessage() {
+    if (inLookupPhase_) {
+        done_ = true;
+        return serializeLookupResponse(pendingLookups_);
+    }
     Message msg = serializeSymbols(riblt_.codedSymbols, symbolsSent_, totalExpanded_);
     symbolsSent_ = totalExpanded_;
     return msg;
 }
 
-void RIBLTSource::handleResponse(const Message& /*feedback*/) {
-    // Feedback == "need more".  Expand by another chunk unless at the cap.
+void RIBLTSource::handleResponse(const Message& feedback) {
+    if (!feedback.empty() && feedback[0] == std::byte(0x02)) {
+        auto hashes = deserializeLookupRequest(feedback);
+        pendingLookups_.clear();
+        for (const auto& h : hashes) {
+            auto it = hashMap_.find(h);
+            if (it != hashMap_.end())
+                pendingLookups_.emplace_back(h, it->second);
+        }
+        inLookupPhase_ = true;
+        return;
+    }
+    // 0x01: need more symbols
     if (symbolsSent_ >= maxSymbols_) {
         done_ = true;
         return;
@@ -139,36 +224,62 @@ RIBLTVerifier::RIBLTVerifier(size_t maxSymbols)
 void RIBLTVerifier::init(const DbConfig& cfg) {
     RowStream stream(cfg.connStr, cfg.query);
     stream.forEach([&](const Row& row) {
-        riblet::CodedSymbol sym(rowKey(row));
+        std::string key = rowKey(row);
+        riblet::Hash h(key);
+        hashMap_[h] = key;
+        riblet::CodedSymbol sym(key);
         sym.negate();
         diffRiblt_.add(std::move(sym));
     });
 }
 
 std::optional<Message> RIBLTVerifier::process(const Message& msg) {
+    if (!msg.empty() && msg[0] == std::byte(0x03)) {
+        // Lookup response from source: collect source-only keys
+        deserializeLookupResponse(msg, [&](const std::string& key) {
+            differences_.push_back(key);
+        });
+        done_ = true;
+        return std::nullopt;
+    }
+
+    // Normal coded-symbol message (type 0x00)
     auto delta = deserializeSymbols(msg);
     size_t n = delta.size();
 
-    // Expand the difference IBLT.  The internal priority queue applies all
-    // parked local-key cancellations to the new positions in position order,
-    // which is both correct and cache-friendly.
+    if (n == 0) {
+        // Source sent an empty chunk — it has exhausted its symbol budget.
+        std::cerr << "[RIBLT] Source exhausted after " << symbolsSeen_ << " symbols: decoded "
+                  << differences_.size() << " differing keys; peeling incomplete.\n";
+        differences_.emplace_back("__RIBLT_PEELING_FAILED__");
+        done_ = true;
+        return std::nullopt;
+    }
+
     diffRiblt_.expand(n);
 
-    // XOR in the source's coded symbols for the new positions.
     for (size_t i = 0; i < n; i++)
         diffRiblt_.codedSymbols[symbolsSeen_ + i].add(delta[i]);
     symbolsSeen_ += n;
 
-    // Peel in place.  When a symbol is decoded its negation is re-enqueued
-    // (doneExpanding is false) so future expand() calls will cancel it from
-    // incoming source symbols automatically — no copy of the table needed.
     bool balanced = diffRiblt_.peel([&](const riblet::CodedSymbol& sym) {
-        differences_.push_back(sym.getVal());
+        if (sym.count < 0) {
+            // verifier-only: resolve from local map
+            auto it = hashMap_.find(sym.hash);
+            if (it != hashMap_.end())
+                differences_.push_back(it->second);
+        } else {
+            // source-only: queue for lookup request
+            pendingLookups_.push_back(sym.hash);
+        }
     });
 
     if (balanced) {
-        done_ = true;
-        return std::nullopt;
+        if (pendingLookups_.empty()) {
+            done_ = true;
+            return std::nullopt;
+        }
+        return serializeLookupRequest(pendingLookups_);
     }
 
     if (symbolsSeen_ >= maxSymbols_) {
