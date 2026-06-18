@@ -18,12 +18,14 @@
 //   When the source has no more pending ranges it sends a 0-item message.
 //   The verifier marks itself done on receipt.
 //
-// Fingerprint scheme: 128-bit XOR accumulator (two independent FNV-1a seeds)
+// Fingerprint scheme: 128-bit XOR accumulator (two independent xxHash-64 seeds)
 // plus an explicit count field.  Collision probability ≈ 1/2^128 per range.
 
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "rbsr_agents.hpp"
+
+#include "xxhash.h"
 
 #include <algorithm>
 #include <cassert>
@@ -36,17 +38,15 @@
 static constexpr uint64_t RBSR_SEED1 = 0x517cc1b727220a95ULL;
 static constexpr uint64_t RBSR_SEED2 = 0xd6e8feb86659fd93ULL;
 
-static uint64_t fnv1a64(const std::string& s, uint64_t seed) {
-    uint64_t h = seed ^ 14695981039346656037ULL;
-    for (unsigned char c : s) { h ^= c; h *= 1099511628211ULL; }
-    return h;
+static uint64_t xxhash64(const std::string& s, uint64_t seed) {
+    return XXH64(s.data(), s.size(), seed);
 }
 
 // ── Fingerprint ───────────────────────────────────────────────────────────────
 
 struct Fingerprint {
-    uint64_t lo    = 0;   // XOR of fnv1a(element, SEED1) for all elements in range
-    uint64_t hi    = 0;   // XOR of fnv1a(element, SEED2) for all elements in range
+    uint64_t lo    = 0;   // XOR of xxhash64(element, SEED1) for all elements in range
+    uint64_t hi    = 0;   // XOR of xxhash64(element, SEED2) for all elements in range
     uint64_t count = 0;   // number of elements in range
 
     bool operator==(const Fingerprint& o) const noexcept {
@@ -123,7 +123,7 @@ static size_t hiIdx(const std::vector<std::string>& elems, const std::string& hi
 }
 
 // O(1) range fingerprint using precomputed prefix-XOR tables.
-// prefix_lo[i] = XOR of fnv(elem, SEED1) for elems[0..i).
+// prefix_lo[i] = XOR of xxhash64(elem, SEED1) for elems[0..i).
 // fingerprint(lo, hi).lo = prefix_lo[hi] XOR prefix_lo[lo], which cancels
 // everything outside [lo, hi) and leaves exactly the XOR over that range.
 static Fingerprint fingerprint(const std::vector<uint64_t>& prefix_lo,
@@ -197,8 +197,8 @@ void RBSRSource::init(const DbConfig& cfg) {
     prefix_lo_.resize(elements_.size() + 1, 0);
     prefix_hi_.resize(elements_.size() + 1, 0);
     for (size_t i = 0; i < elements_.size(); i++) {
-        prefix_lo_[i+1] = prefix_lo_[i] ^ fnv1a64(elements_[i], RBSR_SEED1);
-        prefix_hi_[i+1] = prefix_hi_[i] ^ fnv1a64(elements_[i], RBSR_SEED2);
+        prefix_lo_[i+1] = prefix_lo_[i] ^ xxhash64(elements_[i], RBSR_SEED1);
+        prefix_hi_[i+1] = prefix_hi_[i] ^ xxhash64(elements_[i], RBSR_SEED2);
     }
 
     pending_.push_back({ "", "", false });  // full range, send fingerprint first
@@ -294,8 +294,8 @@ void RBSRVerifier::init(const DbConfig& cfg) {
     prefix_lo_.resize(elements_.size() + 1, 0);
     prefix_hi_.resize(elements_.size() + 1, 0);
     for (size_t i = 0; i < elements_.size(); i++) {
-        prefix_lo_[i+1] = prefix_lo_[i] ^ fnv1a64(elements_[i], RBSR_SEED1);
-        prefix_hi_[i+1] = prefix_hi_[i] ^ fnv1a64(elements_[i], RBSR_SEED2);
+        prefix_lo_[i+1] = prefix_lo_[i] ^ xxhash64(elements_[i], RBSR_SEED1);
+        prefix_hi_[i+1] = prefix_hi_[i] ^ xxhash64(elements_[i], RBSR_SEED2);
     }
 }
 

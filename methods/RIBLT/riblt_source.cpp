@@ -31,6 +31,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "riblt_agents.hpp"
+#include "wire_format.h"
 
 #include <riblt/RIBLT.h>
 
@@ -43,45 +44,20 @@
 
 // ── Serialization helpers ─────────────────────────────────────────────────
 
-static void writeU32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; i++)
-        buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-static void writeI64(Message& buf, int64_t v) {
-    uint64_t u = static_cast<uint64_t>(v);
-    for (int i = 0; i < 8; i++)
-        buf.push_back(std::byte((u >> (8*i)) & 0xFF));
-}
-
-static uint32_t readU32(const Message& buf, size_t& pos) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++)
-        v |= static_cast<uint32_t>(buf[pos++]) << (8*i);
-    return v;
-}
-
-static int64_t readI64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++)
-        v |= static_cast<uint64_t>(buf[pos++]) << (8*i);
-    return static_cast<int64_t>(v);
-}
-
 // Coded symbols: [1B=0x00][4B n][8B hash + 8B hashCheck + 8B count] * n
 static Message serializeSymbols(const std::vector<riblet::CodedSymbol>& syms,
                                  size_t from, size_t to) {
     Message buf;
     buf.reserve(1 + 4 + (to - from) * 24);
     buf.push_back(std::byte(0x00));
-    writeU32(buf, static_cast<uint32_t>(to - from));
+    w32(buf, static_cast<uint32_t>(to - from));
     for (size_t i = from; i < to; i++) {
         const auto& s = syms[i];
         const auto* hp = reinterpret_cast<const std::byte*>(s.hash.h);
         buf.insert(buf.end(), hp, hp + sizeof(s.hash.h));
         const auto* hcp = reinterpret_cast<const std::byte*>(s.hashCheck.h);
         buf.insert(buf.end(), hcp, hcp + sizeof(s.hashCheck.h));
-        writeI64(buf, s.count);
+        wI64(buf, s.count);
     }
     return buf;
 }
@@ -89,7 +65,7 @@ static Message serializeSymbols(const std::vector<riblet::CodedSymbol>& syms,
 static std::vector<riblet::CodedSymbol> deserializeSymbols(const Message& msg) {
     size_t pos = 1; // skip type byte
     if (pos + 4 > msg.size()) throw std::runtime_error("RIBLT deserialize: message too short");
-    uint32_t n = readU32(msg, pos);
+    uint32_t n = r32(msg, pos);
     std::vector<riblet::CodedSymbol> syms(n);
     for (auto& s : syms) {
         if (pos + 24 > msg.size())
@@ -98,7 +74,7 @@ static std::vector<riblet::CodedSymbol> deserializeSymbols(const Message& msg) {
         pos += sizeof(s.hash.h);
         std::memcpy(s.hashCheck.h, &msg[pos], sizeof(s.hashCheck.h));
         pos += sizeof(s.hashCheck.h);
-        s.count = readI64(msg, pos);
+        s.count = rI64(msg, pos);
     }
     return syms;
 }
@@ -108,7 +84,7 @@ static Message serializeLookupRequest(const std::vector<riblet::Hash>& hashes) {
     Message buf;
     buf.reserve(1 + 4 + hashes.size() * 8);
     buf.push_back(std::byte(0x02));
-    writeU32(buf, static_cast<uint32_t>(hashes.size()));
+    w32(buf, static_cast<uint32_t>(hashes.size()));
     for (const auto& h : hashes) {
         const auto* hp = reinterpret_cast<const std::byte*>(h.h);
         buf.insert(buf.end(), hp, hp + sizeof(h.h));
@@ -119,7 +95,7 @@ static Message serializeLookupRequest(const std::vector<riblet::Hash>& hashes) {
 static std::vector<riblet::Hash> deserializeLookupRequest(const Message& msg) {
     size_t pos = 1; // skip type byte
     if (pos + 4 > msg.size()) throw std::runtime_error("RIBLT lookup request: too short");
-    uint32_t n = readU32(msg, pos);
+    uint32_t n = r32(msg, pos);
     std::vector<riblet::Hash> hashes(n);
     for (auto& h : hashes) {
         if (pos + 8 > msg.size()) throw std::runtime_error("RIBLT lookup request: truncated hash");
@@ -137,11 +113,11 @@ static Message serializeLookupResponse(
     Message buf;
     buf.reserve(cap);
     buf.push_back(std::byte(0x03));
-    writeU32(buf, static_cast<uint32_t>(entries.size()));
+    w32(buf, static_cast<uint32_t>(entries.size()));
     for (const auto& [h, key] : entries) {
         const auto* hp = reinterpret_cast<const std::byte*>(h.h);
         buf.insert(buf.end(), hp, hp + sizeof(h.h));
-        writeU32(buf, static_cast<uint32_t>(key.size()));
+        w32(buf, static_cast<uint32_t>(key.size()));
         const auto* kp = reinterpret_cast<const std::byte*>(key.data());
         buf.insert(buf.end(), kp, kp + key.size());
     }
@@ -152,11 +128,11 @@ static void deserializeLookupResponse(const Message& msg,
         const std::function<void(const std::string&)>& cb) {
     size_t pos = 1; // skip type byte
     if (pos + 4 > msg.size()) throw std::runtime_error("RIBLT lookup response: too short");
-    uint32_t n = readU32(msg, pos);
+    uint32_t n = r32(msg, pos);
     for (uint32_t i = 0; i < n; i++) {
         if (pos + 12 > msg.size()) throw std::runtime_error("RIBLT lookup response: truncated entry");
         pos += 8; // skip hash (we don't need it on the verifier side)
-        uint32_t keylen = readU32(msg, pos);
+        uint32_t keylen = r32(msg, pos);
         if (pos + keylen > msg.size()) throw std::runtime_error("RIBLT lookup response: truncated key");
         std::string key(reinterpret_cast<const char*>(&msg[pos]), keylen);
         pos += keylen;

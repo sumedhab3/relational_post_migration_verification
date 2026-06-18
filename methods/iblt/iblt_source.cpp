@@ -15,6 +15,8 @@
 #include "datasource.hpp"
 #include "iblt_agents.hpp"
 
+#include <xxhash.h>
+
 #include <array>
 #include <cassert>
 #include <cstring>
@@ -41,18 +43,6 @@ static constexpr uint64_t CELL_SEEDS[8] = {
 // Must differ from every entry in CELL_SEEDS so the two roles stay independent.
 static constexpr uint64_t PURE_SEED = 0x6b43b8bf37424b8eULL;
 
-// ── Hash function ─────────────────────────────────────────────────────────
-
-// FNV-1a 64-bit with an explicit starting seed.
-static uint64_t fnv1a64(const uint8_t* data, size_t len, uint64_t seed) {
-    uint64_t h = seed ^ 14695981039346656037ULL;
-    for (size_t i = 0; i < len; i++) {
-        h ^= data[i];
-        h *= 1099511628211ULL;
-    }
-    return h;
-}
-
 // ── IBLT internals ────────────────────────────────────────────────────────
 
 using KeyArray = std::array<uint8_t, MAX_KEY_BYTES>;
@@ -60,7 +50,7 @@ using KeyArray = std::array<uint8_t, MAX_KEY_BYTES>;
 struct Cell {
     int32_t  count   = 0;
     KeyArray keySum  = {};   // XOR of zero-padded keys mapped here
-    uint64_t hashSum = 0;    // XOR of fnv1a64(zero-padded-key, PURE_SEED) for verification
+    uint64_t hashSum = 0;    // XOR of XXH64(zero-padded-key, PURE_SEED) for verification
 };
 
 // Zero-pad a string to MAX_KEY_BYTES.
@@ -82,7 +72,7 @@ static std::string fromPadded(const KeyArray& a) {
 // hashSum matches the hash of keySum, confirming keySum is a real key.
 static bool isPure(const Cell& c) {
     if (c.count != 1 && c.count != -1) return false;
-    return c.hashSum == fnv1a64(c.keySum.data(), MAX_KEY_BYTES, PURE_SEED);
+    return c.hashSum == XXH64(c.keySum.data(), MAX_KEY_BYTES, PURE_SEED);
 }
 
 // ── IBLT class ────────────────────────────────────────────────────────────
@@ -226,7 +216,7 @@ private:
         std::vector<size_t> result;
         result.reserve(k_);
         for (int i = 0; i < k_; i++) {
-            size_t idx = fnv1a64(pad.data(), MAX_KEY_BYTES, CELL_SEEDS[i]) % n_;
+            size_t idx = XXH64(pad.data(), MAX_KEY_BYTES, CELL_SEEDS[i]) % n_;
             bool dup = false;
             for (size_t e : result) if (e == idx) { dup = true; break; }
             if (!dup) result.push_back(idx);
@@ -236,7 +226,7 @@ private:
 
     // XOR-in (delta=+1) or XOR-out (delta=−1) a zero-padded key.
     void apply(const KeyArray& pad, int32_t delta) {
-        uint64_t h = fnv1a64(pad.data(), MAX_KEY_BYTES, PURE_SEED);
+        uint64_t h = XXH64(pad.data(), MAX_KEY_BYTES, PURE_SEED);
         for (size_t idx : cellIndices(pad)) {
             cells_[idx].count   += delta;
             cells_[idx].hashSum ^= h;

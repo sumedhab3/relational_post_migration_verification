@@ -24,6 +24,8 @@ struct DatasetConfig {
 
 class Harness {
 public:
+    bool skipCorrectness = false;
+
     BenchmarkResult run(SourceAgent& src, VerifierAgent& ver,
                         const DatasetConfig& cfg);
 

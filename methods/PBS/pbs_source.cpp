@@ -21,61 +21,19 @@
 #include "pbs_agents.hpp"
 #include "agent.hpp"
 #include "datasource.hpp"
+#include "wire_format.h"
 #include <algorithm>
 #include <cstring>
 #include <iostream>
-
-// ── Serialization helpers ─────────────────────────────────────────────────────
-
-static void w8(Message& buf, uint8_t v) {
-    buf.push_back(std::byte(v));
-}
-
-static void w32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; ++i)
-        buf.push_back(std::byte((v >> (8 * i)) & 0xFF));
-}
-
-static void w64(Message& buf, uint64_t v) {
-    for (int i = 0; i < 8; ++i)
-        buf.push_back(std::byte((v >> (8 * i)) & 0xFF));
-}
-
-static void wStr(Message& buf, const std::string& s) {
-    w32(buf, static_cast<uint32_t>(s.size()));
-    for (char c : s) buf.push_back(std::byte(static_cast<uint8_t>(c)));
-}
-
-static void wRaw(Message& buf, const unsigned char* data, size_t n) {
-    for (size_t i = 0; i < n; ++i) buf.push_back(std::byte(data[i]));
-}
 
 struct Reader {
     const Message& buf;
     size_t pos = 0;
 
-    uint8_t r8() { return static_cast<uint8_t>(buf[pos++]); }
-
-    uint32_t r32() {
-        uint32_t v = 0;
-        for (int i = 0; i < 4; ++i)
-            v |= (static_cast<uint32_t>(buf[pos++]) << (8 * i));
-        return v;
-    }
-
-    uint64_t r64() {
-        uint64_t v = 0;
-        for (int i = 0; i < 8; ++i)
-            v |= (static_cast<uint64_t>(buf[pos++]) << (8 * i));
-        return v;
-    }
-
-    std::string rStr() {
-        uint32_t len = r32();
-        std::string s(len, '\0');
-        for (uint32_t i = 0; i < len; ++i) s[i] = static_cast<char>(buf[pos++]);
-        return s;
-    }
+    uint8_t  r8()  { return ::r8(buf, pos); }
+    uint32_t r32() { return ::r32(buf, pos); }
+    uint64_t r64() { return ::r64(buf, pos); }
+    std::string rStr() { return ::rStr(buf, pos); }
 
     // Returns a heap-allocated buffer; caller is responsible (or passes to decode()).
     unsigned char* rBytes(uint32_t n) {

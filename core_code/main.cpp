@@ -44,6 +44,7 @@ int main(int argc, char* argv[]) {
     std::string configPath = "config.json";
     std::string method;   // empty = run all active methods
     std::string dataset;  // empty = run all datasets
+    bool skipCorrectness = false;
     for (int i = 1; i < argc; ++i) {
         std::string arg = argv[i];
         if ((arg == "--config" || arg == "-c") && i + 1 < argc) {
@@ -58,9 +59,11 @@ int main(int argc, char* argv[]) {
             }
         } else if ((arg == "--dataset" || arg == "-d") && i + 1 < argc) {
             dataset = argv[++i];
+        } else if (arg == "--skip-correctness" || arg == "-s") {
+            skipCorrectness = true;
         } else {
             std::cerr << "Usage: " << argv[0]
-                      << " [--config <path>] [--method <name>] [--dataset <name>]\n"
+                      << " [--config <path>] [--method <name>] [--dataset <name>] [--skip-correctness]\n"
                       << "Methods: iblt rbsr bloom riblt xor pinsketch aggregate"
                          " checksum rlh certainsync merkle mbt pbs hashtable cpi cuckoo old_riblt psr\n";
             return 1;
@@ -130,6 +133,7 @@ int main(int argc, char* argv[]) {
 
     // ── Run each dataset ──────────────────────────────────────────────────
     Harness harness;
+    harness.skipCorrectness = skipCorrectness;
 
     // Returns true when the named method should run.
     auto run = [&](const std::string& name) { return method.empty() || method == name; };
