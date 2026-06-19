@@ -1,19 +1,27 @@
 #!/usr/bin/env bash
 
-grep '"name"' config.json | sed 's/.*"name":[[:space:]]*"\([^"]*\)".*/\1/' | while read -r name; do
-    ./bench -m aggregate -d $name
-    ./bench -m checksum -d $name
-    ./bench -m iblt -d $name
-    ./bench -m rbsr -d $name
-    ./bench -m bloom -d $name
-    ./bench -m riblt -d $name
-    ./bench -m xor -d $name
-    ./bench -m rlh -d $name
-    ./bench -m certainsync -d $name
-    ./bench -m merkle -d $name
-    ./bench -m mbt -d $name
-    ./bench -m hashtable -d $name
-    ./bench -m pbs -d $name
-    ./bench -m pinsketch -d $name
-    ./bench -m psr -d $name
+run_bench() {
+    local method=$1 dataset=$2
+    ./bench -m $method -d $dataset -s
+    local rc=$?
+    if [ $rc -ne 0 ]; then
+        echo "FAILED: bench -m $method -d $dataset (exit $rc)" >&2
+    fi
+}
+
+mapfile -t datasets < <(grep '"name"' config.json | sed 's/.*"name":[[:space:]]*"\([^"]*\)".*/\1/') # regex parse for name
+
+for name in "${datasets[@]}"; do
+    run_bench aggregate    $name
+    run_bench checksum     $name
+    run_bench iblt         $name
+    run_bench rbsr         $name
+    run_bench bloom        $name
+    run_bench riblt        $name
+    run_bench xor          $name
+    run_bench rlh          $name
+    run_bench certainsync  $name
+    run_bench merkle       $name
+    run_bench mbt          $name
+    run_bench hashtable    $name
 done
