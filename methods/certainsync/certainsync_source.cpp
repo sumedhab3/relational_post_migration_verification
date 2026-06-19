@@ -10,6 +10,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "certainsync_agents.hpp"
+#include "wire_format.h"
 #include "../../include/certainsync/certainsync.hpp"
 
 #include "xxhash.h"
@@ -58,49 +59,6 @@ static constexpr uint8_t TAG_EXPANSION      = 0x00;
 static constexpr uint8_t TAG_KEY_RESOLUTION = 0x10;
 static constexpr uint8_t FB_NEED_MORE       = 0x01;
 static constexpr uint8_t FB_QUERY_SYMBOLS   = 0x02;
-
-// ── Serialization helpers ──────────────────────────────────────────────────
-
-static void writeU8(Message& buf, uint8_t v) {
-    buf.push_back(std::byte(v));
-}
-
-static void writeU32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; i++)
-        buf.push_back(std::byte((v >> (8 * i)) & 0xFF));
-}
-
-static void writeI64(Message& buf, int64_t v) {
-    uint64_t u = static_cast<uint64_t>(v);
-    for (int i = 0; i < 8; i++)
-        buf.push_back(std::byte((u >> (8 * i)) & 0xFF));
-}
-
-static void writeU64(Message& buf, uint64_t v) {
-    for (int i = 0; i < 8; i++)
-        buf.push_back(std::byte((v >> (8 * i)) & 0xFF));
-}
-
-static uint32_t readU32(const Message& buf, size_t& pos) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++)
-        v |= static_cast<uint32_t>(buf[pos++]) << (8 * i);
-    return v;
-}
-
-static int64_t readI64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++)
-        v |= static_cast<uint64_t>(buf[pos++]) << (8 * i);
-    return static_cast<int64_t>(v);
-}
-
-static uint64_t readU64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++)
-        v |= static_cast<uint64_t>(buf[pos++]) << (8 * i);
-    return v;
-}
 
 // ── Peeling (custom, outside InvertibleBloomFilter) ────────────────────────
 //
@@ -192,14 +150,14 @@ Message CertainSyncOLSSource::nextMessage() {
     uint64_t    offset = size - order_; // start of current iteration's cells
 
     Message msg;
-    writeU8(msg,  TAG_EXPANSION);
-    writeU32(msg, static_cast<uint32_t>(iteration_));
-    writeU32(msg, static_cast<uint32_t>(order_));
+    w8(msg,  TAG_EXPANSION);
+    w32(msg, static_cast<uint32_t>(iteration_));
+    w32(msg, static_cast<uint32_t>(order_));
     for (uint64_t j = 0; j < order_; ++j) {
         const IBFCell& c = cells[offset + j];
-        writeI64(msg, c.count);
-        writeU64(msg, c.xor_sum.lo[0]);
-        writeU64(msg, c.hash_sum.lo[0]);
+        wI64(msg, c.count);
+        w64(msg, c.xor_sum.lo[0]);
+        w64(msg, c.hash_sum.lo[0]);
     }
     return msg;
 }
@@ -222,16 +180,16 @@ void CertainSyncOLSSource::handleResponse(const Message& feedback) {
     if (tag == FB_QUERY_SYMBOLS) {
         // Verifier decoded the IBF and needs key strings for source-only symbols.
         size_t pos = 1;
-        uint32_t n = readU32(feedback, pos);
+        uint32_t n = r32(feedback, pos);
 
         keyReply_.clear();
-        writeU8(keyReply_,  TAG_KEY_RESOLUTION);
-        writeU32(keyReply_, n);
+        w8(keyReply_,  TAG_KEY_RESOLUTION);
+        w32(keyReply_, n);
         for (uint32_t i = 0; i < n; ++i) {
-            uint64_t sv  = readU64(feedback, pos);
+            uint64_t sv  = r64(feedback, pos);
             auto     it  = symToKey_.find(sv);
             std::string key = (it != symToKey_.end()) ? it->second : "";
-            writeU32(keyReply_, static_cast<uint32_t>(key.size()));
+            w32(keyReply_, static_cast<uint32_t>(key.size()));
             for (char c : key)
                 keyReply_.push_back(std::byte(static_cast<uint8_t>(c)));
         }
@@ -265,9 +223,9 @@ std::optional<Message> CertainSyncOLSVerifier::process(const Message& msg) {
     // ── Phase 2: receive key strings from source ───────────────────────────
     if (tag == TAG_KEY_RESOLUTION) {
         size_t pos = 1;
-        uint32_t n = readU32(msg, pos);
+        uint32_t n = r32(msg, pos);
         for (uint32_t i = 0; i < n; ++i) {
-            uint32_t klen = readU32(msg, pos);
+            uint32_t klen = r32(msg, pos);
             std::string key(reinterpret_cast<const char*>(&msg[pos]), klen);
             pos += klen;
             if (!key.empty())
@@ -282,8 +240,8 @@ std::optional<Message> CertainSyncOLSVerifier::process(const Message& msg) {
         throw std::runtime_error("CertainSyncOLS: unexpected message tag");
 
     size_t pos = 1;
-    uint32_t iter  = readU32(msg, pos);
-    uint32_t order = readU32(msg, pos);
+    uint32_t iter  = r32(msg, pos);
+    uint32_t order = r32(msg, pos);
     if (order != static_cast<uint32_t>(order_))
         throw std::runtime_error("CertainSyncOLS: order mismatch");
     iteration_ = iter;
@@ -293,9 +251,9 @@ std::optional<Message> CertainSyncOLSVerifier::process(const Message& msg) {
     diffCells_.resize(base + order_);
     for (uint64_t j = 0; j < order_; ++j) {
         IBFCell& c  = diffCells_[base + j];
-        c.count     = readI64(msg, pos);
-        c.xor_sum   = uint256_t::from_u64(readU64(msg, pos));
-        c.hash_sum  = uint256_t::from_u64(readU64(msg, pos));
+        c.count     = rI64(msg, pos);
+        c.xor_sum   = uint256_t::from_u64(r64(msg, pos));
+        c.hash_sum  = uint256_t::from_u64(r64(msg, pos));
     }
 
     // Build verifier's delta for this iteration and subtract it.
@@ -328,10 +286,10 @@ std::optional<Message> CertainSyncOLSVerifier::process(const Message& msg) {
         // Ask source to resolve the source-only symbols.
         phase_ = CSPhase::KEY_RESOLUTION;
         Message query;
-        writeU8(query,  FB_QUERY_SYMBOLS);
-        writeU32(query, static_cast<uint32_t>(pr.b_without_a.size()));
+        w8(query,  FB_QUERY_SYMBOLS);
+        w32(query, static_cast<uint32_t>(pr.b_without_a.size()));
         for (const auto& sym : pr.b_without_a)
-            writeU64(query, sym.to_uint64());
+            w64(query, sym.to_uint64());
         return query;
     }
 

@@ -66,7 +66,7 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
         result.rounds.push_back(rr);
     }
 
-    // if (1 == 1) return result;
+    if (skipCorrectness) return result;
 
     // ── Phase 3: Correctness evaluation ──────────────────────────────────
     // We can't do set operations on in-memory datasets anymore — the harness

@@ -21,6 +21,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "pinsketch_agents.hpp"
+#include "wire_format.h"
 #include "minisketch.h"
 #include "xxhash.h"
 
@@ -36,26 +37,6 @@ static uint64_t toFieldElement(const std::string& key, uint32_t bits) {
     uint64_t h = XXH64(key.data(), key.size(), 0x9e3779b97f4a7c15ULL);
     if (bits < 64) h &= (1ULL << bits) - 1;
     return h ? h : 1;
-}
-
-// Little-endian integer serialization into a Message (std::vector<std::byte>).
-static void writeU32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-static void writeU64(Message& buf, uint64_t v) {
-    for (int i = 0; i < 8; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-static uint32_t readU32(const Message& buf, size_t& pos) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++)
-        v |= uint32_t(static_cast<uint8_t>(buf[pos++])) << (8*i);
-    return v;
-}
-static uint64_t readU64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++)
-        v |= uint64_t(static_cast<uint8_t>(buf[pos++])) << (8*i);
-    return v;
 }
 
 // ── Source ────────────────────────────────────────────────────────────────
@@ -87,16 +68,16 @@ Message PinsketchSource::nextMessage() {
 
     // Round 2: send key strings for the hashes the verifier couldn't resolve.
     Message reply;
-    writeU64(reply, unknownHashes_.size());
+    w64(reply, unknownHashes_.size());
     for (uint64_t h : unknownHashes_) {
         auto it = hashToKey_.find(h);
-        writeU64(reply, h);
+        w64(reply, h);
         if (it != hashToKey_.end()) {
-            writeU32(reply, static_cast<uint32_t>(it->second.size()));
+            w32(reply, static_cast<uint32_t>(it->second.size()));
             for (char c : it->second) reply.push_back(std::byte(c));
         } else {
             // Hash not found — shouldn't happen in a correct run, but be safe.
-            writeU32(reply, 0);
+            w32(reply, 0);
         }
     }
     done_ = true;
@@ -105,10 +86,10 @@ Message PinsketchSource::nextMessage() {
 
 void PinsketchSource::handleResponse(const Message& feedback) {
     size_t pos = 0;
-    uint64_t count = readU64(feedback, pos);
+    uint64_t count = r64(feedback, pos);
     unknownHashes_.resize(static_cast<size_t>(count));
     for (size_t i = 0; i < static_cast<size_t>(count); i++)
-        unknownHashes_[i] = readU64(feedback, pos);
+        unknownHashes_[i] = r64(feedback, pos);
     if (count == 0) done_ = true;
 }
 
@@ -178,17 +159,17 @@ std::optional<Message> PinsketchVerifier::process(const Message& msg) {
 
         // Ask the source for the actual keys of unresolved (source-only) hashes.
         Message feedback;
-        writeU64(feedback, unknownHashes.size());
-        for (uint64_t h : unknownHashes) writeU64(feedback, h);
+        w64(feedback, unknownHashes.size());
+        for (uint64_t h : unknownHashes) w64(feedback, h);
         return feedback;
     }
 
     // Round 2: receive key strings from source.
     size_t pos = 0;
-    uint64_t count = readU64(msg, pos);
+    uint64_t count = r64(msg, pos);
     for (uint64_t i = 0; i < count; i++) {
-        uint64_t h    = readU64(msg, pos);
-        uint32_t klen = readU32(msg, pos);
+        uint64_t h    = r64(msg, pos);
+        uint32_t klen = r32(msg, pos);
         (void)h;
         std::string key(klen, '\0');
         for (uint32_t j = 0; j < klen; j++) key[j] = char(static_cast<uint8_t>(msg[pos++]));

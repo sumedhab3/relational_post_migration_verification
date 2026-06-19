@@ -3,6 +3,7 @@
 #include "datasource.hpp"
 #include "measure.hpp"
 #include "hashtable_agents.hpp"
+#include "wire_format.h"
 #include <xxhash.h>
 #include <unordered_map>
 #include <vector>
@@ -18,32 +19,12 @@
 //
 // Row string list (source → verifier, round 2): [4B: K][4B: len_0][bytes_0]...
 
-static void pushU32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-static void pushU64(Message& buf, uint64_t v) {
-    for (int i = 0; i < 8; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-static uint32_t readU32(const Message& buf, size_t& pos) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++) v |= static_cast<uint32_t>(buf[pos++]) << (8*i);
-    return v;
-}
-
-static uint64_t readU64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++) v |= static_cast<uint64_t>(buf[pos++]) << (8*i);
-    return v;
-}
-
 static Message serializeHashTable(const std::unordered_map<uint64_t, int>& m) {
     Message buf;
-    pushU32(buf, static_cast<uint32_t>(m.size()));
+    w32(buf, static_cast<uint32_t>(m.size()));
     for (const auto& [hash, cnt] : m) {
-        pushU64(buf, hash);
-        pushU32(buf, static_cast<uint32_t>(cnt));
+        w64(buf, hash);
+        w32(buf, static_cast<uint32_t>(cnt));
     }
     return buf;
 }
@@ -51,11 +32,11 @@ static Message serializeHashTable(const std::unordered_map<uint64_t, int>& m) {
 static std::unordered_map<uint64_t, int> deserializeHashTable(const Message& buf) {
     std::unordered_map<uint64_t, int> m;
     size_t pos = 0;
-    uint32_t n = readU32(buf, pos);
+    uint32_t n = r32(buf, pos);
     m.reserve(n);
     for (uint32_t i = 0; i < n; i++) {
-        uint64_t hash = readU64(buf, pos);
-        uint32_t cnt  = readU32(buf, pos);
+        uint64_t hash = r64(buf, pos);
+        uint32_t cnt  = r32(buf, pos);
         m[hash] = static_cast<int>(cnt);
     }
     return m;
@@ -63,25 +44,25 @@ static std::unordered_map<uint64_t, int> deserializeHashTable(const Message& buf
 
 static Message serializeHashRequest(const std::vector<uint64_t>& hashes) {
     Message buf;
-    pushU32(buf, static_cast<uint32_t>(hashes.size()));
-    for (uint64_t h : hashes) pushU64(buf, h);
+    w32(buf, static_cast<uint32_t>(hashes.size()));
+    for (uint64_t h : hashes) w64(buf, h);
     return buf;
 }
 
 static std::vector<uint64_t> deserializeHashRequest(const Message& buf) {
     size_t pos = 0;
-    uint32_t n = readU32(buf, pos);
+    uint32_t n = r32(buf, pos);
     std::vector<uint64_t> hashes;
     hashes.reserve(n);
-    for (uint32_t i = 0; i < n; i++) hashes.push_back(readU64(buf, pos));
+    for (uint32_t i = 0; i < n; i++) hashes.push_back(r64(buf, pos));
     return hashes;
 }
 
 static Message serializeRows(const std::vector<std::string>& rows) {
     Message buf;
-    pushU32(buf, static_cast<uint32_t>(rows.size()));
+    w32(buf, static_cast<uint32_t>(rows.size()));
     for (const auto& row : rows) {
-        pushU32(buf, static_cast<uint32_t>(row.size()));
+        w32(buf, static_cast<uint32_t>(row.size()));
         for (char c : row) buf.push_back(std::byte(c));
     }
     return buf;
@@ -89,11 +70,11 @@ static Message serializeRows(const std::vector<std::string>& rows) {
 
 static std::vector<std::string> deserializeRows(const Message& buf) {
     size_t pos = 0;
-    uint32_t n = readU32(buf, pos);
+    uint32_t n = r32(buf, pos);
     std::vector<std::string> rows;
     rows.reserve(n);
     for (uint32_t i = 0; i < n; i++) {
-        uint32_t len = readU32(buf, pos);
+        uint32_t len = r32(buf, pos);
         std::string row(len, '\0');
         for (char& c : row) c = static_cast<char>(buf[pos++]);
         rows.push_back(std::move(row));

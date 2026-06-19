@@ -2,6 +2,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "rlh_agents.hpp"
+#include "wire_format.h"
 #include <xxhash.h>
 #include <cstdint>
 #include <algorithm>
@@ -17,47 +18,27 @@
 //
 // Row string list (round 2): [4B: K][4B: len_0][bytes_0]...
 
-static void pushU32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-static void pushU64(Message& buf, uint64_t v) {
-    for (int i = 0; i < 8; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-static uint32_t readU32(const Message& buf, size_t& pos) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++) v |= static_cast<uint32_t>(buf[pos++]) << (8*i);
-    return v;
-}
-
-static uint64_t readU64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++) v |= static_cast<uint64_t>(buf[pos++]) << (8*i);
-    return v;
-}
-
 static Message serializeU64List(const std::vector<uint64_t>& values) {
     Message buf;
-    pushU32(buf, static_cast<uint32_t>(values.size()));
-    for (uint64_t v : values) pushU64(buf, v);
+    w32(buf, static_cast<uint32_t>(values.size()));
+    for (uint64_t v : values) w64(buf, v);
     return buf;
 }
 
 static std::vector<uint64_t> deserializeU64List(const Message& msg) {
     size_t pos = 0;
-    uint32_t n = readU32(msg, pos);
+    uint32_t n = r32(msg, pos);
     std::vector<uint64_t> values;
     values.reserve(n);
-    for (uint32_t i = 0; i < n; i++) values.push_back(readU64(msg, pos));
+    for (uint32_t i = 0; i < n; i++) values.push_back(r64(msg, pos));
     return values;
 }
 
 static Message serializeRows(const std::vector<std::string>& rows) {
     Message buf;
-    pushU32(buf, static_cast<uint32_t>(rows.size()));
+    w32(buf, static_cast<uint32_t>(rows.size()));
     for (const auto& row : rows) {
-        pushU32(buf, static_cast<uint32_t>(row.size()));
+        w32(buf, static_cast<uint32_t>(row.size()));
         for (char c : row) buf.push_back(std::byte(c));
     }
     return buf;
@@ -65,11 +46,11 @@ static Message serializeRows(const std::vector<std::string>& rows) {
 
 static std::vector<std::string> deserializeRows(const Message& msg) {
     size_t pos = 0;
-    uint32_t n = readU32(msg, pos);
+    uint32_t n = r32(msg, pos);
     std::vector<std::string> rows;
     rows.reserve(n);
     for (uint32_t i = 0; i < n; i++) {
-        uint32_t len = readU32(msg, pos);
+        uint32_t len = r32(msg, pos);
         std::string row(len, '\0');
         for (char& c : row) c = static_cast<char>(msg[pos++]);
         rows.push_back(std::move(row));
