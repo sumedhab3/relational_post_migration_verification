@@ -92,7 +92,7 @@ OldRIBLTSource::OldRIBLTSource(size_t chunkSize, size_t maxSymbols)
     : chunkSize_(chunkSize), maxSymbols_(maxSymbols) {}
 
 void OldRIBLTSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         riblt_.add(old_RIBLT::CodedSymbol(rowKey(row)));
     });
@@ -132,7 +132,7 @@ OldRIBLTVerifier::OldRIBLTVerifier(size_t chunkSize, size_t maxSymbols)
     : chunkSize_(chunkSize), maxSymbols_(maxSymbols) {}
 
 void OldRIBLTVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         old_RIBLT::CodedSymbol sym(rowKey(row));
         sym.negate();

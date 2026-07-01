@@ -91,7 +91,7 @@ static xor8_t buildFilter(const std::vector<std::string>& keys) {
 // ── XorFilterSource ───────────────────────────────────────────────────────
 
 void XorFilterSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) { keys_.push_back(rowKey(row)); });
 }
 
@@ -126,7 +126,7 @@ bool XorFilterSource::done() const { return done_; }
 // ── XorFilterVerifier ─────────────────────────────────────────────────────
 
 void XorFilterVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) { localKeys_.push_back(rowKey(row)); });
 }
 

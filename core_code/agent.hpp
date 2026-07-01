@@ -24,6 +24,7 @@ using Message = std::vector<std::byte>;
 struct DbConfig {
     std::string connStr;  ///< libpq connection string, e.g. "host=localhost dbname=mydb …"
     std::string query;    ///< SQL query — must return the same columns on both sides
+    bool bad = false;     ///< when true, RowStream corrupts values to simulate migration errors
 };
 
 /// Returned by VerifierAgent::result() after the protocol completes.

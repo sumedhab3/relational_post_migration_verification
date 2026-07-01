@@ -15,7 +15,7 @@ using ColChecksums = std::vector<std::pair<std::string, uint64_t>>;
 
 static ColChecksums computeChecksums(const DbConfig& cfg) {
     std::unordered_map<std::string, uint64_t> acc;
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         for (auto& [name, val] : row)
             acc[name] ^= XXH64(val.data(), val.size(), 0);

@@ -216,7 +216,7 @@ static CuckooFilter buildFilter(const DbConfig& cfg, int bitsPerFP, int bucketSi
     // Collect keys to count them (needed for filter sizing).
     std::vector<std::string> keys;
     {
-        RowStream stream(cfg.connStr, cfg.query);
+        RowStream stream(cfg.connStr, cfg.query, cfg.bad);
         stream.forEach([&](const Row& row) { keys.push_back(rowKey(row)); });
     }
 
@@ -312,7 +312,7 @@ Message CuckooFilterSource::nextMessage() {
 
     std::vector<std::string> sMinusV;
     {
-        RowStream stream(cfg_.connStr, cfg_.query);
+        RowStream stream(cfg_.connStr, cfg_.query, cfg_.bad);
         stream.forEach([&](const Row& row) {
             std::string key = rowKey(row);
             if (!cfv.lookup(key))
@@ -350,7 +350,7 @@ std::optional<Message> CuckooFilterVerifier::process(const Message& msg) {
         CuckooFilter cfs = CuckooFilter::deserialize(msg);
 
         {
-            RowStream stream(cfg_.connStr, cfg_.query);
+            RowStream stream(cfg_.connStr, cfg_.query, cfg_.bad);
             stream.forEach([&](const Row& row) {
                 std::string key = rowKey(row);
                 if (!cfs.lookup(key))

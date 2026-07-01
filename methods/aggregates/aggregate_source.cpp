@@ -36,7 +36,7 @@ static void kahanAdd(double& sum, double& comp, double val) {
 
 static TableAgg computeAgg(const DbConfig& cfg) {
     TableAgg agg;
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         ++agg.rowCount;
         for (const auto& [colName, val] : row) {

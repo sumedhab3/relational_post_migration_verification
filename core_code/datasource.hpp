@@ -20,6 +20,24 @@ using Row = std::vector<std::pair<std::string, std::string>>;
 // the order columns appear in the SELECT clause.  This means a source query
 // with "SELECT a, b" and a verifier query with "SELECT b, a" still produce
 // matching keys for identical rows.
+inline std::string corruptVal(const std::string& val) {
+    try {
+        size_t pos;
+        long long i = std::stoll(val, &pos);
+        if (pos == val.size())
+            return std::to_string(static_cast<int>(i));
+    } catch (...) {}
+
+    try {
+        size_t pos;
+        double d = std::stod(val, &pos);
+        if (pos == val.size())
+            return std::to_string(static_cast<float>(d));
+    } catch (...) {}
+
+    return val;
+}
+
 inline std::string rowKey(const Row& row) {
     auto sorted = row;
     std::sort(sorted.begin(), sorted.end(),
@@ -43,8 +61,8 @@ public:
     //
     // ORDER BY is important: both sides should stream rows in the same
     // deterministic order for methods that depend on ordering.
-    RowStream(const std::string& conn_str, const std::string& query)
-        : conn_(PQconnectdb(conn_str.c_str()))
+    RowStream(const std::string& conn_str, const std::string& query, bool bad = false)
+        : conn_(PQconnectdb(conn_str.c_str())), bad_(bad)
     {
         if (PQstatus(conn_) != CONNECTION_OK)
             throw std::runtime_error(PQerrorMessage(conn_));
@@ -93,6 +111,7 @@ private:
     PGconn*   conn_    = nullptr;
     PGresult* current_ = nullptr;
     Row       row_;
+    bool      bad_     = false;
 
     void advance() {
         if (current_) { PQclear(current_); current_ = nullptr; }
@@ -111,6 +130,12 @@ private:
                     PQfname(res, c),         // column name
                     PQgetvalue(res, 0, c)    // value as string (row 0, col c)
                 );
+            }
+            if (bad_) {
+                for (auto& [col, val] : row_) {
+                    std::string c = corruptVal(val);
+                    if (c != val) { val = c; break; }
+                }
             }
             current_ = res; // keep alive until next advance()
 

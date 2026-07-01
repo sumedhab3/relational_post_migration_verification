@@ -65,7 +65,7 @@ static void dfs(uint32_t node,
 // ── Source ────────────────────────────────────────────────────────────────
 
 void MerkleTreeSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) { tree_.insert(rowKey(row)); });
     tree_.build();
 }
@@ -123,7 +123,7 @@ bool MerkleTreeSource::done() const { return done_; }
 // ── Verifier ──────────────────────────────────────────────────────────────
 
 void MerkleTreeVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) { tree_.insert(rowKey(row)); });
     tree_.build();
 }

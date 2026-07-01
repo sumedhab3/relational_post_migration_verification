@@ -85,7 +85,7 @@ static std::vector<std::string> deserializeRows(const Message& buf) {
 // ── Source ────────────────────────────────────────────────────────────────
 
 void HashTableSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
@@ -119,7 +119,7 @@ bool HashTableSource::done() const { return done_; }
 // ── Verifier ──────────────────────────────────────────────────────────────
 
 void HashTableVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
@@ -135,7 +135,7 @@ std::optional<Message> HashTableVerifier::process(const Message& msg) {
         std::vector<uint64_t> sourceOnly;
 
         // Hashes in verifier not in source, or with mismatched counts.
-        // Push one entry per differing row instance so the harness TP/FP/FN is correct.
+        // Push one entry per differing row instance so the harness TP/FN/FP is correct.
         for (const auto& [h, cnt] : localHashTable_) {
             auto it = srcTable.find(h);
             int srcCnt = (it == srcTable.end()) ? 0 : static_cast<int>(it->second);

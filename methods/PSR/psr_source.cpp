@@ -58,7 +58,7 @@ PSRSource::PSRSource(int maxDiff, int mbar)
     : maxDiff_(maxDiff), mbar_(mbar) {}
 
 void PSRSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         std::string k = rowKey(row);
         uint64_t    h = hashKey(k);
@@ -133,7 +133,7 @@ bool PSRSource::done() const { return round_ >= 2; }
 PSRVerifier::PSRVerifier() {}
 
 void PSRVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         std::string k = rowKey(row);
         if (localKeySet_.insert(k).second) {

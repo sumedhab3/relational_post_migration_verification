@@ -48,7 +48,7 @@ static uint64_t hashKey(const std::string& s) {
 CPISource::CPISource(int maxDiff) : maxDiff_(maxDiff) {}
 
 void CPISource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         std::string k = rowKey(row);
         uint64_t    h = hashKey(k);
@@ -103,7 +103,7 @@ bool CPISource::done() const { return round_ >= 2; }
 CPIVerifier::CPIVerifier() {}
 
 void CPIVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         std::string k = rowKey(row);
         uint64_t    h = hashKey(k);

@@ -117,7 +117,7 @@ static std::vector<uint32_t> deserializeBucketRequests(const Message& buf) {
 // ── Source ────────────────────────────────────────────────────────────────
 
 void MerkleBucketTreeSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         tree_.insert(rowKey(row));
     });
@@ -142,7 +142,7 @@ bool MerkleBucketTreeSource::done() const { return done_; }
 // ── Verifier ──────────────────────────────────────────────────────────────
 
 void MerkleBucketTreeVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query);
+    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
     stream.forEach([&](const Row& row) {
         tree_.insert(rowKey(row));
     });

@@ -45,6 +45,7 @@ int main(int argc, char* argv[]) {
     std::string method;   // empty = run all active methods
     std::string dataset;  // empty = run all datasets
     bool skipCorrectness = false;
+    bool badKappa = false;
     for (int i = 1; i < argc; ++i) {
         std::string arg = argv[i];
         if ((arg == "--config" || arg == "-c") && i + 1 < argc) {
@@ -61,9 +62,11 @@ int main(int argc, char* argv[]) {
             dataset = argv[++i];
         } else if (arg == "--skip-correctness" || arg == "-s") {
             skipCorrectness = true;
+        } else if (arg == "--bad-kappa" || arg == "-b") {
+            badKappa = true;
         } else {
             std::cerr << "Usage: " << argv[0]
-                      << " [--config <path>] [--method <name>] [--dataset <name>] [--skip-correctness]\n"
+                      << " [--config <path>] [--method <name>] [--dataset <name>] [--skip-correctness] [--bad-kappa]\n"
                       << "Methods: iblt rbsr bloom riblt xor pinsketch aggregate"
                          " checksum rlh certainsync merkle mbt pbs hashtable cpi cuckoo old_riblt psr\n";
             return 1;
@@ -110,7 +113,7 @@ int main(int argc, char* argv[]) {
         datasets.push_back({
             .name             = ds.at("name").get<std::string>(),
             .source           = { conn, ds.at("source_query").get<std::string>() },
-            .verifier         = { conn, ds.at("verifier_query").get<std::string>() },
+            .verifier         = { conn, ds.at("verifier_query").get<std::string>(), badKappa },
             .d                = ds.at("d").get<int>(),
             .groundTruthSource   = { conn, ds.at("ground_truth_source_query").get<std::string>() },
             .groundTruthVerifier = { conn, ds.at("ground_truth_verifier_query").get<std::string>() },
@@ -220,7 +223,7 @@ int main(int argc, char* argv[]) {
     // differ so maxDiff should be ≥ |nation| + |region| ≈ 25+5 = 30.
 
     if (run("cpi")) for (const auto& ds : datasets) {
-        if (ds.d > 10000) continue;
+        // if (ds.d > 10000) continue;
 
         std::cout << "Running dataset [CPI]: " << ds.name << " ...\n";
 
@@ -390,7 +393,7 @@ int main(int argc, char* argv[]) {
     // ── Pinsketch runs ────────────────────────────────────────────────────────
 
     if (run("pinsketch")) for (const auto& ds : datasets) {
-        if (ds.d > 10000) continue;
+        // if (ds.d > 10000) continue;
 
         std::cout << "Running dataset [pinsketch]: " << ds.name << " ...\n";
 
