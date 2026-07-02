@@ -96,22 +96,22 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
     std::unordered_map<std::string, int> repCounts;
     for (const auto& k : reported) repCounts[k]++;
 
-    // Compute TP, FP, FN at the row level so multiplicity is respected.
-    int tp = 0, fp = 0, fn = 0;
+    // Compute TN, FN, FP at the row level so multiplicity is respected.
+    int tn = 0, fn = 0, fp = 0;
     for (const auto& [k, gtCnt] : gtCounts) {
         int repCnt = repCounts.count(k) ? repCounts.at(k) : 0;
         int matched = std::min(gtCnt, repCnt);
-        tp += matched;
-        fn += gtCnt - matched;
+        tn += matched;
+        fp += gtCnt - matched;
     }
     for (const auto& [k, repCnt] : repCounts) {
         int gtCnt = gtCounts.count(k) ? gtCounts.at(k) : 0;
-        if (repCnt > gtCnt) fp += repCnt - gtCnt;
+        if (repCnt > gtCnt) fn += repCnt - gtCnt;
     }
 
-    result.truePositives  = tp;
-    result.falsePositives = fp;
+    result.trueNegatives  = tn;
     result.falseNegatives = fn;
+    result.falsePositives = fp;
     result.differingKeys  = reported;
 
     return result;

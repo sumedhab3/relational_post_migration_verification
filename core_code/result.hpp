@@ -44,13 +44,13 @@ struct BenchmarkResult {
     }
 
     // Correctness (filled after protocol completes)
-    int truePositives  = 0;
-    int falsePositives = 0;
+    int trueNegatives  = 0;
     int falseNegatives = 0;
+    int falsePositives = 0;
 
     // Row keys the verifier reported as differing between the two datasets.
-    // True positives are keys present in both this list and the ground-truth
-    // symmetric difference; false positives are extras; false negatives are
+    // True negatives are keys present in both this list and the ground-truth
+    // symmetric difference; false negatives are extras; false positives are
     // ground-truth keys the verifier missed.
     std::vector<std::string> differingKeys;
 };

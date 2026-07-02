@@ -31,10 +31,10 @@
 //     source.  Their union is the reported symmetric difference.
 //
 // Accuracy:
-//   Zero false positives — a key is only reported as a difference when it
+//   Zero false negatives — a key is only reported as a difference when it
 //   definitively fails a filter lookup (cuckoo filters have zero false
 //   negatives, so no in-set element is ever missed by the lookup).
-//   False negative rate ≈ FPR of the filter ≈ 2 * bucketSize / 2^bitsPerFP.
+//   False positive rate ≈ FPR of the filter ≈ 2 * bucketSize / 2^bitsPerFP.
 //   With the defaults (16 bits, 4 slots) FPR ≈ 0.006 %.
 //
 // Parameters:

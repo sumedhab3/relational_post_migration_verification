@@ -11,7 +11,7 @@
 //   Round 2 — source checks its keys against the verifier BF, sends the missing
 //             ones (source-only diffs); verifier appends them and is done.
 //
-// False positives in a BF suppress true differences → expect non-zero FN.
+// False positives in a BF suppress true differences → expect non-zero FP.
 // bitsPerEntry ≈ 10 gives ~1 % FP rate with numHashes = 7 (optimal for that m/n).
 
 class BloomSource : public SourceAgent {

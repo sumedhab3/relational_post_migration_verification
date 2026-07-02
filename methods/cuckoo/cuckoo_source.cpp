@@ -354,7 +354,7 @@ std::optional<Message> CuckooFilterVerifier::process(const Message& msg) {
             stream.forEach([&](const Row& row) {
                 std::string key = rowKey(row);
                 if (!cfs.lookup(key))
-                    differences_.push_back(std::move(key));  // V \ S, zero FN
+                    differences_.push_back(std::move(key));  // V \ S, zero FP
             });
         }
 

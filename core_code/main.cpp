@@ -163,9 +163,9 @@ int main(int argc, char* argv[]) {
                       " groups=" + std::to_string(groupNum) + " split=2]");
         pbsLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -184,9 +184,9 @@ int main(int argc, char* argv[]) {
         logger.log("Dataset: " + ds.name);
         logger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -210,9 +210,9 @@ int main(int argc, char* argv[]) {
         ibltLogger.log("Dataset: " + ds.name + " [IBLT]");
         ibltLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -236,9 +236,9 @@ int main(int argc, char* argv[]) {
         cpiLogger.log("Dataset: " + ds.name + " [CPI maxDiff=" + std::to_string(ds.d) + "]");
         cpiLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -260,9 +260,9 @@ int main(int argc, char* argv[]) {
         rbsrLogger.log("Dataset: " + ds.name + " [RBSR splitFactor=16 leafThreshold=16]");
         rbsrLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -285,9 +285,9 @@ int main(int argc, char* argv[]) {
         bloomLogger.log("Dataset: " + ds.name + " [Bloom bitsPerEntry=10 numHashes=7]");
         bloomLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -311,9 +311,9 @@ int main(int argc, char* argv[]) {
                         " maxSymbols=" + std::to_string(ribltMax) + "]");
         ribltLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -337,9 +337,9 @@ int main(int argc, char* argv[]) {
                         " maxSymbols=" + std::to_string(ribltMax) + "]");
         ribltLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -360,9 +360,9 @@ int main(int argc, char* argv[]) {
         xorLogger.log("Dataset: " + ds.name + " [XorFilter xor8 ~0.3% FP]");
         xorLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -383,9 +383,9 @@ int main(int argc, char* argv[]) {
         cfLogger.log("Dataset: " + ds.name + " [CuckooFilter bitsPerFP=16 bucketSize=4]");
         cfLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -406,9 +406,9 @@ int main(int argc, char* argv[]) {
         logger.log("Dataset: " + ds.name);
         logger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -430,9 +430,9 @@ int main(int argc, char* argv[]) {
         aggLogger.log("Dataset: " + ds.name + " [Aggregate]");
         aggLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -454,9 +454,9 @@ int main(int argc, char* argv[]) {
         csLogger.log("Dataset: " + ds.name + " [Column Checksum XOR-XXH64]");
         csLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -480,9 +480,9 @@ int main(int argc, char* argv[]) {
         rlhLogger.log("Dataset: " + ds.name + " [RLH]");
         rlhLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -507,9 +507,9 @@ int main(int argc, char* argv[]) {
         csLogger.log("Dataset: " + ds.name + " [CertainSync-OLS order=" + std::to_string(csOrder) + "]");
         csLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -531,9 +531,9 @@ int main(int argc, char* argv[]) {
         mtLogger.log("Dataset: " + ds.name + " [MerkleTree]");
         mtLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -557,9 +557,9 @@ int main(int argc, char* argv[]) {
         mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree b=" + std::to_string(size) + "]");
         mbtLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }
@@ -585,9 +585,9 @@ int main(int argc, char* argv[]) {
         psrLogger.log("Dataset: " + ds.name + " [PSR mbar=" + std::to_string(mbar) + "]");
         psrLogger.logResult(r);
 
-        std::cout << "  Done. TP=" << r.truePositives
-                  << " FP=" << r.falsePositives
+        std::cout << "  Done. TN=" << r.trueNegatives
                   << " FN=" << r.falseNegatives
+                  << " FP=" << r.falsePositives
                   << "  Differing rows: " << r.differingKeys.size()
                   << "\n";
     }

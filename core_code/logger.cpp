@@ -40,18 +40,18 @@ void Logger::logResult(const BenchmarkResult& r) {
               << ", ver→src " << fmtBytes(rr.verToSrcBytes) << "\n";
     }
 
-    double precision = r.truePositives + r.falsePositives > 0
-        ? 100.0 * r.truePositives / (r.truePositives + r.falsePositives) : 100.0;
-    double recall = r.truePositives + r.falseNegatives > 0
-        ? 100.0 * r.truePositives / (r.truePositives + r.falseNegatives) : 100.0;
+    double negativePredictiveValue = r.trueNegatives + r.falseNegatives > 0
+        ? 100.0 * r.trueNegatives / (r.trueNegatives + r.falseNegatives) : 100.0;
+    double specificity = r.trueNegatives + r.falsePositives > 0
+        ? 100.0 * r.trueNegatives / (r.trueNegatives + r.falsePositives) : 100.0;
 
     file_ << std::fixed << std::setprecision(1);
     file_ << "\n=== CORRECTNESS ===\n"
-          << "  True positives  : " << r.truePositives  << "\n"
-          << "  False positives : " << r.falsePositives << "\n"
+          << "  True negatives  : " << r.trueNegatives  << "\n"
           << "  False negatives : " << r.falseNegatives << "\n"
-          << "  Precision       : " << precision << "%\n"
-          << "  Recall          : " << recall    << "%\n";
+          << "  False positives : " << r.falsePositives << "\n"
+          << "  Negative predictive value : " << negativePredictiveValue << "%\n"
+          << "  Specificity     : " << specificity    << "%\n";
 
     if (r.differingKeys.empty()) {
         file_ << "\n  No differing rows reported.\n";
@@ -61,7 +61,7 @@ void Logger::logResult(const BenchmarkResult& r) {
         for (const auto& k : r.differingKeys){
             file_ << "    " << k << "\n";
             count = count + 1;
-            if (count > 20) break;
+            if (count > 30) break;
         }
     }
 

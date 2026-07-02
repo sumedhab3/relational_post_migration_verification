@@ -2,7 +2,7 @@
 
 run_bench() {
     local method=$1 dataset=$2
-    ./build/bench -m $method -d $dataset -b
+    ./build/bench -m $method -d $dataset
     local rc=$?
     if [ $rc -ne 0 ]; then
         echo "FAILED: bench -m $method -d $dataset (exit $rc)" >&2

@@ -14,7 +14,7 @@
 //
 // xor8 has ~0.3% false-positive rate (vs ~1% for a 10-bit Bloom filter) and
 // uses exactly 9.84 bits/key, making it more space-efficient than Bloom.
-// False positives suppress true differences → expect non-zero FN at very high d.
+// False positives suppress true differences → expect non-zero FP at very high d.
 
 class XorFilterSource : public SourceAgent {
 public:
