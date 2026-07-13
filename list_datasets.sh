@@ -2,7 +2,7 @@
 
 run_bench() {
     local method=$1 dataset=$2
-    ./build/bench -m $method -d $dataset -b
+    ./bench -m $method -d $dataset -s
     local rc=$?
     if [ $rc -ne 0 ]; then
         echo "FAILED: bench -m $method -d $dataset (exit $rc)" >&2
@@ -15,13 +15,16 @@ for name in "${datasets[@]}"; do
     run_bench aggregate    $name
     run_bench checksum     $name
     run_bench iblt         $name
-    run_bench rbsr         $name
     run_bench bloom        $name
     run_bench riblt        $name
     run_bench xor          $name
     run_bench rlh          $name
-    run_bench certainsync  $name
     run_bench merkle       $name
     run_bench mbt          $name
     run_bench hashtable    $name
+    run_bench rbsr         $name
+    run_bench certainsync  $name
+    # run_bench pinsketch    $name
+    # run_bench pbs    $name
+    # run_bench psr    $name
 done

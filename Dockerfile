@@ -35,7 +35,7 @@ COPY config.json ./config.json
 RUN chmod +x list_datasets.sh && mkdir -p logs
 
 # Mount a host directory here to persist benchmark logs across runs:
-#   docker run -v $(pwd)/logs:/app/logs ...
+#   docker run -v $(pwd)/logs:/app/docker_logs ...
 VOLUME /app/logs
 
 ENV LD_LIBRARY_PATH=/app/lib
