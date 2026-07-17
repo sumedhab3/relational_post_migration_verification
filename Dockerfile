@@ -27,7 +27,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY --from=builder /src/build/bench ./bench
+COPY --from=builder /src/build/bench ./build/bench
 COPY --from=builder /src/lib ./lib
 COPY list_datasets.sh ./list_datasets.sh
 COPY config.json ./config.json
