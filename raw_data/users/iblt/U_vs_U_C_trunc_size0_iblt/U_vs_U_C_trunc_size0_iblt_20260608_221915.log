@@ -1,0 +1,70 @@
+Dataset: U_vs_U_C_trunc_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17342.9 ms
+  Heap growth   : 1608192 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 17295 ms
+  Heap growth   : 400912 B
+  RSS growth    : 786432 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 314408 B
+  Per-round breakdown:
+    Round 0: src→ver 314408 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 244
+  False negatives : 26
+  False positives : 60
+  Negative predictive value       : 90.4%
+  Specificity          : 80.3%
+
+  Differing rows (270)
+    aboutme=Network Security|accountid=463|creationdate=2009-06-27 00:00:00|displayname=David Yu|downvotes=0|id=602|lastaccessdate=2008-08-07 05:07:46.833|location=United States|reputation=101|upvotes=0|views=7|
+    aboutme=|accountid=473|creationdate=2009-06-27 00:00:00|displayname=Matt Hamilton|downvotes=1|id=615|lastaccessdate=2024-04-30 02:33:39.177|location=Albury, Australia|reputation=672|upvotes=80|views=121|
+    aboutme=&lt;p&gt;iOS engineer&lt;/p&gt;
+|accountid=425|creationdate=2009-06-27 00:00:00|displayname=bpapa|downvotes=11|id=543|lastaccessdate=2022-06-16 01:15:33.187|location=New York, New York United States|reputation=1638|upvotes=45|views=216|
+    aboutme=&lt;p&gt;Freelance  developer&lt;/p&gt;
+|accountid=544|creationdate=2009-06-27 00:00:00|displayname=JaanusSiim|downvotes=0|id=706|lastaccessdate=2016-12-22 12:59:49.713|location=Tartu, Tartu County Estonia|reputation=111|upvotes=3|views=51|
+    aboutme=Software Developer at Negative predictive value Estimating and Graduate Student at Washington State University Vancouver|accountid=257|creationdate=2009-06-27 00:00:00|displayname=Joseph Sturtevant|downvotes=0|id=317|lastaccessdate=2016-04-20 02:51:10.617|location=Vancouver, WA|reputation=101|upvotes=1|views=5|
+    aboutme=I'm a bit pusher.  I push bits.|accountid=344|creationdate=2009-06-27 00:00:00|displayname=jj33|downvotes=0|id=430|lastaccessdate=2017-03-02 17:22:57.373|location=United States|reputation=121|upvotes=0|views=63|
+    aboutme=&lt;p&gt;I'm a professional developer that used to work in PHP every day. These days I work primarily with JavaScript-based technologies and Front-End software.&lt;/p&gt;
+|accountid=28|creationdate=2009-06-27 00:00:00|displayname=Power-coder|downvotes=0|id=37|lastaccessdate=2022-07-25 13:40:20.447|location=Georgetown, Canada|reputation=101|upvotes=0|views=18|
+    aboutme=&lt;p&gt;VP of Information Security @ &lt;a href="http://www.joinroot.com/" rel="nofollow noreferrer"&gt;Root&lt;/a&gt;&lt;/p&gt;
+|accountid=163|creationdate=2009-06-27 00:00:00|displayname=John Downey|downvotes=0|id=200|lastaccessdate=2020-02-26 22:28:36.587|location=Chicago, IL, United States|reputation=101|upvotes=0|views=73|
+    aboutme=I'm a soon-to-be IT Professional currently working towards my B.S. in Computer Science at Clarkson University.  I like programming in PHP, Java and C# (among others), performing server administration tasks and scripting in various languages (VB, Bash, PHP, etc.). |accountid=217|creationdate=2009-06-27 00:00:00|displayname=Justin Bennett|downvotes=0|id=271|lastaccessdate=2011-05-09 12:44:55.527|location=New York, NY|reputation=101|upvotes=0|views=5|
+    aboutme=&lt;p&gt;Not a real doctor.&lt;/p&gt;
+|accountid=300|creationdate=2009-06-27 00:00:00|displayname=Danny Whitt|downvotes=0|id=375|lastaccessdate=2025-01-22 16:17:07.993|location=United States|reputation=101|upvotes=4|views=37|
+    aboutme=|accountid=259|creationdate=2009-06-27 00:00:00|displayname=Binarytales|downvotes=0|id=319|lastaccessdate=2021-01-27 20:03:19.07|location=Brighton, United Kingdom|reputation=131|upvotes=4|views=49|
+    aboutme=&lt;p&gt;I am a software developer primarily working with Microsoft technologies and you can find me on &lt;a href="https://twitter.com/johnkilmister" rel="nofollow noreferrer"&gt;twitter&lt;/a&gt;, on &lt;a href="https://www.blueboxes.co.uk/" rel="nofollow noreferrer"&gt;my blog&lt;/a&gt; or on &lt;a href="https://www.youtube.com/@blueboxes" rel="nofollow noreferrer"&gt;You Tube&lt;/a&gt;&lt;/p&gt;
+|accountid=24|creationdate=2009-06-27 00:00:00|displayname=John|downvotes=1|id=33|lastaccessdate=2025
+    aboutme=&lt;p&gt;Specializes in the design and creation of web and desktop applications. Contributes in all aspects of the software development process such as: requirements analysis and product definition; prototyping; choosing architecture and framework; interface design; database design; installation and integration; documentation and training; gathering feedback; and maintenance.&lt;/p&gt;
+|accountid=69|creationdate=2009-06-27 00:00:00|displayname=Zack Peterson|downvotes=0|id=83|lastaccessdate=2021-04-0
+    aboutme=&lt;p&gt;Programming is fun. And hard.  But mostly fun.  Well, actually, it changes hour by hour.&lt;/p&gt;
+&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=188|creationdate=2009-06-27 00:00:00|displayname=Matt Dawdy|downvotes=0|id=232|lastaccessdate=2022-10-04 18:39:48.243|location=Coronado, CA, USA|reputation=101|upvotes=5|views=14|
+    aboutme=Rock &amp; roller. Tech dabbler. Information addict.|accountid=404|creationdate=2009-06-27 00:00:00|displayname=Jason Sparks|downvotes=0|id=512|lastaccessdate=2012-06-10 23:37:59.003|location=United States|reputation=101|upvotes=0|views=36|
+    aboutme=&lt;p&gt;I prefer to keep an air of mystery about me.&lt;/p&gt;
+|accountid=184|creationdate=2009-06-27 00:00:00|displayname=Ishmaeel|downvotes=0|id=227|lastaccessdate=2024-03-11 14:19:07.42|location=Istanbul, Turkey|reputation=101|upvotes=2|views=6|
+    aboutme=|accountid=244|creationdate=2009-06-27 00:00:00|displayname=Jake McGraw|downvotes=3|id=302|lastaccessdate=2020-06-25 13:43:19.813|location=New York, NY, USA|reputation=131|upvotes=37|views=95|
+    aboutme=&lt;p&gt;More of a lurker than an asker.&lt;/p&gt;
+
+&lt;p&gt;Currently working with Javascript, Python, and whatever else is necessary.&lt;/p&gt;
+|accountid=35|creationdate=2009-06-27 00:00:00|displayname=Tom Grochowicz|downvotes=0|id=44|lastaccessdate=2016-08-16 22:20:31.2|location=Austin, TX|reputation=101|upvotes=0|views=25|
+    aboutme=&lt;p&gt;I live over at brianwillis.com&lt;/p&gt;
+
+&lt;p&gt;Come say hi.&lt;/p&gt;
+|accountid=99|creationdate=2009-06-27 00:00:00|displayname=Brian Willis|downvotes=0|id=118|lastaccessdate=2016-01-19 04:05:27.323|location=Wellington, New Zealand|reputation=213|upvotes=17|views=33|
+    aboutme=|accountid=584|creationdate=2009-06-27 00:00:00|displayname=Dan Walker|downvotes=0|id=752|lastaccessdate=2019-10-30 13:13:01.88|location=Detroit, MI, United States|reputation=101|upvotes=0|views=16|
+    aboutme=&lt;p&gt;Educator. Community Organizer. Consultant.&lt;/p&gt;
+
+&lt;p&gt;I teach Mid- and Senior-level Developers how to be more effective.&lt;/p&gt;
+
+&lt;p&gt;I teach development teams how to be more efficient and focus on the right things.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.jeremyprivett.com" rel="nofollow"&gt;http://www.jeremyprivett.com&lt;/a&gt;&lt;/p&gt;
+|accountid=437|creationdate=2009-06-27 00:00:00|displayname=Jeremy Privett|downvotes=0|id=560|lastaccessdate=2014-10-27 13:39:30.723|l

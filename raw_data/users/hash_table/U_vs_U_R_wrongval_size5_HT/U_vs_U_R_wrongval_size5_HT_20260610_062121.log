@@ -1,0 +1,51 @@
+Dataset: U_vs_U_R_wrongval_size5
+
+=== SOURCE COST ===
+  CPU time      : 15215.4 ms
+  Heap growth   : 1147066064 B
+  RSS growth    : 1119305728 B
+
+=== VERIFIER COST ===
+  CPU time      : 15004.3 ms
+  Heap growth   : 1036951408 B
+  RSS growth    : 960626688 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 165758272 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 3935092 B
+    Round 1: src→ver 142147712 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=|accountid=40496951|creationdate=2025-02-26 14:15:30.93|displayname=blah blah blah|downvotes=0|id=1707751|lastaccessdate=2025-02-26 14:15:30.93|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Passion Minds stands as a premier Digital Marketing Agency Europe, delivering comprehensive Digital Marketing Services in Europe tailored for B2B success. Our expert team combines cutting-edge digital strategies with traditional marketing excellence to build powerful brands and drive measurable results.&lt;/p&gt;
+|accountid=43904554|creationdate=2025-11-11 06:59:00.2|displayname=blah blah blah|downvotes=0|id=1834565|lastaccessdate=2025-11-11 09:26:56.897|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=35059533|creationdate=2025-11-11 06:51:03.773|displayname=blah blah blah|downvotes=0|id=1834560|lastaccessdate=2025-11-11 06:51:03.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34631987|creationdate=2024-08-07 11:31:15.27|displayname=blah blah blah|downvotes=0|id=1568521|lastaccessdate=2024-08-07 11:31:15.27|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34631707|creationdate=2024-08-07 11:19:20.027|displayname=blah blah blah|downvotes=0|id=1568509|lastaccessdate=2024-08-07 11:19:20.027|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33951937|creationdate=2024-11-13 11:41:53.5|displayname=blah blah blah|downvotes=0|id=1636309|lastaccessdate=2024-11-13 11:41:53.5|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15561017|creationdate=2024-11-13 11:37:16.53|displayname=blah blah blah|downvotes=0|id=1636306|lastaccessdate=2025-03-13 17:16:40.757|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=37498382|creationdate=2024-11-13 10:03:33.687|displayname=blah blah blah|downvotes=0|id=1636241|lastaccessdate=2024-11-13 10:03:33.687|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37233407|creationdate=2024-11-13 09:16:12.147|displayname=blah blah blah|downvotes=0|id=1636209|lastaccessdate=2024-11-13 09:16:12.147|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Looking to remodel your home in Palm Haven? Our skilled team offers high-quality remodeling solutions tailored to your needs. Discover how we can enhance your home—contact us for a free consultation!&lt;/p&gt;
+|accountid=37488943|creationdate=2024-11-13 08:18:20.173|displayname=blah blah blah|downvotes=0|id=1636167|lastaccessdate=2024-11-13 08:18:20.173|location=United States|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Looking for the best online vape store in the UK? Our &lt;strong&gt;&lt;a href="https://bestukvapes.co.uk/" rel="nofollow noreferrer"&gt;online vape shop&lt;/a&gt;&lt;/strong&gt; offers a wide range of top-quality products. Buy vapes online and enjoy unbeatable prices, fast delivery, and exceptional customer service. Discover the convenience of shopping with us and elevate your vaping experience today.&lt;/p&gt;
+|accountid=37495166|creationdate=2024-11-13 08:07:15.22|displayname=blah blah blah|downvotes=0|id=1636161|lastaccessdate=2024-11-13 08:07:15.22|location=London|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=37493723|creationdate=2024-11-13 07:13:42.497|displayname=blah blah blah|downvotes=0|id=1636124|lastaccessdate=2025-03-23 13:35:35.463|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=37488652|creationdate=2024-11-13 03:30:15.63|displayname=blah blah blah|downvotes=0|id=1635996|lastaccessdate=2024-11-13 03:30:15.63|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29609670|creationdate=2024-11-13 02:26:58.127|displayname=blah blah blah|downvotes=0|id=1635969|lastaccessdate=2024-11-13 02:26:58.127|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486408|creationdate=2024-11-13 02:26:16.7|displayname=blah blah blah|downvotes=0|id=1635968|lastaccessdate=2024-11-13 02:26:16.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486761|creationdate=2024-11-13 01:54:19.927|displayname=blah blah blah|downvotes=0|id=1635956|lastaccessdate=2024-11-13 01:54:19.927|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9449439|creationdate=2024-11-13 01:36:28.08|displayname=blah blah blah|downvotes=0|id=1635950|lastaccessdate=2024-11-13 01:36:28.08|location=Texas, EE. UU.|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3202913|creationdate=2024-11-13 00:56:37.873|displayname=blah blah blah|downvotes=0|id=1635933|lastaccessdate=2024-11-13 00:56:37.873|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34057455|creationdate=2024-11-12 21:12:41.017|displayname=blah blah blah|downvotes=0|id=1635843|lastaccessdate=2024-11-12 21:28:51.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37471428|creationdate=2024-11-12 19:48:28.78|displayname=blah blah blah|downvotes=0|id=1635802|lastaccessdate=2024-11-12 19:48:28.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7089951|creationdate=2024-11-12 18:43:49.44|displayname=blah blah blah|downvotes=0|id=1635764|lastaccessdate=2024-11-12 18:43:49.44|location=|reputation=1|upvotes=0|views=0|

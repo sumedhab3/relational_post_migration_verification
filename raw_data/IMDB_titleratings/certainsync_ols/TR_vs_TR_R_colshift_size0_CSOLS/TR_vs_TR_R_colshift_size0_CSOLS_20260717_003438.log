@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_colshift_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 7495.45 ms
+  Heap growth   : 4007215536 B
+  RSS growth    : 3788816384 B
+
+=== VERIFIER COST ===
+  CPU time      : 10340.5 ms
+  Heap growth   : 2932599024 B
+  RSS growth    : 2918801408 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866812810 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1341 B
+    Round 1: src→ver 8956 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

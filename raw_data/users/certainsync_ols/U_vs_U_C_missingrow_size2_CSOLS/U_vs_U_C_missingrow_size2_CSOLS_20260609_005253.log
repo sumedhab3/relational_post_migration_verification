@@ -1,0 +1,60 @@
+Dataset: U_vs_U_C_missingrow_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22421.1 ms
+  Heap growth   : 8255769488 B
+  RSS growth    : 7826509824 B
+
+=== VERIFIER COST ===
+  CPU time      : 30303.3 ms
+  Heap growth   : 6090343984 B
+  RSS growth    : 6075092992 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1739804621 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 131173 B
+    Round 2: src→ver 6068421 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=&lt;p&gt;&lt;a href="http://dinomite.net" rel="nofollow noreferrer"&gt;My website&lt;/a&gt;&lt;/p&gt;
+|accountid=9399|creationdate=2009-06-27 00:00:00|displayname=Drew Stephens|downvotes=0|id=17339|lastaccessdate=2023-05-10 14:52:52.467|location=Arlington, VA|reputation=271|upvotes=15|views=97|
+    aboutme=|accountid=23458|creationdate=2010-02-14 15:12:53.94|displayname=Calmarius|downvotes=8|id=143324|lastaccessdate=2026-01-28 12:51:34.043|location=Mezőkövesd, Hungary|reputation=482|upvotes=117|views=157|
+    aboutme=|accountid=17038|creationdate=2009-12-20 15:55:52.027|displayname=Nick|downvotes=0|id=140708|lastaccessdate=2014-01-03 18:50:38.477|location=Freiburg, Germany|reputation=163|upvotes=1|views=41|
+    aboutme=|accountid=138912|creationdate=2010-11-09 00:43:46.583|displayname=Gustavo Puma|downvotes=0|id=153260|lastaccessdate=2019-02-21 14:57:21.447|location=Linz, Austria|reputation=101|upvotes=1|views=6|
+    aboutme=|accountid=277848|creationdate=2010-08-20 20:53:09.04|displayname=Dason|downvotes=0|id=150276|lastaccessdate=2010-08-20 20:53:09.04|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=139947|creationdate=2010-08-05 07:24:35.503|displayname=Mads Jensen|downvotes=0|id=149435|lastaccessdate=2019-12-17 19:39:44.957|location=|reputation=101|upvotes=0|views=8|
+    aboutme=|accountid=51489|creationdate=2009-12-08 13:52:59.97|displayname=Hassan Syed|downvotes=0|id=140076|lastaccessdate=2017-08-04 16:32:04.583|location=Canary Wharf, London, UK|reputation=145|upvotes=3|views=26|
+    aboutme=Student|accountid=44069|creationdate=2010-10-09 11:24:29.793|displayname=swegi|downvotes=0|id=152147|lastaccessdate=2013-08-03 21:53:29.91|location=Saarbrücken, Germany|reputation=193|upvotes=0|views=58|
+    aboutme=Happy hacker in C, Icon, Haskell, Lua, ML, Modula-3, Scheme, and others.  Favorite language: whatever I'm using at the moment.&#x0d;
+&lt;p&gt;&#x0d;
+Good ways to get in contact include Skype chat to norman-ramsey or (less reliable) AIM to norman62ramsey|accountid=18251|creationdate=2009-06-27 00:00:00|displayname=Norman Ramsey|downvotes=7|id=41661|lastaccessdate=2025-06-15 02:27:33.36|location=Malden, MA|reputation=1173|upvotes=113|views=452|
+    aboutme=|accountid=76849|creationdate=2010-05-21 04:34:27.617|displayname=alejandrobog|downvotes=0|id=147317|lastaccessdate=2023-01-05 23:21:48.693|location=Monterrey, Mexico|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;They say I get a badge for filling all of this form in.&lt;/p&gt;
+|accountid=11833|creationdate=2010-08-09 21:05:51.887|displayname=AlbertEin|downvotes=0|id=149881|lastaccessdate=2013-01-04 02:51:16.077|location=Mexico|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;p&gt;I m the student of computer science.&lt;/p&gt;
+|accountid=26009|creationdate=2009-10-19 10:30:07.92|displayname=Siddiqui|downvotes=0|id=137482|lastaccessdate=2025-02-18 10:37:54.72|location=Pakistan|reputation=541|upvotes=1|views=87|
+    aboutme=ASP.NET developer|accountid=2346|creationdate=2010-08-05 19:27:18.763|displayname=Steve Wright|downvotes=0|id=149701|lastaccessdate=2019-10-09 14:51:46.147|location=Chicago, IL|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Engineer at &lt;a href="http://gristmillexchange.com" rel="nofollow noreferrer"&gt;Grist Mill Exchange&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Developer of delicious.com/pinboard.in client &lt;a href="http://pinepointsoftware.com/delish" rel="nofollow noreferrer"&gt;Delish&lt;/a&gt;, and iPhone app &lt;a href="http://pinepointsoftware.com/strikeout" rel="nofollow noreferrer"&gt;Strikeout&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Founding Member at &lt;a href="http://visallo.com" rel="nofollow noreferrer"&gt;Visallo, LLC&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Founder of &lt;a href="http://pinepointsoftware.com" rel="nofollow noreferrer"&gt;Pine Point Software, LLC&lt;/a&gt;&lt;/p&gt;
+|accountid=34673|creationdate=2009-09-17 16:26:26|displayname=Jason Harwig|downvotes=0|id=136046|lastaccessdate=2013-04-08 22:31:46.743|location=Milwaukee, WI|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=5958|creationdate=2010-02-08 16:44:53.71|displayname=Dave Rolsky|downvotes=0|id=143044|lastaccessdate=2020-04-21 14:59:38.377|location=United States|reputation=101|upvotes=1|views=10|
+    aboutme=|accountid=4158|creationdate=2009-06-27 00:00:00|displayname=Jim|downvotes=0|id=6160|lastaccessdate=2024-04-19 12:42:21.06|location=New Jersey|reputation=151|upvotes=3|views=29|
+    aboutme=&lt;p&gt;Trying to get a new startup running. (&lt;a href="http://www.sceneskope.com" rel="nofollow noreferrer"&gt;www.sceneskope.com)&lt;/a&gt;. We help brands connect to consumers by delivering the right content, to the right consumer at the right time, and do it all in real time!&lt;/p&gt;
+&lt;p&gt;Previously Chief Architect at Arieso (&lt;a href="http://www.arieso.com" rel="nofollow noreferrer"&gt;www.arieso.com&lt;/a&gt;).&lt;/p&gt;
+|accountid=4028|creationdate=2009-06-27 00:00:00|displayname=Nick R|downvotes=0|id=5932|lastaccessdate=2021-03-22 21:40:56.613|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=115818|creationdate=2010-06-09 03:21:42.467|displayname=peter|downvotes=0|id=147780|lastaccessdate=2020-02-27 04:01:32.18|location=|reputation=141|upvotes=0|views=36|
+    aboutme=|accountid=190645|creationdate=2010-01-11 13:39:50.237|displayname=Dimitre Radoulov|downvotes=0|id=141666|lastaccessdate=2023-04-03 02:02:31.767|location=Milan, Italy|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=17403|creationdate=2009-08-13 05:06:56.127|displayname=Ben|downvotes=0|id=133637|lastaccessdate=2017-11-14 16:16:46.717|location=|reputation=127|upvotes=2|views=26|
+    aboutme=|accountid=35019|creationdate=2009-12-23 18:33:43.5|displayname=will|downvotes=0|id=140904|lastaccessdate=2010-12-29 16:39:18.587|location=Redmond, OR|reputation=101|upvotes=0|views=1|

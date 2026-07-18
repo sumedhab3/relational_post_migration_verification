@@ -1,0 +1,58 @@
+Dataset: U_vs_U_R_missingrow_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 18335.1 ms
+  Heap growth   : 32419088 B
+  RSS growth    : 21114880 B
+
+=== VERIFIER COST ===
+  CPU time      : 17907.3 ms
+  Heap growth   : 20952864 B
+  RSS growth    : 68812800 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 15720008 B
+  Per-round breakdown:
+    Round 0: src→ver 15720008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 14878
+  False negatives : 1518
+  False positives : 1518
+  Negative predictive value       : 90.7%
+  Specificity          : 90.7%
+
+  Differing rows (16396)
+    aboutme=|accountid=23957921|creationdate=2022-10-30 12:55:01.157|displayname=Sagar Rayhan|downvotes=0|id=1277610|lastaccessdate=2022-10-30 12:55:01.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17073314|creationdate=2019-11-11 05:55:17.743|displayname=火狐狸|downvotes=0|id=647631|lastaccessdate=2019-12-13 09:07:38.08|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=16217223|creationdate=2019-06-27 17:12:30.813|displayname=Guilherme Henrique|downvotes=0|id=560105|lastaccessdate=2019-06-27 20:20:55.26|location=São Paulo, SP, Brasil|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://twmrestore.com/" rel="nofollow noreferrer"&gt;https://twmrestore.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=38593225|creationdate=2024-12-19 10:49:22.363|displayname=user1661213|downvotes=0|id=1661213|lastaccessdate=2024-12-19 10:49:22.363|location=USA|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1512979|creationdate=2020-03-12 09:45:25.407|displayname=omanosoft|downvotes=0|id=721775|lastaccessdate=2021-10-08 13:18:21.617|location=Bosnia and Herzegovina|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=33425424|creationdate=2024-07-12 12:57:38.307|displayname=Larry Franklin|downvotes=0|id=1550011|lastaccessdate=2024-07-13 19:27:41.133|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19944065|creationdate=2020-11-10 20:16:53.137|displayname=g-ebbs|downvotes=0|id=884130|lastaccessdate=2020-11-10 20:16:53.137|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32707850|creationdate=2024-06-05 00:50:06.91|displayname=Beatriz Macario|downvotes=0|id=1522879|lastaccessdate=2024-06-05 00:50:06.91|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13938350|creationdate=2019-05-28 09:38:31.61|displayname=Jarek|downvotes=0|id=541420|lastaccessdate=2019-06-14 07:35:13.083|location=Poland|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21943754|creationdate=2021-07-06 22:38:27.053|displayname=chulo|downvotes=0|id=1031050|lastaccessdate=2021-07-06 22:38:27.053|location=Denver, CO, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=56031|creationdate=2009-08-22 13:45:14.983|displayname=user134432|downvotes=0|id=134432|lastaccessdate=2009-09-09 10:50:32.33|location=|reputation=131|upvotes=0|views=31|
+    aboutme=|accountid=20068447|creationdate=2023-05-25 14:59:02.087|displayname=ptriebold|downvotes=0|id=1370382|lastaccessdate=2023-05-25 14:59:02.087|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Gia Vũ Teco là đơn vị với nhiều năm kinh nghiệm trong lĩnh vực kỹ thuật công nghệ môi trường, cung ứng về các dịch vụ như hệ thống xử lý bụi nhà xưởng, hệ thống thông gió làm mát, hệ thống phòng cháy chữa cháy, thiết kế hệ thống điện công nghiệp và thiết kế hệ thống điện năng lượng mặt trời. Hãy liên hệ ngay Giavuteco để nhận tư vấn chi tiết và báo giá cho các mảng.
+#giav
+    aboutme=&lt;p&gt;Feel like home at &lt;em&gt;&lt;strong&gt;&lt;a href="https://www.limetreehotels.com/" rel="nofollow noreferrer"&gt;Lime Tree Hotels&lt;/a&gt;&lt;/strong&gt;&lt;/em&gt; and Service Apartments in Gurgaon, a leading chain of serviced apartments and hotels in Gurgaon. Lime Tree Hotels is recognized for its service excellence, its high-end accommodations and superior guest experience.&lt;/p&gt;
+&lt;p&gt;Based in Gurgaon, and branching out across the country, Lime Tree Hotels and Service Apartme
+    aboutme=&lt;p&gt;Mr. Rooter of Southeast Georgia is a full-service plumbing company that proudly provides expert repairs and installations around the world. Mr. Rooter of Southeast Georgia is built on principles of respect, and our employees are both considerate and professional to each of our clients. We service Tifton, Waycross, Fitzgerald, and surrounding communities. Call us (912) 384-3526 | 7163 Old Axson Rd, Douglas GA, 31535 | &lt;a href="http://www.mrrooter.com/southeast-georgia" rel="nofollow noref
+    aboutme=|accountid=37408303|creationdate=2024-11-10 21:10:11.05|displayname=Anthony Polanco fermin|downvotes=0|id=1634341|lastaccessdate=2024-11-10 21:10:11.05|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13508309|creationdate=2020-06-26 05:58:24.183|displayname=L'Internet|downvotes=0|id=801211|lastaccessdate=2020-09-13 13:03:10.247|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&amp;quot;UAEVisaOnline.Center offers UAE visas to eligible countries with 100% approval. Our UAE visa expert team meticulously reviews and verifies all submitted documents and applications before forwarding them to Dubai's Immigration authorities, ensuring a smooth and efficient online UAE visa process.
+&lt;a href="https://www.uaevisaonline.center" rel="nofollow noreferrer"&gt;&lt;strong&gt;Apply online UAE visa&lt;/strong&gt;&lt;/a&gt; with www.uaevisaonline.center&amp;quot;&lt;/p&gt;
+|ac
+    aboutme=|accountid=32649096|creationdate=2024-06-02 11:26:13.96|displayname=DHARMENDRA SINGH|downvotes=0|id=1521678|lastaccessdate=2024-06-03 12:10:14.03|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=14977902|creationdate=2018-12-19 19:12:17.16|displayname=Gaius-Velleius|downvotes=0|id=442002|lastaccessdate=2018-12-19 19:12:17.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Interests&lt;/strong&gt;: Nonlinear multivariate dynamic stochastic global optimization (everything else is a special case, an approximation, or a compromise)&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Simulation Optimization&lt;/strong&gt;, baby.  Bring it on!!&lt;/p&gt;
+
+&lt;p&gt;Se habla &lt;strong&gt;Nonlinear SDP&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Nonlinearly optimizing&lt;/strong&gt; for three eighths of a century ... and quadratic convergence is about to kick in an

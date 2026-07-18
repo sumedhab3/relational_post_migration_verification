@@ -1,0 +1,43 @@
+Dataset: C_vs_C_R_tripleduprows_size2 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 593.098 ms
+  Heap growth   : 894480 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 594.836 ms
+  Heap growth   : 13264 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 492 B
+  Per-round breakdown:
+    Round 0: src→ver 492 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 17
+  False positives : 2000
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (17)
+    __CHECKSUM_MISMATCH__:c_birth_country
+    __CHECKSUM_MISMATCH__:c_birth_day
+    __CHECKSUM_MISMATCH__:c_birth_month
+    __CHECKSUM_MISMATCH__:c_birth_year
+    __CHECKSUM_MISMATCH__:c_current_addr_sk
+    __CHECKSUM_MISMATCH__:c_current_cdemo_sk
+    __CHECKSUM_MISMATCH__:c_current_hdemo_sk
+    __CHECKSUM_MISMATCH__:c_customer_id
+    __CHECKSUM_MISMATCH__:c_customer_sk
+    __CHECKSUM_MISMATCH__:c_email_address
+    __CHECKSUM_MISMATCH__:c_first_name
+    __CHECKSUM_MISMATCH__:c_first_sales_date_sk
+    __CHECKSUM_MISMATCH__:c_first_shipto_date_sk
+    __CHECKSUM_MISMATCH__:c_last_name
+    __CHECKSUM_MISMATCH__:c_last_review_date_sk
+    __CHECKSUM_MISMATCH__:c_preferred_cust_flag
+    __CHECKSUM_MISMATCH__:c_salutation

@@ -1,0 +1,31 @@
+Dataset: TR_vs_TR_R_colshift_size4 [RIBLT chunkSize=100000 maxSymbols=6000000]
+
+=== SOURCE COST ===
+  CPU time      : 6132.19 ms
+  Heap growth   : 419273904 B
+  RSS growth    : 386662400 B
+
+=== VERIFIER COST ===
+  CPU time      : 6559.76 ms
+  Heap growth   : 416527072 B
+  RSS growth    : 391860224 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 23663294 B
+  Per-round breakdown:
+    Round 0: src→ver 2400005 B, ver→src 1 B
+    Round 1: src→ver 2400005 B, ver→src 1 B
+    Round 2: src→ver 2400005 B, ver→src 1 B
+    Round 3: src→ver 2400005 B, ver→src 1 B
+    Round 4: src→ver 2400005 B, ver→src 1341389 B
+    Round 5: src→ver 10321876 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

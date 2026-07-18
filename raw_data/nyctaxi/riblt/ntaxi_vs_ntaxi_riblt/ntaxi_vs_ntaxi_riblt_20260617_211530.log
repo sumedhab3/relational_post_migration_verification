@@ -1,0 +1,26 @@
+Dataset: ntaxi_vs_ntaxi [RIBLT chunkSize=50 maxSymbols=1500]
+
+=== SOURCE COST ===
+  CPU time      : 167464 ms
+  Heap growth   : 8085591904 B
+  RSS growth    : 7862042624 B
+
+=== VERIFIER COST ===
+  CPU time      : 174536 ms
+  Heap growth   : 8084920976 B
+  RSS growth    : 7861612544 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1205 B
+  Per-round breakdown:
+    Round 0: src→ver 1205 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

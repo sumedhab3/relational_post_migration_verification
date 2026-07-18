@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_colshift_size5 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 2728.03 ms
+  Heap growth   : 264420512 B
+  RSS growth    : 248328192 B
+
+=== VERIFIER COST ===
+  CPU time      : 2821.62 ms
+  Heap growth   : 300720336 B
+  RSS growth    : 312209408 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 30743210 B
+  Per-round breakdown:
+    Round 0: src→ver 2062983 B, ver→src 2062983 B
+    Round 1: src→ver 26617244 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

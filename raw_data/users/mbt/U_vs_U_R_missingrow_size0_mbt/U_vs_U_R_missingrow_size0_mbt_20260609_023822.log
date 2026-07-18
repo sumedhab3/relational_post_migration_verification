@@ -1,0 +1,83 @@
+Dataset: U_vs_U_R_missingrow_size0 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 13962.5 ms
+  Heap growth   : 776328320 B
+  RSS growth    : 791224320 B
+
+=== VERIFIER COST ===
+  CPU time      : 13686 ms
+  Heap growth   : 772201968 B
+  RSS growth    : 775221248 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 2748882 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 656 B
+    Round 1: src→ver 651074 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=DragonDealz123|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7467702|creationdate=2019-08-02 00:02:10.747|displayname=RyGuy|downvotes=0|id=582520|lastaccessdate=2020-10-07 22:13:04.63|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3145563|creationdate=2013-08-07 09:32:44.763|displayname=Chris|downvotes=0|id=230681|lastaccessdate=2023-09-08 06:23:39.54|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24746215|creationdate=2022-03-30 17:48:38.137|displayname=Sanjana sharma|downvotes=0|id=1172252|lastaccessdate=2022-04-01 01:09:38.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13653414|creationdate=2020-03-05 07:48:26.54|displayname=BOB123|downvotes=0|id=717242|lastaccessdate=2021-05-15 06:33:48.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1315174|creationdate=2012-03-11 12:17:34.99|displayname=Ed Banger|downvotes=0|id=181006|lastaccessdate=2012-03-11 16:10:57.16|location=|reputation=1|upvotes=0|views=25|
+    aboutme=|accountid=27759195|creationdate=2023-02-11 08:32:05.953|displayname=Zhassulan Kaitanov|downvotes=0|id=1325224|lastaccessdate=2023-02-11 08:32:05.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18917672|creationdate=2020-06-24 00:14:04.137|displayname=kiek|downvotes=0|id=799608|lastaccessdate=2020-06-24 00:35:06.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=learner|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=21783926|creationdate=2021-05-31 12:03:57.177|displayname=rrrares|downvotes=0|id=1008876|lastaccessdate=2021-08-13 12:17:24.173|location=|reputation=1|upvotes=0|views=16|
+    aboutme=|accountid=7657139|creationdate=2020-11-25 12:41:59.393|displayname=Trang Le|downvotes=0|id=892781|lastaccessdate=2020-11-27 00:28:46.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Prior open source work:&lt;br /&gt;
+&lt;a href="http://www.gpxcreator.com" rel="nofollow"&gt;www.gpxcreator.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Click &lt;a href="http://stackoverflow.com/users/912935/the111?tab=profile"&gt;here&lt;/a&gt; to learn about recursion!&lt;/p&gt;
+|accountid=543740|creationdate=2012-11-28 20:23:48.027|displayname=The111|downvotes=0|id=203218|lastaccessdate=2021-04-13 15:48:19.22|location=Bay Area, CA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=27191919|creationdate=2022-12-08 16:15:48.127|displayname=Shifana |downvotes=0|id=1297518|lastaccessdate=2022-12-08 16:15:48.127|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2920850|creationdate=2021-01-09 08:51:02.437|displayname=ZixMatrix|downvotes=0|id=919038|lastaccessdate=2021-01-09 08:51:02.437|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=vihaan|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=38025702|creationdate=2024-11-30 05:47:32.653|displayname=3ssam Mostafa|downvotes=0|id=1648104|lastaccessdate=2024-11-30 06:39:01.533|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Phone No:
++61 2 9186 3700
+Hour:
+24/7
+Services:
+Electrician,
+Electrical outlet &amp;amp; switch installation,
+Electrical outlet &amp;amp; switch relocation,
+Electrical outlet &amp;amp; switch repair,
+Light fixture installation,
+Outdoor lighting installation,
+Electrical fixture installation,
+Electrical fuse changing,
+Electrical inspections,
+Electrical panel repair,
+Electrical panel replacement or upgrading,
+Electrical parts assembly,
+Electrical power restoration,
+Electrical wiring installation,
+Electrical wiring repair,
+Electric car charger installation,
+Fan installation,
+Fan repair,
+General alarm installation,
+General repairs,
+Ground wire installation,
+Installation,
+Light fixture repair,
+Remodeling,
+24/7 emergency electrician,&lt;/p&gt;
+|accountid=27808461|creationdate=2023-02-17 04:32:24.097|displayname=Eastern Suburbs Electrician|downvotes=0|id=1328157|lastaccessdate=2023-02-17 04:32:24.097|location=14 Flood St,  Bondi NSW 2026|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9777650|creationdate=2016-12-04 03:55:43.597|displayname=Yuuya|downvotes=0|id=345456|lastaccessdate=2019-12-03 03:27:32.983|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=28009395|creationdate=2023-03-13 21:48:26.41|displayname=AB ASMET AHMED|downvotes=0|id=1340202|lastaccessdate=2025-01-08 10:42:30.433|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=391160|creationdate=2014-01-12 15:49:34.6|displayname=tahwos|downvotes=1|id=247733|lastaccessdate=2025-03-18 10:39:51.32|location=|reputation=121|upvotes=0|views=54|

@@ -1,0 +1,48 @@
+Dataset: U_vs_U_R_wrongval_size4 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15247.3 ms
+  Heap growth   : 1312625312 B
+  RSS growth    : 1231241216 B
+
+=== VERIFIER COST ===
+  CPU time      : 14480.2 ms
+  Heap growth   : 888736192 B
+  RSS growth    : 885645312 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 443896426 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 481292 B
+    Round 1: src→ver 441317982 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=|accountid=29625556|creationdate=2023-10-08 13:10:19.167|displayname=blah blah blah|downvotes=0|id=1420392|lastaccessdate=2023-10-08 13:10:19.167|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5813235|creationdate=2020-05-16 23:51:32.98|displayname=Adam|downvotes=0|id=773597|lastaccessdate=2022-02-17 02:07:47.5|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13909412|creationdate=2019-11-18 14:59:49.707|displayname=danc.940|downvotes=0|id=652373|lastaccessdate=2023-03-08 12:55:17.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=36857893|creationdate=2024-10-23 17:57:13.597|displayname=blah blah blah|downvotes=0|id=1622200|lastaccessdate=2024-10-23 17:57:13.597|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19957423|creationdate=2020-11-12 12:21:08.747|displayname=Augusto Cesar |downvotes=0|id=885147|lastaccessdate=2020-11-12 12:21:08.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34234087|creationdate=2024-07-21 17:31:55.747|displayname=blah blah blah|downvotes=0|id=1556646|lastaccessdate=2024-07-21 17:31:55.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25467283|creationdate=2022-06-03 17:59:22.36|displayname=blah blah blah|downvotes=0|id=1204014|lastaccessdate=2022-06-03 17:59:22.36|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17093124|creationdate=2020-05-26 11:28:33.033|displayname=blah blah blah|downvotes=0|id=780131|lastaccessdate=2021-01-13 10:48:50.46|location=Columbus, OH, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23408824|creationdate=2024-07-16 09:26:20.213|displayname=blah blah blah|downvotes=0|id=1552724|lastaccessdate=2024-10-26 08:13:40.693|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=13352466|creationdate=2022-12-09 14:21:52.787|displayname=blah blah blah|downvotes=0|id=1297947|lastaccessdate=2022-12-09 14:21:52.787|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19505531|creationdate=2023-02-21 10:15:04.32|displayname=blah blah blah|downvotes=0|id=1330038|lastaccessdate=2025-09-07 20:51:56.15|location=France|reputation=1|upvotes=0|views=16|
+    aboutme=|accountid=23810233|creationdate=2024-08-13 12:09:22.12|displayname=Abrar Ahmed|downvotes=0|id=1572617|lastaccessdate=2024-08-13 12:09:22.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25177169|creationdate=2022-09-28 17:11:23.113|displayname=blah blah blah|downvotes=0|id=1262123|lastaccessdate=2022-09-28 17:11:23.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14848394|creationdate=2018-12-22 04:25:41.523|displayname=blah blah blah|downvotes=0|id=443321|lastaccessdate=2018-12-22 04:25:41.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30640976|creationdate=2024-02-28 11:48:45.513|displayname=FrOZEn_FurY|downvotes=0|id=1474863|lastaccessdate=2024-08-08 11:47:48.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11615230|creationdate=2020-02-02 05:04:49.603|displayname=Jerald Cogswell|downvotes=0|id=696832|lastaccessdate=2021-11-10 16:13:44.94|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15176359|creationdate=2019-01-22 15:32:30.993|displayname=blah blah blah|downvotes=0|id=460635|lastaccessdate=2019-01-22 16:31:28.827|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=5795700|creationdate=2016-07-24 10:38:59.933|displayname=Josip Rodin|downvotes=0|id=335792|lastaccessdate=2025-12-16 23:43:37.597|location=Zagreb, Croatia|reputation=101|upvotes=7|views=0|
+    aboutme=|accountid=1055607|creationdate=2011-11-21 19:12:37.193|displayname=blah blah blah|downvotes=0|id=173138|lastaccessdate=2011-11-21 19:12:37.193|location=|reputation=1|upvotes=0|views=25|
+    aboutme=|accountid=18472100|creationdate=2020-05-07 04:21:44.137|displayname=blah blah blah|downvotes=0|id=766249|lastaccessdate=2020-05-07 04:21:44.137|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=22731719|creationdate=2021-09-12 21:06:38.167|displayname=blah blah blah|downvotes=0|id=1069149|lastaccessdate=2021-12-24 04:37:38.52|location=Fresno, Ca, USA|reputation=1|upvotes=0|views=1|

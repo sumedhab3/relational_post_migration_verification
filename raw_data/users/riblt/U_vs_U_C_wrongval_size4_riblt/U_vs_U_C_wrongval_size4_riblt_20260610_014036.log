@@ -1,0 +1,119 @@
+Dataset: U_vs_U_C_wrongval_size4 [RIBLT chunkSize=100000 maxSymbols=6000000]
+
+=== SOURCE COST ===
+  CPU time      : 16195.2 ms
+  Heap growth   : 894520928 B
+  RSS growth    : 865222656 B
+
+=== VERIFIER COST ===
+  CPU time      : 16389.8 ms
+  Heap growth   : 893209728 B
+  RSS growth    : 854372352 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 67397822 B
+  Per-round breakdown:
+    Round 0: src→ver 2400005 B, ver→src 1 B
+    Round 1: src→ver 2400005 B, ver→src 1 B
+    Round 2: src→ver 2400005 B, ver→src 1 B
+    Round 3: src→ver 2400005 B, ver→src 1 B
+    Round 4: src→ver 2400005 B, ver→src 1311701 B
+    Round 5: src→ver 54086092 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=&lt;p&gt;I do web design and development, both client (HTML, CSS, Javascript) and server-side (PHP, MySQL). Also some Unix scripting and bespoke applications for OS X and Windows.&lt;/p&gt;
+&lt;p&gt;For web sites I use Typo3, Typolight, Wordpress (almost exclusively now); for web applications mostly Symfony.&lt;/p&gt;
+&lt;p&gt;Tools I use: Adobe CS, Sublime Text, Sequel Pro, Transmit for FTP, Git Tower, also Text Wrangler and Xcode.&lt;/p&gt;
+&lt;p&gt;Platform: Mac OS X 10.11 El Capitan&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;There's no right or wrong. We don't know — we only guess.&lt;/p&gt;
+|accountid=747676|creationdate=2012-08-30 20:44:35.873|displayname=blah blah blah|downvotes=0|id=194718|lastaccessdate=2024-10-01 12:20:15.837|location=Berlin, Germany|reputation=85|upvotes=0|views=63|
+    aboutme=|accountid=12417|creationdate=2014-01-23 21:17:40.58|displayname=blah blah blah|downvotes=0|id=248859|lastaccessdate=2016-07-11 08:32:23.71|location=Sweden|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=1018223|creationdate=2013-04-03 10:13:38.453|displayname=blah blah blah|downvotes=129|id=217909|lastaccessdate=2023-04-18 12:00:44.253|location=|reputation=2504|upvotes=1294|views=151|
+    aboutme=&lt;p&gt;please delete me&lt;/p&gt;
+|accountid=2806492|creationdate=2014-05-02 08:48:24.857|displayname=blah blah blah|downvotes=0|id=259880|lastaccessdate=2014-07-18 12:17:53.113|location=|reputation=101|upvotes=1|views=23|
+    aboutme=&lt;p&gt;I am PhD neuroscientist and data scientist.&lt;/p&gt;
+
+&lt;p&gt;More at my &lt;a href="https://plus.google.com/u/0/101266444458532133630/posts" rel="nofollow"&gt;Google+&lt;/a&gt; and &lt;a href="http://www.linkedin.com/in/mattbaggott" rel="nofollow"&gt;LinkedIn&lt;/a&gt; profiles&lt;/p&gt;
+|accountid=1880724|creationdate=2012-11-10 00:33:51.03|displayname=blah blah blah|downvotes=0|id=201731|lastaccessdate=2020-10-12 13:55:53.287|location=San Francisco, CA|reputation=101|upvotes=1|views=2|
+    aboutme=&lt;p&gt;just a g33k :)&lt;/p&gt;
+|accountid=201923|creationdate=2012-04-30 10:56:44.23|displayname=blah blah blah|downvotes=0|id=184657|lastaccessdate=2013-09-30 05:37:22.74|location=Bangalore, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=1759792|creationdate=2012-08-17 19:12:32.607|displayname=blah blah blah|downvotes=0|id=193578|lastaccessdate=2023-01-08 22:55:04.193|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=3534804|creationdate=2016-09-23 07:02:24.577|displayname=blah blah blah|downvotes=0|id=340684|lastaccessdate=2021-12-14 01:26:59.383|location=Itaquaquecetuba, State of São Paulo, Brazil|reputation=101|upvotes=1|views=18|
+    aboutme=&lt;p&gt;Full Stack web developer.
+Working as a CTO at an e-Health services company.&lt;/p&gt;
+&lt;p&gt;I believe that a good developer is a problem solver and has to know about all the aspects of the application.&lt;/p&gt;
+&lt;p&gt;Love the challenges and changes in the web and the way it affects our social &amp;amp; personal lives.&lt;/p&gt;
+|accountid=2302097|creationdate=2015-05-20 19:12:46.07|displayname=blah blah blah|downvotes=0|id=293484|lastaccessdate=2019-08-20 05:47:24.517|location=Israel|reputation=101|upvotes=2|views=0|
+    aboutme=|accountid=4157033|creationdate=2015-03-19 22:47:34.757|displayname=blah blah blah|downvotes=0|id=286988|lastaccessdate=2017-03-07 23:59:15.67|location=Madison, WI|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=8742968|creationdate=2016-07-03 04:54:08.44|displayname=blah blah blah|downvotes=0|id=334398|lastaccessdate=2016-08-14 20:26:31.583|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Blogger, collector, filmmaker, writer, soccer player, .NET web application developer, AV editor.&lt;/p&gt;
+|accountid=27828|creationdate=2011-07-08 21:17:01.643|displayname=blah blah blah|downvotes=0|id=165450|lastaccessdate=2022-06-13 22:41:18.633|location=Cambridge, MA|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=161912|creationdate=2012-04-30 11:07:16.607|displayname=blah blah blah|downvotes=1|id=184658|lastaccessdate=2023-04-13 08:02:19.407|location=|reputation=435|upvotes=21|views=71|
+    aboutme=&lt;p&gt;I am a newbie into the world of Coding.&lt;/p&gt;
+|accountid=3159214|creationdate=2013-11-06 17:55:39.277|displayname=blah blah blah|downvotes=0|id=238903|lastaccessdate=2017-07-10 02:47:02.633|location=Bangalore|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;h3&gt; Hi! I'm Nik Bougalis.&lt;/h3&gt;
+&lt;h4&gt;What I'm doing&lt;/h4&gt;
+&lt;p&gt;Working on something new and cool. Stay tuned.&lt;/p&gt;
+&lt;h4&gt;What I've done&lt;/h4&gt;
+&lt;p&gt;A lot! As Chief Technology Officer at &lt;a href="https://marcofi.com" rel="nofollow noreferrer"&gt;Marco Financial&lt;/a&gt;, I worked with an amazing team, both technical and non-technical. At &lt;a href="https://ripple.com" rel="nofollow noreferrer"&gt;Ripple&lt;/a&gt;, I led an amazing team of C++ engineers working on open-source blockchain code. At &lt;a href="https://samsung.com" rel="nofollow noreferrer"&gt;Samsung&lt;/a&gt;, I was one of the key contributor to code that accelerated the perfromance of the 8xx series of SSDs. I also co-founded &lt;a href="https://codelaboratories.com/" rel="nofollow noreferrer"&gt;CodeLaboratories&lt;/a&gt;, which has been doing some amazing boutique software and hardware R&amp;amp;D.&lt;/p&gt;
+&lt;p&gt;Over the past twenty five years, I have developed just about everything—from shiny user interfaces to low-level kernel drivers. I've worked on scaling blockchains systems, developed consensus algorithms, coded servers that handle tens of thousands of users, created kernel and BIOS drivers to optimize HDD and SSD perfromance, and worked on early iterations of encrypted distributed storage and backup systems.&lt;/p&gt;
+&lt;h4&gt;My Interests&lt;/h4&gt;
+&lt;p&gt;My interests are diverse. Currently I'm focused on cryptography, security, software integrity and protection and secure computing and storage.&lt;/p&gt;
+&lt;h3&gt;Contact&lt;/h3&gt;
+&lt;p&gt;You can find me on Twitter as &lt;a href="https://twitter.com/nbougalis" rel="nofollow noreferrer"&gt;&lt;strong&gt;@nbougalis&lt;/strong&gt;&lt;/a&gt; and on &lt;a href="https://github.com/nbougalis" rel="nofollow noreferrer"&gt;Github&lt;/a&gt;. My personal webpage is &lt;strong&gt;&lt;a href="https://nik.bougalis.net" rel="nofollow noreferrer"&gt;https://nik.bougalis.net&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;
+|accountid=942758|creationdate=2013-01-05 00:51:52.413|displayname=blah blah blah|downvotes=0|id=206367|lastaccessdate=2016-10-18 07:57:37.323|location=Las Vegas, NV|reputation=121|upvotes=2|views=50|
+    aboutme=|accountid=51888|creationdate=2013-10-08 15:49:02.597|displayname=blah blah blah|downvotes=0|id=236271|lastaccessdate=2019-10-21 04:46:17.503|location=Antwerpen, België|reputation=159|upvotes=10|views=71|
+    aboutme=|accountid=1057897|creationdate=2012-06-14 09:56:22.923|displayname=blah blah blah|downvotes=0|id=188194|lastaccessdate=2020-12-02 10:44:38.727|location=Paris, France|reputation=295|upvotes=20|views=107|
+    aboutme=|accountid=19665|creationdate=2010-03-11 23:43:41.327|displayname=blah blah blah|downvotes=0|id=144531|lastaccessdate=2010-04-01 09:21:17.913|location=|reputation=101|upvotes=0|views=44|
+    aboutme=&lt;p&gt;¯_(ツ)_/¯     &lt;/p&gt;
+
+&lt;p&gt;..&lt;br&gt;
+..&lt;br&gt;
+..&lt;br&gt;
+..&lt;br&gt;
+..&lt;br&gt;
+..&lt;br&gt;
+..&lt;br&gt;
+..&lt;br&gt;
+..  &lt;/p&gt;
+
+&lt;p&gt;Just a human being who is lost in life and searching for enlightenment.&lt;br&gt;
+Gaining Knowledge from this site is just a step forward in that direction.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://i.sstatic.net/YfCOa.gif" rel="nofollow noreferrer"&gt;&lt;img src="https://i.sstatic.net/YfCOa.gif" alt="enter image description here"&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Nasadiya Sukta of Rig Veda&lt;/strong&gt;  &lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Sanskrit&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;को अद्धा वेद क इह प्र वोचत्कुत आजाता कुत इयं विसृष्टिः |&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;अर्वाग्देवा अस्य विसर्जनेनाथा को वेद यत आबभूव ॥६॥&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न |&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;यो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद ॥७॥&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;English Translation&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;But, after all, who knows, and who can say&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;Whence it all came, and how creation happened?&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;the Devas (minor gods) themselves are later than creation,&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;so who knows truly whence it has arisen?&lt;/strong&gt;   &lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Whence all creation had its origin,&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;he, whether he fashioned it or whether he did not,&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;he, who surveys it all from highest heaven,&lt;/strong&gt;&lt;br&gt;
+&lt;strong&gt;he knows - or maybe even he does not know.&lt;/strong&gt;&lt;/p&gt;
+|accountid=5739956|creationdate=2016-08-18 14:52:19.793|displayname=blah blah blah|downvotes=5|id=338436|lastaccessdate=2024-11-15 07:27:27.477|location=India|reputation=505|upvotes=8|views=125|
+    aboutme=|accountid=2823126|creationdate=2015-12-05 16:54:34.997|displayname=blah blah blah|downvotes=0|id=310763|lastaccessdate=2015-12-05 18:38:01.433|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=430147|creationdate=2014-01-14 19:09:03.97|displayname=blah blah blah|downvotes=0|id=247989|lastaccessdate=2018-02-28 13:12:26.883|location=|reputation=101|upvotes=0|views=1|

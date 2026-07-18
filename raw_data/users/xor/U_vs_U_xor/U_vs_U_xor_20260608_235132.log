@@ -1,0 +1,27 @@
+Dataset: U_vs_U [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12003.3 ms
+  Heap growth   : 766388192 B
+  RSS growth    : 769925120 B
+
+=== VERIFIER COST ===
+  CPU time      : 11565.9 ms
+  Heap growth   : 765472944 B
+  RSS growth    : 753299456 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 4033582 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

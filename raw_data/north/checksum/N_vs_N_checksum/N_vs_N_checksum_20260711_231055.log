@@ -1,0 +1,26 @@
+Dataset: N_vs_N [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 60152.7 ms
+  Heap growth   : 896576 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 59751.5 ms
+  Heap growth   : 14688 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 997 B
+  Per-round breakdown:
+    Round 0: src→ver 997 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

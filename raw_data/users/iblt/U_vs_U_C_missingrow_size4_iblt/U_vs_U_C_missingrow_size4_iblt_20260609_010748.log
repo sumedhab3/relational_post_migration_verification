@@ -1,0 +1,60 @@
+Dataset: U_vs_U_C_missingrow_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 20523.8 ms
+  Heap growth   : 315379392 B
+  RSS growth    : 319270912 B
+
+=== VERIFIER COST ===
+  CPU time      : 19149.7 ms
+  Heap growth   : 211663744 B
+  RSS growth    : 208855040 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 157200008 B
+  Per-round breakdown:
+    Round 0: src→ver 157200008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 145832
+  False negatives : 18120
+  False positives : 18130
+  Negative predictive value       : 88.9%
+  Specificity          : 88.9%
+
+  Differing rows (163952)
+    aboutme=&lt;p&gt;I'm an enthusiast developer and devotee of the Open Source community.&lt;/p&gt;
+&lt;p&gt;I'm usually spending my time developing software in C, C++, C#, Go, Rust, Ruby, and whatever gets my interest.&lt;/p&gt;
+&lt;p&gt;I also like music, photography, and creative activities in general.&lt;/p&gt;
+|accountid=168316|creationdate=2011-06-14 16:25:16.68|displayname=SirDarius|downvotes=1|id=163733|lastaccessdate=2022-04-30 16:13:25.89|location=France|reputation=101|upvotes=2|views=4|
+    aboutme=|accountid=2590429|creationdate=2013-04-04 14:10:52.753|displayname=Jonny H|downvotes=0|id=218075|lastaccessdate=2013-04-04 14:10:52.753|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3875644|creationdate=2014-01-23 15:26:07.793|displayname=user3209759|downvotes=0|id=248834|lastaccessdate=2014-01-23 15:26:07.793|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7840241|creationdate=2016-02-14 19:29:42.76|displayname=user317322|downvotes=0|id=317322|lastaccessdate=2016-02-14 19:29:42.76|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Technical Director @ WarnerBros, Discovery&lt;/p&gt;
+|accountid=199650|creationdate=2009-06-27 00:00:00|displayname=Joseph|downvotes=2|id=69979|lastaccessdate=2019-10-17 15:42:29.54|location=Loganville, GA, USA|reputation=350|upvotes=32|views=159|
+    aboutme=|accountid=1979469|creationdate=2016-04-25 08:49:41.997|displayname=Hilen|downvotes=0|id=325100|lastaccessdate=2016-11-10 07:45:25.673|location=Beijing, China|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3872581|creationdate=2015-03-05 18:43:45.03|displayname=Daniel Way|downvotes=0|id=285848|lastaccessdate=2015-07-23 03:31:07.37|location=Iowa|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I am passionate reader. Love to explore new technologies and share some stuffs with others. I am here to learn and teach what i know&lt;/p&gt;
+|accountid=4259183|creationdate=2014-04-15 12:49:48.91|displayname=Techie Guy|downvotes=0|id=258839|lastaccessdate=2014-04-15 12:49:48.91|location=India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://www.healthsupplementreview.com/rejuvena-cream-reviews/" rel="nofollow noreferrer"&gt;&lt;strong&gt;Rejuvena cream&lt;/strong&gt;&lt;/a&gt; can successfully eliminate the dark circles from the skin around the eyes. Most of the rejuvena cream reviews state that you will get a clear face with no dark spots just within a few days. To get more info visit here: &lt;a href="http://www.healthsupplementreview.com/rejuvena-cream-reviews/" rel="nofollow noreferrer"&gt;&lt;strong&gt;
+    aboutme=&lt;p&gt;Professional developer and software architect. Yes, people pay me for this stuff; don't expect the same level of service for free.&lt;/p&gt;
+&lt;p&gt;I like code that's explicit and well-structured more than code that's clever and concise. That probably goes with my tendency to use more words than I need to in sentences like this one which is still going on for some reason.&lt;/p&gt;
+&lt;p&gt;Developer in PHP, and occasionally a developer of PHP (although my C skills have plenty of room for
+    aboutme=|accountid=7569941|creationdate=2016-01-04 15:47:45.783|displayname=user312936|downvotes=0|id=312936|lastaccessdate=2016-08-29 08:57:43.94|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Extensive hands on experience in software architecture, design and development for highly salable and available application. &lt;br/&gt;&lt;/p&gt;
+|accountid=362377|creationdate=2012-11-27 06:13:16.25|displayname=Deepak Rohilla|downvotes=0|id=203031|lastaccessdate=2016-03-06 21:18:47.057|location=Noida, Uttar Pradesh, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1270351|creationdate=2012-02-22 20:30:01.62|displayname=Pinku|downvotes=0|id=179412|lastaccessdate=2012-02-22 21:00:18.753|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=122511|creationdate=2010-04-15 12:43:32.12|displayname=user146123|downvotes=0|id=146123|lastaccessdate=2010-04-15 12:43:32.12|location=|reputation=101|upvotes=0|views=29|
+    aboutme=|accountid=5370303|creationdate=2014-11-21 14:51:41.207|displayname=siva kumar|downvotes=0|id=275705|lastaccessdate=2014-11-21 14:51:41.207|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8202935|creationdate=2016-06-18 08:20:44.173|displayname=Dan Dan|downvotes=0|id=333003|lastaccessdate=2021-03-11 18:04:10.837|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=6929229|creationdate=2015-09-10 01:16:13.747|displayname=ashifmannan|downvotes=0|id=305122|lastaccessdate=2015-09-10 01:16:13.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://brightopen.eu/" rel="nofollow noreferrer"&gt;Bright Open&lt;/a&gt; for business&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pleasant experiences make life delightful. Painful experiences lead to growth.&lt;/p&gt;
+&lt;p&gt;~ Anthony de Mello&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=222918|creationdate=2016-03-28 18:29:43.57|displayname=Robert Cutajar|downvotes=0|id=320239|lastaccessdate=2021-12-09 19:44:37.063|location=Prague, Czechia|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=3808230|creationdate=2014-01-04 10:10:35.29|displayname=user246812|downvotes=0|id=246812|lastaccessdate=2014-01-04 10:35:10.617|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=9495439|creationdate=2016-10-22 22:03:01.5|displayname=Tanner Oliver|downvotes=0|id=342667|lastaccessdate=2016-10-22 22:03:01.5|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=429860|creationdate=2016-01-15 14:38:13.247|displayname=Richard Lalancette|downvotes=0|id=314148|lastaccessdate=2021-11-14 15:28:42.807|location=|reputation=101|upvotes=0|views=0|

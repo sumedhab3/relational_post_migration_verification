@@ -1,0 +1,55 @@
+Dataset: U_vs_U_R_trunc_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22118.4 ms
+  Heap growth   : 8254398432 B
+  RSS growth    : 7825559552 B
+
+=== VERIFIER COST ===
+  CPU time      : 29622.4 ms
+  Heap growth   : 6103545664 B
+  RSS growth    : 6088101888 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1738399608 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 127725 B
+    Round 2: src→ver 4666856 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31930
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31930)
+    aboutme=|accountid=1302072|creationdate=2012-03-06 10:16:50.587|displayname=Sus|downvotes=0|id=180678|lastaccessdate=2012-03-06 10:16:50.587|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2230375|creationdate=2020-05-22 03:38:32.45|displayname=Jam|downvotes=0|id=777374|lastaccessdate=2020-05-22 03:38:32.45|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13385401|creationdate=2021-01-09 19:06:38.553|displayname=Low|downvotes=0|id=919315|lastaccessdate=2022-06-24 04:48:17.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30041287|creationdate=2023-12-01 15:21:27.57|displayname=Man|downvotes=0|id=1440835|lastaccessdate=2023-12-02 02:46:11.75|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16719333|creationdate=2019-09-18 11:06:30.067|displayname=Jos|downvotes=0|id=612284|lastaccessdate=2019-09-18 11:06:30.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44812443|creationdate=2025-11-26 09:48:04.613|displayname=Ahm|downvotes=0|id=1841627|lastaccessdate=2025-11-26 09:48:04.613|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Für jeden medizinisch Anforderung, Butikox hat a breit Auswahl der Produkte. Wir bieten hoher Qualität Produkte mit der Vielfalt der Zahlungsmöglichkeiten auch die schnellste Lieferung is garantiert durch uns. Nimm Nutzen von unser umfangreiches Netzwerk und unser Fachwissen im Bereich des medizinischen und Praxisbedarfs wenn Sie Ihre medizinischen Produkte bei butikox zu einem günstigen Preis mit Sicherheit und Schnelligkeit kaufen.&lt;/p&gt;
+|accountid=26783731|creationdate=2022-10-31 10:21:01.383|displayname=But|downvotes=0|id=1278041|lastaccessdate=2022-10-31 10:21:01.383|location=Germany|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17894736|creationdate=2020-03-03 15:23:14.627|displayname=Sud|downvotes=0|id=716160|lastaccessdate=2020-03-03 15:23:14.627|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37548601|creationdate=2024-11-14 18:00:27.893|displayname=Aim|downvotes=0|id=1637342|lastaccessdate=2024-11-14 18:00:27.893|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30867636|creationdate=2024-06-19 17:35:55.287|displayname=LIA|downvotes=0|id=1532415|lastaccessdate=2024-06-19 17:35:55.287|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Looking for free online competitions in India? JGcompetitions.com is the right place for you! We offer a wide range of competitions, from writing contests to photography contests, with prizes that will surely excite you. Browse our website now and start participating in our competitions today.&lt;/p&gt;
+|accountid=26976277|creationdate=2022-11-18 16:32:46.737|displayname=JGC|downvotes=0|id=1287716|lastaccessdate=2022-11-18 16:32:46.737|location=india|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6533881|creationdate=2015-06-26 18:08:09.957|displayname=Sir|downvotes=0|id=297572|lastaccessdate=2015-06-26 18:08:09.957|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer since October 2011. Working on Django projects. Beginner in using HTML, CSS, JavaScript and jQuery. Also interested in networking.&lt;/p&gt;
+|accountid=1103144|creationdate=2012-09-10 06:15:58.247|displayname=aru|downvotes=0|id=195401|lastaccessdate=2024-04-06 12:12:30.897|location=Mayiladuthurai, Tamil Nadu, India|reputation=153|upvotes=5|views=24|
+    aboutme=|accountid=13481766|creationdate=2021-01-15 08:22:22.66|displayname=Dáv|downvotes=0|id=922785|lastaccessdate=2021-01-15 08:22:22.66|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27169810|creationdate=2022-12-16 18:39:33.223|displayname=Ram|downvotes=0|id=1301176|lastaccessdate=2022-12-16 18:39:33.223|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Atlassian Solution Partner based in Santiago, Chile.&lt;/p&gt;
+|accountid=4667082|creationdate=2018-05-28 20:05:05.623|displayname=Ado|downvotes=0|id=392171|lastaccessdate=2018-06-18 22:59:22.947|location=Santiago, Chile|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40902912|creationdate=2025-03-22 07:39:51.353|displayname=Gra|downvotes=0|id=1721423|lastaccessdate=2025-03-22 07:39:51.353|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22239929|creationdate=2021-07-21 18:34:32.19|displayname=Bet|downvotes=0|id=1038711|lastaccessdate=2021-07-21 18:34:32.19|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19011387|creationdate=2020-07-06 18:37:53.683|displayname=und|downvotes=0|id=807577|lastaccessdate=2022-05-30 21:41:29.507|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26741593|creationdate=2022-11-02 20:17:16.927|displayname=sal|downvotes=0|id=1279407|lastaccessdate=2022-11-02 21:28:43.207|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm a very good self taught iOS developer, i have a strong passion towards iOS mobile Development, i do not mind spending hours and days solving a bug knowing how good it Will feel the moment it i get it solved.&lt;/p&gt;
+&lt;p&gt;I do have several bullet points on my check list, which includes: -Learning new techniques. -Design patterns. -New technologies.&lt;/p&gt;
+|accountid=11723128|creationdate=2020-01-26 10:02:30.67|displayname=San|downvotes=0|id=692884|lastaccessdate=2020-01-26 10:02:30.67|location=Amman, Amman Governorate, Jordan|reputation=101|upvotes=0|views=0|

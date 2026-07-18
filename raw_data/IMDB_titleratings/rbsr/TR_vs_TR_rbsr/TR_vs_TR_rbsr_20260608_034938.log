@@ -1,0 +1,26 @@
+Dataset: TR_vs_TR [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 3443.95 ms
+  Heap growth   : 229015872 B
+  RSS growth    : 218595328 B
+
+=== VERIFIER COST ===
+  CPU time      : 3495.62 ms
+  Heap growth   : 228133152 B
+  RSS growth    : 213843968 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 37 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

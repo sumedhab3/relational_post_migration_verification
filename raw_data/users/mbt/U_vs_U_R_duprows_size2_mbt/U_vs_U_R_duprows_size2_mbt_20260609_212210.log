@@ -1,0 +1,52 @@
+Dataset: U_vs_U_R_duprows_size2 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 14235.4 ms
+  Heap growth   : 842463872 B
+  RSS growth    : 849731584 B
+
+=== VERIFIER COST ===
+  CPU time      : 14022.4 ms
+  Heap growth   : 786169360 B
+  RSS growth    : 786300928 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 62420101 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 61656 B
+    Round 1: src→ver 60261293 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=19142242|creationdate=2020-07-23 10:43:48.517|displayname=Elif Mürvet Gürsel|downvotes=0|id=818045|lastaccessdate=2020-07-23 16:40:52.82|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Confortonline.es es una empresa especializada en la venta de colchones y productos para el descanso. Aquí podràs encontrar los mejores complementos para tu hogar como bases y canapés, colchones, almohadas, sofás, e incluso muebles auxiliares.&lt;/p&gt;
+&lt;p&gt;Confortonline.es cuenta con más de 25 años de experiencia en el mundo del descanso y los muebles para el hogar. Formado por grandes profesionales que, en un momento dado, ayudarán a decidir por un determinado producto basado en la experiencia.&lt;/p&gt;
+&lt;p&gt;En Confort Online todos los tipos de bases y canapés de altísima calidad con los precios más baratos. En nuestra tienda podrás encotrar los colchones de alta calidad con los precios más competitivos del sector. También comercializamos almohadas de las mejores marcas y te aconsejamos para que encuentres la que se adapta a tus necesidades. Como no en nuestra tienda no podía faltar el rey del hogar en cuanto a descanso se refiere al sofá.&lt;/p&gt;
+&lt;p&gt;Disponemos de una gran variedad de sofás y sillones adaptados a la necesidad de cada casa.&lt;/p&gt;
+|accountid=20237284|creationdate=2020-12-17 06:48:55.857|displayname=confortonline|downvotes=0|id=905869|lastaccessdate=2020-12-17 06:48:55.857|location=Spain|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40546414|creationdate=2025-02-28 09:04:55.92|displayname=Filip Kafantaris|downvotes=0|id=1708901|lastaccessdate=2025-02-28 11:50:36.623|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40346843|creationdate=2025-02-20 23:12:49.607|displayname=Chikhoui Dz|downvotes=0|id=1703829|lastaccessdate=2025-02-20 23:12:49.607|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32211601|creationdate=2024-05-12 20:37:12.893|displayname=Sssaj|downvotes=0|id=1511323|lastaccessdate=2024-05-12 20:37:12.893|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28279550|creationdate=2023-04-12 19:32:02.78|displayname=Yorai1212|downvotes=0|id=1353188|lastaccessdate=2023-09-04 21:34:33.577|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32020055|creationdate=2024-05-02 00:35:22.867|displayname=Bali Khan|downvotes=0|id=1505991|lastaccessdate=2024-05-02 00:35:22.867|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18737474|creationdate=2020-10-06 14:11:54.877|displayname=Aryman Deshwal|downvotes=0|id=862360|lastaccessdate=2023-07-11 05:44:08.88|location=|reputation=1|upvotes=0|views=16|
+    aboutme=|accountid=22211081|creationdate=2021-07-14 19:37:17.903|displayname=Ray Perlner|downvotes=0|id=1035241|lastaccessdate=2021-07-14 19:37:17.903|location=|reputation=101|upvotes=0|views=9|
+    aboutme=|accountid=15810278|creationdate=2019-04-24 21:17:01.677|displayname=Gutter Made|downvotes=0|id=520851|lastaccessdate=2019-04-24 21:17:01.677|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22343177|creationdate=2021-07-30 15:58:48.423|displayname=Creeping Flame|downvotes=0|id=1045304|lastaccessdate=2021-07-30 17:13:05.353|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27024813|creationdate=2022-11-24 10:36:25.203|displayname=Tamil|downvotes=0|id=1290656|lastaccessdate=2022-11-24 10:36:25.203|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21060228|creationdate=2021-03-28 10:33:21.517|displayname=Annabia|downvotes=0|id=969335|lastaccessdate=2021-03-28 10:33:21.517|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37137606|creationdate=2024-11-01 20:28:03.96|displayname=Silverio L Chavez|downvotes=0|id=1628459|lastaccessdate=2024-11-01 20:28:03.96|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33459305|creationdate=2024-07-01 16:25:17.277|displayname=Mark Jules Escober|downvotes=0|id=1541714|lastaccessdate=2024-07-01 16:25:17.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25108103|creationdate=2022-04-26 21:23:47.813|displayname=Shri Ram Kol|downvotes=0|id=1185924|lastaccessdate=2022-04-26 21:23:47.813|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22732400|creationdate=2022-04-22 02:48:59.027|displayname=Youssef NIA|downvotes=0|id=1183651|lastaccessdate=2022-11-19 17:40:10.193|location=warsaw, Poland|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19257301|creationdate=2020-08-10 06:47:16.253|displayname=Udhav|downvotes=0|id=829320|lastaccessdate=2020-08-10 06:47:16.253|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29857885|creationdate=2023-11-27 09:53:25.283|displayname=nancy garcia|downvotes=0|id=1439087|lastaccessdate=2024-11-07 12:18:20.203|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38189803|creationdate=2024-12-05 15:26:38.757|displayname=NG99_|downvotes=0|id=1651831|lastaccessdate=2024-12-05 15:26:38.757|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45181554|creationdate=2026-01-03 08:54:36.933|displayname=ABDULAZIZ ALQAHTANI|downvotes=0|id=1858411|lastaccessdate=2026-01-03 08:54:36.933|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,57 @@
+Dataset: U_vs_U_R_duprows_size0
+
+=== SOURCE COST ===
+  CPU time      : 14369.7 ms
+  Heap growth   : 736247952 B
+  RSS growth    : 741404672 B
+
+=== VERIFIER COST ===
+  CPU time      : 14195.7 ms
+  Heap growth   : 701815200 B
+  RSS growth    : 750649344 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=Kawika Mahi|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=DragonDealz123|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32798394|creationdate=2024-08-22 12:45:31.99|displayname=Tia Milicevic|downvotes=0|id=1578876|lastaccessdate=2024-08-22 12:45:31.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34502318|creationdate=2024-08-01 17:12:15.023|displayname=Biruk Tesfa|downvotes=0|id=1564573|lastaccessdate=2024-08-01 17:12:15.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Plumbing installations are categorized into underground rough-in, aboveground rough-in phases, and the finishing phase. &lt;a href="https://profixersdubai.com/plumbing-repair/" rel="nofollow noreferrer"&gt;Professional Plumbers Dubai&lt;/a&gt; The underground rough-in phase requires the plumbing company to locate the plumbing systems that connect the building systems to the public systems. The majority of the plumbing installations are done at the aboveground rough-in phase. These installations include showers, bathtubs, and water line installation. &lt;a href="https://profixersdubai.com/water-heater-repair/" rel="nofollow noreferrer"&gt;Water Heater Repair Dubai&lt;/a&gt; The finishing phase involves checking leakages on appliances and fixtures. Replacement is done for damaged pipes.&lt;/p&gt;
+|accountid=25560601|creationdate=2024-07-11 08:04:02.813|displayname=profixersdubai|downvotes=0|id=1549007|lastaccessdate=2024-07-11 08:04:02.813|location=Dubai|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39738364|creationdate=2025-01-30 03:46:25.523|displayname=Jenni Rivera|downvotes=0|id=1688886|lastaccessdate=2025-01-30 03:46:25.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31474269|creationdate=2025-10-09 05:37:05.45|displayname=user24297021|downvotes=0|id=1819633|lastaccessdate=2025-10-09 05:37:05.45|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39626343|creationdate=2025-01-26 09:46:03.047|displayname=Faisal Khan|downvotes=0|id=1686246|lastaccessdate=2025-01-26 09:46:03.047|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=DFW Property Remedies|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14225458|creationdate=2021-02-24 22:19:39.433|displayname=Ahmed Hisham إبن هشام|downvotes=0|id=948547|lastaccessdate=2021-02-24 22:19:39.433|location=Egypt|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28943505|creationdate=2023-07-05 08:22:49.297|displayname=Riya meghnani |downvotes=0|id=1385659|lastaccessdate=2023-07-26 04:41:22.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7657139|creationdate=2020-11-25 12:41:59.393|displayname=Trang Le|downvotes=0|id=892781|lastaccessdate=2020-11-27 00:28:46.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19081488|creationdate=2020-07-30 01:06:52.793|displayname=Sam Cho|downvotes=0|id=822073|lastaccessdate=2020-07-30 04:24:25.257|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=learner|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone :&lt;/strong&gt; +1 903-226-7637&lt;/p&gt;
+&lt;p&gt;Kilgore Foundation Repair, local Kilgore, TX, foundation repair contractors. Hire us for your cement slabs, piers and beams, house leveling, and more. While many homeowners can address repair items alone, not everything works as DIY projects. When you need foundation repair, it’s best to leave it to the experts. You might think a hunk of cement would stay in good condition year after year. However, clay soil, severe thunderstorms, uneven settling, and more, can cause many structural issues. It takes a professional team of repair service contractors to keep your home working well. Whether your house has crawlspaces, wood beams, concrete slabs, and more, we can help. See why more residents pick Kilgore Foundation Repair. Call 903-226-7637.&lt;/p&gt;
+|accountid=22175039|creationdate=2021-12-20 14:07:33.85|displayname=kilgorefoundationrepair|downvotes=0|id=1119359|lastaccessdate=2021-12-20 14:07:33.85|location=505 Danville Rd, Kilgore, TX 75662, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15345142|creationdate=2019-02-16 09:23:37.51|displayname=aryhyorris|downvotes=0|id=477104|lastaccessdate=2019-02-16 09:23:37.51|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18561609|creationdate=2020-05-13 17:30:32.067|displayname=Manticore|downvotes=0|id=771170|lastaccessdate=2020-05-13 17:30:32.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8858721|creationdate=2018-11-30 17:29:24.35|displayname=CircaOwl|downvotes=0|id=427120|lastaccessdate=2021-03-06 23:04:26.917|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13972243|creationdate=2023-09-06 13:16:06.36|displayname=Hardik Vekariya|downvotes=0|id=1408744|lastaccessdate=2023-10-31 19:34:55.533|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2920850|creationdate=2021-01-09 08:51:02.437|displayname=ZixMatrix|downvotes=0|id=919038|lastaccessdate=2021-01-09 08:51:02.437|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=18917672|creationdate=2020-06-24 00:14:04.137|displayname=kiek|downvotes=0|id=799608|lastaccessdate=2020-06-24 00:35:06.373|location=|reputation=1|upvotes=0|views=0|

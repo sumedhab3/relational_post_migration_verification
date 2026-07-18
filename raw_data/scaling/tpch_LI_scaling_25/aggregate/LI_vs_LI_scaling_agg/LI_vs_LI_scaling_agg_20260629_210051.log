@@ -1,0 +1,26 @@
+Dataset: LI_vs_LI_scaling [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 898944 ms
+  Heap growth   : 897536 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 852509 ms
+  Heap growth   : 12848 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1262 B
+  Per-round breakdown:
+    Round 0: src→ver 1262 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

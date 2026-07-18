@@ -1,0 +1,53 @@
+Dataset: U_vs_U_C_trunc_size5
+
+=== SOURCE COST ===
+  CPU time      : 14367.9 ms
+  Heap growth   : 1143456752 B
+  RSS growth    : 1107345408 B
+
+=== VERIFIER COST ===
+  CPU time      : 14406.7 ms
+  Heap growth   : 1018477392 B
+  RSS growth    : 944504832 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 162014488 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 3803660 B
+    Round 1: src→ver 138535360 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 950914
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (950914)
+    aboutme=&lt;p&gt;I'm a computer science student, with some experience in c++, python, and autohotkey&lt;/p&gt;
+|accountid=301518|creationdate=2011-02-09 06:44:50.047|displayname=Joh|downvotes=0|id=157030|lastaccessdate=2024-11-10 04:35:48.803|location=Texas|reputation=1|upvotes=0|views=34|
+    aboutme=|accountid=301516|creationdate=2011-02-09 06:10:23.133|displayname=Daz|downvotes=0|id=157028|lastaccessdate=2025-10-10 17:10:29.467|location=|reputation=141|upvotes=1|views=17|
+    aboutme=|accountid=240193|creationdate=2011-02-08 20:33:35.577|displayname=Nub|downvotes=0|id=157010|lastaccessdate=2019-07-29 19:41:25.747|location=New York, NY|reputation=167|upvotes=0|views=29|
+    aboutme=|accountid=241195|creationdate=2011-02-08 16:57:57.343|displayname=yiy|downvotes=0|id=157001|lastaccessdate=2011-02-08 16:57:57.343|location=|reputation=1|upvotes=0|views=22|
+    aboutme=|accountid=94477|creationdate=2011-02-08 13:33:53.743|displayname=Ala|downvotes=1|id=156997|lastaccessdate=2021-05-09 00:40:39.71|location=Malaysia|reputation=295|upvotes=9|views=78|
+    aboutme=|accountid=265642|creationdate=2011-02-08 04:25:35.507|displayname=use|downvotes=0|id=156973|lastaccessdate=2024-07-25 16:58:06.16|location=|reputation=21|upvotes=0|views=43|
+    aboutme=|accountid=141276|creationdate=2011-02-06 12:21:42.38|displayname=Aat|downvotes=0|id=156913|lastaccessdate=2013-06-14 00:52:08.963|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=290969|creationdate=2011-02-06 10:53:19.937|displayname=Ant|downvotes=0|id=156910|lastaccessdate=2022-03-09 09:38:43.007|location=Earth|reputation=101|upvotes=13|views=0|
+    aboutme=&lt;p&gt;Kentico Developer at TrueLime, Netherlands&lt;/p&gt;
+|accountid=236026|creationdate=2011-02-05 21:28:53.357|displayname=dva|downvotes=0|id=156892|lastaccessdate=2015-09-21 08:34:25.23|location=Netherlands|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Seth Vargo is a Distinguished Software Engineer at Google. Previously he worked at HashiCorp, Chef Software, CustomInk, and some Pittsburgh-based startups. He is the author of Learning Chef and is passionate about reducing inequality in technology. When he is not writing, working on open source, teaching, or speaking at conferences, Seth advises non-profits.&lt;/p&gt;
+|accountid=151696|creationdate=2011-02-05 20:05:33.663|displayname=set|downvotes=0|id=156888|lastaccessdate=2025-11-24 16:44:10.963|location=Pittsburgh, PA, United States|reputation=101|upvotes=1|views=60|
+    aboutme=|accountid=298329|creationdate=2011-02-05 11:05:30.447|displayname=use|downvotes=0|id=156873|lastaccessdate=2011-02-05 11:05:30.447|location=|reputation=1|upvotes=0|views=53|
+    aboutme=|accountid=293017|creationdate=2011-02-05 06:59:45.36|displayname=kri|downvotes=0|id=156869|lastaccessdate=2011-02-07 00:58:17.123|location=|reputation=1|upvotes=0|views=33|
+    aboutme=|accountid=272918|creationdate=2011-02-04 22:01:02.9|displayname=The|downvotes=0|id=156854|lastaccessdate=2011-02-04 22:01:02.9|location=|reputation=1|upvotes=0|views=23|
+    aboutme=|accountid=278218|creationdate=2011-02-04 21:48:32.167|displayname=Mar|downvotes=0|id=156853|lastaccessdate=2021-10-02 20:33:34.233|location=Denmark|reputation=111|upvotes=0|views=38|
+    aboutme=|accountid=505580|creationdate=2011-02-04 20:37:31.693|displayname=use|downvotes=0|id=156848|lastaccessdate=2011-02-04 20:55:31.157|location=|reputation=11|upvotes=0|views=78|
+    aboutme=|accountid=52509|creationdate=2011-02-04 12:01:56.173|displayname=Mar|downvotes=0|id=156827|lastaccessdate=2011-04-20 16:46:41.373|location=|reputation=1|upvotes=0|views=22|
+    aboutme=&lt;p&gt;Java developer&lt;/p&gt;
+|accountid=246003|creationdate=2011-02-04 06:24:43.71|displayname=Jav|downvotes=0|id=156811|lastaccessdate=2016-12-21 10:27:59.32|location=Munich, Germany|reputation=101|upvotes=0|views=36|
+    aboutme=|accountid=1551|creationdate=2011-02-03 22:35:55.2|displayname=IDi|downvotes=0|id=156798|lastaccessdate=2023-07-25 17:31:50.957|location=St. Louis, MO|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=74423|creationdate=2011-02-03 17:41:29.343|displayname=cez|downvotes=0|id=156788|lastaccessdate=2024-09-27 12:35:45.783|location=|reputation=111|upvotes=2|views=23|
+    aboutme=&lt;p&gt;Learning, learning, learning&lt;/p&gt;
+|accountid=21797|creationdate=2011-02-03 16:59:21.483|displayname=Elb|downvotes=0|id=156785|lastaccessdate=2017-09-27 13:12:16.1|location=Bonn, Germany|reputation=101|upvotes=0|views=24|
+    aboutme=|accountid=142229|creationdate=2011-02-03 15:03:39.99|displayname=Rob|downvotes=0|id=156779|lastaccessdate=2011-02-03 15:03:39.99|location=Newcastle upon Tyne, United Kingdom|reputation=101|upvotes=0|views=5|

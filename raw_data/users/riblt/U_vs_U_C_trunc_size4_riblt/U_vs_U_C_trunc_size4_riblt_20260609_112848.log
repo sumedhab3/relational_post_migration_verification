@@ -1,0 +1,75 @@
+Dataset: U_vs_U_C_trunc_size4 [RIBLT chunkSize=100000 maxSymbols=6000000]
+
+=== SOURCE COST ===
+  CPU time      : 16285 ms
+  Heap growth   : 890670384 B
+  RSS growth    : 862998528 B
+
+=== VERIFIER COST ===
+  CPU time      : 17996.4 ms
+  Heap growth   : 885263280 B
+  RSS growth    : 842510336 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 65427490 B
+  Per-round breakdown:
+    Round 0: src→ver 2400005 B, ver→src 1 B
+    Round 1: src→ver 2400005 B, ver→src 1 B
+    Round 2: src→ver 2400005 B, ver→src 1 B
+    Round 3: src→ver 2400005 B, ver→src 1 B
+    Round 4: src→ver 2400005 B, ver→src 1259805 B
+    Round 5: src→ver 52167656 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 314950
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (314950)
+    aboutme=|accountid=2884819|creationdate=2013-07-07 20:04:32.187|displayname=Ste|downvotes=0|id=228469|lastaccessdate=2014-10-21 20:14:26.933|location=|reputation=219|upvotes=1|views=148|
+    aboutme=|accountid=7585671|creationdate=2016-01-06 23:44:20.803|displayname=use|downvotes=0|id=313084|lastaccessdate=2016-02-16 05:40:26.25|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;UNIX noob, enterprise storage expert&lt;/p&gt;
+|accountid=939232|creationdate=2014-05-28 01:14:36.51|displayname=Bas|downvotes=0|id=261210|lastaccessdate=2021-01-08 17:56:20.757|location=|reputation=155|upvotes=1|views=67|
+    aboutme=|accountid=3819034|creationdate=2014-01-07 03:58:45.247|displayname=dis|downvotes=0|id=247040|lastaccessdate=2022-10-22 12:44:44.343|location=Sydney|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Lets say Hi here&lt;/p&gt;
+&lt;p&gt;nutandevjoshi@gmail.com&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/nutandevjoshi" rel="nofollow noreferrer"&gt;https://github.com/nutandevjoshi&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Not much active these days on S.O.&lt;/p&gt;
+|accountid=4044682|creationdate=2015-02-01 12:56:14.347|displayname=Pra|downvotes=3|id=281826|lastaccessdate=2024-06-12 11:10:29.317|location=Bangalore, India|reputation=413|upvotes=151|views=151|
+    aboutme=|accountid=1593829|creationdate=2013-07-11 06:53:12.083|displayname=Pri|downvotes=0|id=227945|lastaccessdate=2017-10-13 18:27:59.033|location=Mumbai|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=4299742|creationdate=2014-04-09 05:21:55.75|displayname=use|downvotes=0|id=258163|lastaccessdate=2014-04-09 05:21:55.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1072514|creationdate=2013-06-05 08:49:54.497|displayname=Sis|downvotes=0|id=224462|lastaccessdate=2015-10-22 13:01:04.447|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Software developer &amp;amp; human.&lt;/p&gt;
+|accountid=159731|creationdate=2011-01-25 11:10:49.4|displayname=gus|downvotes=0|id=156251|lastaccessdate=2017-09-27 01:51:16.13|location=Ciudad del Este, Paraguay|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;a href="http://data.stackexchange.com/stackoverflow/query/775453/top-users-from-coimbatore" rel="nofollow noreferrer"&gt;Top users in Coimbatore&lt;/a&gt;&lt;/p&gt;
+|accountid=100112|creationdate=2012-02-24 08:50:51.167|displayname=Kum|downvotes=0|id=179527|lastaccessdate=2018-10-15 08:23:35.687|location=Coimbatore, India|reputation=101|upvotes=14|views=16|
+    aboutme=&lt;p&gt;Lead Software Engineer and Entrepreneur with over 19 years of technical experience&lt;/p&gt;
+|accountid=224325|creationdate=2012-06-09 02:58:12.217|displayname=pea|downvotes=0|id=187696|lastaccessdate=2013-09-30 13:23:16.07|location=UK|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=1344266|creationdate=2012-03-28 09:11:13.64|displayname=BHA|downvotes=0|id=182264|lastaccessdate=2012-03-28 09:11:13.64|location=|reputation=1|upvotes=0|views=17|
+    aboutme=|accountid=3098629|creationdate=2016-03-08 13:15:13.523|displayname=Jor|downvotes=0|id=318834|lastaccessdate=2021-06-03 01:45:24.437|location=CT, USA/JN, China|reputation=101|upvotes=4|views=0|
+    aboutme=|accountid=1412|creationdate=2009-08-12 14:46:56.983|displayname=xan|downvotes=1|id=133571|lastaccessdate=2021-06-22 18:07:05.253|location=Seattle, WA, United States|reputation=219|upvotes=7|views=54|
+    aboutme=|accountid=8813566|creationdate=2016-07-14 22:23:07.12|displayname=All|downvotes=0|id=335126|lastaccessdate=2016-09-07 21:37:26.157|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=4968620|creationdate=2014-09-01 12:26:50.007|displayname=Fer|downvotes=0|id=269732|lastaccessdate=2023-05-17 07:00:32.28|location=Hangzhou, China|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Folk musician who happens to work in IT to pay the bills. :-)&lt;/p&gt;
+|accountid=400683|creationdate=2015-01-09 14:51:00.083|displayname=Ame|downvotes=0|id=280459|lastaccessdate=2023-11-11 03:13:43.667|location=Ghent, Belgium|reputation=141|upvotes=0|views=41|
+    aboutme=|accountid=544324|creationdate=2013-04-20 12:05:13.23|displayname=Hep|downvotes=0|id=219806|lastaccessdate=2022-09-27 07:23:38.777|location=France|reputation=101|upvotes=1|views=2|
+    aboutme=&lt;p&gt;Learned that stuff using punchcards on a /370
+p-bauer-schriesheim@t-online.de&lt;/p&gt;
+|accountid=2011408|creationdate=2012-11-08 19:32:26.813|displayname=pbh|downvotes=0|id=201613|lastaccessdate=2019-07-10 20:09:36.52|location=Heidelberg, Germany|reputation=101|upvotes=0|views=9|
+    aboutme=&lt;p&gt;I love developing applications and Learning new Algorithms and Data structures. Engineering is a art, and you will love it once you see the beauty in engineering.&lt;/p&gt;
+|accountid=2392894|creationdate=2014-01-03 22:16:40.287|displayname=use|downvotes=0|id=246774|lastaccessdate=2020-01-28 16:46:47.383|location=Chennai, Tamil Nadu, India|reputation=101|upvotes=1|views=3|
+    aboutme=&lt;p&gt;I have been affected to computers ever since I first did get my hands on an old Windows 3.11 machine at the age of 8. Well, let's say starting then I always tried to expand my knowledge. While I still am not a typical wizard at some topic, I believe I have collected a fair amount of knowledge over various areas. &lt;/p&gt;
+
+&lt;p&gt;These includes all of the three major desktop operating systems being used those days (with Windows being the least favored one and all Linux distributions counted as one single systems), as well as quite a lot of programming languages. &lt;/p&gt;
+
+&lt;p&gt;In my later years I decided to study mathematics, which helped me to sharpen my logical reasoning and develop a toolset of problem solving methods.&lt;/p&gt;
+
+&lt;p&gt;In 2011 I finished my M. Sc. in Maths and started working as a data- and process analyst at one of Germany's major companies. &lt;/p&gt;
+
+&lt;p&gt;In parallel I am working part-time on my PhD, researching one practical application for B-Splines and the methods that can be used for that. &lt;/p&gt;
+
+&lt;p&gt;Right now the languages and applications I use frequently are MATLAB, R and C++, as well as LaTeX, if one wants to call that a programming language (well, it's Turing-complete, isn't it?). Furthermore, I started getting used to Emacs and loving it - here, though, I'm only scratching on the surface.&lt;/p&gt;
+|accountid=296382|creationdate=2012-05-05 12:58:30.71|displayname=Thi|downvotes=0|id=185139|lastaccessdate=2018-11-01 11:03:10.417|location=Giessen, Germany|reputation=131|upvotes=9|views=7|

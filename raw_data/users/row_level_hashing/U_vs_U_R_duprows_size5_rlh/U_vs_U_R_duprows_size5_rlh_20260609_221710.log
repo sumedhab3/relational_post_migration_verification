@@ -1,0 +1,55 @@
+Dataset: U_vs_U_R_duprows_size5 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12694.9 ms
+  Heap growth   : 659930208 B
+  RSS growth    : 672083968 B
+
+=== VERIFIER COST ===
+  CPU time      : 16461.7 ms
+  Heap growth   : 824243088 B
+  RSS growth    : 804667392 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=&lt;p&gt;We are a business focused on production &amp;amp; supply of plant protection, pest control, plant nutrition, soil, water management &amp;amp; biological products.
+Indigo Specialty Products is a privately-owned Australian manufacturer and distributor of plant protection, pest control, plant nutrition, soil &amp;amp; water management &amp;amp; biological products. Specialising in Australasian Specialty and niche horticultural markets, including Turf &amp;amp; Amenity, Nursery Production, Industrial Vegetation Management, Aquatics, Pest Control and Consumer Home Garden &amp;amp; Pest Management.&lt;/p&gt;
+|accountid=29507234|creationdate=2023-10-04 11:31:28.783|displayname=indigo specialty|downvotes=0|id=1418952|lastaccessdate=2023-10-05 04:22:50.747|location=3-49 Donaldson Rd Rocklea Queensland  Australia 4106|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19829526|creationdate=2020-10-28 14:32:37.637|displayname=NIKHIL CHAWARE|downvotes=0|id=876439|lastaccessdate=2020-10-28 14:32:37.637|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15132588|creationdate=2021-01-15 14:38:39.613|displayname=Trung Kien Tran|downvotes=0|id=923005|lastaccessdate=2023-03-23 07:30:33.527|location=Somewhere on the Earth|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=18859138|creationdate=2020-06-16 13:36:23.723|displayname=Sandeep Yadav|downvotes=0|id=794465|lastaccessdate=2020-06-16 13:36:23.723|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39513220|creationdate=2025-01-22 12:06:19.943|displayname=Johamin Mauyag|downvotes=0|id=1683592|lastaccessdate=2025-01-22 12:06:19.943|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13950137|creationdate=2018-11-15 11:52:50.38|displayname=inamedrecson|downvotes=0|id=417373|lastaccessdate=2018-11-15 11:52:50.38|location=Davao City, Davao del Sur, Philippines|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30491739|creationdate=2024-02-08 16:59:48.23|displayname=Gaber A Fouda|downvotes=0|id=1466234|lastaccessdate=2024-02-08 16:59:48.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32394789|creationdate=2024-05-21 08:56:57.413|displayname=Ukasha|downvotes=0|id=1515647|lastaccessdate=2024-05-21 08:56:57.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33506568|creationdate=2024-07-02 16:33:35.477|displayname=catarina oliveira|downvotes=0|id=1542564|lastaccessdate=2024-07-02 16:33:35.477|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22860516|creationdate=2021-09-25 23:59:50.857|displayname=Aritesco|downvotes=0|id=1075632|lastaccessdate=2021-09-25 23:59:50.857|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone&lt;/strong&gt;: (02) 9665 5478&lt;/p&gt;
+&lt;p&gt;Coogee Wine Room is Coogee’s barefoot wine bar, a space where locals and visitors can come together to drink and eat amongst friends. With more than 400 wines from around the world on the list and a Mediterranean-inspired menu of small and shared plates, there is something for everyone.&lt;/p&gt;
+&lt;p&gt;Local owners Tom Hardwick and Michelle Morales have created a venue that marries the charm of great European wine bars with the convivial atmosphere you want from your neighbourhood bar, right in the heart of the stunning Coogee Beach.&lt;/p&gt;
+|accountid=21556335|creationdate=2021-05-11 05:01:13.93|displayname=Coogee Wine Room|downvotes=0|id=996848|lastaccessdate=2021-05-11 05:01:13.93|location=222 Coogee Bay Road, Coogee NSW 2034, Australia|reputation=1|upvotes=0|views=22|
+    aboutme=|accountid=27911603|creationdate=2023-03-01 17:49:27.873|displayname=Ramone Windon|downvotes=0|id=1333946|lastaccessdate=2023-03-01 17:49:27.873|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26462519|creationdate=2022-09-27 19:32:06.613|displayname=ناصر محمد|downvotes=0|id=1261602|lastaccessdate=2022-09-28 06:02:43.333|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34398935|creationdate=2024-07-28 15:19:42.903|displayname=Luisgerardo Metzger|downvotes=0|id=1561562|lastaccessdate=2024-07-28 15:19:42.903|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Reddy Anna online book:&lt;/p&gt;
+&lt;p&gt;Reddy Anna online book refers to the unique identification number or identity card associated with individuals who bear the name &amp;quot;Reddy Anna&amp;quot;. It can be used to establish their identity in various official and informal settings.&lt;/p&gt;
+|accountid=30384371|creationdate=2024-01-23 04:46:24.283|displayname=reddyannaid235|downvotes=0|id=1459984|lastaccessdate=2024-01-23 04:46:24.283|location=delhi|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42177795|creationdate=2025-05-25 02:03:30.307|displayname=Frezer Tsedalu|downvotes=0|id=1756787|lastaccessdate=2025-05-25 02:03:30.307|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2575453|creationdate=2019-10-08 18:42:09.997|displayname=user2233260|downvotes=0|id=625762|lastaccessdate=2019-10-08 18:42:09.997|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25416841|creationdate=2022-05-29 04:12:41.367|displayname=Awesome_guy345|downvotes=0|id=1201264|lastaccessdate=2022-05-29 04:12:41.367|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21113029|creationdate=2021-03-31 08:44:56.197|displayname=Zhainaqova Yenlik|downvotes=0|id=971206|lastaccessdate=2021-03-31 08:44:56.197|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24293552|creationdate=2024-07-22 03:52:01.657|displayname=gxono|downvotes=0|id=1556871|lastaccessdate=2025-11-06 01:49:13.713|location=Santa Fe, Argentina.|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=26706247|creationdate=2023-02-19 18:59:49.99|displayname=Willie Joseph|downvotes=0|id=1329267|lastaccessdate=2023-02-19 18:59:49.99|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,46 @@
+Dataset: ntaxi_vs_ntaxi_R_missingrow_size5 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 71450.7 ms
+  Heap growth   : 895680 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 59468 ms
+  Heap growth   : 13280 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 505 B
+  Per-round breakdown:
+    Round 0: src→ver 505 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 20
+  False negatives : 3824695
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (20)
+    __CHECKSUM_MISMATCH__:dropoff_latitude
+    __CHECKSUM_MISMATCH__:dropoff_longitude
+    __CHECKSUM_MISMATCH__:extra
+    __CHECKSUM_MISMATCH__:fare_amount
+    __CHECKSUM_MISMATCH__:id
+    __CHECKSUM_MISMATCH__:improvement_surcharge
+    __CHECKSUM_MISMATCH__:mta_tax
+    __CHECKSUM_MISMATCH__:passenger_count
+    __CHECKSUM_MISMATCH__:payment_type
+    __CHECKSUM_MISMATCH__:pickup_latitude
+    __CHECKSUM_MISMATCH__:pickup_longitude
+    __CHECKSUM_MISMATCH__:ratecodeid
+    __CHECKSUM_MISMATCH__:store_and_fwd_flag
+    __CHECKSUM_MISMATCH__:tip_amount
+    __CHECKSUM_MISMATCH__:tolls_amount
+    __CHECKSUM_MISMATCH__:total_amount
+    __CHECKSUM_MISMATCH__:tpep_dropoff_datetime
+    __CHECKSUM_MISMATCH__:tpep_pickup_datetime
+    __CHECKSUM_MISMATCH__:trip_distance
+    __CHECKSUM_MISMATCH__:vendorid

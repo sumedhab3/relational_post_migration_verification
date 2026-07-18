@@ -1,0 +1,27 @@
+Dataset: U_vs_U_R_pairduprows_size2 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 11710 ms
+  Heap growth   : 766396784 B
+  RSS growth    : 770416640 B
+
+=== VERIFIER COST ===
+  CPU time      : 13219 ms
+  Heap growth   : 779344032 B
+  RSS growth    : 805515264 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 4073917 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2057124 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 32616
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

@@ -1,0 +1,52 @@
+Dataset: U_vs_U_C_trunc_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 19261.8 ms
+  Heap growth   : 63859296 B
+  RSS growth    : 37113856 B
+
+=== VERIFIER COST ===
+  CPU time      : 18551.5 ms
+  Heap growth   : 40263104 B
+  RSS growth    : 136445952 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 31440008 B
+  Per-round breakdown:
+    Round 0: src→ver 31440008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 26230
+  False negatives : 1494
+  False positives : 4936
+  Negative predictive value       : 94.6%
+  Specificity          : 84.2%
+
+  Differing rows (27724)
+    aboutme=I like code. I write beer. |accountid=6646|creationdate=2010-06-23 15:23:11.147|displayname=kixx|downvotes=1|id=148213|lastaccessdate=2025-05-19 12:59:56.43|location=Romania|reputation=101|upvotes=4|views=3|
+    aboutme=LOL|accountid=44695|creationdate=2010-10-01 20:08:50.77|displayname=Billy Hamlin|downvotes=0|id=151920|lastaccessdate=2019-01-30 19:50:37.78|location=South Carolina|reputation=1|upvotes=0|views=29|
+    aboutme=&lt;p&gt;Devloper. Avoiding watermelons, asking questions, typing, semi-colons&lt;/p&gt;
+|accountid=77938|creationdate=2010-03-28 10:05:49.187|displayname=Paul D'Ambra|downvotes=0|id=145323|lastaccessdate=2021-10-19 10:27:32.217|location=Manchester|reputation=133|upvotes=7|views=36|
+    aboutme=|accountid=151535|creationdate=2010-06-17 01:45:42.91|displayname=Meteor|downvotes=0|id=147986|lastaccessdate=2019-03-16 09:39:29.77|location=China|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=1851|creationdate=2009-07-31 09:25:44.8|displayname=Remou|downvotes=20|id=132757|lastaccessdate=2017-03-15 11:00:31.613|location=|reputation=1656|upvotes=148|views=216|
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=168157|creationdate=2010-08-10 03:03:20.03|displayname=aemon|downvotes=0|id=149913|lastaccessdate=2010-08-10 03:03:20.03|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=18102|creationdate=2009-09-22 15:29:32.237|displayname=Patrick Harrington|downvotes=0|id=136252|lastaccessdate=2018-08-08 02:17:54.817|location=United States|reputation=101|upvotes=1|views=4|
+    aboutme=|accountid=5158|creationdate=2009-08-21 23:41:25.973|displayname=whatsisname|downvotes=3|id=134401|lastaccessdate=2024-02-25 06:44:33.853|location=Minnesota|reputation=101|upvotes=2|views=6|
+    aboutme=&lt;p&gt;This was previously empty, better write a few words.&lt;/p&gt;
+|accountid=33973|creationdate=2010-01-16 13:11:50.85|displayname=zz1433|downvotes=0|id=141957|lastaccessdate=2016-10-11 14:26:08.02|location=|reputation=101|upvotes=0|views=13|
+    aboutme=&lt;p&gt;Looking forward to learn more and more :)&lt;/p&gt;
+|accountid=138063|creationdate=2010-06-28 06:01:22.963|displayname=Prix|downvotes=8|id=148364|lastaccessdate=2021-07-27 11:22:49.723|location=Brazil|reputation=469|upvotes=28|views=133|
+    aboutme=&lt;p&gt;Please delete me.&lt;/p&gt;
+|accountid=50718|creationdate=2009-10-01 08:56:31.22|displayname=Anonymous|downvotes=0|id=136634|lastaccessdate=2012-05-11 19:48:59.69|location=|reputation=101|upvotes=146|views=320|
+    aboutme=|accountid=37009|creationdate=2009-11-04 22:13:11.03|displayname=Radek|downvotes=0|id=138401|lastaccessdate=2019-03-31 15:32:46.71|location=Victoria, BC, Canada|reputation=101|upvotes=4|views=3|
+    aboutme=|accountid=104668|creationdate=2010-05-06 21:51:08.22|displayname=themirror|downvotes=0|id=146857|lastaccessdate=2014-04-14 01:33:53.887|location=|reputation=189|upvotes=0|views=71|
+    aboutme=|accountid=14636|creationdate=2010-09-09 08:08:10.447|displayname=user151045|downvotes=0|id=151045|lastaccessdate=2010-09-09 08:08:10.447|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=158435|creationdate=2010-08-05 19:21:11.317|displayname=Tomasz Wysocki|downvotes=0|id=149700|lastaccessdate=2022-04-18 06:39:32.893|location=Warsaw, Poland|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=9152|creationdate=2009-10-25 15:08:43.763|displayname=Jason|downvotes=0|id=137813|lastaccessdate=2013-02-04 14:00:07.353|location=New York, NY|reputation=101|upvotes=3|views=3|
+    aboutme=|accountid=24956|creationdate=2010-09-23 23:43:45.51|displayname=Qerim Shahini|downvotes=0|id=151624|lastaccessdate=2019-05-10 01:23:29.823|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=74379|creationdate=2010-04-01 15:26:56.107|displayname=justkt|downvotes=17|id=145623|lastaccessdate=2022-11-01 17:33:53.367|location=|reputation=416|upvotes=437|views=85|
+    aboutme=&lt;p&gt;Northern Irish expatriate living and working near Philadelphia. I'm an Escalation Engineer at &lt;a href="https://www.yammer.com" rel="nofollow noreferrer"&gt;Yammer&lt;/a&gt; which is part of the Microsoft Office Division.&lt;/p&gt;
+|accountid=494|creationdate=2009-07-24 22:54:35.323|displayname=Brian Lyttle|downvotes=2|id=132259|lastaccessdate=2023-08-11 13:41:31.053|location=United States|reputation=198|upvotes=21|views=93|
+    aboutme=|accountid=36313|creationdate=2009-11-23 15:32:19.91|displayname=monkeylee|downvotes=0|id=139375|lastaccessdate=2009-11-23 16:30:55.553|location=|reputation=255|upvotes=0|views=6|

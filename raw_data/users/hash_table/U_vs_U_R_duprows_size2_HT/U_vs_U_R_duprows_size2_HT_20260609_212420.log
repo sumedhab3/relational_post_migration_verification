@@ -1,0 +1,67 @@
+Dataset: U_vs_U_R_duprows_size2
+
+=== SOURCE COST ===
+  CPU time      : 13820.6 ms
+  Heap growth   : 736248432 B
+  RSS growth    : 741113856 B
+
+=== VERIFIER COST ===
+  CPU time      : 14533.7 ms
+  Heap growth   : 707726096 B
+  RSS growth    : 755367936 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=42532280|creationdate=2025-06-14 03:54:51.413|displayname=tworky Chu|downvotes=0|id=1766284|lastaccessdate=2025-06-14 03:54:51.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Explore the exclusive world of Ashton Hawks with our diverse portfolio of luxury properties. Offering discreet, personalized real estate services in Hong Kong, Bangkok, and Vietnam, we cater to the discerning tastes of the ultra-affluent.&lt;/p&gt;
+&lt;p&gt;Services:&lt;/p&gt;
+&lt;p&gt;海外樓盤, 海外物業, 阿聯酋樓盤, 阿聯酋物業, 泰國樓盤, 泰國物業, 英國樓盤, 英國物業, 馬來西亞樓盤, 馬來西亞物業&lt;/p&gt;
+&lt;p&gt;Social Media:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.facebook.com/AshtonHawksLuxuryProperties/" rel="nofollow noreferrer"&gt;https://www.facebook.com/AshtonHawksLuxuryProperties/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/ashton_hawks_hk/" rel="nofollow noreferrer"&gt;https://www.instagram.com/ashton_hawks_hk/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/@ashtonhawks4052" rel="nofollow noreferrer"&gt;https://www.youtube.com/@ashtonhawks4052&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/company/ashton-hawks/" rel="nofollow noreferrer"&gt;https://www.linkedin.com/company/ashton-hawks/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/Ashton_Hawks" rel="nofollow noreferrer"&gt;https://x.com/Ashton_Hawks&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Phone Number:&lt;/p&gt;
+&lt;p&gt;(852) 2155 4421&lt;/p&gt;
+&lt;p&gt;(852) 5226 1138&lt;/p&gt;
+&lt;p&gt;Website:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.ashtonhawks.com/" rel="nofollow noreferrer"&gt;https://www.ashtonhawks.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Address :&lt;/p&gt;
+&lt;p&gt;Rm 2506A, 25/f, Bank of America Tower, 12 Harcourt Rd, Admiralty, Hong Kong&lt;/p&gt;
+|accountid=37502744|creationdate=2024-11-13 12:35:10.34|displayname=Ashton Hawks|downvotes=0|id=1636339|lastaccessdate=2024-11-13 12:35:10.34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27993015|creationdate=2024-11-13 09:19:46.68|displayname=Udo Redfearn|downvotes=0|id=1636213|lastaccessdate=2024-11-13 09:19:46.68|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37495542|creationdate=2024-11-13 08:20:17.197|displayname=Cubeweb Technologies|downvotes=0|id=1636168|lastaccessdate=2024-11-13 08:35:52.987|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Read Our Frequently Asked Questions &amp;amp;  Photos On Equipment Rental. Rentzeasy Is An Online Rental Marketplace For Multi-category Consumer &amp;amp; Commercial Products.&lt;/p&gt;
+|accountid=37489033|creationdate=2024-11-13 03:51:42.017|displayname=FAQs  Photos|downvotes=0|id=1636008|lastaccessdate=2024-11-13 03:51:42.017|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34303111|creationdate=2024-11-13 03:21:54.77|displayname=ruixiong yang|downvotes=0|id=1635993|lastaccessdate=2024-11-13 03:21:54.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486408|creationdate=2024-11-13 02:26:16.7|displayname=Nicola Frosio|downvotes=0|id=1635968|lastaccessdate=2024-11-13 02:26:16.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486501|creationdate=2024-11-13 01:39:12.167|displayname=Usman Gondal|downvotes=0|id=1635951|lastaccessdate=2024-11-13 01:39:12.167|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37145411|creationdate=2024-11-12 23:34:52.807|displayname=Alejandra Vazquez|downvotes=0|id=1635910|lastaccessdate=2024-12-24 23:23:43.127|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Welcome to Ready Anna, your go-to online platform for all things cricket! Ready Anna is dedicated to providing fans with a seamless and immersive cricket experience. One of the highlights on our platform is the Reddy Anna Online Book APK, a feature-packed application designed to offer cricket enthusiasts. For those who want to get started, &amp;quot;Aana Ready&amp;quot; serves as a call to action, inviting fans to jump into the exciting world of cricket, right at their fingertips.&lt;/p&gt;
+|accountid=37302031|creationdate=2024-11-12 10:49:52.447|displayname=Reddy Anna|downvotes=0|id=1635489|lastaccessdate=2024-11-12 10:49:52.447|location=Delhi, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37463377|creationdate=2024-11-12 11:20:09.773|displayname=Asadul Sk|downvotes=0|id=1635512|lastaccessdate=2024-11-12 11:20:09.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37460369|creationdate=2024-11-12 09:30:26.227|displayname=Daniel Nilson|downvotes=0|id=1635433|lastaccessdate=2024-11-12 09:30:26.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7586196|creationdate=2024-11-12 02:02:54.203|displayname=colche|downvotes=0|id=1635215|lastaccessdate=2024-11-12 02:02:54.203|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=10624348|creationdate=2024-11-11 22:06:18.16|displayname=OliP14|downvotes=0|id=1635136|lastaccessdate=2024-11-11 22:06:18.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37420250|creationdate=2024-11-11 06:59:08.67|displayname=Stephen Whitten|downvotes=0|id=1634600|lastaccessdate=2024-11-11 07:14:19.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37459046|creationdate=2024-11-12 08:44:36.62|displayname=pioneerholidays0|downvotes=0|id=1635412|lastaccessdate=2024-11-12 08:44:36.62|location=Taj Ganj, Agra, Tora, Uttar Pradesh|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a relatively new indie game dev that knows how to code (and therefore needs help with) HTML, JavaScript, Java and C.&lt;/p&gt;
+|accountid=30592180|creationdate=2024-11-11 03:13:31.557|displayname=Gbotdays|downvotes=0|id=1634480|lastaccessdate=2024-11-11 03:13:31.557|location=111 kristen dr EXT Chelmsford MA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3570712|creationdate=2024-11-10 23:09:59.78|displayname=Incognito|downvotes=0|id=1634381|lastaccessdate=2024-11-10 23:09:59.78|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=37408303|creationdate=2024-11-10 21:10:11.05|displayname=Anthony Polanco fermin|downvotes=0|id=1634341|lastaccessdate=2024-11-10 21:10:11.05|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3674701|creationdate=2024-11-10 19:44:37.923|displayname=physicsboy|downvotes=0|id=1634303|lastaccessdate=2024-11-10 19:44:37.923|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=37406046|creationdate=2024-11-10 18:58:47.087|displayname=Oskar Enriquez II MDJ_DicerX|downvotes=0|id=1634280|lastaccessdate=2024-11-10 18:58:47.087|location=Zamboanga City, Philippines|reputation=1|upvotes=0|views=0|

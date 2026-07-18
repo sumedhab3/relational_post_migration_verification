@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_trunc_size0
+
+=== SOURCE COST ===
+  CPU time      : 142959 ms
+  Heap growth   : 8052339168 B
+  RSS growth    : 7967690752 B
+
+=== VERIFIER COST ===
+  CPU time      : 153449 ms
+  Heap growth   : 7782641456 B
+  RSS growth    : 8155127808 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 153586814 B
+  Per-round breakdown:
+    Round 0: src→ver 152987836 B, ver→src 10196 B
+    Round 1: src→ver 588782 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

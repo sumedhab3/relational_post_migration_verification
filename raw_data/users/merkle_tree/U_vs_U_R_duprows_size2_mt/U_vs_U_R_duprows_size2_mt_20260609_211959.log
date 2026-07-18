@@ -1,0 +1,248 @@
+Dataset: U_vs_U_R_duprows_size2 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 14641.5 ms
+  Heap growth   : 1374996928 B
+  RSS growth    : 1313542144 B
+
+=== VERIFIER COST ===
+  CPU time      : 15024.9 ms
+  Heap growth   : 826959952 B
+  RSS growth    : 1779023872 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 505520225 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 6624004 B
+    Round 1: src→ver 482118997 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;You have your way. I have my way. As for the right way, the correct way, and the only way, it does not exist.&lt;br&gt;
+  -Nietzsche&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=297929|creationdate=2017-01-23 20:58:46.66|displayname=Dan|downvotes=2|id=349683|lastaccessdate=2025-02-14 13:02:48.317|location=|reputation=99|upvotes=3|views=1|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;Each working data pipeline is designed like a log; each broken data pipeline is broken in its own way.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=32277|creationdate=2009-11-25 23:21:42.487|displayname=miku|downvotes=1|id=139491|lastaccessdate=2026-03-05 08:18:59.657|location=Germany|reputation=226|upvotes=76|views=87|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;I have a degree in computer science and I'm a web developer.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Some languages that are familiar to me:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;JavaScript / jQuery / Java&lt;/li&gt;
+&lt;li&gt;CSS2 / CSS3&lt;/li&gt;
+&lt;li&gt;HTML / HTML5&lt;/li&gt;
+&lt;li&gt;PHP + MySql&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;I am currently entering the world of Android applications.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;I joined this community because many times it is helpful to me.&lt;br&gt;I hope
+  I can be of help to someone!&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=1514537|creationdate=2020-12-18 22:55:59.267|displayname=Yeti82|downvotes=0|id=907178|lastaccessdate=2020-12-18 22:55:59.267|location=Napoli, NA, Italy|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;I have a friend who's an artist and has sometimes taken a view which I don't agree with very well. He'll hold up a flower and say "look how beautiful it is," and I'll agree. Then he says "I as an artist can see how beautiful this is but you as a scientist take this all apart and it becomes a dull thing," and I think that he's kind of nutty. First of all, the beauty that he sees is available to other people and to me too, I believe. Although I may not be quite as refined aesthetically as he is ... I can appreciate the beauty of a flower. At the same time, I see much more about the flower than he sees. I could imagine the cells in there, the complicated actions inside, which also have a beauty. I mean it's not just beauty at this dimension, at one centimeter; there's also beauty at smaller dimensions, the inner structure, also the processes. The fact that the colors in the flower evolved in order to attract insects to pollinate it is interesting; it means that insects can see the color. It adds a question: does this aesthetic sense also exist in the lower forms? Why is it aesthetic? All kinds of interesting questions which the science knowledge only adds to the excitement, the mystery and the awe of a flower. It only adds. I don't understand how it subtracts.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;~ Richard P. Feynman&lt;/p&gt;
+|accountid=3244989|creationdate=2014-08-07 14:48:31.06|displayname=Beta Decay|downvotes=1|id=267184|lastaccessdate=2022-02-03 22:29:42.403|location=Orion Arm, Milky Way|reputation=528|upvotes=21|views=108|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;&lt;a href="https://github.com/jkdevarg" rel="nofollow noreferrer"&gt;Mi Repositorio en GitHub&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code&gt;Dev PHP/JScript/Java/Python
+&lt;/code&gt;&lt;/pre&gt;
+&lt;hr /&gt;
+&lt;pre&gt;&lt;code&gt;&amp;lt;p id=&amp;quot;iamjkdev&amp;quot; style=&amp;quot;display: none;&amp;quot;&amp;gt;JkDev&amp;lt;/p&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;strong&gt;·JK DEV·&lt;/strong&gt;&lt;/p&gt;
+|accountid=14479175|creationdate=2019-05-24 16:53:15.333|displayname=Joaqho C|downvotes=0|id=539497|lastaccessdate=2021-12-24 22:25:40.99|location=Entre Rios, Argentina|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;&amp;quot;The pessimist sees difficulty in every opportunity. The optimist sees
+the opportunity in every difficulty.&amp;quot;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;-Winston Churchill&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=18046175|creationdate=2020-07-07 14:25:35.703|displayname=HardBeard|downvotes=0|id=808129|lastaccessdate=2020-07-26 12:23:53.85|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;A learner&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=9337172|creationdate=2020-07-02 17:17:24.157|displayname=gladiator|downvotes=0|id=805244|lastaccessdate=2020-07-04 08:38:46.477|location=India|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Do not &lt;strong&gt;write&lt;/strong&gt; the code, &lt;strong&gt;Design&lt;/strong&gt; the Code.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=10665465|creationdate=2019-02-27 10:00:50.127|displayname=Devang Padhiyar|downvotes=0|id=484394|lastaccessdate=2024-02-06 08:45:13.487|location=Ahmedabad, Gujarat, India|reputation=101|upvotes=5|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;I love to learn from mistakes. I appreciate those who help to open source community.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=2756760|creationdate=2016-06-01 03:55:38.033|displayname=Md. Minhajur Rahman|downvotes=0|id=330238|lastaccessdate=2016-06-01 03:55:38.033|location=Dhaka, Bangladesh|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;I would like to ask you in advance sorry for my English ... try for the best ...&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I studied physics at the University of Crete and there I did my Master.
+&lt;a href="https://docs.google.com/open?id=0BxaG1GVbo3S5UVFhNjRURXJ1eHc" rel="nofollow noreferrer"&gt;https://docs.google.com/open?id=0BxaG1GVbo3S5UVFhNjRURXJ1eHc&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The LaTeX then seemed too hard and so did not bother to put at my priorities until I tried to write my first notes for my courses...
+I realized then that the word and openoffice doesn't help my to write quality documents.&lt;/p&gt;
+&lt;p&gt;With Latex deal from 2010 in my attempt to write notes for my students and has since stuck&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;The OS that I use is Ubuntu 20.04&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;Meta:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://meta.tex.stackexchange.com/q/1436/5764" rel="nofollow noreferrer"&gt;Welcome to TeX.sx!&lt;/a&gt; Please add a &lt;a href="http://meta.tex.stackexchange.com/q/228/5764" rel="nofollow noreferrer"&gt;minimal working example (MWE)&lt;/a&gt; that illustrates your problem. It will be much easier for us to reproduce your situation and find out what the issue is when we see compilable code, starting with &lt;code&gt;\documentclass{...}&lt;/code&gt; and ending with &lt;code&gt;\end{document}&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://meta.tex.stackexchange.com/questions/863/how-do-i-mark-inline-code"&gt;http://meta.tex.stackexchange.com/questions/863/how-do-i-mark-inline-code&lt;/a&gt;&lt;/p&gt;
+|accountid=939549|creationdate=2013-04-01 07:03:11.86|displayname=karathan|downvotes=0|id=217516|lastaccessdate=2022-06-19 14:44:04.15|location=Greece|reputation=101|upvotes=1|views=5|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Iam 23 years old php Ninja with expert skills in HTML, CSS, and
+JavaScript, delighted about the constantly evolving world of front-end
+web who finds ways to express complicated ideas through intuitive
+design. Trying always to come up with new and simplified ideas, which
+usually results in more with less. My passions for efficiency is
+reflected in my daily life and I love working with multidisciplinary
+and smart teams. I shine in a quick-turnaround environment, writing
+quick loading, efficient code, and thrilled by the challenge of
+pushing the limits of front-end development, delivering disruptive,
+and innovative solutions to the world that will fascinate my
+customers. Besides being a front-end developer, I am also the ultimate
+power web user, who is always up-to-date with the latest trends and
+discoveries in web development technology and working experience
+ranging from small websites to multi-million dollar applications
+.emphasized text&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=9216373|creationdate=2020-08-20 05:30:35.747|displayname=Abubakr Elghazawy|downvotes=0|id=835328|lastaccessdate=2020-08-20 05:30:35.747|location=Cairo Governorate, Egypt|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;That which can be asserted without evidence, can be dismissed without evidence.&lt;/p&gt;
+&lt;p&gt;- &lt;em&gt;Christopher Hitchens (1949-2011)&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The avatar is called &lt;strong&gt;The Town of Thoughts&lt;/strong&gt; by the magnificent  &lt;a href="https://marijatiurina.com" rel="nofollow noreferrer"&gt;Marija Tiurina&lt;/a&gt;.&lt;/p&gt;
+|accountid=1871804|creationdate=2012-11-13 18:20:01.223|displayname=Sam R.|downvotes=0|id=202006|lastaccessdate=2024-04-29 04:52:31.333|location=In the puɐlǝʇsɐM|reputation=479|upvotes=33|views=55|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Three passions, simple but overwhelmingly strong, have governed my
+life: the longing for love, the search for knowledge, and unbearable
+pity for the suffering of mankind.&lt;/p&gt;
+&lt;p&gt;Bertrand A. W. Russell&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The acts of the mind, wherein it exerts its power over simple
+ideas, are chiefly these three: 1. Combining several simple
+ideas into one compound one, and thus all complex ideas are
+made. 2. The second is bringing two ideas, whether simple or
+complex, together, and setting them by one another so as to
+take a view of them at once, without uniting them into one, by
+which it gets all its ideas of relations. 3. The third is separating
+them from all other ideas that accompany them in their real
+existence: this is called abstraction, and thus all its general
+ideas are made.&lt;/p&gt;
+&lt;p&gt;John Locke, An Essay Concerning Human Understanding
+(1690)&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;It seems probable that once the machine thinking method had started,
+it would not take long to outstrip our feeble powers... At some stage
+therefore, we should have to expect the machines to take control.&lt;/p&gt;
+&lt;p&gt;Alan Turing (1951)&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=887347|creationdate=2012-06-21 15:37:24.323|displayname=Timeless|downvotes=0|id=188885|lastaccessdate=2024-08-15 02:26:30.92|location=Singapore|reputation=147|upvotes=2|views=24|
+    aboutme=&lt;h1&gt; Hi, I’m Vladyslav&lt;/h1&gt;
+&lt;p&gt; Fullstack Developer |  Learning AI/ML&lt;br /&gt;
+I love building RESTful APIs, scalable backends, and deploying projects end-to-end.&lt;br /&gt;
+I create functional and clean frontends with solid UI ⚡&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;img src="https://img.shields.io/badge/Status-Open%20for%20freelance-brightgreen?style=flat-square" alt="Open for freelance" /&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2&gt; Connect with Me&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://github.com/vladyslav-yarko" rel="nofollow noreferrer"&gt;&lt;img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;amp;logo=github" alt="GitHub" /&gt;&lt;/a&gt;
+&lt;a href="https://www.linkedin.com/in/vladyslav-yarko/" rel="nofollow noreferrer"&gt;&lt;img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&amp;amp;logo=linkedin&amp;amp;logoColor=white" alt="LinkedIn" /&gt;&lt;/a&gt;
+&lt;a href="https://t.me/Vladyslav_Yarko" rel="nofollow noreferrer"&gt;&lt;img src="https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&amp;amp;logo=telegram&amp;amp;logoColor=white" alt="Telegram" /&gt;&lt;/a&gt;
+&lt;a href="https://discordapp.com/users/vladyslav_yarko" rel="nofollow noreferrer"&gt;&lt;img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;amp;logo=discord&amp;amp;logoColor=white" alt="Discord" /&gt;&lt;/a&gt;
+&lt;img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;amp;logo=gmail&amp;amp;logoColor=white" alt="Email" /&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2&gt; GitHub Stats&lt;/h2&gt;
+&lt;p&gt;&lt;img src="https://github-readme-stats.vercel.app/api?username=vladyslav-yarko&amp;amp;show_icons=true&amp;amp;theme=radical" alt="GitHub Stats" /&gt;&lt;br /&gt;
+&lt;img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vladyslav-yarko&amp;amp;layout=compact&amp;amp;theme=radical" alt="Top Langs" /&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;⭐️ &lt;em&gt;Always open to interesting projects — reach out if you’d like to collaborate!&lt;/em&gt;&lt;/p&gt;
+|accountid=43475679|creationdate=2025-08-12 21:39:03.39|displayname=Vladislav Yarko|downvotes=0|id=1795355|lastaccessdate=2025-08-12 21:39:03.39|location=Ukraine|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;h1&gt;Experience&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;DevOps Engineer II @ Ansys&lt;/li&gt;
+&lt;li&gt;DevOps Engineer @ Expreriencegift&lt;/li&gt;
+&lt;li&gt;DevOps Engineer @ GRNET&lt;/li&gt;
+&lt;li&gt;Software Engineer @ Accenture&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1&gt;Education&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;VU &amp;amp; uvA: MSc CompSci - Software Engineering&lt;/li&gt;
+&lt;li&gt;Athens University of Economics and Business (Department of Management Science and Technology with a major in Information Systems and e-Commerce)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1&gt;Interests&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;DevOps&lt;/li&gt;
+&lt;li&gt;Scripting (Bash/Python)&lt;/li&gt;
+&lt;li&gt;Distributed Systems&lt;/li&gt;
+&lt;li&gt;Software Development&lt;/li&gt;
+&lt;li&gt;Raspberry Pi DIY projects&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=7689301|creationdate=2019-03-06 18:25:32.687|displayname=getleft|downvotes=0|id=489228|lastaccessdate=2024-02-07 09:46:28.147|location=Athens, Greece|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;h1&gt;Hello I'm oland2345&lt;/h1&gt;
+&lt;hr /&gt;
+&lt;h3&gt;I'm a&lt;/h3&gt;
+&lt;h2&gt;Game developer(unity C#)&lt;/h2&gt;
+&lt;h3&gt;web developer&lt;/h3&gt;
+&lt;h3&gt;Rust developer&lt;/h3&gt;
+&lt;h3&gt;Golang developer&lt;/h3&gt;
+&lt;p&gt;maybe you can call me an &lt;em&gt;&lt;strong&gt;old&lt;/strong&gt;&lt;/em&gt; python developer&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Here is a some code&lt;/p&gt;
+&lt;pre class="lang-js prettyprint-override"&gt;&lt;code&gt;FullyLoaded()
+var Password = &amp;quot;lol&amp;quot;
+async function FullyLoaded(){
+    await new Promise(r =&amp;gt; setTimeout(r, 7000));
+    document.getElementById(&amp;quot;LoadingThing&amp;quot;).style.animation = &amp;quot;OpenSignIn 5s&amp;quot;;
+    await new Promise(r =&amp;gt; setTimeout(r, 3000));
+    document.querySelector(&amp;quot;body&amp;quot;).style.backgroundColor = &amp;quot;teal&amp;quot;;
+    document.getElementById(&amp;quot;LoadingScr&amp;quot;).style.display = &amp;quot;none&amp;quot;;
+    document.getElementById(&amp;quot;LoginForm&amp;quot;).style.animation = &amp;quot;fadeIn 1s&amp;quot;
+    
+}
+document.addEventListener('DOMContentLoaded', function() {  
+    document.getElementById(&amp;quot;AppCover&amp;quot;).addEventListener(&amp;quot;click&amp;quot;, CreateWindow)
+});
+&lt;/code&gt;&lt;/pre&gt;
+|accountid=26887731|creationdate=2023-01-21 15:39:48.123|displayname=oland2345|downvotes=0|id=1315903|lastaccessdate=2023-02-23 17:03:07.11|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;h1&gt;Interests&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Software architecture&lt;/li&gt;
+&lt;li&gt;Business transformation&lt;/li&gt;
+&lt;li&gt;Great user experience&lt;/li&gt;
+&lt;li&gt;Human centred design&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=6780685|creationdate=2022-07-02 03:13:17.647|displayname=MaduKan|downvotes=0|id=1218437|lastaccessdate=2024-07-19 04:42:57.3|location=Sydney|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;h1&gt;Loves to write. #Software Developer #Blogger&lt;/h1&gt;
+|accountid=16185494|creationdate=2019-08-01 05:27:28.287|displayname=Aarati Parajuli|downvotes=0|id=581916|lastaccessdate=2019-12-16 07:40:30.273|location=Nepal|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;h1&gt;SOreadytohelp&lt;/h1&gt;
+
+&lt;p&gt;I'm the architect and software development lead for a couple great services at Indiana University:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://cloudstorage.iu.edu/partner" rel="nofollow noreferrer"&gt;Kumo&lt;/a&gt;, which connects students, faculty, and staff to their favorite cloud-based storage within campus computer clusters and our new SaaS platform, IUanyWare.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://iuware.iu.edu" rel="nofollow noreferrer"&gt;IUware&lt;/a&gt;, which manages software and product key distribution for IU's Microsoft and Adobe contracts (free Office &amp;amp; CS6 for everybody!), as well as departmental software offerings.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=89048|creationdate=2012-12-20 22:04:09.297|displayname=John Hoerr|downvotes=0|id=205159|lastaccessdate=2020-01-08 18:02:57.98|location=Bloomington, IN|reputation=101|upvotes=0|views=47|
+    aboutme=&lt;h1&gt;SOreadytohelp&lt;/h1&gt;
+|accountid=103697|creationdate=2018-11-27 16:13:23.657|displayname=mdiehl13|downvotes=0|id=424328|lastaccessdate=2025-06-12 00:01:24.407|location=USA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;h1&gt;SOreadytohelp&lt;/h1&gt;
+|accountid=1299672|creationdate=2015-06-25 12:29:58.687|displayname=Eylen|downvotes=0|id=297413|lastaccessdate=2021-02-10 06:33:00.487|location=Vitoria, Spain|reputation=101|upvotes=0|views=0|

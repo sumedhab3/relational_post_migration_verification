@@ -1,0 +1,135 @@
+Dataset: U_vs_U_R_pairduprows_size5 [RIBLT chunkSize=250000 maxSymbols=15000000]
+
+=== SOURCE COST ===
+  CPU time      : 18309.7 ms
+  Heap growth   : 1487829744 B
+  RSS growth    : 1107353600 B
+
+=== VERIFIER COST ===
+  CPU time      : 30998.2 ms
+  Heap growth   : 1485822096 B
+  RSS growth    : 1395122176 B
+
+=== COMMUNICATION ===
+  Rounds        : 60
+  Total bytes   : 360000359 B
+  Per-round breakdown:
+    Round 0: src→ver 6000005 B, ver→src 1 B
+    Round 1: src→ver 6000005 B, ver→src 1 B
+    Round 2: src→ver 6000005 B, ver→src 1 B
+    Round 3: src→ver 6000005 B, ver→src 1 B
+    Round 4: src→ver 6000005 B, ver→src 1 B
+    Round 5: src→ver 6000005 B, ver→src 1 B
+    Round 6: src→ver 6000005 B, ver→src 1 B
+    Round 7: src→ver 6000005 B, ver→src 1 B
+    Round 8: src→ver 6000005 B, ver→src 1 B
+    Round 9: src→ver 6000005 B, ver→src 1 B
+    Round 10: src→ver 6000005 B, ver→src 1 B
+    Round 11: src→ver 6000005 B, ver→src 1 B
+    Round 12: src→ver 6000005 B, ver→src 1 B
+    Round 13: src→ver 6000005 B, ver→src 1 B
+    Round 14: src→ver 6000005 B, ver→src 1 B
+    Round 15: src→ver 6000005 B, ver→src 1 B
+    Round 16: src→ver 6000005 B, ver→src 1 B
+    Round 17: src→ver 6000005 B, ver→src 1 B
+    Round 18: src→ver 6000005 B, ver→src 1 B
+    Round 19: src→ver 6000005 B, ver→src 1 B
+    Round 20: src→ver 6000005 B, ver→src 1 B
+    Round 21: src→ver 6000005 B, ver→src 1 B
+    Round 22: src→ver 6000005 B, ver→src 1 B
+    Round 23: src→ver 6000005 B, ver→src 1 B
+    Round 24: src→ver 6000005 B, ver→src 1 B
+    Round 25: src→ver 6000005 B, ver→src 1 B
+    Round 26: src→ver 6000005 B, ver→src 1 B
+    Round 27: src→ver 6000005 B, ver→src 1 B
+    Round 28: src→ver 6000005 B, ver→src 1 B
+    Round 29: src→ver 6000005 B, ver→src 1 B
+    Round 30: src→ver 6000005 B, ver→src 1 B
+    Round 31: src→ver 6000005 B, ver→src 1 B
+    Round 32: src→ver 6000005 B, ver→src 1 B
+    Round 33: src→ver 6000005 B, ver→src 1 B
+    Round 34: src→ver 6000005 B, ver→src 1 B
+    Round 35: src→ver 6000005 B, ver→src 1 B
+    Round 36: src→ver 6000005 B, ver→src 1 B
+    Round 37: src→ver 6000005 B, ver→src 1 B
+    Round 38: src→ver 6000005 B, ver→src 1 B
+    Round 39: src→ver 6000005 B, ver→src 1 B
+    Round 40: src→ver 6000005 B, ver→src 1 B
+    Round 41: src→ver 6000005 B, ver→src 1 B
+    Round 42: src→ver 6000005 B, ver→src 1 B
+    Round 43: src→ver 6000005 B, ver→src 1 B
+    Round 44: src→ver 6000005 B, ver→src 1 B
+    Round 45: src→ver 6000005 B, ver→src 1 B
+    Round 46: src→ver 6000005 B, ver→src 1 B
+    Round 47: src→ver 6000005 B, ver→src 1 B
+    Round 48: src→ver 6000005 B, ver→src 1 B
+    Round 49: src→ver 6000005 B, ver→src 1 B
+    Round 50: src→ver 6000005 B, ver→src 1 B
+    Round 51: src→ver 6000005 B, ver→src 1 B
+    Round 52: src→ver 6000005 B, ver→src 1 B
+    Round 53: src→ver 6000005 B, ver→src 1 B
+    Round 54: src→ver 6000005 B, ver→src 1 B
+    Round 55: src→ver 6000005 B, ver→src 1 B
+    Round 56: src→ver 6000005 B, ver→src 1 B
+    Round 57: src→ver 6000005 B, ver→src 1 B
+    Round 58: src→ver 6000005 B, ver→src 1 B
+    Round 59: src→ver 6000005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 687150
+  False negatives : 1
+  False positives : 148720
+  Negative predictive value       : 100.0%
+  Specificity          : 82.2%
+
+  Differing rows (687151)
+    aboutme=|accountid=17267262|creationdate=2019-12-09 08:09:24.973|displayname=newbieSA|downvotes=0|id=665111|lastaccessdate=2019-12-09 08:09:24.973|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20387752|creationdate=2021-01-07 05:12:22.577|displayname=Di Pras|downvotes=0|id=917606|lastaccessdate=2021-01-07 05:12:22.577|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Associate Professor, Departamento de Informática, Universidad Técnica Federico Santa María.&lt;/p&gt;
+|accountid=1914880|creationdate=2013-01-20 04:06:25.177|displayname=vonbrand|downvotes=4|id=208696|lastaccessdate=2025-08-17 00:15:34.9|location=Valparaíso, Chile|reputation=1701|upvotes=343|views=268|
+    aboutme=|accountid=10873867|creationdate=2023-06-22 04:42:08.03|displayname=Delta_G|downvotes=0|id=1380970|lastaccessdate=2024-08-01 11:56:09.95|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=35478716|creationdate=2024-09-08 01:23:41.187|displayname=SMahmood|downvotes=0|id=1590401|lastaccessdate=2024-09-15 12:31:08.763|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=17850940|creationdate=2020-02-26 12:54:56.353|displayname=De'Naa|downvotes=0|id=712413|lastaccessdate=2020-02-26 12:54:56.353|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;striving to become back-end developer
+getting used to java&lt;/p&gt;
+|accountid=27002229|creationdate=2023-03-12 16:14:16.627|displayname=java_grindr|downvotes=0|id=1339633|lastaccessdate=2023-04-08 08:47:05.717|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=34200267|creationdate=2024-07-19 23:41:18.763|displayname=Vasi Cotutiu|downvotes=0|id=1555609|lastaccessdate=2024-07-19 23:41:18.763|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;&lt;a href="http://endesign.co/" rel="nofollow noreferrer"&gt;EnDesign&lt;/a&gt;&lt;/strong&gt; offer a multitude of services that are guaranteed to make a difference the next time you are looking to get your ideas off the ground. We have helped numerous clients with their various projects and we are looking to make a difference in YOUR work next! You can partner with &lt;strong&gt;&lt;a href="http://endesign.co/" rel="nofollow noreferrer"&gt;EnDesign&lt;/a&gt;&lt;/strong&gt; to get your project off the ground with accurate and visually appealing 3D animation and 3D rendering.&lt;/p&gt;
+|accountid=19865554|creationdate=2020-10-31 06:23:52.763|displayname=Endesign|downvotes=0|id=878113|lastaccessdate=2020-10-31 06:23:52.763|location=Mississauga ON|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=310025|creationdate=2014-01-30 20:12:59.277|displayname=jonasberg|downvotes=0|id=249536|lastaccessdate=2022-09-15 13:56:05.567|location=Sweden|reputation=101|upvotes=0|views=21|
+    aboutme=|accountid=24886136|creationdate=2022-04-09 22:37:00.083|displayname=Angen Clinton|downvotes=0|id=1177712|lastaccessdate=2022-04-09 22:37:00.083|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22180720|creationdate=2021-07-11 09:31:26.083|displayname=Ash|downvotes=0|id=1033259|lastaccessdate=2022-10-01 22:20:07.927|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22244486|creationdate=2021-07-21 07:09:46.18|displayname=Franco Valma|downvotes=0|id=1038388|lastaccessdate=2021-07-21 07:09:46.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45841289|creationdate=2026-03-10 20:23:27.12|displayname=TripleC The Cool CP Channel|downvotes=0|id=1884343|lastaccessdate=2026-03-10 20:23:27.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Website: &lt;a href="https://harcourtsdeserthomes.com" rel="nofollow noreferrer"&gt;https://harcourtsdeserthomes.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Address: 119 N Indian Canyon Dr, Palm Springs CA 92262 United States&lt;/p&gt;
+&lt;p&gt;Phone: 760-864-4100&lt;/p&gt;
+&lt;p&gt;Harcourts Desert Homes are a group of premier Palm Springs Realtors. We specialize in helping desert residents across the Coachella Valley find residential and commercial real estate to buy and/or sell.&lt;/p&gt;
+|accountid=19618286|creationdate=2020-09-29 09:31:11.79|displayname=Harcourts Desert Homes|downvotes=0|id=858230|lastaccessdate=2020-09-29 09:31:11.79|location=119 N Indian Canyon Dr, Palm Springs CA 92262 United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32766474|creationdate=2024-06-07 10:38:02.36|displayname=Jihan ALZiab|downvotes=0|id=1524170|lastaccessdate=2024-06-07 10:38:02.36|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Sr. UI Developer:&lt;/p&gt;
+&lt;p&gt;Main Role:&lt;/p&gt;
+&lt;p&gt;11+ years of extensive experience in the field of Website development using HTML 4.01/5, CSS (2/3), XHTML, JavaScript, JQuery, Bootstrap, CSS Boilerplate, Wordpress, Emailers. Responsible for the developing UI layout for a responsive web platform.&lt;/p&gt;
+&lt;p&gt;Key Skills:&lt;/p&gt;
+&lt;p&gt;Excellent understanding of web markup, including HTML5, CSS, JQuery.&lt;/p&gt;
+&lt;p&gt;Hands on experience in JavaScript frameworks like Bootstrap, including Jquery, jQuery Mobile.&lt;/p&gt;
+&lt;p&gt;Having Basic knowledge of Android Development and Angular JS.&lt;/p&gt;
+&lt;p&gt;Knowledge of image authoring tools, to be able to crop, resize, or perform adjustments on an image. Familiarity with tools such as Photoshop, Illustrator &amp;amp; Corel Draw.&lt;/p&gt;
+&lt;p&gt;Also, work as a UI/UX designer and guiding the team to design any application or website.&lt;/p&gt;
+&lt;p&gt;Very good understanding of cross-browser compatibility issues and fixes for the same.&lt;/p&gt;
+&lt;p&gt;Very good understanding of responsive designs (mobile, desktop, tablets etc.)&lt;/p&gt;
+&lt;p&gt;Also have experience with building User interfaces for Mobile Apps too.&lt;/p&gt;
+&lt;p&gt;Basic knowledge of SASS.&lt;/p&gt;
+&lt;p&gt;Great ability to write clear, maintainable, well-documented, well-commented and efficient code for web development.&lt;/p&gt;
+&lt;p&gt;Optimize application for maximum speed and scalability.&lt;/p&gt;
+&lt;p&gt;Team Management and Provide estimation to clients, based on design or mock flow.&lt;/p&gt;
+&lt;p&gt;Creating Timelines and giving tasks to co workers as per their experience.&lt;/p&gt;
+&lt;p&gt;Reviewing the code and help team to resolve the technical issues, guiding the Team.&lt;/p&gt;
+&lt;p&gt;Development, test and bug fixes.&lt;/p&gt;
+&lt;p&gt;Build reusable code and libraries for future use.&lt;/p&gt;
+|accountid=1150177|creationdate=2012-09-13 06:18:50.757|displayname=Rakesh Vadnal|downvotes=0|id=195669|lastaccessdate=2019-08-13 19:37:05.437|location=Bhiwandi|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=12105188|creationdate=2019-02-06 01:24:43.42|displayname=ivan martins|downvotes=0|id=470212|lastaccessdate=2019-04-01 14:15:52.107|location=Porto Velho - RO, Brasil|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Big plans. Far future. We wait.&lt;/p&gt;
+|accountid=8048324|creationdate=2019-01-12 12:43:37.593|displayname=Farhan Rejwan|downvotes=0|id=454329|lastaccessdate=2019-02-17 18:48:13.777|location=Sylhet, Bangladesh|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=29435516|creationdate=2023-09-25 13:26:07.427|displayname=parajared|downvotes=0|id=1415576|lastaccessdate=2023-12-06 03:09:18.93|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18953214|creationdate=2020-06-28 18:33:51.287|displayname=Nyasha|downvotes=0|id=802688|lastaccessdate=2020-06-28 18:33:51.287|location=|reputation=1|upvotes=0|views=0|

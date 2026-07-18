@@ -1,0 +1,55 @@
+Dataset: U_vs_U_R_trunc_size0 [RIBLT chunkSize=100 maxSymbols=6000]
+
+=== SOURCE COST ===
+  CPU time      : 15408.8 ms
+  Heap growth   : 743941104 B
+  RSS growth    : 718909440 B
+
+=== VERIFIER COST ===
+  CPU time      : 15050.5 ms
+  Heap growth   : 743023488 B
+  RSS growth    : 717946880 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 58417 B
+  Per-round breakdown:
+    Round 0: src→ver 2405 B, ver→src 1 B
+    Round 1: src→ver 2405 B, ver→src 1 B
+    Round 2: src→ver 2405 B, ver→src 1 B
+    Round 3: src→ver 2405 B, ver→src 1 B
+    Round 4: src→ver 2405 B, ver→src 1285 B
+    Round 5: src→ver 45103 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 320
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (320)
+    aboutme=|accountid=7229118|creationdate=2017-05-18 09:27:11.703|displayname=Mat|downvotes=0|id=359217|lastaccessdate=2017-05-18 09:27:11.703|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30056588|creationdate=2023-12-09 12:44:11.533|displayname=Jav|downvotes=0|id=1443765|lastaccessdate=2023-12-09 12:44:11.533|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=27683432|creationdate=2023-02-25 05:12:59.413|displayname=LUY|downvotes=0|id=1331928|lastaccessdate=2023-02-25 05:12:59.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=492708|creationdate=2022-03-13 22:54:01.38|displayname=Fos|downvotes=0|id=1161647|lastaccessdate=2024-08-11 09:19:19.31|location=The Netherlands|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=25273978|creationdate=2022-05-14 13:33:15.383|displayname=Pi |downvotes=0|id=1194444|lastaccessdate=2022-05-17 10:14:18.757|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22629499|creationdate=2021-09-01 17:08:17.293|displayname=Man|downvotes=0|id=1063070|lastaccessdate=2021-09-01 17:08:17.293|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29062523|creationdate=2023-07-21 08:25:54.06|displayname=jos|downvotes=0|id=1391852|lastaccessdate=2023-07-21 08:25:54.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3145563|creationdate=2013-08-07 09:32:44.763|displayname=Chr|downvotes=0|id=230681|lastaccessdate=2023-09-08 06:23:39.54|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32967199|creationdate=2024-06-16 04:07:57.46|displayname=Edu|downvotes=0|id=1529668|lastaccessdate=2024-06-16 04:07:57.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://actuallyhc.com/" rel="nofollow noreferrer"&gt;Actually, Health Chat&lt;/a&gt; developed a free online platform for patients, caregivers, and health care staff  where they can discuss health-related stories and information based on personal experiences. All information is remain strictly confidential between members. We do not share the information with any other groups.&lt;/p&gt;
+|accountid=23148666|creationdate=2021-10-26 12:03:44.96|displayname=Chr|downvotes=0|id=1090911|lastaccessdate=2021-11-02 12:27:27.853|location=United States|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=25455899|creationdate=2022-06-02 12:43:59.787|displayname=cli|downvotes=0|id=1203429|lastaccessdate=2022-06-02 12:43:59.787|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14674253|creationdate=2018-11-02 18:59:15.533|displayname=Gre|downvotes=0|id=409885|lastaccessdate=2019-01-25 03:47:36.257|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18777820|creationdate=2020-10-14 08:27:56.71|displayname=Cod|downvotes=0|id=867910|lastaccessdate=2020-10-14 08:27:56.71|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=lea|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=4246863|creationdate=2019-05-24 02:09:28.66|displayname=Yuk|downvotes=0|id=539056|lastaccessdate=2019-05-24 02:09:28.66|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=jim|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=22815658|creationdate=2022-03-29 20:45:41.03|displayname=Bas|downvotes=0|id=1171651|lastaccessdate=2022-03-29 20:45:41.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28943505|creationdate=2023-07-05 08:22:49.297|displayname=Riy|downvotes=0|id=1385659|lastaccessdate=2023-07-26 04:41:22.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23061870|creationdate=2021-11-23 12:44:23.42|displayname=Tay|downvotes=0|id=1104957|lastaccessdate=2024-06-01 15:23:20.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41319216|creationdate=2025-09-07 18:45:41.46|displayname=Ali|downvotes=0|id=1806768|lastaccessdate=2025-09-07 18:45:41.46|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=16912164|creationdate=2020-01-13 10:54:54.883|displayname=Gau|downvotes=0|id=684801|lastaccessdate=2020-01-14 09:54:16.037|location=|reputation=101|upvotes=0|views=0|

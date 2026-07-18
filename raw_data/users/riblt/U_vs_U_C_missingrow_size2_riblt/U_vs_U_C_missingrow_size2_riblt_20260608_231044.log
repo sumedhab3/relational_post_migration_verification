@@ -1,0 +1,75 @@
+Dataset: U_vs_U_C_missingrow_size2 [RIBLT chunkSize=5000 maxSymbols=300000]
+
+=== SOURCE COST ===
+  CPU time      : 14356.2 ms
+  Heap growth   : 741808432 B
+  RSS growth    : 723353600 B
+
+=== VERIFIER COST ===
+  CPU time      : 14475.8 ms
+  Heap growth   : 727181536 B
+  RSS growth    : 704335872 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 6730791 B
+  Per-round breakdown:
+    Round 0: src→ver 80005 B, ver→src 1 B
+    Round 1: src→ver 80005 B, ver→src 1 B
+    Round 2: src→ver 80005 B, ver→src 1 B
+    Round 3: src→ver 80005 B, ver→src 1 B
+    Round 4: src→ver 80005 B, ver→src 131173 B
+    Round 5: src→ver 6199589 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=&lt;p&gt;&lt;a href="http://about.me/DavidRemy" rel="nofollow"&gt;http://about.me/DavidRemy&lt;/a&gt;&lt;/p&gt;
+|accountid=201813|creationdate=2010-07-12 14:31:39.617|displayname=David Remy|downvotes=0|id=148730|lastaccessdate=2014-06-22 23:52:23.867|location=Colorado|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=38404|creationdate=2009-07-06 12:46:28.483|displayname=Emily|downvotes=1|id=130361|lastaccessdate=2021-12-31 14:31:33.587|location=Texas, USA|reputation=514|upvotes=9|views=141|
+    aboutme=&lt;h3&gt;About Me:&lt;/h3&gt;
+&lt;p&gt;I currently work for Design Center as a Sr. Software Engineer.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;a href="http://twitter.com/jjnguy" rel="nofollow noreferrer"&gt;Follow me on Twitter&lt;/a&gt;
+&lt;br /&gt;
+If you want to contact me personally, email me or send me a private message on twitter.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;code&gt;jjnguy13 &lt;/code&gt;[at]&lt;code&gt;gmail&lt;/code&gt;[dot]&lt;code&gt; com&lt;/code&gt;&lt;/p&gt;
+|accountid=1885|creationdate=2009-06-27 00:00:00|displayname=jjnguy|downvotes=107|id=2598|lastaccessdate=2024-07-02 13:36:28.433|location=Minneapolis, MN, United States|reputation=34227|upvotes=2379|views=3059|
+    aboutme=Programmer for a financial firm, mostly C#, java,and perl|accountid=23233|creationdate=2009-08-21 16:52:28.42|displayname=dsolimano|downvotes=46|id=134374|lastaccessdate=2026-02-25 21:40:04.627|location=New York, NY|reputation=1680|upvotes=1277|views=161|
+    aboutme=&lt;p&gt;Java programmer&lt;/p&gt;
+|accountid=232066|creationdate=2010-11-04 01:35:22.26|displayname=alice|downvotes=0|id=153115|lastaccessdate=2010-11-04 01:35:22.26|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=180077|creationdate=2010-08-06 14:15:08.653|displayname=denty|downvotes=0|id=149752|lastaccessdate=2010-08-06 14:15:08.653|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;&lt;/p&gt;
+|accountid=17205|creationdate=2009-06-27 00:00:00|displayname=z  -|downvotes=1|id=38264|lastaccessdate=2024-09-12 12:53:31.73|location=United States|reputation=851|upvotes=13|views=124|
+    aboutme=|accountid=16919|creationdate=2010-03-03 07:12:17.56|displayname=Martin|downvotes=0|id=144113|lastaccessdate=2018-11-30 07:11:25.227|location=|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;&lt;li&gt;Twitter: &lt;a href="http://www.twitter.com/7wp" rel="nofollow"&gt;7wp&lt;/a&gt;&lt;/li&gt;&lt;/p&gt;
+|accountid=25855|creationdate=2009-07-17 02:35:38.977|displayname=7wp|downvotes=2|id=131497|lastaccessdate=2024-09-20 04:16:52.347|location=|reputation=275|upvotes=9|views=95|
+    aboutme=|accountid=44518|creationdate=2009-07-03 06:07:02.227|displayname=Coding With Style|downvotes=0|id=130291|lastaccessdate=2011-11-26 23:20:30.223|location=|reputation=577|upvotes=8|views=133|
+    aboutme=|accountid=28921|creationdate=2010-03-29 14:02:12.61|displayname=Kashif|downvotes=0|id=145412|lastaccessdate=2018-12-17 12:43:43.45|location=Pakistan|reputation=101|upvotes=0|views=24|
+    aboutme=|accountid=21194|creationdate=2009-06-27 00:00:00|displayname=Kevin Nisbet|downvotes=0|id=51330|lastaccessdate=2010-07-26 00:00:42.267|location=California|reputation=161|upvotes=1|views=40|
+    aboutme=|accountid=115097|creationdate=2010-03-29 10:29:51.547|displayname=user145397|downvotes=0|id=145397|lastaccessdate=2011-05-06 09:45:14.62|location=|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Novice programmer and GNU/Linux administrator. Currently employed developing for Sharepoint 2010.&lt;/p&gt;
+|accountid=175680|creationdate=2010-08-11 14:37:05.877|displayname=Apathor|downvotes=0|id=149971|lastaccessdate=2010-10-15 18:38:46.867|location=|reputation=1|upvotes=0|views=25|
+    aboutme=&lt;p&gt;I am a web programmer working in Ontario, Canada.&lt;/p&gt;
+|accountid=23881|creationdate=2009-06-27 00:00:00|displayname=hacker|downvotes=0|id=60256|lastaccessdate=2024-12-03 15:26:27.59|location=Canada|reputation=101|upvotes=2|views=6|
+    aboutme=|accountid=63815|creationdate=2010-06-28 23:49:31.677|displayname=Heath Hunnicutt|downvotes=1|id=148386|lastaccessdate=2012-08-11 16:17:03.293|location=Seattle, WA|reputation=101|upvotes=1|views=87|
+    aboutme=&lt;p&gt;Googler, previously professional video game developer and hobby Android and website developer.&lt;/p&gt;
+
+&lt;p&gt;Some games from my professional career include &lt;strong&gt;Grand Theft Auto V&lt;/strong&gt; (2013), &lt;strong&gt;Red Dead Redemption&lt;/strong&gt; &lt;em&gt;(2010, Xbox 360 and PS3)&lt;/em&gt;, &lt;strong&gt;Gauntlet: Seven Sorrows&lt;/strong&gt; &lt;em&gt;(2005, Xbox and PS2)&lt;/em&gt;, &lt;strong&gt;Mission: Impossible&lt;/strong&gt; &lt;em&gt;(1999, PS1)&lt;/em&gt;.&lt;/p&gt;
+
+&lt;p&gt;Hobby projects include Android apps &lt;strong&gt;EboBirthday&lt;/strong&gt; and &lt;strong&gt;EboIPTools&lt;/strong&gt;, and contributions to &lt;strong&gt;DroidSpray&lt;/strong&gt;.&lt;/p&gt;
+|accountid=139856|creationdate=2010-12-01 22:21:53.14|displayname=EboMike|downvotes=0|id=154107|lastaccessdate=2023-09-27 22:03:26.723|location=Oceanside, CA|reputation=101|upvotes=20|views=24|
+    aboutme=&lt;p&gt;Rails/Mac.&lt;/p&gt;
+|accountid=46858|creationdate=2010-02-22 11:28:16.61|displayname=John Y|downvotes=2|id=143712|lastaccessdate=2026-03-19 08:58:33.273|location=England, United Kingdom|reputation=542|upvotes=18|views=83|
+    aboutme=|accountid=32102|creationdate=2010-10-13 21:46:44.52|displayname=user152309|downvotes=0|id=152309|lastaccessdate=2013-08-28 19:47:23.74|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=197214|creationdate=2010-09-07 06:08:51.453|displayname=user150960|downvotes=0|id=150960|lastaccessdate=2010-09-07 06:08:51.453|location=|reputation=1|upvotes=0|views=41|
+    aboutme=&lt;p&gt;I'm a polymath into engineering, software design, simulation, search and rescue, building things, cooking....&lt;/p&gt;
+|accountid=107307|creationdate=2010-07-05 12:22:13.85|displayname=Ian Turner|downvotes=0|id=148541|lastaccessdate=2012-01-31 13:41:19.207|location=United Kingdom|reputation=111|upvotes=3|views=24|

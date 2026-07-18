@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_duprows_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 138834 ms
+  Heap growth   : 16646495072 B
+  RSS growth    : 16137039872 B
+
+=== VERIFIER COST ===
+  CPU time      : 190184 ms
+  Heap growth   : 16466820944 B
+  RSS growth    : 16415576064 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 1733605027 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

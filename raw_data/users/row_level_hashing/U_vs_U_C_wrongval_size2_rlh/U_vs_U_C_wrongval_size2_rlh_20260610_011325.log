@@ -1,0 +1,63 @@
+Dataset: U_vs_U_C_wrongval_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13016.6 ms
+  Heap growth   : 674617648 B
+  RSS growth    : 683130880 B
+
+=== VERIFIER COST ===
+  CPU time      : 12954.3 ms
+  Heap growth   : 657000816 B
+  RSS growth    : 643694592 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19316572 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 131172 B
+    Round 1: src→ver 6068420 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=|accountid=184908|creationdate=2010-09-16 16:44:00.55|displayname=blah blah blah|downvotes=0|id=151362|lastaccessdate=2025-01-24 06:59:09.76|location=Seattle, WA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=28075|creationdate=2010-05-12 13:13:20.193|displayname=blah blah blah|downvotes=2|id=147009|lastaccessdate=2025-01-14 09:54:12.897|location=Belgium|reputation=5182|upvotes=63|views=257|
+    aboutme=&lt;p&gt;Software engineering, games, robots, microcontrollers and home automation.&lt;/p&gt;
+|accountid=188560|creationdate=2010-11-13 16:36:51.407|displayname=blah blah blah|downvotes=0|id=153405|lastaccessdate=2025-10-05 23:37:41.857|location=Germany|reputation=101|upvotes=8|views=2|
+    aboutme=|accountid=505040|creationdate=2010-07-13 21:11:17.597|displayname=blah blah blah|downvotes=0|id=148774|lastaccessdate=2010-07-13 21:11:17.597|location=|reputation=1|upvotes=0|views=36|
+    aboutme=|accountid=167176|creationdate=2010-07-26 14:10:09.753|displayname=blah blah blah|downvotes=0|id=149195|lastaccessdate=2010-07-26 14:10:09.753|location=United States|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=150653|creationdate=2010-07-22 01:41:13.71|displayname=blah blah blah|downvotes=0|id=149086|lastaccessdate=2015-08-28 02:58:21.357|location=Bermuda|reputation=1|upvotes=0|views=21|
+    aboutme=|accountid=115468|creationdate=2010-03-27 13:14:24.78|displayname=blah blah blah|downvotes=0|id=145301|lastaccessdate=2012-08-12 15:34:55.083|location=Sweden|reputation=131|upvotes=0|views=40|
+    aboutme=Why would anybody want to display their age.  Seems like too much personal information for this site.|accountid=1156|creationdate=2009-10-01 16:21:44.373|displayname=blah blah blah|downvotes=0|id=136652|lastaccessdate=2020-02-12 17:28:23.837|location=Chambersburg, PA, United States|reputation=395|upvotes=5|views=51|
+    aboutme=&lt;p&gt;Microsoft employee as of Sept. 2015 but opinions are my own.  Was on Stack Exchange sites long before MS, though, so keep that in mind when reading older answers ;)&lt;/p&gt;
+|accountid=68219|creationdate=2009-11-24 16:01:54.677|displayname=blah blah blah|downvotes=1|id=139423|lastaccessdate=2024-03-27 22:50:50.563|location=Elyria, OH, USA|reputation=100|upvotes=1|views=2|
+    aboutme=&lt;p&gt;Graduate Student at University of Waterloo&lt;/p&gt;
+|accountid=32892|creationdate=2009-07-23 17:02:08.427|displayname=blah blah blah|downvotes=0|id=132077|lastaccessdate=2020-11-30 23:05:29.623|location=Waterloo, Canada|reputation=101|upvotes=1|views=52|
+    aboutme=|accountid=70666|creationdate=2009-11-12 13:54:06.52|displayname=blah blah blah|downvotes=0|id=138852|lastaccessdate=2024-04-23 09:58:03.68|location=|reputation=123|upvotes=0|views=24|
+    aboutme=Learning...|accountid=122927|creationdate=2010-05-28 08:20:55.207|displayname=blah blah blah|downvotes=0|id=147498|lastaccessdate=2012-08-21 01:31:12.94|location=South Korea|reputation=101|upvotes=1|views=2|
+    aboutme=|accountid=143894|creationdate=2010-10-20 05:26:46.457|displayname=blah blah blah|downvotes=0|id=152510|lastaccessdate=2010-10-21 13:07:51.347|location=|reputation=1|upvotes=0|views=28|
+    aboutme=|accountid=266147|creationdate=2010-11-15 01:41:14.143|displayname=blah blah blah|downvotes=0|id=153441|lastaccessdate=2010-11-15 20:47:38.12|location=|reputation=1|upvotes=0|views=43|
+    aboutme=|accountid=52322|creationdate=2010-06-09 20:29:15.583|displayname=blah blah blah|downvotes=0|id=147805|lastaccessdate=2022-06-17 05:01:27.46|location=South Africa|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;Sometimes I program stuff, other times I don't.&lt;/p&gt;
+
+&lt;p&gt;For more information, check out &lt;a href="http://groff.cc" rel="nofollow noreferrer"&gt;my website.&lt;/a&gt;&lt;/p&gt;
+|accountid=178512|creationdate=2010-11-27 07:44:03.4|displayname=blah blah blah|downvotes=0|id=153950|lastaccessdate=2019-03-19 00:27:11.127|location=San Diego, CA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a software engineer in Sydney Australia. I have worked with most popular technologies and frameworks - C++ on Windows and Linux, Objective-C, ASP.NET, node.js, python and ruby. &lt;/p&gt;
+
+&lt;p&gt;I have experience working in Financial sector, Fast Moving Consumer Goods, media and GIS.&lt;/p&gt;
+
+&lt;p&gt;Currently I am working at nearmap.com as a senior developer/architect/team lead.&lt;/p&gt;
+|accountid=44147|creationdate=2009-11-28 06:52:02.217|displayname=blah blah blah|downvotes=0|id=139612|lastaccessdate=2023-04-22 12:16:12.163|location=Sydney, Australia|reputation=183|upvotes=17|views=69|
+    aboutme=&lt;p&gt;I'm a software architect for &lt;a href="http://infotechinc.com" rel="nofollow noreferrer"&gt;Infotech&lt;/a&gt; which (an IT/Consulting firm), and an expert JavaScript programmer. I absolutely love the latest iterations of ECMAScript and the functional programming power they enable. I'm also highly-skilled in relational database design (DDL), NoSQL-style databases (specifically RethinkDB), PHP, HTML, CSS, etc...&lt;/p&gt;
+&lt;p&gt;I have a love/hate relationship with all the new JavaScript front-end frameworks.&lt;/p&gt;
+&lt;p&gt;My wife and I also own a video production company: &lt;a href="https://hearthappyfilms.com" rel="nofollow noreferrer"&gt;Heart Happy Films&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://careers.stackoverflow.com/kylefarris"&gt;My Stackoverflow Public CV&lt;/a&gt;&lt;/p&gt;
+|accountid=30539|creationdate=2009-07-13 13:15:37.52|displayname=blah blah blah|downvotes=0|id=130838|lastaccessdate=2017-04-21 18:22:28.903|location=High Springs, FL, USA|reputation=113|upvotes=21|views=104|
+    aboutme=|accountid=94895|creationdate=2010-02-22 03:22:10.943|displayname=blah blah blah|downvotes=0|id=143702|lastaccessdate=2023-05-17 00:16:09.72|location=|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=53982|creationdate=2009-12-07 15:38:17.007|displayname=blah blah blah|downvotes=0|id=140018|lastaccessdate=2023-03-24 13:13:46.013|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=16919|creationdate=2010-03-03 07:12:17.56|displayname=blah blah blah|downvotes=0|id=144113|lastaccessdate=2018-11-30 07:11:25.227|location=|reputation=101|upvotes=0|views=2|

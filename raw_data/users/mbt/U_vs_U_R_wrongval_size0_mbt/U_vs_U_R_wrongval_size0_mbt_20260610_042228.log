@@ -1,0 +1,60 @@
+Dataset: U_vs_U_R_wrongval_size0 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 14399.7 ms
+  Heap growth   : 777367968 B
+  RSS growth    : 793030656 B
+
+=== VERIFIER COST ===
+  CPU time      : 14154.3 ms
+  Heap growth   : 772336944 B
+  RSS growth    : 775290880 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 3338006 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 1308 B
+    Round 1: src→ver 1239546 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=|accountid=27683432|creationdate=2023-02-25 05:12:59.413|displayname=blah blah blah|downvotes=0|id=1331928|lastaccessdate=2023-02-25 05:12:59.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=DragonDealz123|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16592623|creationdate=2019-08-30 08:46:22.783|displayname=blah blah blah|downvotes=0|id=599972|lastaccessdate=2019-08-30 08:46:22.783|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7467702|creationdate=2019-08-02 00:02:10.747|displayname=RyGuy|downvotes=0|id=582520|lastaccessdate=2020-10-07 22:13:04.63|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3145563|creationdate=2013-08-07 09:32:44.763|displayname=Chris|downvotes=0|id=230681|lastaccessdate=2023-09-08 06:23:39.54|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15561957|creationdate=2019-05-21 07:05:17.447|displayname=blah blah blah|downvotes=0|id=536964|lastaccessdate=2019-10-09 05:52:27.777|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=blah blah blah|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=blah blah blah|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;It all started with programmable calculators and a seat at the back of the classroom.&lt;/p&gt;
+&lt;p&gt;I have worked as a computer software engineer several years in my native France, several years in Spain and again several years in UK where I now live, in an eclectic array of businesses where I have seen the good and the bad mixing up with the ugly without tampering my love for the international language of logic...&lt;/p&gt;
+|accountid=225603|creationdate=2011-07-29 10:45:19.457|displayname=blah blah blah|downvotes=0|id=166710|lastaccessdate=2025-07-21 08:48:20.393|location=London, United Kingdom|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;.NET Lover. Eager learner. I've completed a BSc in Computer Systems from Heriot Watt University. I have a passion for technology and I thoroughly enjoy programming and learning. In my free time I enjoy playing video games with my friends, and exploring my passion in photography.&lt;/p&gt;
+|accountid=1614893|creationdate=2015-03-03 12:34:15.63|displayname=blah blah blah|downvotes=0|id=285559|lastaccessdate=2026-03-11 13:15:23.527|location=Noord-Holland, Netherlands|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;CTO at &lt;a href="https://ramzinex.com/" rel="nofollow noreferrer"&gt;Ramzinex&lt;/a&gt;&lt;/p&gt;
+|accountid=2249888|creationdate=2020-09-27 15:26:06.13|displayname=blah blah blah|downvotes=0|id=857256|lastaccessdate=2020-09-27 15:26:06.13|location=Tehran, Iran|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24746215|creationdate=2022-03-30 17:48:38.137|displayname=Sanjana sharma|downvotes=0|id=1172252|lastaccessdate=2022-04-01 01:09:38.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=blah blah blah|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=13653414|creationdate=2020-03-05 07:48:26.54|displayname=BOB123|downvotes=0|id=717242|lastaccessdate=2021-05-15 06:33:48.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1315174|creationdate=2012-03-11 12:17:34.99|displayname=Ed Banger|downvotes=0|id=181006|lastaccessdate=2012-03-11 16:10:57.16|location=|reputation=1|upvotes=0|views=25|
+    aboutme=|accountid=27759195|creationdate=2023-02-11 08:32:05.953|displayname=Zhassulan Kaitanov|downvotes=0|id=1325224|lastaccessdate=2023-02-11 08:32:05.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32967199|creationdate=2024-06-16 04:07:57.46|displayname=blah blah blah|downvotes=0|id=1529668|lastaccessdate=2024-06-16 04:07:57.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18917672|creationdate=2020-06-24 00:14:04.137|displayname=kiek|downvotes=0|id=799608|lastaccessdate=2020-06-24 00:35:06.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=blah blah blah|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38707898|creationdate=2024-12-23 23:30:01.287|displayname=blah blah blah|downvotes=0|id=1664030|lastaccessdate=2024-12-23 23:30:01.287|location=|reputation=1|upvotes=0|views=0|

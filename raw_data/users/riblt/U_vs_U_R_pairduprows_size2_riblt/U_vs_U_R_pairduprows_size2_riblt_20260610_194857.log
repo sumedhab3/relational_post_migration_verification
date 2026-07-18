@@ -1,0 +1,111 @@
+Dataset: U_vs_U_R_pairduprows_size2 [RIBLT chunkSize=10000 maxSymbols=600000]
+
+=== SOURCE COST ===
+  CPU time      : 17453.4 ms
+  Heap growth   : 773585664 B
+  RSS growth    : 751337472 B
+
+=== VERIFIER COST ===
+  CPU time      : 17863 ms
+  Heap growth   : 769023760 B
+  RSS growth    : 744783872 B
+
+=== COMMUNICATION ===
+  Rounds        : 60
+  Total bytes   : 14400359 B
+  Per-round breakdown:
+    Round 0: src→ver 240005 B, ver→src 1 B
+    Round 1: src→ver 240005 B, ver→src 1 B
+    Round 2: src→ver 240005 B, ver→src 1 B
+    Round 3: src→ver 240005 B, ver→src 1 B
+    Round 4: src→ver 240005 B, ver→src 1 B
+    Round 5: src→ver 240005 B, ver→src 1 B
+    Round 6: src→ver 240005 B, ver→src 1 B
+    Round 7: src→ver 240005 B, ver→src 1 B
+    Round 8: src→ver 240005 B, ver→src 1 B
+    Round 9: src→ver 240005 B, ver→src 1 B
+    Round 10: src→ver 240005 B, ver→src 1 B
+    Round 11: src→ver 240005 B, ver→src 1 B
+    Round 12: src→ver 240005 B, ver→src 1 B
+    Round 13: src→ver 240005 B, ver→src 1 B
+    Round 14: src→ver 240005 B, ver→src 1 B
+    Round 15: src→ver 240005 B, ver→src 1 B
+    Round 16: src→ver 240005 B, ver→src 1 B
+    Round 17: src→ver 240005 B, ver→src 1 B
+    Round 18: src→ver 240005 B, ver→src 1 B
+    Round 19: src→ver 240005 B, ver→src 1 B
+    Round 20: src→ver 240005 B, ver→src 1 B
+    Round 21: src→ver 240005 B, ver→src 1 B
+    Round 22: src→ver 240005 B, ver→src 1 B
+    Round 23: src→ver 240005 B, ver→src 1 B
+    Round 24: src→ver 240005 B, ver→src 1 B
+    Round 25: src→ver 240005 B, ver→src 1 B
+    Round 26: src→ver 240005 B, ver→src 1 B
+    Round 27: src→ver 240005 B, ver→src 1 B
+    Round 28: src→ver 240005 B, ver→src 1 B
+    Round 29: src→ver 240005 B, ver→src 1 B
+    Round 30: src→ver 240005 B, ver→src 1 B
+    Round 31: src→ver 240005 B, ver→src 1 B
+    Round 32: src→ver 240005 B, ver→src 1 B
+    Round 33: src→ver 240005 B, ver→src 1 B
+    Round 34: src→ver 240005 B, ver→src 1 B
+    Round 35: src→ver 240005 B, ver→src 1 B
+    Round 36: src→ver 240005 B, ver→src 1 B
+    Round 37: src→ver 240005 B, ver→src 1 B
+    Round 38: src→ver 240005 B, ver→src 1 B
+    Round 39: src→ver 240005 B, ver→src 1 B
+    Round 40: src→ver 240005 B, ver→src 1 B
+    Round 41: src→ver 240005 B, ver→src 1 B
+    Round 42: src→ver 240005 B, ver→src 1 B
+    Round 43: src→ver 240005 B, ver→src 1 B
+    Round 44: src→ver 240005 B, ver→src 1 B
+    Round 45: src→ver 240005 B, ver→src 1 B
+    Round 46: src→ver 240005 B, ver→src 1 B
+    Round 47: src→ver 240005 B, ver→src 1 B
+    Round 48: src→ver 240005 B, ver→src 1 B
+    Round 49: src→ver 240005 B, ver→src 1 B
+    Round 50: src→ver 240005 B, ver→src 1 B
+    Round 51: src→ver 240005 B, ver→src 1 B
+    Round 52: src→ver 240005 B, ver→src 1 B
+    Round 53: src→ver 240005 B, ver→src 1 B
+    Round 54: src→ver 240005 B, ver→src 1 B
+    Round 55: src→ver 240005 B, ver→src 1 B
+    Round 56: src→ver 240005 B, ver→src 1 B
+    Round 57: src→ver 240005 B, ver→src 1 B
+    Round 58: src→ver 240005 B, ver→src 1 B
+    Round 59: src→ver 240005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32440
+  False negatives : 1
+  False positives : 176
+  Negative predictive value       : 100.0%
+  Specificity          : 99.5%
+
+  Differing rows (32441)
+    aboutme=|accountid=27155474|creationdate=2022-12-05 17:59:02.123|displayname=Shreyashi Das|downvotes=0|id=1295897|lastaccessdate=2022-12-05 17:59:02.123|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22568553|creationdate=2021-08-26 01:59:35.353|displayname=Ethan|downvotes=0|id=1059548|lastaccessdate=2022-01-09 17:16:59.08|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=995808|creationdate=2012-11-12 23:48:49.617|displayname=meawoppl|downvotes=1|id=201934|lastaccessdate=2023-06-22 02:58:32.207|location=San Francisco, CA|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;&lt;img src="https://i.sstatic.net/c4kx7.jpg" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;Hi there! I'm a spam account created to a) post spam or b) look good in SEO searches on google. If you see me on your site, make sure to ignore me and even nuke my account!&lt;/p&gt;
+&lt;p&gt;And now, a word from our &lt;s&gt;sponsors&lt;/s&gt; person who edited this profile on another site:&lt;/p&gt;
+&lt;p&gt;hotheadedness&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;If you are the owner of this account and would like to know more information about what's happened, please click &lt;a href="https://youtube.com/watch?v=dQw4w9WgXcQ" rel="nofollow noreferrer"&gt;here&lt;/a&gt; for a short video explanation.&lt;/em&gt;&lt;/p&gt;
+|accountid=29790854|creationdate=2023-10-31 02:03:04.3|displayname=uwu spam bad boy uwu|downvotes=0|id=1428636|lastaccessdate=2023-10-31 03:54:53.437|location=Thailand|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=14135373|creationdate=2019-02-28 10:09:46.403|displayname=Soufiane Aazizi|downvotes=0|id=485078|lastaccessdate=2021-04-18 11:55:01.023|location=Paris, France|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24005336|creationdate=2022-01-21 04:20:04.43|displayname=Aung Myo Kyaw|downvotes=0|id=1134053|lastaccessdate=2022-01-21 04:20:04.43|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15617920|creationdate=2019-03-27 16:31:49.42|displayname=Boat Thanayut|downvotes=0|id=502426|lastaccessdate=2019-03-27 16:31:49.42|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3763003|creationdate=2020-03-10 08:04:46.147|displayname=Asaf Levy|downvotes=0|id=720264|lastaccessdate=2020-03-10 08:04:46.147|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=20592878|creationdate=2024-05-05 10:16:05.773|displayname=Muizz|downvotes=0|id=1507524|lastaccessdate=2024-05-05 10:16:05.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15751377|creationdate=2019-04-16 23:11:03.067|displayname=Stanica|downvotes=0|id=516050|lastaccessdate=2021-09-05 14:45:29.257|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2744073|creationdate=2019-02-03 01:01:34.48|displayname=nlogn|downvotes=0|id=468369|lastaccessdate=2026-02-19 03:07:39.763|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=44833420|creationdate=2025-12-02 09:19:39.63|displayname=stylezea|downvotes=0|id=1844123|lastaccessdate=2025-12-02 10:20:42.497|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=254324|creationdate=2014-04-10 12:05:55.267|displayname=PeeWee2201|downvotes=0|id=258333|lastaccessdate=2021-11-02 11:33:46.13|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=29643375|creationdate=2023-10-12 05:49:16.29|displayname=CBetty99|downvotes=0|id=1421762|lastaccessdate=2023-10-12 05:49:16.29|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27244489|creationdate=2022-12-13 20:38:57.813|displayname=ChristmasTree|downvotes=0|id=1299754|lastaccessdate=2025-02-03 11:49:22.42|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=36726177|creationdate=2024-10-19 18:13:05.927|displayname=ไอ้ บี|downvotes=0|id=1619395|lastaccessdate=2024-10-19 18:13:05.927|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21819428|creationdate=2022-06-24 02:59:13.807|displayname=n3a5p7s9t1e3r|downvotes=0|id=1214437|lastaccessdate=2023-06-05 00:28:38.343|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=19057112|creationdate=2020-07-19 19:17:29.85|displayname=0ryX 3rr0r_404|downvotes=0|id=815678|lastaccessdate=2020-07-19 19:17:29.85|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11890289|creationdate=2019-01-31 12:59:33.757|displayname=Ȝlaa A. Saleh|downvotes=0|id=466810|lastaccessdate=2024-03-14 10:11:52.907|location=Cairo Festival City, Nasr City, Cairo Governorate, Egypt|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17270309|creationdate=2021-01-30 23:51:48.76|displayname=Ghilas Otmani|downvotes=0|id=932703|lastaccessdate=2021-01-30 23:51:48.76|location=Tizi Ouzou, Algérie|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23490267|creationdate=2023-02-14 14:02:34.4|displayname=Greytrix|downvotes=0|id=1326718|lastaccessdate=2023-02-14 14:02:34.4|location=|reputation=1|upvotes=0|views=0|

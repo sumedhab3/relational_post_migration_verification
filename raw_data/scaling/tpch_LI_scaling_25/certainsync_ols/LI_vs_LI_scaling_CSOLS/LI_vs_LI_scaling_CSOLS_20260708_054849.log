@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_scaling [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 1.31206e+06 ms
+  Heap growth   : 99906438336 B
+  RSS growth    : 95938973696 B
+
+=== VERIFIER COST ===
+  CPU time      : 1.36806e+06 ms
+  Heap growth   : 98831723424 B
+  RSS growth    : 95038767104 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 867155146 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 8005 B
+    Round 1: src→ver 344628 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

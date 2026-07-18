@@ -1,0 +1,31 @@
+Dataset: TR_vs_TR_R_wrongval_size4 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 4189.26 ms
+  Heap growth   : 324513232 B
+  RSS growth    : 315416576 B
+
+=== VERIFIER COST ===
+  CPU time      : 4335.83 ms
+  Heap growth   : 410109552 B
+  RSS growth    : 394645504 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 177025602 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2005 B
+    Round 1: src→ver 2008 B, ver→src 35052 B
+    Round 2: src→ver 33624 B, ver→src 564548 B
+    Round 3: src→ver 537224 B, ver→src 8310587 B
+    Round 4: src→ver 7406659 B, ver→src 121388183 B
+    Round 5: src→ver 38745675 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

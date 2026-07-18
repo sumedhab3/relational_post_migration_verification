@@ -1,0 +1,27 @@
+Dataset: C_vs_C_R_tripleduprows_size0 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 1030.8 ms
+  Heap growth   : 96029824 B
+  RSS growth    : 99000320 B
+
+=== VERIFIER COST ===
+  CPU time      : 1053.32 ms
+  Heap growth   : 95164336 B
+  RSS growth    : 93675520 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 246136 B
+  Per-round breakdown:
+    Round 0: src→ver 123054 B, ver→src 123078 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 20
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

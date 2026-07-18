@@ -1,0 +1,48 @@
+Dataset: U_vs_U_R_trunc_size2 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 13952.5 ms
+  Heap growth   : 781843520 B
+  RSS growth    : 774303744 B
+
+=== VERIFIER COST ===
+  CPU time      : 13376.2 ms
+  Heap growth   : 777971600 B
+  RSS growth    : 758505472 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 9568373 B
+  Per-round breakdown:
+    Round 0: src→ver 2459445 B, ver→src 2459445 B
+    Round 1: src→ver 4649483 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31821
+  False negatives : 0
+  False positives : 109
+  Negative predictive value       : 100.0%
+  Specificity          : 99.7%
+
+  Differing rows (31821)
+    aboutme=|accountid=124587|creationdate=2013-01-29 21:02:33.663|displayname=rgi|downvotes=0|id=209620|lastaccessdate=2017-09-26 13:04:39.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2293445|creationdate=2014-05-09 09:53:44.817|displayname=Pau|downvotes=0|id=260247|lastaccessdate=2024-05-09 19:02:40.74|location=|reputation=101|upvotes=0|views=19|
+    aboutme=|accountid=5962064|creationdate=2015-03-18 19:30:02.21|displayname=Gar|downvotes=0|id=286883|lastaccessdate=2015-03-18 19:30:02.21|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3450087|creationdate=2013-10-17 10:07:51.967|displayname=use|downvotes=0|id=237058|lastaccessdate=2015-03-16 08:34:01.647|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2734276|creationdate=2013-05-07 07:22:03.337|displayname=use|downvotes=0|id=221532|lastaccessdate=2013-05-07 07:22:03.337|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3297184|creationdate=2013-09-19 17:35:32.903|displayname=use|downvotes=0|id=234582|lastaccessdate=2013-09-19 17:35:32.903|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4003326|creationdate=2014-05-14 09:34:39.91|displayname=use|downvotes=0|id=260516|lastaccessdate=2014-05-19 08:55:32.483|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=3175258|creationdate=2013-08-14 17:06:42.993|displayname=Ric|downvotes=0|id=231399|lastaccessdate=2013-08-14 17:55:57.863|location=|reputation=101|upvotes=0|views=28|
+    aboutme=|accountid=6067772|creationdate=2015-04-01 09:41:12|displayname=Ste|downvotes=0|id=287845|lastaccessdate=2017-04-02 06:42:51.803|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=3630435|creationdate=2014-06-19 16:43:23.37|displayname=Siy|downvotes=0|id=262376|lastaccessdate=2021-04-29 21:58:49.61|location=|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=6113930|creationdate=2015-04-09 14:16:54.63|displayname=Phi|downvotes=0|id=288412|lastaccessdate=2022-11-14 09:38:35.117|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2566601|creationdate=2013-08-26 10:44:43.977|displayname=Ann|downvotes=0|id=232420|lastaccessdate=2016-04-11 11:36:23.343|location=|reputation=101|upvotes=0|views=7|
+    aboutme=|accountid=1298508|creationdate=2013-05-30 16:16:15.543|displayname=use|downvotes=0|id=223898|lastaccessdate=2013-05-30 16:16:15.543|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2689876|creationdate=2014-01-01 05:45:34.92|displayname=Dr.|downvotes=0|id=246501|lastaccessdate=2014-01-01 05:45:34.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3658661|creationdate=2013-11-29 10:58:27.023|displayname=use|downvotes=0|id=243203|lastaccessdate=2013-12-02 03:53:12.27|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=4863451|creationdate=2014-09-01 19:09:56.097|displayname=use|downvotes=0|id=269755|lastaccessdate=2014-09-01 19:09:56.097|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7027712|creationdate=2015-09-28 11:50:32.157|displayname=Okt|downvotes=0|id=306317|lastaccessdate=2015-09-28 11:50:32.157|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=391160|creationdate=2014-01-12 15:49:34.6|displayname=tah|downvotes=1|id=247733|lastaccessdate=2025-03-18 10:39:51.32|location=|reputation=121|upvotes=0|views=54|
+    aboutme=|accountid=5863949|creationdate=2015-05-28 10:06:15.45|displayname=ros|downvotes=0|id=294710|lastaccessdate=2018-07-25 13:42:29.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9006061|creationdate=2016-08-17 07:19:41.333|displayname=Sнα|downvotes=0|id=338345|lastaccessdate=2016-08-19 03:19:20.53|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1309125|creationdate=2016-04-21 03:44:58.773|displayname=Coc|downvotes=0|id=323204|lastaccessdate=2023-02-03 06:57:50.223|location=|reputation=101|upvotes=0|views=1|

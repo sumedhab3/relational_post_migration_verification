@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_duprows_size0 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 147594 ms
+  Heap growth   : 8359444000 B
+  RSS growth    : 8473722880 B
+
+=== VERIFIER COST ===
+  CPU time      : 147318 ms
+  Heap growth   : 8290802016 B
+  RSS growth    : 8340324352 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 59642010 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 5076 B
+    Round 1: src→ver 57539782 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

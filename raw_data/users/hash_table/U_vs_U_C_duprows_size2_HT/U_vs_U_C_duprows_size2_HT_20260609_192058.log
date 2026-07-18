@@ -1,0 +1,63 @@
+Dataset: U_vs_U_C_duprows_size2
+
+=== SOURCE COST ===
+  CPU time      : 14259.1 ms
+  Heap growth   : 736247744 B
+  RSS growth    : 742744064 B
+
+=== VERIFIER COST ===
+  CPU time      : 14854.5 ms
+  Heap growth   : 709029936 B
+  RSS growth    : 757334016 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=190955|creationdate=2010-08-25 21:22:36.823|displayname=Corsae|downvotes=0|id=150416|lastaccessdate=2014-04-01 14:55:45.147|location=Ohio|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=108682|creationdate=2010-11-14 18:43:06.723|displayname=miceiken|downvotes=0|id=153431|lastaccessdate=2013-09-19 23:12:21.037|location=|reputation=1|upvotes=0|views=27|
+    aboutme=&lt;p&gt;software teacher, husband, father, geek, role player, pianist, jazz lover, foodie, optimist, avid reader, unstructured. Your mileage may vary...&lt;/p&gt;
+|accountid=7151|creationdate=2009-09-17 11:13:52.737|displayname=Ruben Steins|downvotes=0|id=136014|lastaccessdate=2019-01-17 13:17:05.13|location=Netherlands|reputation=141|upvotes=9|views=30|
+    aboutme=&lt;p&gt;I like to build things.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;GitHub: &lt;a href="https://github.com/mkchandler" rel="nofollow noreferrer"&gt;mkchandler&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=22256|creationdate=2009-07-02 13:59:18.793|displayname=mkchandler|downvotes=0|id=130255|lastaccessdate=2022-01-03 22:52:28.89|location=United States|reputation=101|upvotes=35|views=2|
+    aboutme=I'm a physics graduate, but i have been working a enterprise java developer for about 2 years.|accountid=32722|creationdate=2009-06-30 16:40:54.303|displayname=mR_fr0g|downvotes=0|id=130188|lastaccessdate=2016-04-21 09:38:40.813|location=London, United Kingdom|reputation=171|upvotes=5|views=35|
+    aboutme=.NET developer in Indianapolis, Indiana.|accountid=3973|creationdate=2009-07-13 10:19:30.17|displayname=Jarrett Meyer|downvotes=0|id=130812|lastaccessdate=2020-04-22 20:03:00.407|location=United States|reputation=101|upvotes=1|views=42|
+    aboutme=&lt;p&gt;I engineer web applications, with an emphasis on writing simple code that expresses my view of an optimal solution. React and Redux are my jam at the moment, but I love to learn new things. I'm getting into Go; and so far it's like putting on a new pair of shoes that you need to break in. I take photos, write music, and code as much as I can.&lt;/p&gt;
+|accountid=66386|creationdate=2009-11-12 00:52:54.227|displayname=Ryan Lynch|downvotes=0|id=138826|lastaccessdate=2016-07-07 15:16:11.95|location=New York, NY, United States|reputation=101|upvotes=7|views=2|
+    aboutme=|accountid=19213|creationdate=2010-10-30 16:40:38.053|displayname=Alan Heywood|downvotes=0|id=152941|lastaccessdate=2023-11-30 07:20:48.89|location=Australia|reputation=1|upvotes=0|views=44|
+    aboutme=|accountid=141826|creationdate=2010-08-05 14:18:41.09|displayname=Dr. Snoopy|downvotes=8|id=149650|lastaccessdate=2026-04-15 11:52:32.867|location=Groningen, The Netherlands|reputation=101|upvotes=4|views=64|
+    aboutme=I am a Christian, I have three boys, Jake, Slater, Seth and a beautiful wife Connie.&#x0d;
+&#x0d;
+Application developer using primarily .NET/C#. I am using Objective-C for iPhone development. In the past I have also developed in Java, and Delphi.|accountid=14576|creationdate=2009-09-04 15:34:50.317|displayname=Jamey McElveen|downvotes=0|id=135376|lastaccessdate=2025-02-07 19:31:23.843|location=Florence, SC|reputation=171|upvotes=3|views=87|
+    aboutme=&lt;p&gt;A well-seasoned web developer.&lt;/p&gt;
+|accountid=5441|creationdate=2010-05-12 23:22:16.563|displayname=andr|downvotes=0|id=147025|lastaccessdate=2025-07-09 11:13:47.57|location=Riga, Latvia|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Software developer, musician, geek.&lt;/p&gt;
+|accountid=2557|creationdate=2009-10-28 10:43:33.503|displayname=Christoph Metzendorf|downvotes=0|id=137956|lastaccessdate=2010-08-24 11:19:25.52|location=Bingen am Rhein, Germany|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=3357|creationdate=2010-03-16 20:52:38.307|displayname=Jess Robinson|downvotes=0|id=144732|lastaccessdate=2018-08-07 12:42:44.393|location=Swindon, United Kingdom|reputation=101|upvotes=3|views=4|
+    aboutme=|accountid=147829|creationdate=2010-08-10 11:34:27.787|displayname=pitosalas|downvotes=0|id=149927|lastaccessdate=2025-10-17 03:04:49.98|location=Arlington, MA|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=51410|creationdate=2009-08-18 05:07:27.513|displayname=naim5am|downvotes=0|id=133952|lastaccessdate=2021-05-09 01:08:16.903|location=|reputation=163|upvotes=0|views=19|
+    aboutme=|accountid=8485|creationdate=2010-01-09 15:10:24.767|displayname=Niklas|downvotes=0|id=141595|lastaccessdate=2020-01-23 19:25:24.827|location=Sweden|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=129580|creationdate=2010-04-28 20:27:18.543|displayname=azat|downvotes=0|id=146600|lastaccessdate=2013-07-19 16:59:20.837|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;pre&gt;&lt;code&gt;\    /\
+ )  ( ')
+(  /  )
+ \(__)|
+&lt;/code&gt;&lt;/pre&gt;
+|accountid=105131|creationdate=2010-05-13 17:47:53.123|displayname=F. P.|downvotes=0|id=147043|lastaccessdate=2019-10-15 15:33:04.507|location=|reputation=101|upvotes=1|views=0|
+    aboutme=I am a software engineer dedicated to best practices.  I specialize in unit testing approaches, and continuous integration.|accountid=19373|creationdate=2009-11-12 14:48:10.127|displayname=John Sonmez|downvotes=0|id=138857|lastaccessdate=2014-01-25 04:20:39.263|location=Boise, ID|reputation=161|upvotes=0|views=52|
+    aboutme=|accountid=6486|creationdate=2009-06-27 00:00:00|displayname=Jakob Gade|downvotes=0|id=10932|lastaccessdate=2020-06-03 12:42:31.327|location=New Jersey, USA|reputation=233|upvotes=10|views=81|
+    aboutme=|accountid=672|creationdate=2009-08-19 10:39:40.76|displayname=dubek|downvotes=0|id=134147|lastaccessdate=2023-12-01 14:14:29.58|location=Haifa, Israel|reputation=101|upvotes=1|views=1|

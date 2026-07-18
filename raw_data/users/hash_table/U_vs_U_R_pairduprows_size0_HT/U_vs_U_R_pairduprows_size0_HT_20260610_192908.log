@@ -1,0 +1,55 @@
+Dataset: U_vs_U_R_pairduprows_size0
+
+=== SOURCE COST ===
+  CPU time      : 14089 ms
+  Heap growth   : 736252160 B
+  RSS growth    : 742182912 B
+
+=== VERIFIER COST ===
+  CPU time      : 14341.7 ms
+  Heap growth   : 701857568 B
+  RSS growth    : 749469696 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=|accountid=37348426|creationdate=2024-11-08 15:31:41.947|displayname=megc|downvotes=0|id=1632985|lastaccessdate=2024-11-08 15:31:41.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=Kawika Mahi|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20362689|creationdate=2024-09-06 12:48:31.14|displayname=Aytekin|downvotes=0|id=1589471|lastaccessdate=2024-09-07 19:25:25.537|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=DragonDealz123|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32798394|creationdate=2024-08-22 12:45:31.99|displayname=Tia Milicevic|downvotes=0|id=1578876|lastaccessdate=2024-08-22 12:45:31.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34502318|creationdate=2024-08-01 17:12:15.023|displayname=Biruk Tesfa|downvotes=0|id=1564573|lastaccessdate=2024-08-01 17:12:15.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37280793|creationdate=2024-11-11 15:38:24.557|displayname=Stephanie Brehm|downvotes=0|id=1634932|lastaccessdate=2024-11-11 15:38:24.557|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=35676375|creationdate=2025-11-04 10:12:36.887|displayname=Flavius|downvotes=0|id=1831512|lastaccessdate=2025-11-04 10:12:36.887|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Plumbing installations are categorized into underground rough-in, aboveground rough-in phases, and the finishing phase. &lt;a href="https://profixersdubai.com/plumbing-repair/" rel="nofollow noreferrer"&gt;Professional Plumbers Dubai&lt;/a&gt; The underground rough-in phase requires the plumbing company to locate the plumbing systems that connect the building systems to the public systems. The majority of the plumbing installations are done at the aboveground rough-in phase. These installations include showers, bathtubs, and water line installation. &lt;a href="https://profixersdubai.com/water-heater-repair/" rel="nofollow noreferrer"&gt;Water Heater Repair Dubai&lt;/a&gt; The finishing phase involves checking leakages on appliances and fixtures. Replacement is done for damaged pipes.&lt;/p&gt;
+|accountid=25560601|creationdate=2024-07-11 08:04:02.813|displayname=profixersdubai|downvotes=0|id=1549007|lastaccessdate=2024-07-11 08:04:02.813|location=Dubai|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44314685|creationdate=2025-10-14 21:16:45.187|displayname=AksharaShetty|downvotes=0|id=1821759|lastaccessdate=2025-10-14 21:16:45.187|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39738364|creationdate=2025-01-30 03:46:25.523|displayname=Jenni Rivera|downvotes=0|id=1688886|lastaccessdate=2025-01-30 03:46:25.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31474269|creationdate=2025-10-09 05:37:05.45|displayname=user24297021|downvotes=0|id=1819633|lastaccessdate=2025-10-09 05:37:05.45|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39626343|creationdate=2025-01-26 09:46:03.047|displayname=Faisal Khan|downvotes=0|id=1686246|lastaccessdate=2025-01-26 09:46:03.047|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42358590|creationdate=2025-06-04 02:42:34.603|displayname=Daryl Tran|downvotes=0|id=1761356|lastaccessdate=2025-06-11 22:00:41.41|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36376937|creationdate=2024-10-09 06:44:38.92|displayname=Joel Olupot|downvotes=0|id=1612091|lastaccessdate=2024-10-09 06:44:38.92|location=|reputation=1|upvotes=0|views=15|
+    aboutme=|accountid=33241689|creationdate=2024-06-26 11:37:33.49|displayname=Parviz Safaie|downvotes=0|id=1537724|lastaccessdate=2024-06-26 11:52:35.537|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=DFW Property Remedies|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4949304|creationdate=2020-12-09 10:36:20.777|displayname=Madrawn|downvotes=0|id=900948|lastaccessdate=2020-12-11 08:29:22.79|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14225458|creationdate=2021-02-24 22:19:39.433|displayname=Ahmed Hisham إبن هشام|downvotes=0|id=948547|lastaccessdate=2021-02-24 22:19:39.433|location=Egypt|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28943505|creationdate=2023-07-05 08:22:49.297|displayname=Riya meghnani |downvotes=0|id=1385659|lastaccessdate=2023-07-26 04:41:22.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20841720|creationdate=2021-03-01 15:55:57.23|displayname=Fernando F|downvotes=0|id=951282|lastaccessdate=2021-03-02 21:13:40.833|location=|reputation=1|upvotes=0|views=1|

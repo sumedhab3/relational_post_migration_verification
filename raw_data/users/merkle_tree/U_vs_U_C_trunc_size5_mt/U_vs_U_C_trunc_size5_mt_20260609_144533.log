@@ -1,0 +1,339 @@
+Dataset: U_vs_U_C_trunc_size5 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 13410.9 ms
+  Heap growth   : 1101839680 B
+  RSS growth    : 976269312 B
+
+=== VERIFIER COST ===
+  CPU time      : 13083.8 ms
+  Heap growth   : 1118283056 B
+  RSS growth    : 1381896192 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 159116244 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 1901832 B
+    Round 1: src→ver 140437188 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 950914
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (950914)
+    aboutme=
+
+
+
+
+
+
+
+
+
+
+
+&lt;p&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;/p&gt;
+|accountid=436435|creationdate=2013-11-25 06:04:23.757|displayname=Casper|downvotes=0|id=242756|lastaccessdate=2024-12-17 08:40:29.447|location=Finland|reputation=101|upvotes=8|views=0|
+    aboutme=
+
+
+
+
+
+
+
+
+
+
+
+&lt;p&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;/p&gt;
+|accountid=436435|creationdate=2013-11-25 06:04:23.757|displayname=Cas|downvotes=0|id=242756|lastaccessdate=2024-12-17 08:40:29.447|location=Finland|reputation=101|upvotes=8|views=0|
+    aboutme=
+
+
+&lt;i&gt;&lt;b&gt;Hello&lt;/b&gt;&lt;/i&gt;
+ 
+
+
+|accountid=1373820|creationdate=2012-04-29 17:24:27.893|displayname=Dev M|downvotes=0|id=206419|lastaccessdate=2025-12-11 14:43:06.587|location=|reputation=101|upvotes=0|views=4|
+    aboutme=
+
+
+&lt;i&gt;&lt;b&gt;Hello&lt;/b&gt;&lt;/i&gt;
+ 
+
+
+|accountid=1373820|creationdate=2012-04-29 17:24:27.893|displayname=Dev|downvotes=0|id=206419|lastaccessdate=2025-12-11 14:43:06.587|location=|reputation=101|upvotes=0|views=4|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;a href="https://stackexchange.com/users/flair/1224532.png?theme=dark" title="hjpotter92&amp;#39;s profile link"&gt;&lt;img src="https://stackexchange.com/users/flair/1224532.png?theme=dark" alt="Profile link" title="hjpotter92&amp;#39;s profile link"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;teh twitters be horrific!!! #SOreadytohelp&lt;/p&gt;
+|accountid=1224532|creationdate=2013-02-18 04:32:08.633|displayname=hjpotter92|downvotes=482|id=212576|lastaccessdate=2026-04-20 17:33:24.903|location=India|reputation=5585|upvotes=1399|views=686|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;a href="https://stackexchange.com/users/flair/1224532.png?theme=dark" title="hjpotter92&amp;#39;s profile link"&gt;&lt;img src="https://stackexchange.com/users/flair/1224532.png?theme=dark" alt="Profile link" title="hjpotter92&amp;#39;s profile link"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;teh twitters be horrific!!! #SOreadytohelp&lt;/p&gt;
+|accountid=1224532|creationdate=2013-02-18 04:32:08.633|displayname=hjp|downvotes=482|id=212576|lastaccessdate=2026-04-20 17:33:24.903|location=India|reputation=5585|upvotes=1399|views=686|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;I like to keep an air of mystery about me.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;.  &lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Copy &amp;amp; Paste for bad questions&lt;/em&gt;&lt;/p&gt;
+
+&lt;pre&gt;&lt;code&gt;Welcome to Stack Overflow! Please see [How to Ask](http://stackoverflow.com/help/how-to-ask) and [Minimal, Complete, and Verifiable example](http://stackoverflow.com/help/mcve).
+&lt;/code&gt;&lt;/pre&gt;
+|accountid=2300313|creationdate=2016-02-08 18:09:26.07|displayname=radoh|downvotes=0|id=315923|lastaccessdate=2024-05-06 13:17:38.27|location=|reputation=101|upvotes=10|views=0|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;I like to keep an air of mystery about me.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;.  &lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Copy &amp;amp; Paste for bad questions&lt;/em&gt;&lt;/p&gt;
+
+&lt;pre&gt;&lt;code&gt;Welcome to Stack Overflow! Please see [How to Ask](http://stackoverflow.com/help/how-to-ask) and [Minimal, Complete, and Verifiable example](http://stackoverflow.com/help/mcve).
+&lt;/code&gt;&lt;/pre&gt;
+|accountid=2300313|creationdate=2016-02-08 18:09:26.07|displayname=rad|downvotes=0|id=315923|lastaccessdate=2024-05-06 13:17:38.27|location=|reputation=101|upvotes=10|views=0|
+    aboutme=
+
+&lt;h1&gt;Pronouns: She/Her/Hers (but I don't mind they/them -- don't stress out!)&lt;/h1&gt;
+
+&lt;p&gt;&lt;strong&gt;I approve of using indicated pronouns; I disapprove of SE (1) firing a Jewish Moderator right before high holidays with no notice and (2) slandering her as a bigot in newspapers.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;I just am trying to make it easier to document our organization-specific applications for JAWS users (a screen-reader), MAGic users (a screen magnifier), and Dragon Command Users (often mobility impaired users).   Most of our end-users are keyboard-only. &lt;/p&gt;
+
+&lt;p&gt;We're normally stuck in Microsoft Office, but we are expanding to some DAISY Digital Audio Book format (See &lt;a href="http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html" rel="nofollow noreferrer"&gt;http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;My goal is to simplify the documentation process by improving our templates, creating macros,  and automating anything possible!&lt;/p&gt;
+
+&lt;p&gt;Thank you.&lt;/p&gt;
+
+&lt;p&gt;(Oh, and I'm a HUGE fan of &lt;strong&gt;Wildbow's &lt;a href="https://parahumans.wordpress.com/" rel="nofollow noreferrer"&gt;Worm&lt;/a&gt;/&lt;a href="https://www.parahumans.net/about/" rel="nofollow noreferrer"&gt;Ward&lt;/a&gt;&lt;/strong&gt; webserials , but none of my friends in real life are into it.   The "&lt;a href="http://www.doofmedia.com/weve-got-ward/" rel="nofollow noreferrer"&gt;We've Got Ward&lt;/a&gt;" podcast helps, though.  )&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;I'm working on my "podcast empire" -- as of today (May 7, 2019), things are still being migrated &amp;amp; set up, but 2 major portions coming into being are 1) &lt;strong&gt;Alphabetical April&lt;/strong&gt; (5 minute writing snippets) and 2) &lt;strong&gt;Pact&lt;/strong&gt; (by wildbow) &lt;em&gt;Liveread&lt;/em&gt; and &lt;em&gt;Audiobook&lt;/em&gt;.   The Liveread is Tuesdays/Thursdays, 8PM EDST on &lt;strong&gt;&lt;a href="http://mixlr.com/write-o-rama" rel="nofollow noreferrer"&gt;http://mixlr.com/write-o-rama&lt;/a&gt;&lt;/strong&gt; (archived on the showreel on Mixlr, but also distributed (soon) as a regular podcast.  The Edited Audiobook will be a few weeks delayed behind that, but also a podcast.  &lt;/p&gt;
+
+&lt;p&gt;Update as of Oct 1 -- Depression strikes again -- no updates, only one episode of ABC April is out. Sorry.&lt;br&gt;
+&lt;em&gt;Update Oct 24: And apparently I lost my URL -- depression = missing renewal deadlines. sigh.&lt;/em&gt;&lt;/p&gt;
+|accountid=15319645|creationdate=2019-02-21 18:38:21.55|displayname=April  Salutes Monica C.|downvotes=33|id=480776|lastaccessdate=2020-06-19 13:02:31.983|location=Baltimore, MD, USA|reputation=3062|upvotes=813|views=566|
+    aboutme=
+
+&lt;h1&gt;Pronouns: She/Her/Hers (but I don't mind they/them -- don't stress out!)&lt;/h1&gt;
+
+&lt;p&gt;&lt;strong&gt;I approve of using indicated pronouns; I disapprove of SE (1) firing a Jewish Moderator right before high holidays with no notice and (2) slandering her as a bigot in newspapers.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;I just am trying to make it easier to document our organization-specific applications for JAWS users (a screen-reader), MAGic users (a screen magnifier), and Dragon Command Users (often mobility impaired users).   Most of our end-users are keyboard-only. &lt;/p&gt;
+
+&lt;p&gt;We're normally stuck in Microsoft Office, but we are expanding to some DAISY Digital Audio Book format (See &lt;a href="http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html" rel="nofollow noreferrer"&gt;http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;My goal is to simplify the documentation process by improving our templates, creating macros,  and automating anything possible!&lt;/p&gt;
+
+&lt;p&gt;Thank you.&lt;/p&gt;
+
+&lt;p&gt;(Oh, and I'm a HUGE fan of &lt;strong&gt;Wildbow's &lt;a href="https://parahumans.wordpress.com/" rel="nofollow noreferrer"&gt;Worm&lt;/a&gt;/&lt;a href="https://www.parahumans.net/about/" rel="nofollow noreferrer"&gt;Ward&lt;/a&gt;&lt;/strong&gt; webserials , but none of my friends in real life are into it.   The "&lt;a href="http://www.doofmedia.com/weve-got-ward/" rel="nofollow noreferrer"&gt;We've Got Ward&lt;/a&gt;" podcast helps, though.  )&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;I'm working on my "podcast empire" -- as of today (May 7, 2019), things are still being migrated &amp;amp; set up, but 2 major portions coming into being are 1) &lt;strong&gt;Alphabetical April&lt;/strong&gt; (5 minute writing snippets) and 2) &lt;strong&gt;Pact&lt;/strong&gt; (by wildbow) &lt;em&gt;Liveread&lt;/em&gt; and &lt;em&gt;Audiobook&lt;/em&gt;.   The Liveread is Tuesdays/Thursdays, 8PM EDST on &lt;strong&gt;&lt;a href="http://mixlr.com/write-o-rama" rel="nofollow noreferrer"&gt;http://mixlr.com/write-o-rama&lt;/a&gt;&lt;/strong&gt; (archived on the showreel on Mixlr, but also distributed (soon) as a regular podcast.  The Edited Audiobook will be a few weeks delayed behind that, but also a podcast.  &lt;/p&gt;
+
+&lt;p&gt;Update as of Oct 1 -- Depression strikes again -- no updates, only one episode of ABC April is out. Sorry.&lt;br&gt;
+&lt;em&gt;Update Oct 24: And apparently I lost my URL -- depression = missing renewal deadlines. sigh.&lt;/em&gt;&lt;/p&gt;
+|accountid=15319645|creationdate=2019-02-21 18:38:21.55|displayname=Apr|downvotes=33|id=480776|lastaccessdate=2020-06-19 13:02:31.983|location=Baltimore, MD, USA|reputation=3062|upvotes=813|views=566|
+    aboutme=
+
+&lt;h2&gt;// me in 10 seconds&lt;/h2&gt;
+
+&lt;p&gt;Hello. I'm Alec. I'm a Swiss IT student living in Switzerland with a passion for technology and Internet companies. I currently work at the School of Engineering and Architecture of Fribourg.&lt;/p&gt;
+
+&lt;h2&gt;// my favourite quote&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;A clever person solves a problem. A wise person avoids it.&lt;/p&gt;
+  
+  &lt;p&gt;-- Albert Einstein&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2&gt;// my preferences&lt;/h2&gt;
+
+&lt;pre&gt;&lt;code&gt;{
+    "ide": "IntelliJ",
+    "os": "OSX",
+    "text_editor": "vim",
+    "versionning": "git",
+    "what_i_am_currently_learning": "Meteor",
+    "phone": "Pixel 2 XL",
+    "favorite_language": "Javascript"
+}
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Don't do &lt;a href="http://www.theverge.com/tldr/2016/5/4/11593084/dont-get-busted-copying-code-from-stack-overflow" rel="nofollow noreferrer"&gt;that&lt;/a&gt;.&lt;/p&gt;
+|accountid=5690861|creationdate=2016-10-07 12:51:16.93|displayname=Alec von Barnekow|downvotes=0|id=341632|lastaccessdate=2018-10-29 14:20:31.903|location=Switzerland|reputation=101|upvotes=1|views=0|
+    aboutme=
+
+&lt;h2&gt;// me in 10 seconds&lt;/h2&gt;
+
+&lt;p&gt;Hello. I'm Alec. I'm a Swiss IT student living in Switzerland with a passion for technology and Internet companies. I currently work at the School of Engineering and Architecture of Fribourg.&lt;/p&gt;
+
+&lt;h2&gt;// my favourite quote&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;A clever person solves a problem. A wise person avoids it.&lt;/p&gt;
+  
+  &lt;p&gt;-- Albert Einstein&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2&gt;// my preferences&lt;/h2&gt;
+
+&lt;pre&gt;&lt;code&gt;{
+    "ide": "IntelliJ",
+    "os": "OSX",
+    "text_editor": "vim",
+    "versionning": "git",
+    "what_i_am_currently_learning": "Meteor",
+    "phone": "Pixel 2 XL",
+    "favorite_language": "Javascript"
+}
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Don't do &lt;a href="http://www.theverge.com/tldr/2016/5/4/11593084/dont-get-busted-copying-code-from-stack-overflow" rel="nofollow noreferrer"&gt;that&lt;/a&gt;.&lt;/p&gt;
+|accountid=5690861|creationdate=2016-10-07 12:51:16.93|displayname=Ale|downvotes=0|id=341632|lastaccessdate=2018-10-29 14:20:31.903|location=Switzerland|reputation=101|upvotes=1|views=0|
+    aboutme=
+
+&lt;h2&gt;Other Links&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Stack Exchange is now openly publishing the &lt;a href="http://meta.stackexchange.com/questions/177269/please-upload-dmca-takedowns-to-the-chilling-effects-clearinghouse"&gt;DMCA Notices&lt;/a&gt; they receive on &lt;a href="https://www.chillingeffects.org" rel="nofollow noreferrer"&gt;Chilling Effects&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://blog.stackoverflow.com/2010/01/stack-overflow-where-we-hate-fun/"&gt;We Hate Fun&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://www.w3fools.com/" rel="nofollow noreferrer"&gt;W3Fools - A W3Schools Intervention&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;XKCD&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="http://xkcd.com/1244/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/six_words.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1316/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/inexplicable.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1319/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/automation.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=1953742|creationdate=2013-07-08 15:40:58.437|displayname=DanteTheEgregore|downvotes=15|id=227680|lastaccessdate=2023-06-02 14:33:41.787|location=Missouri, United States|reputation=1727|upvotes=227|views=198|
+    aboutme=
+
+&lt;h2&gt;Other Links&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Stack Exchange is now openly publishing the &lt;a href="http://meta.stackexchange.com/questions/177269/please-upload-dmca-takedowns-to-the-chilling-effects-clearinghouse"&gt;DMCA Notices&lt;/a&gt; they receive on &lt;a href="https://www.chillingeffects.org" rel="nofollow noreferrer"&gt;Chilling Effects&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://blog.stackoverflow.com/2010/01/stack-overflow-where-we-hate-fun/"&gt;We Hate Fun&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://www.w3fools.com/" rel="nofollow noreferrer"&gt;W3Fools - A W3Schools Intervention&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;XKCD&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="http://xkcd.com/1244/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/six_words.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1316/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/inexplicable.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1319/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/automation.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=1953742|creationdate=2013-07-08 15:40:58.437|displayname=Dan|downvotes=15|id=227680|lastaccessdate=2023-06-02 14:33:41.787|location=Missouri, United States|reputation=1727|upvotes=227|views=198|
+    aboutme=
+
+&lt;h3&gt;Hello there, I'm Harry.&lt;/h3&gt;
+
+&lt;p&gt;I'm interested in software development of the coding kind (particularly for Unix/Linux systems), and I (try to) write code/scripts in C++, Swift3, Bash and occasionally Java in my spare time.&lt;/p&gt;
+
+&lt;p&gt;Presently, I'm trying to find time to learn the languages I know in greater detail.&lt;/p&gt;
+
+&lt;p&gt;I'm active on &lt;a href="http://apple.stackexchange.com"&gt;Ask Different&lt;/a&gt;, &lt;a href="http://unix.stackexchange.com"&gt;Unix &amp;amp; Linux&lt;/a&gt;, &lt;a href="http://lifehacks.stackexchange.com"&gt;Lifehacks&lt;/a&gt; and occasionally &lt;a href="http://stackoverflow.com"&gt;Stack Overflow&lt;/a&gt; where I try to render my insight on their relevant topics.&lt;/p&gt;
+
+&lt;p&gt;I love tinkering around with code, my computer (so far it's been through twelve full disk wipes and so many OS resets I've lost count) and photography.&lt;/p&gt;
+
+&lt;p&gt;Social recluse much I am.&lt;/p&gt;
+
+&lt;p&gt;If you need to contact me for various reasons, feel free to approach me in chat.&lt;/p&gt;
+
+&lt;p&gt;Thanks for stopping by!&lt;br&gt;&lt;/p&gt;
+
+&lt;p&gt;Here's my Flair&lt;sup&gt;TM&lt;/sup&gt;:&lt;br&gt;
+&lt;img src="http://stackexchange.com/users/flair/5474758.png" alt="6"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;sub&gt;(If anyone wonders, my avatar is from /System/Library/CoreServices/CoreTypes.bundle/Contents/Resources/ConnectToIcon.icns)&lt;/sub&gt;&lt;/p&gt;
+|accountid=5474758|creationdate=2015-12-27 08:08:35.857|displayname=perhapsmaybeharry|downvotes=1|id=312482|lastaccessdate=2025-11-06 10:55:43.987|location=Singapore|reputation=319|upvotes=6|views=64|
+    aboutme=
+
+&lt;h3&gt;Hello there, I'm Harry.&lt;/h3&gt;
+
+&lt;p&gt;I'm interested in software development of the coding kind (particularly for Unix/Linux systems), and I (try to) write code/scripts in C++, Swift3, Bash and occasionally Java in my spare time.&lt;/p&gt;
+
+&lt;p&gt;Presently, I'm trying to find time to learn the languages I know in greater detail.&lt;/p&gt;
+
+&lt;p&gt;I'm active on &lt;a href="http://apple.stackexchange.com"&gt;Ask Different&lt;/a&gt;, &lt;a href="http://unix.stackexchange.com"&gt;Unix &amp;amp; Linux&lt;/a&gt;, &lt;a href="http://lifehacks.stackexchange.com"&gt;Lifehacks&lt;/a&gt; and occasionally &lt;a href="http://stackoverflow.com"&gt;Stack Overflow&lt;/a&gt; where I try to render my insight on their relevant topics.&lt;/p&gt;
+
+&lt;p&gt;I love tinkering around with code, my computer (so far it's been through twelve full disk wipes and so many OS resets I've lost count) and photography.&lt;/p&gt;
+
+&lt;p&gt;Social recluse much I am.&lt;/p&gt;
+
+&lt;p&gt;If you need to contact me for various reasons, feel free to approach me in chat.&lt;/p&gt;
+
+&lt;p&gt;Thanks for stopping by!&lt;br&gt;&lt;/p&gt;
+
+&lt;p&gt;Here's my Flair&lt;sup&gt;TM&lt;/sup&gt;:&lt;br&gt;
+&lt;img src="http://stackexchange.com/users/flair/5474758.png" alt="6"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;sub&gt;(If anyone wonders, my avatar is from /System/Library/CoreServices/CoreTypes.bundle/Contents/Resources/ConnectToIcon.icns)&lt;/sub&gt;&lt;/p&gt;
+|accountid=5474758|creationdate=2015-12-27 08:08:35.857|displayname=per|downvotes=1|id=312482|lastaccessdate=2025-11-06 10:55:43.987|location=Singapore|reputation=319|upvotes=6|views=64|
+    aboutme=
+
+&lt;hr&gt;
+|accountid=8318177|creationdate=2017-04-20 14:47:31.923|displayname=stevefestl|downvotes=0|id=357348|lastaccessdate=2019-06-02 08:43:09.84|location=Null Island|reputation=173|upvotes=11|views=38|
+    aboutme=
+
+&lt;hr&gt;
+|accountid=8318177|creationdate=2017-04-20 14:47:31.923|displayname=ste|downvotes=0|id=357348|lastaccessdate=2019-06-02 08:43:09.84|location=Null Island|reputation=173|upvotes=11|views=38|
+    aboutme=
+
+&lt;p&gt;&lt;a href="http://stackexchange.com/users/217f678aa6094a5da24aa00988f8f1b7"&gt;
+&lt;img src="https://stackexchange.com/users/flair/217f678aa6094a5da24aa00988f8f1b7.png" width="208" height="58" alt="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Asking and answering questions for fun, challenge, and self-improvement.&lt;/p&gt;
+|accountid=13678|creationdate=2009-10-19 11:00:31.127|displayname=razlebe|downvotes=209|id=137484|lastaccessdate=2025-06-12 10:01:18.683|location=Derby, United Kingdom|reputation=5574|upvotes=675|views=320|
+    aboutme=
+
+&lt;p&gt;&lt;a href="http://stackexchange.com/users/217f678aa6094a5da24aa00988f8f1b7"&gt;
+&lt;img src="https://stackexchange.com/users/flair/217f678aa6094a5da24aa00988f8f1b7.png" width="208" height="58" alt="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Asking and answering questions for fun, challenge, and self-improvement.&lt;/p&gt;
+|accountid=13678|creationdate=2009-10-19 11:00:31.127|displayname=raz|downvotes=209|id=137484|lastaccessdate=2025-06-12 10:01:18.683|location=Derby, United Kingdom|reputation=5574|upvotes=675|views=320|
+    aboutme=
+
+&lt;p&gt;&lt;a href="http://www.xmwconsulting.co.uk" rel="nofollow"&gt;XMW Consulting&lt;/a&gt; provides services in the areas of data science, statistical analysis, and software engineering, specializing in the development of models, algorithms and applications with &lt;a href="http://www.mathworks.com/products/matlab/" rel="nofollow"&gt;MATLAB®&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Its founder, Sam Roberts, has over fifteen years of experience (including seven as a  consultant at &lt;a href="http://www.mathworks.com" rel="nofollow"&gt;MathWorks®&lt;/a&gt;, makers of MATLAB) applying these methods to help a wide range of clients from the pharmaceutical, energy, finance, aerospace, Formula 1, food, consumer goods, petrochemical and retail sectors.&lt;/p&gt;
+|accountid=56675|creationdate=2011-10-26 13:32:09.66|displayname=Sam Roberts|downvotes=0|id=171434|lastaccessdate=2023-03-05 00:39:46.907|location=Cambridge, England, United Kingdom|reputation=171|upvotes=10|views=43|

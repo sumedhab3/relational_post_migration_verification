@@ -1,0 +1,26 @@
+Dataset: C_vs_C [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 1135.39 ms
+  Heap growth   : 100101328 B
+  RSS growth    : 103731200 B
+
+=== VERIFIER COST ===
+  CPU time      : 1112.67 ms
+  Heap growth   : 97121680 B
+  RSS growth    : 97910784 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1048584 B
+  Per-round breakdown:
+    Round 0: src→ver 1048584 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

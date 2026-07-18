@@ -1,0 +1,55 @@
+Dataset: U_vs_U_R_wrongval_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13072.1 ms
+  Heap growth   : 774639712 B
+  RSS growth    : 823898112 B
+
+=== VERIFIER COST ===
+  CPU time      : 13216.6 ms
+  Heap growth   : 760019328 B
+  RSS growth    : 699924480 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 61791373 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1311700 B
+    Round 1: src→ver 47362693 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=|accountid=14487536|creationdate=2020-05-10 12:36:55.943|displayname=blah blah blah|downvotes=0|id=768631|lastaccessdate=2020-05-10 12:36:55.943|location=Turin, Italy|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42723478|creationdate=2025-06-25 15:49:59.01|displayname=blah blah blah|downvotes=0|id=1771615|lastaccessdate=2025-06-25 15:49:59.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Munich based developer, 25 yrs old. Learning about webscraping at the moment. Always happy to meet developers in this area or others to have an exchange :)&lt;/p&gt;
+|accountid=15683942|creationdate=2020-09-09 11:03:05.733|displayname=blah blah blah|downvotes=0|id=846906|lastaccessdate=2020-09-09 11:03:05.733|location=München, Deutschland|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=30655246|creationdate=2024-02-29 06:20:42.387|displayname=blah blah blah|downvotes=0|id=1475316|lastaccessdate=2024-02-29 06:20:42.387|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A full stack web developer.&lt;/p&gt;
+&lt;p&gt;Professional experience with PHP and Laravel.&lt;/p&gt;
+&lt;p&gt;Aspiring to be a constant learner.&lt;/p&gt;
+|accountid=22368754|creationdate=2023-06-05 18:43:54.263|displayname=blah blah blah|downvotes=0|id=1374531|lastaccessdate=2023-06-05 18:43:54.263|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=17141890|creationdate=2019-11-20 17:52:05.017|displayname=blah blah blah|downvotes=0|id=653943|lastaccessdate=2019-11-20 17:52:05.017|location=Amman, Jordan|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9736394|creationdate=2019-09-19 17:12:41.567|displayname=blah blah blah|downvotes=0|id=613283|lastaccessdate=2019-09-19 17:12:41.567|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13154767|creationdate=2019-10-23 08:30:09.793|displayname=blah blah blah|downvotes=0|id=636391|lastaccessdate=2024-04-26 18:33:45.15|location=Iraq|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24439580|creationdate=2022-03-03 14:05:56.573|displayname=blah blah blah|downvotes=0|id=1156194|lastaccessdate=2022-03-03 14:05:56.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9173525|creationdate=2021-11-23 07:11:29.04|displayname=blah blah blah|downvotes=0|id=1104800|lastaccessdate=2021-11-23 07:11:29.04|location=Mumbai, Maharashtra, India|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=27453937|creationdate=2023-01-06 14:23:01.213|displayname=blah blah blah|downvotes=0|id=1309447|lastaccessdate=2023-01-06 16:22:45.723|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Our firm offers trial and jury consulting if you need it. Magnus provides attorneys with a full range of services, including mock trials, focus groups, jury selection, alternative dispute resolution, and witness preparation. A variety of trial exhibits and presentations are also available through Magnus.&lt;/p&gt;
+|accountid=29749480|creationdate=2023-10-25 08:52:50.567|displayname=blah blah blah|downvotes=0|id=1426564|lastaccessdate=2023-10-27 09:56:09.613|location=3500 Gateway Drive Suite 105 Pompano Beach, FL 33069|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;&lt;a href="https://artsypackaging.co.uk/product/bakery-boxes/" rel="nofollow noreferrer"&gt;Custom bakery boxes&lt;/a&gt; are the perfect way to display your baked goods with style and professionalism. These boxes are designed to keep cakes, cupcakes and pastries fresh while adding a unique touch to your brand. With printed bakery boxes, you can include your logo, colors and creative designs to enhance your brand identity. Choosing eco-friendly bakery packaging shows your commitment to sustainability, and wholesale bakery boxes provide an affordable solution for businesses of all sizes. Durable, stylish and customizable, custom bakery boxes not only protect your products, but also enhance the image of your bakery while leaving a lasting impression on customers.&lt;/p&gt;
+|accountid=44580898|creationdate=2025-12-08 13:14:48.75|displayname=blah blah blah|downvotes=0|id=1847069|lastaccessdate=2025-12-09 07:56:44.18|location=United Kingdom|reputation=1|upvotes=0|views=9|
+    aboutme=|accountid=21788801|creationdate=2023-01-20 16:11:04.953|displayname=blah blah blah|downvotes=0|id=1315565|lastaccessdate=2023-01-20 16:11:04.953|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=14260416|creationdate=2019-07-04 01:00:33.803|displayname=blah blah blah|downvotes=0|id=563903|lastaccessdate=2019-07-04 01:00:33.803|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22200457|creationdate=2021-07-16 18:31:46.657|displayname=blah blah blah|downvotes=0|id=1036280|lastaccessdate=2021-07-16 18:31:46.657|location=Iran|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Entry level Mathematica user. Experience with matlab and Rstudio.&lt;/p&gt;
+|accountid=18499120|creationdate=2022-03-27 15:59:29.41|displayname=blah blah blah|downvotes=0|id=1170410|lastaccessdate=2022-03-29 18:08:53.123|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24577958|creationdate=2022-03-16 13:42:59.19|displayname=blah blah blah|downvotes=0|id=1163465|lastaccessdate=2023-07-05 16:35:46.633|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=29782063|creationdate=2023-10-29 22:22:38.773|displayname=blah blah blah|downvotes=0|id=1428224|lastaccessdate=2023-10-29 22:22:38.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25759712|creationdate=2022-07-12 11:00:56.39|displayname=blah blah blah|downvotes=0|id=1223398|lastaccessdate=2022-07-19 08:26:10.753|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=69825|creationdate=2019-06-23 15:44:15.307|displayname=blah blah blah|downvotes=0|id=557287|lastaccessdate=2025-09-14 23:25:32.09|location=College Place, WA, USA|reputation=101|upvotes=0|views=2|

@@ -1,0 +1,32 @@
+Dataset: LI_vs_LI_scaling [RIBLT chunkSize=500 maxSymbols=30000]
+
+=== SOURCE COST ===
+  CPU time      : 566519 ms
+  Heap growth   : 29686249488 B
+  RSS growth    : 29283627008 B
+
+=== VERIFIER COST ===
+  CPU time      : 567698 ms
+  Heap growth   : 29685331632 B
+  RSS growth    : 29287067648 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 430564 B
+  Per-round breakdown:
+    Round 0: src→ver 12005 B, ver→src 1 B
+    Round 1: src→ver 12005 B, ver→src 1 B
+    Round 2: src→ver 12005 B, ver→src 1 B
+    Round 3: src→ver 12005 B, ver→src 1 B
+    Round 4: src→ver 12005 B, ver→src 1 B
+    Round 5: src→ver 12005 B, ver→src 8005 B
+    Round 6: src→ver 350524 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

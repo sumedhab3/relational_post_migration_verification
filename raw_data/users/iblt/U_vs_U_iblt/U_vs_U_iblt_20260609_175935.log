@@ -1,0 +1,26 @@
+Dataset: U_vs_U [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17309.8 ms
+  Heap growth   : 1187936 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 17611.1 ms
+  Heap growth   : 114464 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 104808 B
+  Per-round breakdown:
+    Round 0: src→ver 104808 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

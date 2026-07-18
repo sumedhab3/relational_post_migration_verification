@@ -1,0 +1,38 @@
+Dataset: U_vs_U_R_missingrow_size4 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 9172.75 ms
+  Heap growth   : 920944 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 8512.32 ms
+  Heap growth   : 12608 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1109 B
+  Per-round breakdown:
+    Round 0: src→ver 1109 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 12
+  False positives : 163962
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (12)
+    ROW_COUNT
+    COL:aboutme:NULLS
+    COL:accountid:SUM
+    COL:creationdate:SUM
+    COL:downvotes:SUM
+    COL:id:SUM
+    COL:lastaccessdate:SUM
+    COL:location:NULLS
+    COL:reputation:SUM
+    COL:upvotes:SUM
+    COL:views:MAX
+    COL:views:SUM

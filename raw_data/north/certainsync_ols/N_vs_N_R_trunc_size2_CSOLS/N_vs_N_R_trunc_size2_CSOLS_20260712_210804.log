@@ -1,0 +1,28 @@
+Dataset: N_vs_N_R_trunc_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 130804 ms
+  Heap growth   : 16917489520 B
+  RSS growth    : 16227475456 B
+
+=== VERIFIER COST ===
+  CPU time      : 137710 ms
+  Heap growth   : 14718484528 B
+  RSS growth    : 14388318208 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1806486418 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 658781 B
+    Round 2: src→ver 72222610 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

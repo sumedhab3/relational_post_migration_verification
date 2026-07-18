@@ -1,0 +1,54 @@
+Dataset: U_vs_U_R_trunc_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13149.3 ms
+  Heap growth   : 673220224 B
+  RSS growth    : 681172992 B
+
+=== VERIFIER COST ===
+  CPU time      : 12683.2 ms
+  Heap growth   : 652556672 B
+  RSS growth    : 641728512 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 17911559 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 127724 B
+    Round 1: src→ver 4666855 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31930
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31930)
+    aboutme=&lt;p&gt;iQ Cleaning's premium cleaning services are the best in Washington, Maryland, and Virginia. Schedule your appointment today to get a clean home! Visit Now : &lt;a href="https://iqcleaning.us/" rel="nofollow noreferrer"&gt;https://iqcleaning.us/&lt;/a&gt;&lt;/p&gt;
+|accountid=30430815|creationdate=2024-03-30 18:40:50.27|displayname=iq |downvotes=0|id=1489774|lastaccessdate=2024-07-03 09:33:46.917|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20649467|creationdate=2021-02-06 21:17:13.45|displayname=Mil|downvotes=0|id=937134|lastaccessdate=2021-02-06 21:17:13.45|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17360964|creationdate=2020-11-03 14:16:36.153|displayname=Mag|downvotes=0|id=880025|lastaccessdate=2020-11-03 14:16:36.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24421088|creationdate=2022-03-01 20:33:10.833|displayname=Emm|downvotes=0|id=1155215|lastaccessdate=2022-03-01 20:33:10.833|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26652498|creationdate=2024-12-21 21:29:19.35|displayname=Chi|downvotes=0|id=1662792|lastaccessdate=2024-12-21 21:29:19.35|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44986415|creationdate=2025-12-12 01:57:23.163|displayname=Rus|downvotes=0|id=1848869|lastaccessdate=2025-12-12 01:57:23.163|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27678770|creationdate=2023-02-16 10:27:22.377|displayname=tov|downvotes=0|id=1327737|lastaccessdate=2023-02-16 10:27:22.377|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17868260|creationdate=2020-02-28 15:25:22.097|displayname=Ana|downvotes=0|id=713945|lastaccessdate=2020-04-12 09:49:38.727|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Im Decepti Brine.&lt;/p&gt;
+|accountid=15394483|creationdate=2019-05-05 07:41:03.39|displayname=Dec|downvotes=0|id=526763|lastaccessdate=2020-01-19 08:47:18.127|location=Kolkata, West Bengal, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43192950|creationdate=2025-12-28 11:16:43.663|displayname=Hoà|downvotes=0|id=1856220|lastaccessdate=2025-12-28 11:16:43.663|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17560350|creationdate=2020-01-18 19:36:41.707|displayname=red|downvotes=0|id=688339|lastaccessdate=2020-01-18 19:55:53.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;HI! I'm an incoming grade 12 student on my leap year due to the coronavirus stuff, Currently just working on expanding my knowledge through studying many broad fields like Finance,Economics,Psychology and Programming!&lt;/p&gt;
+&lt;p&gt;I'm here to learn as much as I can and improve my programming skills for my future career in tech.
+Hope you enjoy my page!&lt;/p&gt;
+|accountid=19254140|creationdate=2020-08-25 10:00:06.897|displayname=Eth|downvotes=0|id=838354|lastaccessdate=2020-09-03 11:00:38.92|location=Metro Manila, Philippines|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=35710254|creationdate=2024-09-17 19:29:16.397|displayname=Ral|downvotes=0|id=1597146|lastaccessdate=2024-09-17 19:29:16.397|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12962551|creationdate=2018-11-10 14:45:18.817|displayname=Tys|downvotes=0|id=414390|lastaccessdate=2018-11-10 14:45:18.817|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25677114|creationdate=2022-08-14 03:33:18.22|displayname=zer|downvotes=0|id=1240936|lastaccessdate=2022-08-14 03:33:18.22|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;love nerds&lt;/p&gt;
+|accountid=43342999|creationdate=2025-08-02 21:21:32.597|displayname=xX_|downvotes=0|id=1791192|lastaccessdate=2025-08-06 13:12:42.86|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=5424244|creationdate=2019-06-24 10:27:24.04|displayname=eev|downvotes=0|id=557690|lastaccessdate=2026-02-17 17:48:29.173|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43757036|creationdate=2025-09-02 05:12:16.15|displayname=Asl|downvotes=0|id=1804392|lastaccessdate=2025-09-02 05:12:16.15|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7531840|creationdate=2024-07-18 23:13:53.923|displayname=dan|downvotes=0|id=1554881|lastaccessdate=2024-07-18 23:13:53.923|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24278929|creationdate=2022-02-16 16:52:01.68|displayname=Mod|downvotes=0|id=1148036|lastaccessdate=2022-09-26 14:48:57.027|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20942812|creationdate=2021-03-28 05:21:05.97|displayname=Sco|downvotes=0|id=969250|lastaccessdate=2021-03-28 13:53:52.21|location=|reputation=1|upvotes=0|views=0|

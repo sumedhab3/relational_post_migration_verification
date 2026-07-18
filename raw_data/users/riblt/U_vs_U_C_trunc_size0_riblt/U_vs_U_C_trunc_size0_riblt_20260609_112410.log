@@ -1,0 +1,74 @@
+Dataset: U_vs_U_C_trunc_size0 [RIBLT chunkSize=100 maxSymbols=6000]
+
+=== SOURCE COST ===
+  CPU time      : 15168 ms
+  Heap growth   : 743983056 B
+  RSS growth    : 719364096 B
+
+=== VERIFIER COST ===
+  CPU time      : 14939.9 ms
+  Heap growth   : 743058000 B
+  RSS growth    : 717381632 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 77656 B
+  Per-round breakdown:
+    Round 0: src→ver 2405 B, ver→src 1 B
+    Round 1: src→ver 2405 B, ver→src 1 B
+    Round 2: src→ver 2405 B, ver→src 1 B
+    Round 3: src→ver 2405 B, ver→src 1 B
+    Round 4: src→ver 2405 B, ver→src 1221 B
+    Round 5: src→ver 64406 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 304
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (304)
+    aboutme=&lt;p&gt;I started out as a professional developer using Delphi and Oracle in a Win32 client-server environment for a manufacturing company.  I worked for five years in consulting, implementing solutions for dozens of clients and using many disparate technologies.  Since then, I've worked for and with the non-profit industry, building applications that help them move their missions forward.  My bread-and-butter is VB.NET and C# against a SQL Server back-end using a SOA architecture.  But I can and will use whatever tool gets the job done, and I've had fun doing so with Angular, jQuery, ASP.NET, PHP, and even my own homemade frameworks to deliver solutions against that platform.&lt;/p&gt;
+|accountid=518|creationdate=2009-06-27 00:00:00|displayname=Jos|downvotes=0|id=672|lastaccessdate=2025-04-02 15:01:35.017|location=South Carolina|reputation=417|upvotes=8|views=109|
+    aboutme=&lt;p&gt;I'm a C# developer for a direct sales company called &lt;a href="http://www.stampinup.com/" rel="nofollow"&gt;Stampin' Up!&lt;/a&gt; located in Riverton, UT.&lt;/p&gt;
+|accountid=491|creationdate=2009-06-27 00:00:00|displayname=Cor|downvotes=0|id=633|lastaccessdate=2023-06-09 15:14:52.16|location=Herriman, UT|reputation=101|upvotes=2|views=42|
+    aboutme=&lt;p&gt;Geek, Skydiver, Woodworker, Husband, Father. Order of precedence changes at random.&lt;/p&gt;
+|accountid=583|creationdate=2009-06-27 00:00:00|displayname=Ada|downvotes=0|id=751|lastaccessdate=2020-02-21 18:16:28.58|location=Philadelphia, PA, USA|reputation=263|upvotes=6|views=117|
+    aboutme=I am a Web Developer working in the UK, developing web applications in ASP.NET C#.&#x0d;
+&#x0d;
+Click me|accountid=308|creationdate=2009-06-27 00:00:00|displayname=Gat|downvotes=0|id=383|lastaccessdate=2019-10-09 14:53:10.57|location=United Kingdom|reputation=111|upvotes=4|views=27|
+    aboutme=|accountid=242|creationdate=2009-06-27 00:00:00|displayname=Bry|downvotes=0|id=299|lastaccessdate=2016-12-07 04:52:01.127|location=United States|reputation=531|upvotes=0|views=46|
+    aboutme=&lt;p&gt;Work as Systems Analyst for a company in Portsmouth, United Kingdom. Program mostly using LabVIEW with some Visual Studio and use MS SQL for database. Seem to be doing lots of serial communication code to barcode readers, balances, Andon devices, MFCs (Mass Flow Controllers) and Environmental chambers lately.&lt;/p&gt;
+&lt;p&gt;Playing with Raspberry Pi and Arduino in my spare(?) time.&lt;/p&gt;
+&lt;p&gt;Say hi on twitter &lt;a href="http://twitter.com/swinders" rel="nofollow noreferrer"&gt;@swinders&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Find out more on &lt;a href="http://about.me/swinders" rel="nofollow noreferrer"&gt;about.me&lt;/a&gt; or view my &lt;a href="http://www.linkedin.com/in/stephenswindley" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; Profile&lt;/p&gt;
+&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=150|creationdate=2009-06-27 00:00:00|displayname=Swi|downvotes=0|id=186|lastaccessdate=2024-09-25 13:47:27.017|location=United Kingdom|reputation=101|upvotes=13|views=42|
+    aboutme=&lt;p&gt;Specializes in the design and creation of web and desktop applications. Contributes in all aspects of the software development process such as: requirements analysis and product definition; prototyping; choosing architecture and framework; interface design; database design; installation and integration; documentation and training; gathering feedback; and maintenance.&lt;/p&gt;
+|accountid=69|creationdate=2009-06-27 00:00:00|displayname=Zac|downvotes=0|id=83|lastaccessdate=2021-04-08 05:30:11.633|location=Des Moines, Iowa, United States|reputation=151|upvotes=19|views=54|
+    aboutme=Fantomen|accountid=241|creationdate=2009-06-27 00:00:00|displayname=Rir|downvotes=0|id=298|lastaccessdate=2022-11-28 08:41:49.95|location=Sweden|reputation=171|upvotes=0|views=24|
+    aboutme=Pet: Shiba Inu&#x0d;
+&#x0d;
+|accountid=193|creationdate=2009-06-27 00:00:00|displayname=yol|downvotes=0|id=237|lastaccessdate=2011-01-05 18:56:24.46|location=Bethesda, MD|reputation=161|upvotes=1|views=32|
+    aboutme=&lt;p&gt;Software Developer in Ireland, who is fond of asking questions...&lt;/p&gt;
+|accountid=223|creationdate=2009-06-27 00:00:00|displayname=kay|downvotes=0|id=277|lastaccessdate=2017-05-12 10:03:29.28|location=Ireland|reputation=2817|upvotes=1|views=151|
+    aboutme=&lt;p&gt;I am a web application developer (currently using ASP.NET Core, SQL Server, and PostgreSQL).&lt;/p&gt;
+|accountid=565|creationdate=2009-06-27 00:00:00|displayname=Jon|downvotes=0|id=731|lastaccessdate=2024-09-17 15:54:31.883|location=Roseville, CA|reputation=101|upvotes=28|views=59|
+    aboutme=&lt;p&gt;Just your average code monkey (Pan Computratum).&lt;/p&gt;
+|accountid=591|creationdate=2009-06-27 00:00:00|displayname=Nic|downvotes=0|id=765|lastaccessdate=2019-11-19 23:30:54.253|location=Denver, CO|reputation=101|upvotes=4|views=38|
+    aboutme=|accountid=474|creationdate=2009-06-27 00:00:00|displayname=Tom|downvotes=0|id=616|lastaccessdate=2010-01-09 22:13:50.793|location=Finland|reputation=101|upvotes=0|views=3|
+    aboutme=I'm happy, and I know it.&#x0d;
+&#x0d;
+[Clap! Clap!]|accountid=271|creationdate=2009-06-27 00:00:00|displayname=Lar|downvotes=1|id=337|lastaccessdate=2023-03-07 18:43:57.047|location=Canyon Country, CA|reputation=109|upvotes=3|views=39|
+    aboutme=&lt;p&gt;"Part of the challenge of programming is looking at the building blocks provided to you and deciding how to assemble them to build something new. After all, if everything you wanted a program to do already existed ready-made, it wouldn't be called programming any more. It would be called shopping."&lt;br /&gt;-&lt;a href="http://blogs.msdn.com/oldnewthing/archive/2009/08/04/9856634.aspx" rel="nofollow noreferrer"&gt;Raymond Chen&lt;/a&gt;&lt;/p&gt;
+|accountid=246|creationdate=2009-06-27 00:00:00|displayname=McD|downvotes=41|id=304|lastaccessdate=2017-06-24 18:13:25.84|location=United Kingdom|reputation=1246|upvotes=303|views=241|
+    aboutme=Not much to tell! Professional developer; always looking to learn; huge fan of SO.|accountid=407|creationdate=2009-06-27 00:00:00|displayname=Ada|downvotes=0|id=517|lastaccessdate=2024-03-26 19:56:05.017|location=Houston, TX|reputation=161|upvotes=0|views=11|
+    aboutme=Software Developer at Negative predictive value Estimating and Graduate Student at Washington State University Vancouver|accountid=257|creationdate=2009-06-27 00:00:00|displayname=Jos|downvotes=0|id=317|lastaccessdate=2016-04-20 02:51:10.617|location=Vancouver, WA|reputation=101|upvotes=1|views=5|
+    aboutme=&lt;p&gt;Husband, father, learner, and programmer. Trying to live life as it should be lived.&lt;/p&gt;
+&lt;p&gt;Formerly @ Stack Overflow, from 2013-10-28 thru 2023-12-7, as Staff Software Engineer, Tech Lead, and Community Advocate on PubPlat and Team Lead on Internal Dev. Anything that I authored on Meta sites between these dates was done so in this capacity.&lt;/p&gt;
+|accountid=41|creationdate=2009-06-27 00:00:00|displayname=Yaa|downvotes=28|id=51|lastaccessdate=2026-02-28 20:21:56.327|location=Israel|reputation=64346|upvotes=721|views=11571|
+    aboutme=&lt;p&gt;Geek, runner&lt;/p&gt;
+|accountid=338|creationdate=2009-06-27 00:00:00|displayname=Bra|downvotes=1|id=423|lastaccessdate=2025-05-27 22:08:26.66|location=Anchorage, AK, United States|reputation=857|upvotes=25|views=61|
+    aboutme=I'm a bit pusher.  I push bits.|accountid=344|creationdate=2009-06-27 00:00:00|displayname=jj3|downvotes=0|id=430|lastaccessdate=2017-03-02 17:22:57.373|location=United States|reputation=121|upvotes=0|views=63|
+    aboutme=Always happy, never blue.|accountid=323|creationdate=2009-06-27 00:00:00|displayname=Chr|downvotes=0|id=404|lastaccessdate=2024-08-07 02:56:54.313|location=Nashville, TN|reputation=259|upvotes=83|views=142|

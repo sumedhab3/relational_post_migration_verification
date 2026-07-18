@@ -1,0 +1,81 @@
+Dataset: U_vs_U_R_trunc_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 16126.2 ms
+  Heap growth   : 4567278768 B
+  RSS growth    : 4348280832 B
+
+=== VERIFIER COST ===
+  CPU time      : 19657.3 ms
+  Heap growth   : 3492556208 B
+  RSS growth    : 3477467136 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866847621 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1285 B
+    Round 1: src→ver 43823 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 320
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (320)
+    aboutme=&lt;p&gt;CTO at &lt;a href="https://ramzinex.com/" rel="nofollow noreferrer"&gt;Ramzinex&lt;/a&gt;&lt;/p&gt;
+|accountid=2249888|creationdate=2020-09-27 15:26:06.13|displayname=jah|downvotes=0|id=857256|lastaccessdate=2020-09-27 15:26:06.13|location=Tehran, Iran|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16912164|creationdate=2020-01-13 10:54:54.883|displayname=Gau|downvotes=0|id=684801|lastaccessdate=2020-01-14 09:54:16.037|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Electronic Engineer, Developer and Programmer. SW/HW&lt;/p&gt;
+|accountid=14401328|creationdate=2024-03-10 04:45:13.857|displayname=DSa|downvotes=0|id=1479652|lastaccessdate=2024-03-10 04:45:13.857|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19266588|creationdate=2020-08-10 14:48:57.553|displayname=Pon|downvotes=0|id=829587|lastaccessdate=2020-08-10 14:48:57.553|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22965920|creationdate=2022-01-27 14:22:27.877|displayname=Moh|downvotes=0|id=1137354|lastaccessdate=2024-08-03 09:16:16.68|location=Nigeria|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29062523|creationdate=2023-07-21 08:25:54.06|displayname=jos|downvotes=0|id=1391852|lastaccessdate=2023-07-21 08:25:54.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8858721|creationdate=2018-11-30 17:29:24.35|displayname=Cir|downvotes=0|id=427120|lastaccessdate=2021-03-06 23:04:26.917|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34922806|creationdate=2026-01-10 21:20:21.56|displayname=Mik|downvotes=0|id=1861746|lastaccessdate=2026-01-10 21:20:21.56|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25273978|creationdate=2022-05-14 13:33:15.383|displayname=Pi |downvotes=0|id=1194444|lastaccessdate=2022-05-17 10:14:18.757|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23061870|creationdate=2021-11-23 12:44:23.42|displayname=Tay|downvotes=0|id=1104957|lastaccessdate=2024-06-01 15:23:20.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43801354|creationdate=2025-09-05 02:31:10.4|displayname=zin|downvotes=0|id=1805758|lastaccessdate=2025-09-05 02:31:10.4|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24039530|creationdate=2023-02-07 03:30:59.473|displayname=man|downvotes=0|id=1323090|lastaccessdate=2023-05-14 08:18:23.55|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Phone No:
++61 2 9186 3700
+Hour:
+24/7
+Services:
+Electrician,
+Electrical outlet &amp;amp; switch installation,
+Electrical outlet &amp;amp; switch relocation,
+Electrical outlet &amp;amp; switch repair,
+Light fixture installation,
+Outdoor lighting installation,
+Electrical fixture installation,
+Electrical fuse changing,
+Electrical inspections,
+Electrical panel repair,
+Electrical panel replacement or upgrading,
+Electrical parts assembly,
+Electrical power restoration,
+Electrical wiring installation,
+Electrical wiring repair,
+Electric car charger installation,
+Fan installation,
+Fan repair,
+General alarm installation,
+General repairs,
+Ground wire installation,
+Installation,
+Light fixture repair,
+Remodeling,
+24/7 emergency electrician,&lt;/p&gt;
+|accountid=27808461|creationdate=2023-02-17 04:32:24.097|displayname=Eas|downvotes=0|id=1328157|lastaccessdate=2023-02-17 04:32:24.097|location=14 Flood St,  Bondi NSW 2026|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9777650|creationdate=2016-12-04 03:55:43.597|displayname=Yuu|downvotes=0|id=345456|lastaccessdate=2019-12-03 03:27:32.983|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2920850|creationdate=2021-01-09 08:51:02.437|displayname=Zix|downvotes=0|id=919038|lastaccessdate=2021-01-09 08:51:02.437|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=18789144|creationdate=2020-06-07 20:36:32.17|displayname=Abb|downvotes=0|id=788572|lastaccessdate=2020-06-07 20:36:32.17|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29463215|creationdate=2023-09-17 03:03:12.053|displayname=tie|downvotes=0|id=1412524|lastaccessdate=2023-09-17 03:03:12.053|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24746215|creationdate=2022-03-30 17:48:38.137|displayname=San|downvotes=0|id=1172252|lastaccessdate=2022-04-01 01:09:38.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5647551|creationdate=2015-04-25 14:33:58.3|displayname=pri|downvotes=0|id=289615|lastaccessdate=2015-08-23 15:12:10.757|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Spam removed by moderator.&lt;/p&gt;
+|accountid=22469634|creationdate=2021-08-15 11:58:37.633|displayname=Spa|downvotes=0|id=1053708|lastaccessdate=2021-08-15 11:58:37.633|location=5305 NE 121 Ave  Vancouver WA 98682|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19081488|creationdate=2020-07-30 01:06:52.793|displayname=Sam|downvotes=0|id=822073|lastaccessdate=2020-07-30 04:24:25.257|location=|reputation=1|upvotes=0|views=0|

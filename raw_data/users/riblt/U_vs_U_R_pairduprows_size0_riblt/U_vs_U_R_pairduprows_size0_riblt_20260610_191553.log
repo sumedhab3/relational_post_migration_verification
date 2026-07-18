@@ -1,0 +1,60 @@
+Dataset: U_vs_U_R_pairduprows_size0 [RIBLT chunkSize=100 maxSymbols=6000]
+
+=== SOURCE COST ===
+  CPU time      : 14440.7 ms
+  Heap growth   : 743855984 B
+  RSS growth    : 721195008 B
+
+=== VERIFIER COST ===
+  CPU time      : 14173.7 ms
+  Heap growth   : 743008368 B
+  RSS growth    : 717959168 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 12029 B
+  Per-round breakdown:
+    Round 0: src→ver 2405 B, ver→src 1 B
+    Round 1: src→ver 2405 B, ver→src 1 B
+    Round 2: src→ver 2405 B, ver→src 1 B
+    Round 3: src→ver 2405 B, ver→src 1 B
+    Round 4: src→ver 2405 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44358098|creationdate=2025-10-19 06:50:24.617|displayname=seena|downvotes=0|id=1823515|lastaccessdate=2025-11-02 13:51:40.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26578175|creationdate=2022-10-10 08:55:37.89|displayname=john rey flores|downvotes=0|id=1267389|lastaccessdate=2022-10-10 08:55:37.89|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1109013|creationdate=2026-01-12 18:20:32.26|displayname=Rash|downvotes=0|id=1862490|lastaccessdate=2026-01-12 18:20:32.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9148888|creationdate=2023-07-30 16:00:27.52|displayname=Jochen Martin Eppler|downvotes=0|id=1395098|lastaccessdate=2023-07-30 16:00:27.52|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37348426|creationdate=2024-11-08 15:31:41.947|displayname=megc|downvotes=0|id=1632985|lastaccessdate=2024-11-08 15:31:41.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=Kawika Mahi|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20362689|creationdate=2024-09-06 12:48:31.14|displayname=Aytekin|downvotes=0|id=1589471|lastaccessdate=2024-09-07 19:25:25.537|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Best pest control in bangalore, Green Life Pest Control Services specializes in services like Pest Control, Home Cleaning, Bird Netting.pest control, pest control services near me, home cleaning services, Book Now or Call on 9900524482&lt;/p&gt;
+|accountid=20406929|creationdate=2021-01-09 09:36:15.703|displayname=pestcontrol21|downvotes=0|id=919057|lastaccessdate=2021-01-22 02:44:00.003|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=40860976|creationdate=2025-04-11 13:52:56.963|displayname=Projectile Motion|downvotes=0|id=1732214|lastaccessdate=2025-04-11 13:52:56.963|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23232289|creationdate=2023-09-06 23:36:27.69|displayname=ELM|downvotes=0|id=1408888|lastaccessdate=2023-09-06 23:36:27.69|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30205397|creationdate=2023-12-23 18:50:21.553|displayname=Faisal Mohsin|downvotes=0|id=1449828|lastaccessdate=2023-12-24 11:38:31.627|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30003978|creationdate=2024-04-25 20:09:08.47|displayname=MRKH|downvotes=0|id=1502907|lastaccessdate=2024-04-25 20:09:08.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20841720|creationdate=2021-03-01 15:55:57.23|displayname=Fernando F|downvotes=0|id=951282|lastaccessdate=2021-03-02 21:13:40.833|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;UPSC gives opportunity to serve country by clearing its prestigious exam and we help you to achieve this dream by providing success mantras for IAS preparation. We do help in preparation of NDA Exam also and serving on number one in the industry.&lt;/p&gt;
+|accountid=10968889|creationdate=2017-09-16 06:10:46.573|displayname=upsc|downvotes=0|id=370467|lastaccessdate=2017-12-18 07:16:49.763|location=India|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;I'm Mohammed Janati from Morocco.
+get transition from basic concept in computer science to new technologies term.
+Can call me full stack dev &lt;/p&gt;
+|accountid=19662886|creationdate=2021-10-08 08:31:16.263|displayname=JANATI MOHAMMED|downvotes=0|id=1082257|lastaccessdate=2022-03-16 20:26:15.703|location=Morocco|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Certainly! Here's a profile submission description using your requested keyword:&lt;/p&gt;
+&lt;p&gt;Rayne Plumbing &amp;amp; Sewer Services Inc. is a trusted and experienced plumbing company proudly serving the Bay Area. Specializing in residential and commercial plumbing solutions, we are known for our prompt response and quality workmanship. If you're facing urgent plumbing issues, our team is here 24/7 to help as your go-to emergency plumber in Mountain View. From burst pipes to sewer backups, we handle it all with professionalism and care. Licensed, insured, and customer-focused—Rayne Plumbing is the name you can rely on.&lt;/p&gt;
+&lt;p&gt;Let me know if you'd like a shorter version or one tailored for a specific directory or platform!&lt;/p&gt;
+&lt;p&gt;You said:&lt;/p&gt;
+|accountid=42018620|creationdate=2025-06-09 11:15:47.133|displayname=Rayne Plumbing San Jose|downvotes=0|id=1764134|lastaccessdate=2025-06-09 11:15:47.133|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7467702|creationdate=2019-08-02 00:02:10.747|displayname=RyGuy|downvotes=0|id=582520|lastaccessdate=2020-10-07 22:13:04.63|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=17779761|creationdate=2022-09-06 17:31:51.537|displayname=ChaoticSurfer|downvotes=0|id=1251670|lastaccessdate=2022-09-06 17:31:51.537|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7084132|creationdate=2019-03-12 08:59:38.727|displayname=shayan|downvotes=0|id=492481|lastaccessdate=2023-05-08 17:28:46.587|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=16837381|creationdate=2022-11-19 10:43:16.897|displayname=Miroslav Blaho|downvotes=0|id=1288046|lastaccessdate=2022-11-19 10:43:16.897|location=|reputation=1|upvotes=0|views=0|

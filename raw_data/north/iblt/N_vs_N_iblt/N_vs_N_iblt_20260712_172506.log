@@ -1,0 +1,26 @@
+Dataset: N_vs_N [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 119623 ms
+  Heap growth   : 1106032 B
+  RSS growth    : 4718592 B
+
+=== VERIFIER COST ===
+  CPU time      : 118422 ms
+  Heap growth   : 118496 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 104808 B
+  Per-round breakdown:
+    Round 0: src→ver 104808 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

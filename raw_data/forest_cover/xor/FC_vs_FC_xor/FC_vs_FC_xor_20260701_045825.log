@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 9589.84 ms
+  Heap growth   : 602236480 B
+  RSS growth    : 587751424 B
+
+=== VERIFIER COST ===
+  CPU time      : 9582.92 ms
+  Heap growth   : 601353968 B
+  RSS growth    : 586608640 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 1429402 B
+  Per-round breakdown:
+    Round 0: src→ver 714699 B, ver→src 714699 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,30 @@
+Dataset: FC_vs_FC_R_trunc_size0 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 10076.2 ms
+  Heap growth   : 611643344 B
+  RSS growth    : 596672512 B
+
+=== VERIFIER COST ===
+  CPU time      : 9932.81 ms
+  Heap growth   : 614773936 B
+  RSS growth    : 597295104 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 3556082 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 26823 B
+    Round 1: src→ver 26826 B, ver→src 481578 B
+    Round 2: src→ver 69637 B, ver→src 1182467 B
+    Round 3: src→ver 74993 B, ver→src 1273488 B
+    Round 4: src→ver 420233 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

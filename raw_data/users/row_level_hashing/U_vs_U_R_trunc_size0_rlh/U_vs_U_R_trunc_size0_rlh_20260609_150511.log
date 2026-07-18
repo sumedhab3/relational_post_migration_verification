@@ -1,0 +1,51 @@
+Dataset: U_vs_U_R_trunc_size0 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12432.2 ms
+  Heap growth   : 660054240 B
+  RSS growth    : 673320960 B
+
+=== VERIFIER COST ===
+  CPU time      : 12415.8 ms
+  Heap growth   : 642304096 B
+  RSS growth    : 639762432 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13162086 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1284 B
+    Round 1: src→ver 43822 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 320
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (320)
+    aboutme=|accountid=17868260|creationdate=2020-02-28 15:25:22.097|displayname=Ana|downvotes=0|id=713945|lastaccessdate=2020-04-12 09:49:38.727|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5647551|creationdate=2015-04-25 14:33:58.3|displayname=pri|downvotes=0|id=289615|lastaccessdate=2015-08-23 15:12:10.757|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=26387803|creationdate=2022-09-20 07:18:23.15|displayname=Aza|downvotes=0|id=1258075|lastaccessdate=2022-09-20 07:18:23.15|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29772303|creationdate=2023-10-28 06:19:50.463|displayname=Jes|downvotes=0|id=1427717|lastaccessdate=2023-10-28 19:09:46.687|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17779761|creationdate=2022-09-06 17:31:51.537|displayname=Cha|downvotes=0|id=1251670|lastaccessdate=2022-09-06 17:31:51.537|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11217315|creationdate=2019-10-28 14:33:16.227|displayname=rus|downvotes=0|id=639488|lastaccessdate=2019-10-28 14:33:16.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24746215|creationdate=2022-03-30 17:48:38.137|displayname=San|downvotes=0|id=1172252|lastaccessdate=2022-04-01 01:09:38.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=Dra|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=lea|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=17160325|creationdate=2019-11-23 09:42:09.46|displayname=jec|downvotes=0|id=655604|lastaccessdate=2020-04-05 10:23:08.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18917672|creationdate=2020-06-24 00:14:04.137|displayname=kie|downvotes=0|id=799608|lastaccessdate=2020-06-24 00:35:06.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;bsb&lt;strong&gt;strong text&lt;/strong&gt;&lt;/p&gt;
+|accountid=19367493|creationdate=2020-08-25 05:01:38.023|displayname=Eri|downvotes=0|id=838182|lastaccessdate=2020-08-25 06:12:42.75|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=43208170|creationdate=2025-08-03 10:59:19.83|displayname=Mat|downvotes=0|id=1791354|lastaccessdate=2025-08-03 10:59:19.83|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16211861|creationdate=2019-06-26 22:58:38.72|displayname=ประ|downvotes=0|id=559510|lastaccessdate=2019-06-26 22:58:38.72|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18777820|creationdate=2020-10-14 08:27:56.71|displayname=Cod|downvotes=0|id=867910|lastaccessdate=2020-10-14 08:27:56.71|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13653414|creationdate=2020-03-05 07:48:26.54|displayname=BOB|downvotes=0|id=717242|lastaccessdate=2021-05-15 06:33:48.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7229118|creationdate=2017-05-18 09:27:11.703|displayname=Mat|downvotes=0|id=359217|lastaccessdate=2017-05-18 09:27:11.703|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14846331|creationdate=2018-12-24 23:27:38.293|displayname=kus|downvotes=0|id=444470|lastaccessdate=2018-12-24 23:27:38.293|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27830827|creationdate=2023-02-20 08:42:03.133|displayname=Mus|downvotes=0|id=1329499|lastaccessdate=2023-02-20 08:42:03.133|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31474269|creationdate=2025-10-09 05:37:05.45|displayname=use|downvotes=0|id=1819633|lastaccessdate=2025-10-09 05:37:05.45|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Plumbing installations are categorized into underground rough-in, aboveground rough-in phases, and the finishing phase. &lt;a href="https://profixersdubai.com/plumbing-repair/" rel="nofollow noreferrer"&gt;Professional Plumbers Dubai&lt;/a&gt; The underground rough-in phase requires the plumbing company to locate the plumbing systems that connect the building systems to the public systems. The majority of the plumbing installations are done at the aboveground rough-in phase. These installations include showers, bathtubs, and water line installation. &lt;a href="https://profixersdubai.com/water-heater-repair/" rel="nofollow noreferrer"&gt;Water Heater Repair Dubai&lt;/a&gt; The finishing phase involves checking leakages on appliances and fixtures. Replacement is done for damaged pipes.&lt;/p&gt;
+|accountid=25560601|creationdate=2024-07-11 08:04:02.813|displayname=pro|downvotes=0|id=1549007|lastaccessdate=2024-07-11 08:04:02.813|location=Dubai|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,53 @@
+Dataset: U_vs_U_R_missingrow_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 23312.5 ms
+  Heap growth   : 8651903984 B
+  RSS growth    : 8130043904 B
+
+=== VERIFIER COST ===
+  CPU time      : 26822.2 ms
+  Heap growth   : 6010820736 B
+  RSS growth    : 5983625216 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1879687833 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 3935093 B
+    Round 2: src→ver 142147713 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=|accountid=8260662|creationdate=2016-04-20 04:12:37.62|displayname=Divakar Upadhyay|downvotes=0|id=322400|lastaccessdate=2025-02-11 03:14:25.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Love to code software and cross-platform applications.&lt;/p&gt;
+|accountid=27063413|creationdate=2022-12-24 09:47:06.143|displayname=techbipin|downvotes=0|id=1304214|lastaccessdate=2022-12-24 09:47:06.143|location=Mumbai|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=3172380|creationdate=2019-05-24 05:09:13.387|displayname=Getsomepeaches|downvotes=0|id=539111|lastaccessdate=2021-08-20 16:01:35.4|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=27846782|creationdate=2023-02-22 02:04:29.617|displayname=Jon F|downvotes=0|id=1330389|lastaccessdate=2023-02-23 07:54:38.94|location=|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;Welcome to The Finch Farm Company. We genuinely hope you enjoy your experience shopping with us for your avian pet companions and avian pet supplies. Visit us for : &lt;a href="https://thefinchfarm.com/" rel="nofollow noreferrer"&gt;Exotic birds&lt;/a&gt;&lt;/p&gt;
+|accountid=20645807|creationdate=2021-02-06 09:32:22.967|displayname=The Finch Farm|downvotes=0|id=936828|lastaccessdate=2021-02-06 09:32:22.967|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2601087|creationdate=2013-10-27 08:11:50.093|displayname=Patrik Martinsson|downvotes=0|id=237982|lastaccessdate=2025-07-07 20:20:43.41|location=Sweden|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=5375002|creationdate=2020-09-25 09:15:31.553|displayname=ImpostorIsAsking|downvotes=0|id=856135|lastaccessdate=2023-03-15 07:23:16.63|location=Philippines|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=24750603|creationdate=2022-03-30 20:53:33.18|displayname=Kỳ Nguyễn|downvotes=0|id=1172332|lastaccessdate=2022-03-30 20:53:33.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6980193|creationdate=2021-09-13 20:25:16.827|displayname=Daniele|downvotes=0|id=1069629|lastaccessdate=2021-09-15 12:12:52.763|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16323880|creationdate=2019-07-15 23:04:02.573|displayname=likonaus|downvotes=0|id=571245|lastaccessdate=2019-07-16 14:08:23.603|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22817569|creationdate=2021-09-22 20:10:59.407|displayname=Rick-415|downvotes=0|id=1074104|lastaccessdate=2021-09-22 20:10:59.407|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16916179|creationdate=2020-08-24 05:05:29.133|displayname=kounteyo|downvotes=0|id=837541|lastaccessdate=2022-06-23 07:25:03.997|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21704247|creationdate=2023-01-20 06:36:55.2|displayname=x5qrst|downvotes=0|id=1315336|lastaccessdate=2023-01-20 06:36:55.2|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=32775783|creationdate=2024-06-07 19:27:43.713|displayname=EsterAquino|downvotes=0|id=1524379|lastaccessdate=2024-06-07 19:27:43.713|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Enjoy learning new skills and the latest software trends in order to build software solutions.&lt;/p&gt;
+|accountid=18581546|creationdate=2020-08-05 16:35:17.74|displayname=Mark Read|downvotes=0|id=826855|lastaccessdate=2020-08-05 16:35:17.74|location=Derby, UK|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20139789|creationdate=2021-05-25 20:40:50.363|displayname=val678|downvotes=0|id=1005626|lastaccessdate=2021-05-25 20:40:50.363|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44174575|creationdate=2025-10-02 15:22:33.403|displayname=NicolKuval2|downvotes=0|id=1817259|lastaccessdate=2025-10-02 15:22:33.403|location=Washington, D.C., United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16296593|creationdate=2019-08-26 06:44:12.947|displayname=Sayeeda Saneeya Iqbal|downvotes=0|id=597015|lastaccessdate=2019-09-03 07:08:29.443|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Everything will go as planned.&lt;/p&gt;
+|accountid=1399573|creationdate=2013-12-06 09:18:35.957|displayname=lantonis|downvotes=0|id=243921|lastaccessdate=2014-04-15 11:20:56.67|location=Larnaca|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30826223|creationdate=2024-03-18 10:34:44.207|displayname=Aman Rajput|downvotes=0|id=1483479|lastaccessdate=2024-03-19 08:00:51.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2828216|creationdate=2021-05-25 13:06:50.823|displayname=Arrakis_Surfer|downvotes=0|id=1005376|lastaccessdate=2021-05-25 19:02:47.857|location=Stockholm, Sweden|reputation=1|upvotes=0|views=1|

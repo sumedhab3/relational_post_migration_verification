@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_trunc_size5 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 3693.18 ms
+  Heap growth   : 410228544 B
+  RSS growth    : 365461504 B
+
+=== VERIFIER COST ===
+  CPU time      : 3982.17 ms
+  Heap growth   : 349595184 B
+  RSS growth    : 519102464 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 119851350 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 6708636 B
+    Round 1: src→ver 96365490 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

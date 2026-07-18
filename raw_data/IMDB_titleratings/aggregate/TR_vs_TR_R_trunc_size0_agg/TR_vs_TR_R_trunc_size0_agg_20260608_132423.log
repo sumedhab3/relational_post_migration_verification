@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_trunc_size0 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 2285.66 ms
+  Heap growth   : 894272 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 2265.16 ms
+  Heap growth   : 11536 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 227 B
+  Per-round breakdown:
+    Round 0: src→ver 227 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 1
+  False positives : 334
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (1)
+    COL:average_rating:SUM

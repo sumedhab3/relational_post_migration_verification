@@ -1,0 +1,57 @@
+Dataset: U_vs_U_R_missingrow_size4
+
+=== SOURCE COST ===
+  CPU time      : 14333.5 ms
+  Heap growth   : 850897328 B
+  RSS growth    : 854274048 B
+
+=== VERIFIER COST ===
+  CPU time      : 13437.4 ms
+  Heap growth   : 696216240 B
+  RSS growth    : 698744832 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 68349861 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1311700 B
+    Round 1: src→ver 47362693 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=|accountid=15889342|creationdate=2023-02-24 10:23:19.783|displayname=yuhaoooo|downvotes=0|id=1331598|lastaccessdate=2023-02-24 10:23:19.783|location=Beijing, 北京市中国|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm starting to code, and i want to learn more about VBA and other software. I'll often just look at answers and cuestions, and rarely ask or answer. By the way i'm currently making an excell VBA site where you can log in, out, and even create accounts without the help of an admin. The profile picture i made was for the login window ;-) (I don't have a website so don't click on idonthaveone.com)&lt;/p&gt;
+|accountid=29809955|creationdate=2025-05-30 14:48:46.857|displayname=Harald's World|downvotes=0|id=1759491|lastaccessdate=2025-05-30 14:48:46.857|location=Somewhere|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15973277|creationdate=2019-05-20 08:39:40.393|displayname=Saylee Kulkarni|downvotes=0|id=536293|lastaccessdate=2019-05-20 08:39:40.393|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29506618|creationdate=2023-09-28 11:00:08.69|displayname=Kenn Rozairo|downvotes=0|id=1416819|lastaccessdate=2023-09-28 11:00:08.69|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://stackexchange.com/users/320797"&gt;
+&lt;img src="http://stackexchange.com/users/flair/320797.png??theme=clean" width="208" height="58" alt="profile for Pramod Karandikar on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for Pramod Karandikar on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+|accountid=320797|creationdate=2015-02-20 05:41:35.32|displayname=Pramod Karandikar|downvotes=0|id=284083|lastaccessdate=2022-03-29 04:03:51.367|location=Pune, India|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Web developer. Knowledge of CSS, HTML, PHP. In my free time I am developing plugins for wordpress and woocommerce.&lt;/p&gt;
+|accountid=8830978|creationdate=2019-04-21 18:53:37.64|displayname=Василий Маркин|downvotes=0|id=518769|lastaccessdate=2019-04-21 18:53:37.64|location=Belarus, Беларусь|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=16282386|creationdate=2019-07-09 06:57:14.127|displayname=Om Prakash|downvotes=0|id=567003|lastaccessdate=2019-07-09 06:57:14.127|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://dubaikitchenrenovate.ae/" rel="nofollow noreferrer"&gt;Dubai Kitchen Renovate&lt;/a&gt; is a trusted interior renovation company in the UAE, specializing in modern kitchen transformations. Our company focuses on innovative design, premium materials, and expert craftsmanship to deliver exceptional results. Each project is tailored to match the client’s style, covering cabinetry, countertops, lighting, and overall layout.&lt;/p&gt;
+|accountid=44370415|creationdate=2025-10-19 18:03:45.883|displayname=Dubai Kitchen Renovate|downvotes=0|id=1823707|lastaccessdate=2025-10-22 16:50:04.343|location=Dubai|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=1637274|creationdate=2018-11-26 15:40:25.743|displayname=Mark Pross|downvotes=0|id=423614|lastaccessdate=2018-11-26 15:40:25.743|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23622242|creationdate=2021-12-12 02:08:32.433|displayname=Jonathan Gervin Savice|downvotes=0|id=1114351|lastaccessdate=2021-12-12 02:08:32.433|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16282281|creationdate=2019-07-09 06:16:19.04|displayname=vipin kushwaha|downvotes=0|id=566962|lastaccessdate=2019-07-09 06:16:19.04|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40615623|creationdate=2025-03-03 08:04:10.407|displayname=ryan asis|downvotes=0|id=1710636|lastaccessdate=2025-03-03 08:04:10.407|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15199570|creationdate=2019-02-27 14:10:45.157|displayname=Victoria Fish|downvotes=0|id=484538|lastaccessdate=2019-02-27 14:10:45.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Since 2010, Ambani Book has been one of India's most reputable and established brands, with a thriving legacy. Ambani Book, a company renowned for its lightning-fast services and dedication to client happiness, provides 24/7 all-inclusive help to make sure all of your demands are handled effectively and compassionately.&lt;/p&gt;
+|accountid=36684660|creationdate=2024-10-18 08:38:21.21|displayname=Ambanibook10|downvotes=0|id=1618501|lastaccessdate=2024-10-18 08:38:21.21|location=India Delhi laxmi Nagar|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15024532|creationdate=2018-12-29 00:12:46.173|displayname=Sam|downvotes=0|id=446382|lastaccessdate=2020-07-17 23:50:28.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36645665|creationdate=2025-01-20 04:55:08.493|displayname=LarsOve H. Sæternes|downvotes=0|id=1681808|lastaccessdate=2025-01-20 04:55:08.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15977530|creationdate=2019-05-20 19:37:50.13|displayname=alexandre romao|downvotes=0|id=536694|lastaccessdate=2019-05-20 19:37:50.13|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24347958|creationdate=2022-02-23 02:49:47.717|displayname=Aadhithan Arivalagan|downvotes=0|id=1151657|lastaccessdate=2022-02-23 02:49:47.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A random Greek guy&lt;/p&gt;
+|accountid=7241957|creationdate=2018-12-28 22:57:46|displayname=Alator|downvotes=7|id=446357|lastaccessdate=2026-02-22 14:19:58.643|location=Drama, Greece|reputation=156|upvotes=51|views=47|
+    aboutme=|accountid=42321645|creationdate=2025-06-02 06:43:02.76|displayname=Siyabonga Khoza|downvotes=0|id=1760484|lastaccessdate=2025-06-02 06:43:02.76|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am student of Master degree in Financial mathematics of Ulm University, want to become data scientist, in free time study R and SQL&lt;/p&gt;
+|accountid=12110696|creationdate=2018-11-26 14:14:17.12|displayname=Dmytro Bihun|downvotes=0|id=423571|lastaccessdate=2019-05-02 22:35:40.31|location=Ulm, Germany|reputation=1|upvotes=0|views=0|

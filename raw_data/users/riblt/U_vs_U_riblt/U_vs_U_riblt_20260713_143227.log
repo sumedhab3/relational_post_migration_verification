@@ -1,0 +1,26 @@
+Dataset: U_vs_U [RIBLT chunkSize=50 maxSymbols=1500]
+
+=== SOURCE COST ===
+  CPU time      : 11860.1 ms
+  Heap growth   : 743827008 B
+  RSS growth    : 718069760 B
+
+=== VERIFIER COST ===
+  CPU time      : 11572.6 ms
+  Heap growth   : 742897440 B
+  RSS growth    : 719896576 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1205 B
+  Per-round breakdown:
+    Round 0: src→ver 1205 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

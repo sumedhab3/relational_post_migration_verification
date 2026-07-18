@@ -1,0 +1,55 @@
+Dataset: U_vs_U_C_duprows_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 20080 ms
+  Heap growth   : 420179488 B
+  RSS growth    : 424644608 B
+
+=== VERIFIER COST ===
+  CPU time      : 23465.6 ms
+  Heap growth   : 264063872 B
+  RSS growth    : 260915200 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 209600008 B
+  Per-round breakdown:
+    Round 0: src→ver 209600008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 145832
+  False negatives : 18120
+  False positives : 18130
+  Negative predictive value       : 88.9%
+  Specificity          : 88.9%
+
+  Differing rows (163952)
+    aboutme=|accountid=9800345|creationdate=2016-12-07 11:09:41.177|displayname=sumāto|downvotes=0|id=345767|lastaccessdate=2016-12-07 13:07:16.57|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Java/J2EE developer using Spring, Hibernate, Java/SWING, Apache Wicket, Tomcat and PostgreSQL.&lt;/p&gt;
+
+&lt;p&gt;On daily basis working with Slackware Linux (workstation and servers).In the past has been working on OS/390 (COBOL, TSO, CICS, JCL, REXX, DB2 for z/OS), AIX 4.3 (bash and Java) and SAP/R3 (ABAP developer).&lt;/p&gt;
+|accountid=1232382|creationdate=2013-06-17 21:43:39.933|displayname=1ac0|downvotes=0|id=225688|lastaccessdate=2017-08-23 08:36:30.157|location=Czech Republic|reput
+    aboutme=|accountid=1167694|creationdate=2014-04-30 14:02:53.863|displayname=Pavel Tankov|downvotes=0|id=259799|lastaccessdate=2024-03-29 09:25:38.047|location=Sofia, Bulgaria|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2312156|creationdate=2015-04-30 03:42:46.193|displayname=hmj6jmh|downvotes=0|id=289926|lastaccessdate=2024-02-28 23:32:12.593|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=314642|creationdate=2015-12-25 08:50:35.373|displayname=user629926|downvotes=0|id=312403|lastaccessdate=2015-12-25 10:28:29.78|location=|reputation=101|upvotes=3|views=0|
+    aboutme=&lt;p&gt;software teacher, husband, father, geek, role player, pianist, jazz lover, foodie, optimist, avid reader, unstructured. Your mileage may vary...&lt;/p&gt;
+|accountid=7151|creationdate=2009-09-17 11:13:52.737|displayname=Ruben Steins|downvotes=0|id=136014|lastaccessdate=2019-01-17 13:17:05.13|location=Netherlands|reputation=141|upvotes=9|views=30|
+    aboutme=|accountid=8105222|creationdate=2016-03-23 23:30:00.643|displayname=nanakwame0244|downvotes=0|id=319921|lastaccessdate=2025-06-15 02:33:50.137|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Extensive hands on experience in software architecture, design and development for highly salable and available application. &lt;br/&gt;&lt;/p&gt;
+|accountid=362377|creationdate=2012-11-27 06:13:16.25|displayname=Deepak Rohilla|downvotes=0|id=203031|lastaccessdate=2016-03-06 21:18:47.057|location=Noida, Uttar Pradesh, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=1628273|creationdate=2012-07-08 17:14:01.027|displayname=Martin Wang|downvotes=0|id=190164|lastaccessdate=2020-04-28 08:50:23.513|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2418101|creationdate=2014-03-04 06:38:29.91|displayname=user2111725|downvotes=0|id=254263|lastaccessdate=2014-03-04 06:38:29.91|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=55697|creationdate=2010-06-01 14:22:25.527|displayname=mvaz|downvotes=0|id=147563|lastaccessdate=2019-08-16 19:02:03.623|location=Germany|reputation=101|upvotes=0|views=6|
+    aboutme=|accountid=1012495|creationdate=2011-11-02 22:29:47.33|displayname=shanmuganathan|downvotes=0|id=171873|lastaccessdate=2014-11-17 07:26:11.7|location=Gainesville, FL|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25503|creationdate=2010-11-04 18:15:48.71|displayname=Bruno Martinez|downvotes=0|id=153138|lastaccessdate=2024-11-18 17:57:26.17|location=Uruguay|reputation=101|upvotes=1|views=1|
+    aboutme=&lt;p&gt;&lt;a href="http://www.patternedconcrete.ca/products/patio_pools.html" rel="nofollow"&gt;Stamped Concrete&lt;/a&gt; - Top quality coloured and stamped concrete for patios and pools in Toronto, Calgary &amp;amp; Vancouver. Call 416-661-3007 for a FREE QUOTE!&lt;/p&gt;
+|accountid=3730230|creationdate=2013-12-14 18:43:28.077|displayname=user244841|downvotes=0|id=244841|lastaccessdate=2013-12-14 18:43:28.077|location=Tong|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1156584|creationdate=2014-04-01 13:30:18.367|displayname=Dcow|downvotes=0|id=257264|lastaccessdate=2014-08-01 12:22:36.153|location=Russia|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=8878995|creationdate=2016-07-23 20:08:02.6|displayname=Kyrian Kyky|downvotes=0|id=335767|lastaccessdate=2021-03-15 19:58:42.1|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=9495439|creationdate=2016-10-22 22:03:01.5|displayname=Tanner Oliver|downvotes=0|id=342667|lastaccessdate=2016-10-22 22:03:01.5|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Have been working with IBM Notes Domino stuff since 1997. these days I am mostly focused on integration and web development using .Net, Java or XPages.&lt;/p&gt;
+|accountid=1195952|creationdate=2015-02-02 21:12:44.203|displayname=Thomas Adrian|downvotes=0|id=281928|lastaccessdate=2023-05-22 09:35:38.88|location=Sweden|reputation=101|upvotes=1|views=1|
+    aboutme=|accountid=2991240|creationdate=2013-07-05 08:18:28.057|displayname=Hanamesh|downvotes=0|id=227442|lastaccessdate=2013-07-05 08:18:28.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Writing software is my hobby. It's got a little out of hand.&lt;/p&gt;
+|accountid=1394824|creationdate=2013-12-19 17:06:47.133|displayname=Joe|downvotes=98|id=245371|lastaccessdate=2019-10-24 10:57:47.973|location=York, United Kingdom|reputation=413|upvotes=119|views=74|

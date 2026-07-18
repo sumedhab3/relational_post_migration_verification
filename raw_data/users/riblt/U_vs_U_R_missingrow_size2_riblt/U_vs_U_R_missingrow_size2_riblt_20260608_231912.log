@@ -1,0 +1,62 @@
+Dataset: U_vs_U_R_missingrow_size2 [RIBLT chunkSize=5000 maxSymbols=300000]
+
+=== SOURCE COST ===
+  CPU time      : 14965.4 ms
+  Heap growth   : 739202640 B
+  RSS growth    : 720297984 B
+
+=== VERIFIER COST ===
+  CPU time      : 14805.5 ms
+  Heap growth   : 727180560 B
+  RSS growth    : 704385024 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 5426147 B
+  Per-round breakdown:
+    Round 0: src→ver 80005 B, ver→src 1 B
+    Round 1: src→ver 80005 B, ver→src 1 B
+    Round 2: src→ver 80005 B, ver→src 1 B
+    Round 3: src→ver 80005 B, ver→src 1 B
+    Round 4: src→ver 80005 B, ver→src 131173 B
+    Round 5: src→ver 4894945 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=19509634|creationdate=2024-04-25 07:07:11.813|displayname=Almas Hossain|downvotes=0|id=1502561|lastaccessdate=2024-04-25 07:07:11.813|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2150840|creationdate=2015-01-27 02:55:55.557|displayname=jrsala|downvotes=0|id=281479|lastaccessdate=2018-01-19 21:46:29.93|location=France|reputation=251|upvotes=0|views=28|
+    aboutme=|accountid=24730814|creationdate=2022-03-29 09:40:32.997|displayname=izy|downvotes=0|id=1171339|lastaccessdate=2022-03-29 09:40:32.997|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25213739|creationdate=2022-05-06 08:42:51.087|displayname=shahid alam|downvotes=0|id=1190462|lastaccessdate=2022-05-06 08:42:51.087|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15888162|creationdate=2019-05-07 10:05:44.053|displayname=John Konc|downvotes=0|id=528012|lastaccessdate=2019-05-07 10:05:44.053|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16781715|creationdate=2019-09-27 16:27:16.877|displayname=Xylose|downvotes=0|id=618160|lastaccessdate=2020-06-22 12:02:57.807|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16796971|creationdate=2020-01-09 10:11:09.48|displayname=Titom Nicole|downvotes=0|id=682594|lastaccessdate=2020-01-09 10:11:09.48|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=427970|creationdate=2015-05-25 06:58:46.677|displayname=yaroslav|downvotes=0|id=294156|lastaccessdate=2022-06-23 18:48:04.117|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36264364|creationdate=2024-10-06 01:05:14.7|displayname=Ayomide Apanpa|downvotes=0|id=1609832|lastaccessdate=2024-10-06 01:05:14.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Fuel Flex generally refers to a type of vehicle that is flexible enough to run on automotive fuel with a heavy blend of ethanol and gasoline, on straight gasoline.
+You have any problems related to fuel to read more contact us.You have any queries read more contact us.&lt;/p&gt;
+|accountid=17335780|creationdate=2019-12-18 09:54:55.393|displayname=FUEL FLEX FINLAND|downvotes=0|id=670888|lastaccessdate=2019-12-18 10:14:43.2|location=Finland|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;The best is yet to happen&lt;/p&gt;
+|accountid=29827098|creationdate=2023-11-23 03:53:35.05|displayname=rajkiranraj|downvotes=0|id=1437591|lastaccessdate=2023-11-23 03:53:35.05|location=Jalandhar Punjab|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24754905|creationdate=2022-04-09 03:57:19.37|displayname=patel jignesh|downvotes=0|id=1177352|lastaccessdate=2022-04-09 03:57:19.37|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=332180|creationdate=2019-11-21 22:58:42.637|displayname=Marc Fischer|downvotes=0|id=654790|lastaccessdate=2021-02-24 19:34:08.367|location=Zürich, Switzerland|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=8278216|creationdate=2016-04-20 09:42:11.263|displayname=cultrixx|downvotes=0|id=322717|lastaccessdate=2016-04-20 09:42:11.263|location=Ireland|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15445393|creationdate=2019-04-03 00:58:12.403|displayname=pasu|downvotes=0|id=507195|lastaccessdate=2019-04-03 00:58:12.403|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm a hobbyist/enthusiast programmer!&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;restructuring the NY Public Library's digital photography archive&lt;/li&gt;
+&lt;li&gt;building a write-first note taking Vim plugin that borrows ideas from Evernote and Notational Velocity&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=103691|creationdate=2011-10-16 19:38:03.92|displayname=Cody Hess|downvotes=0|id=170902|lastaccessdate=2015-10-26 22:02:53.207|location=New York, United States|reputation=101|upvotes=3|views=1|
+    aboutme=|accountid=26144457|creationdate=2025-09-12 16:00:25.347|displayname=Allie Kat Johnson|downvotes=0|id=1809034|lastaccessdate=2025-09-12 16:00:25.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18781461|creationdate=2020-08-16 19:57:44.64|displayname=Slavik Antsibor|downvotes=0|id=833181|lastaccessdate=2020-08-16 19:57:44.64|location=Kíev, Україна|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32998702|creationdate=2024-08-30 11:09:53.687|displayname=Neil Butcher|downvotes=0|id=1584507|lastaccessdate=2024-09-19 08:11:11.867|location=|reputation=101|upvotes=0|views=24|
+    aboutme=&lt;p&gt;Ex SQL Server DBA now working as a security engineer developing solutions for analysing large volumes of static and streaming data to enable our SOC team to detect and respond to threats in a timely manner and with context.&lt;/p&gt;
+|accountid=2147478|creationdate=2014-02-11 10:59:58.267|displayname=steoleary|downvotes=0|id=251583|lastaccessdate=2023-05-04 10:05:41.68|location=Oxfordshire, United Kingdom|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=32872755|creationdate=2024-06-12 08:16:27.997|displayname=Dzull Kiflli|downvotes=0|id=1526769|lastaccessdate=2024-06-12 08:16:27.997|location=|reputation=1|upvotes=0|views=0|

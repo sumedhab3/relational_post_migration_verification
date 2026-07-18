@@ -1,0 +1,55 @@
+Dataset: U_vs_U_R_trunc_size5 [RIBLT chunkSize=250000 maxSymbols=15000000]
+
+=== SOURCE COST ===
+  CPU time      : 18299.1 ms
+  Heap growth   : 1137155248 B
+  RSS growth    : 1082437632 B
+
+=== VERIFIER COST ===
+  CPU time      : 19763.1 ms
+  Heap growth   : 1231390016 B
+  RSS growth    : 1105772544 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 182814605 B
+  Per-round breakdown:
+    Round 0: src→ver 6000005 B, ver→src 1 B
+    Round 1: src→ver 6000005 B, ver→src 1 B
+    Round 2: src→ver 6000005 B, ver→src 1 B
+    Round 3: src→ver 6000005 B, ver→src 1 B
+    Round 4: src→ver 6000005 B, ver→src 1 B
+    Round 5: src→ver 6000005 B, ver→src 3828565 B
+    Round 6: src→ver 142986005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 957140
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (957140)
+    aboutme=|accountid=6454026|creationdate=2016-03-25 15:28:25.193|displayname=Fro|downvotes=0|id=320028|lastaccessdate=2016-03-25 15:28:25.193|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29978960|creationdate=2023-12-01 10:06:33.63|displayname=Jav|downvotes=0|id=1440743|lastaccessdate=2023-12-04 14:51:08.957|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20115403|creationdate=2020-12-02 18:02:24.473|displayname=bha|downvotes=0|id=896884|lastaccessdate=2020-12-02 18:02:24.473|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38931601|creationdate=2025-01-02 11:32:38.44|displayname=Chr|downvotes=0|id=1669870|lastaccessdate=2025-01-02 11:32:38.44|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1081608|creationdate=2020-07-02 22:42:40.74|displayname=Dav|downvotes=0|id=805407|lastaccessdate=2024-06-08 06:30:49.313|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=24880072|creationdate=2024-11-01 23:50:23.993|displayname=Jul|downvotes=0|id=1628520|lastaccessdate=2024-11-01 23:50:23.993|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18092696|creationdate=2020-03-30 09:54:30.66|displayname=Ton|downvotes=0|id=733828|lastaccessdate=2020-04-06 21:01:26.79|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30346923|creationdate=2024-01-26 05:42:28.143|displayname=Ros|downvotes=0|id=1461179|lastaccessdate=2024-01-26 07:33:09.177|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=19645678|creationdate=2021-03-19 12:13:56.57|displayname=Con|downvotes=0|id=962861|lastaccessdate=2025-05-01 16:20:47.13|location=|reputation=101|upvotes=0|views=36|
+    aboutme=&lt;p&gt;Rich Roots is the only brand delivering an all-in-one, all-natural, self-care solution designed for the fast-paced lifestyle. Our products are crafted with high-quality, plant-based ingredients that nourish your hair, skin, and scalp—without the harsh chemicals.&lt;/p&gt;
+|accountid=42962955|creationdate=2025-07-10 06:06:03.277|displayname=Myr|downvotes=0|id=1779116|lastaccessdate=2025-07-16 04:25:03.117|location=515 Ocean Ave, Brooklyn, NY, 11226|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=28417418|creationdate=2023-04-26 01:25:58.827|displayname=RES|downvotes=0|id=1358524|lastaccessdate=2023-04-26 01:25:58.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23222452|creationdate=2025-08-26 00:58:37.163|displayname=JFC|downvotes=0|id=1801227|lastaccessdate=2025-08-26 00:58:37.163|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27178440|creationdate=2022-12-07 14:00:44.78|displayname=A M|downvotes=0|id=1296889|lastaccessdate=2022-12-12 09:08:13.61|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Being self-taught, I still use Internet to teach myself something new and currently learning advanced skills for understanding Backend programming more than what I currently know. :D&lt;/p&gt;
+|accountid=15963726|creationdate=2019-05-24 05:37:59.507|displayname=Pra|downvotes=0|id=539123|lastaccessdate=2019-07-02 10:12:15.38|location=Kochi, Kerala, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6087103|creationdate=2019-07-10 08:09:43.9|displayname=Jom|downvotes=0|id=567818|lastaccessdate=2019-07-10 08:09:43.9|location=Philippines|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=22389215|creationdate=2021-08-05 17:42:40.817|displayname=Ver|downvotes=0|id=1048484|lastaccessdate=2021-08-10 05:25:54.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33014381|creationdate=2024-08-02 14:15:07.287|displayname=Jai|downvotes=0|id=1565200|lastaccessdate=2025-11-14 11:45:00.557|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=211017|creationdate=2014-04-01 18:07:17.23|displayname=vee|downvotes=0|id=257348|lastaccessdate=2021-02-15 16:08:16.077|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24124424|creationdate=2022-04-07 12:31:03.007|displayname=isa|downvotes=0|id=1176497|lastaccessdate=2022-04-07 12:31:03.007|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34101277|creationdate=2024-07-15 23:34:21.78|displayname=Sub|downvotes=0|id=1552423|lastaccessdate=2024-07-15 23:34:21.78|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=23877164|creationdate=2024-05-07 08:59:42.453|displayname=Den|downvotes=0|id=1508473|lastaccessdate=2024-05-07 08:59:42.453|location=Krasnoyarsk|reputation=1|upvotes=0|views=0|

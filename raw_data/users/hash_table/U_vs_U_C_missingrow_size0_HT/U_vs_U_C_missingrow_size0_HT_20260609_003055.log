@@ -1,0 +1,75 @@
+Dataset: U_vs_U_C_missingrow_size0
+
+=== SOURCE COST ===
+  CPU time      : 14088.5 ms
+  Heap growth   : 736471088 B
+  RSS growth    : 742273024 B
+
+=== VERIFIER COST ===
+  CPU time      : 14857 ms
+  Heap growth   : 701716432 B
+  RSS growth    : 750256128 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19744408 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1308 B
+    Round 1: src→ver 67632 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;The same thing we do every night, Pinky. Try to take over the world!&lt;/p&gt;
+&lt;p&gt;6502 Assembly is art.&lt;/p&gt;
+|accountid=75|creationdate=2009-06-27 00:00:00|displayname=Michael Stum|downvotes=4|id=91|lastaccessdate=2026-04-15 04:02:37.1|location=|reputation=12541|upvotes=419|views=1146|
+    aboutme=Developer - mostly .Net these days but I've dabbled in a tons of other stuff.|accountid=183|creationdate=2009-06-27 00:00:00|displayname=brendan|downvotes=0|id=225|lastaccessdate=2019-10-07 13:05:07.02|location=United States|reputation=331|upvotes=4|views=74|
+    aboutme=I'm a programmer with a computer science background.  I got very good at C and C++ in college with one coding internship using Visual C++, MFC, and Direct Sound.   I got familiar with J++ by doing my algorithms class in it, I've done some Sun Java as well.  Most of my coding has been in VB to automate MS Access however.  I'm currently teaching myself C# by creating a utility I hope to sell online.|accountid=144|creationdate=2009-06-27 00:00:00|displayname=Fred|downvotes=0|id=177|lastaccessdate=2016-03-14 18:41:32.933|location=Hanford, CA|reputation=189|upvotes=7|views=52|
+    aboutme=&lt;p&gt;I started coding at about age 8 on an Apple II with a friend when we decided the Lemonade Stand game just wasn't awesome enough. Since then I have had deep exposure to C, C++, Java, C# and JavaScript. I have recently taken a deeper interest in Python, F# and PowerShell.&lt;/p&gt;
+&lt;p&gt;Currently co-founder of Aritus Computer Services, my own successful consulting firm and currently the Director of IT Operations at &lt;a href="https://www.serenitymentalhealthcenters.com/" rel="nofollow noreferrer"&gt;Serenity Healthcare&lt;/a&gt;. I continue to demonstrate excellent leadership, technical skills, and deep experience across all aspects of software engineering and IT operations, having excelled in many industries like Aerospace, Branding, Energy, Healthcare, Marketing, Retail, and Software. Often on the leading edge of technology and with extensive experience developing with many products in the Microsoft and Linux stacks. My three best qualities are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;People skills: I am not just a stereotypical introverted engineer. I can work comfortably in groups, present to any gathering of people and generally provide a valuable bridge into the technical world. I actively participate in local user groups and regularly present at various conferences and events.&lt;/li&gt;
+&lt;li&gt;Ability to understand the technology stack / systems, how they work and integrate together. Very few systems live in isolation these days - it is important to understand not only how to make them talk, but also understand the communication between them.&lt;/li&gt;
+&lt;li&gt;Wide range of skills and talents. With over two decades of industry experience I can sit down to most any task and pick the right set of tools and get the job done.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Did my answers help you? Say thanks with something from my &lt;a href="http://www.amazon.com/gp/registry/wishlist/1DRYNF2J67E3O/" rel="nofollow noreferrer"&gt;Amazon.com Wishlist&lt;/a&gt;.&lt;/p&gt;
+|accountid=196|creationdate=2009-06-27 00:00:00|displayname=Goyuix|downvotes=1|id=243|lastaccessdate=2024-12-27 20:21:33.99|location=Salt Lake City, UT|reputation=312|upvotes=100|views=24|
+    aboutme=PHP developer|accountid=609|creationdate=2009-06-27 00:00:00|displayname=ejunker|downvotes=0|id=796|lastaccessdate=2017-09-06 13:29:28.463|location=Des Moines, IA|reputation=101|upvotes=1|views=2|
+    aboutme=&lt;p&gt;Developer for a leading eCommerce platform software company. Tools/frameworks of interest include Adobe AEM, Spring Framework, JPA, REST, JMS, Lucene/SOLR, Maven, and Git.&lt;/p&gt;
+|accountid=611|creationdate=2009-06-27 00:00:00|displayname=Templar|downvotes=0|id=799|lastaccessdate=2020-08-19 15:10:20.11|location=Vancouver, Canada|reputation=101|upvotes=0|views=9|
+    aboutme=&lt;p&gt;Developer with background in:&lt;p&gt;
+&lt;p&gt;Assembler, Pascal, Visual Basic, 
+Vb.Net, C#, SQL, .Net,
+and the almighty COBOL!&lt;/p&gt;
+&lt;p&gt;Founder of Dark Sorrow Games&lt;/p&gt;
+|accountid=594|creationdate=2009-06-27 00:00:00|displayname=Martin|downvotes=10|id=770|lastaccessdate=2024-04-08 05:03:55.037|location=Bicester, UK|reputation=220|upvotes=41|views=115|
+    aboutme=&lt;p&gt;Just your average code monkey (Pan Computratum).&lt;/p&gt;
+|accountid=591|creationdate=2009-06-27 00:00:00|displayname=Nicholas Trandem|downvotes=0|id=765|lastaccessdate=2019-11-19 23:30:54.253|location=Denver, CO|reputation=101|upvotes=4|views=38|
+    aboutme=&lt;p&gt;Former Software Developer / Current Teacher&lt;/p&gt;
+|accountid=572|creationdate=2009-06-27 00:00:00|displayname=DyreSchlock|downvotes=0|id=738|lastaccessdate=2010-10-07 15:08:30.32|location=Madison, WI|reputation=101|upvotes=0|views=24|
+    aboutme=&lt;p&gt;I am a web application developer (currently using ASP.NET Core, SQL Server, and PostgreSQL).&lt;/p&gt;
+|accountid=565|creationdate=2009-06-27 00:00:00|displayname=Jon Sagara|downvotes=0|id=731|lastaccessdate=2024-09-17 15:54:31.883|location=Roseville, CA|reputation=101|upvotes=28|views=59|
+    aboutme=|accountid=554|creationdate=2009-06-27 00:00:00|displayname=Marie Fischer|downvotes=0|id=719|lastaccessdate=2022-12-12 13:34:07.967|location=Tallinn, Estonia|reputation=101|upvotes=0|views=43|
+    aboutme=&lt;p&gt;Freelance  developer&lt;/p&gt;
+|accountid=544|creationdate=2009-06-27 00:00:00|displayname=JaanusSiim|downvotes=0|id=706|lastaccessdate=2016-12-22 12:59:49.713|location=Tartu, Tartu County Estonia|reputation=111|upvotes=3|views=51|
+    aboutme=I am a programmer|accountid=534|creationdate=2009-06-27 00:00:00|displayname=pelleg|downvotes=0|id=692|lastaccessdate=2020-02-27 16:00:30.487|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=&lt;p&gt;Justin is a Senior Software Engineer with Wirecutter working on building out a REST API and client app that powers the product database. Justin relishes programming, learning more about everything and anything, teaching and dislikes the Oxford comma. He is a course author for LinkedIn Learning covering topics such as; PHP, CakePHP, Ember.js, Unit Testing and REST APIs and gives talks regularly at the local PHP Meetup. In what time is left over from all that, he backpacks on occasion and enjoys a good book.&lt;/p&gt;
+|accountid=507|creationdate=2009-06-27 00:00:00|displayname=Justin Yost|downvotes=0|id=657|lastaccessdate=2025-11-16 04:51:51.463|location=United States|reputation=101|upvotes=39|views=14|
+    aboutme=&lt;p&gt;I'm a C# developer for a direct sales company called &lt;a href="http://www.stampinup.com/" rel="nofollow"&gt;Stampin' Up!&lt;/a&gt; located in Riverton, UT.&lt;/p&gt;
+|accountid=491|creationdate=2009-06-27 00:00:00|displayname=Corey McKinnon|downvotes=0|id=633|lastaccessdate=2023-06-09 15:14:52.16|location=Herriman, UT|reputation=101|upvotes=2|views=42|
+    aboutme=|accountid=474|creationdate=2009-06-27 00:00:00|displayname=Tomi Kyöstilä|downvotes=0|id=616|lastaccessdate=2010-01-09 22:13:50.793|location=Finland|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Co-Founder of KeyPay - Simple, intuitive, cloud-based payroll system for small to medium Australian businesses&lt;/p&gt;
+|accountid=392|creationdate=2009-06-27 00:00:00|displayname=lomaxx|downvotes=0|id=493|lastaccessdate=2017-06-19 02:12:15.363|location=Australia|reputation=149|upvotes=4|views=16|
+    aboutme=&lt;p&gt;I am a zombie.&lt;/p&gt;
+|accountid=272|creationdate=2009-06-27 00:00:00|displayname=Frank A. Krueger|downvotes=25|id=338|lastaccessdate=2024-06-04 20:14:39.8|location=Seattle, WA|reputation=583|upvotes=91|views=178|
+    aboutme=I'm a consultant working primarily on java based content management web applications on the Documentum platform.  Therefore my current primary focus professionally is on java but i was schooled in c/c++ and love playing with new technologies, currently python and scala.|accountid=237|creationdate=2009-06-27 00:00:00|displayname=shsteimer|downvotes=1|id=292|lastaccessdate=2015-05-01 23:16:10.22|location=United States|reputation=121|upvotes=1|views=20|
+    aboutme=bright shiny objects|accountid=232|creationdate=2009-06-27 00:00:00|displayname=basszero|downvotes=0|id=287|lastaccessdate=2012-02-29 17:45:20.807|location=United States|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;some code monkey that uses predominantly C++ on windows platforms.&lt;/p&gt;&#x0d;
+&lt;p&gt;&#x0d;
+have worked for companies such as ntl broadcast(an ex UK Telco now renamed and nothing to do with CATV) Honeywell (an experience never to be repeated) and McLaren Electronics, doing whizzy F1 telemetry type stuff (cool!)&#x0d;
+now works in a small place, producing legal Database UI software while trying to think up an interesting handheld game concept or trying to hack some hardware beyond recognition. &lt;/p&gt;|accountid=304|creationdate=2009-06-27 00:00:00|displayname=geocoin|downvotes=0|id=379|lastaccessdate=2013-09-27 19:48:20.997|location=United Kingdom|reputation=121|upvotes=8|views=73|

@@ -1,0 +1,50 @@
+Dataset: U_vs_U_R_duprows_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 19873.6 ms
+  Heap growth   : 420179504 B
+  RSS growth    : 424652800 B
+
+=== VERIFIER COST ===
+  CPU time      : 23645.7 ms
+  Heap growth   : 259826256 B
+  RSS growth    : 256679936 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 209600008 B
+  Per-round breakdown:
+    Round 0: src→ver 209600008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 149247
+  False negatives : 14664
+  False positives : 14715
+  Negative predictive value       : 91.1%
+  Specificity          : 91.0%
+
+  Differing rows (163911)
+    aboutme=|accountid=15364052|creationdate=2019-02-24 13:05:42.92|displayname=Bangun|downvotes=0|id=482406|lastaccessdate=2019-02-24 13:49:28.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34092054|creationdate=2024-07-15 14:28:40.713|displayname=reflyruddi tangkere|downvotes=0|id=1552107|lastaccessdate=2024-07-15 14:28:40.713|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34230324|creationdate=2024-10-21 20:27:04.65|displayname=Janis Vavere|downvotes=0|id=1620763|lastaccessdate=2024-10-21 20:27:04.65|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15067338|creationdate=2019-01-06 11:07:53.783|displayname=Sharifat|downvotes=0|id=450528|lastaccessdate=2019-01-06 11:07:53.783|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27308646|creationdate=2022-12-20 14:47:57.213|displayname=Mostakin Islam|downvotes=0|id=1302664|lastaccessdate=2022-12-20 14:47:57.213|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22894038|creationdate=2022-02-02 14:50:09.287|displayname=Tracy Wankio|downvotes=0|id=1140391|lastaccessdate=2022-02-02 14:50:09.287|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16852322|creationdate=2019-10-08 23:05:31.59|displayname=Audrey Riley|downvotes=0|id=625880|lastaccessdate=2019-10-08 23:05:31.59|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45689612|creationdate=2026-02-22 13:21:26.653|displayname=Sheha Dana|downvotes=0|id=1878604|lastaccessdate=2026-02-23 03:01:54.41|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1463975|creationdate=2025-01-07 18:33:22.7|displayname=justjulian|downvotes=0|id=1673392|lastaccessdate=2025-01-07 18:33:22.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39543079|creationdate=2025-01-23 10:46:47.493|displayname=Ben114|downvotes=0|id=1684315|lastaccessdate=2025-01-23 10:46:47.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37137522|creationdate=2024-12-31 01:22:17.603|displayname=فردین مردانی|downvotes=0|id=1668438|lastaccessdate=2024-12-31 01:22:17.603|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27180499|creationdate=2022-12-07 16:44:39.91|displayname=JuveGeek|downvotes=0|id=1296956|lastaccessdate=2022-12-07 16:44:39.91|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=240091|creationdate=2010-12-11 21:46:04.727|displayname=mupan|downvotes=0|id=154501|lastaccessdate=2010-12-11 21:46:04.727|location=Bigelow, MN|reputation=1|upvotes=0|views=54|
+    aboutme=|accountid=24222727|creationdate=2022-02-11 05:45:20.95|displayname=user1145041|downvotes=0|id=1145041|lastaccessdate=2022-02-12 06:14:36.51|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31759078|creationdate=2024-04-22 14:29:44.823|displayname=selene barrio|downvotes=0|id=1501163|lastaccessdate=2024-04-22 14:29:44.823|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18539788|creationdate=2020-06-04 04:47:17.413|displayname=Ma- Latif|downvotes=0|id=786088|lastaccessdate=2020-06-04 04:47:17.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a rookie at coding and appreciate any help! Especially with JavaScript and Python!
+Thank you!&lt;/p&gt;
+|accountid=21878751|creationdate=2022-11-01 22:02:52.6|displayname=Agastonarii|downvotes=0|id=1278863|lastaccessdate=2022-11-28 17:25:36.643|location=Hazleton, PA, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37268777|creationdate=2024-11-06 08:07:22.893|displayname=Torie Adams|downvotes=0|id=1631348|lastaccessdate=2024-11-06 08:07:22.893|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36250308|creationdate=2024-10-05 12:30:49.43|displayname=joseph scarpa|downvotes=0|id=1609563|lastaccessdate=2024-10-05 12:30:49.43|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17926727|creationdate=2020-03-07 21:03:27.903|displayname=Dom|downvotes=0|id=718831|lastaccessdate=2020-03-09 02:39:13.097|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;strong&gt;Yaseen Spiritual Healer&lt;/strong&gt; is a beacon of divine healing, guiding individuals toward spiritual enlightenment and emotional well-being. With a profound understanding of ancient spiritual practices and a compassionate approach, Yaseen empowers seekers on their transformative journeys. His innate ability to connect with the spiritual realm allows him to offer personalized healing solutions, addressing physical, emotional, and mental imbalances.&lt;/p&gt;
+|accountid=36

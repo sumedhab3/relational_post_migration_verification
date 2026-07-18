@@ -1,0 +1,54 @@
+Dataset: U_vs_U_R_missingrow_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 20032.5 ms
+  Heap growth   : 315379392 B
+  RSS growth    : 319275008 B
+
+=== VERIFIER COST ===
+  CPU time      : 19226.2 ms
+  Heap growth   : 207426624 B
+  RSS growth    : 204283904 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 157200008 B
+  Per-round breakdown:
+    Round 0: src→ver 157200008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 149247
+  False negatives : 14664
+  False positives : 14715
+  Negative predictive value       : 91.1%
+  Specificity          : 91.0%
+
+  Differing rows (163911)
+    aboutme=|accountid=20633734|creationdate=2021-02-04 20:53:10.293|displayname=james|downvotes=0|id=935932|lastaccessdate=2021-02-04 20:53:10.293|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15364052|creationdate=2019-02-24 13:05:42.92|displayname=Bangun|downvotes=0|id=482406|lastaccessdate=2019-02-24 13:49:28.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16476148|creationdate=2019-08-08 19:23:59.947|displayname=Kambodjo 007|downvotes=0|id=586771|lastaccessdate=2019-08-08 19:23:59.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7840241|creationdate=2016-02-14 19:29:42.76|displayname=user317322|downvotes=0|id=317322|lastaccessdate=2016-02-14 19:29:42.76|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16852322|creationdate=2019-10-08 23:05:31.59|displayname=Audrey Riley|downvotes=0|id=625880|lastaccessdate=2019-10-08 23:05:31.59|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Phone Number:
++49 8104335960&lt;/p&gt;
+&lt;p&gt;Description:
+FUTRONIKA AG ist ein führender Anbieter für Maschinenbau, Metallverarbeitung und Pulverbeschichtung im Raum München. Mit über 50 Jahren Erfahrung bietet das Unternehmen maßgeschneiderte Lösungen von der Einzelteilfertigung bis zur Systemfertigung. Modernste Technik, höchste Qualität und kundenorientierter Service stehen im Fokus.&lt;/p&gt;
+&lt;p&gt;Keywords:
+Maschinenbau, Metallverarbeitung, Pulverbeschichtung, CNC-Fräsen
+    aboutme=|accountid=23971031|creationdate=2022-01-18 00:52:39.963|displayname=Ray V.|downvotes=0|id=1132365|lastaccessdate=2022-06-27 07:35:16.973|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39543079|creationdate=2025-01-23 10:46:47.493|displayname=Ben114|downvotes=0|id=1684315|lastaccessdate=2025-01-23 10:46:47.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29727734|creationdate=2023-10-24 15:34:49.447|displayname=prateek|downvotes=0|id=1426262|lastaccessdate=2023-10-24 15:34:49.447|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7819576|creationdate=2018-03-13 09:00:43.32|displayname=Dans Merino|downvotes=0|id=384770|lastaccessdate=2026-03-27 08:09:14.5|location=|reputation=101|upvotes=1|views=2|
+    aboutme=|accountid=17691414|creationdate=2020-02-05 05:01:57.613|displayname=celxrynrxca|downvotes=0|id=698515|lastaccessdate=2020-02-05 05:01:57.613|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=18581602|creationdate=2020-05-17 15:20:49.7|displayname=fakhur nisa|downvotes=0|id=773994|lastaccessdate=2020-05-17 15:20:49.7|location=Karachi, Pakistan|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1631508|creationdate=2019-10-17 08:59:57.513|displayname=SepidehNahali|downvotes=0|id=632265|lastaccessdate=2019-10-17 08:59:57.513|location=AI student|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21893118|creationdate=2021-06-21 20:01:04.897|displayname=a_dog_with_no_master|downvotes=0|id=1022992|lastaccessdate=2021-06-22 05:34:52.58|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;I am a rookie at coding and appreciate any help! Especially with JavaScript and Python!
+Thank you!&lt;/p&gt;
+|accountid=21878751|creationdate=2022-11-01 22:02:52.6|displayname=Agastonarii|downvotes=0|id=1278863|lastaccessdate=2022-11-28 17:25:36.643|location=Hazleton, PA, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8741101|creationdate=2024-09-05 12:33:20.023|displayname=Eduardo|downvotes=0|id=1588713|lastaccessdate=2024-09-06 12:34:57.593|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23356440|creationdate=2021-11-16 14:31:48.95|displayname=Guido|downvotes=0|id=1101296|lastaccessdate=2021-11-16 14:31:48.95|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29305343|creationdate=2025-10-05 08:20:39.23|displayname=Dron|downvotes=0|id=1818076|lastaccessdate=2025-10-05 08:20:39.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30524257|creationdate=2024-02-12 23:00:25.873|displayname=Neo Logistics|downvotes=0|id=1467787|lastaccessdate=2024-02-12 23:00:25.873|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17108797|creationdate=2019-11-15 18:57:30.397|displayname=Mgk Kumar|downvotes=0|id=650921|lastaccessdate=2019-11-15 18:57:30.397|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16599328|creationdate=2019-08-29 15:48:25.487|displayname=endingly|downvotes=0|id=599585|lastaccessdate=2019-08-29 15:48:25.487|location=|reputation=1|upvotes=0|views=0|

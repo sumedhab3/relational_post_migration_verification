@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_colshift_size0 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 3049.01 ms
+  Heap growth   : 215120656 B
+  RSS growth    : 224870400 B
+
+=== VERIFIER COST ===
+  CPU time      : 3133.57 ms
+  Heap growth   : 211918784 B
+  RSS growth    : 216449024 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 2336640 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 1340 B
+    Round 1: src→ver 238148 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

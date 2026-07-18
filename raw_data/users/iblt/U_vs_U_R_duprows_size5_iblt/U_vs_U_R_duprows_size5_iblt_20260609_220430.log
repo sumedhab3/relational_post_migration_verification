@@ -1,0 +1,49 @@
+Dataset: U_vs_U_R_duprows_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 21668.3 ms
+  Heap growth   : 1048981040 B
+  RSS growth    : 1053356032 B
+
+=== VERIFIER COST ===
+  CPU time      : 31428.2 ms
+  Heap growth   : 666285312 B
+  RSS growth    : 665423872 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 524000008 B
+  Per-round breakdown:
+    Round 0: src→ver 524000008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 447816
+  False negatives : 43784
+  False positives : 44070
+  Negative predictive value       : 91.1%
+  Specificity          : 91.0%
+
+  Differing rows (491600)
+    aboutme=|accountid=15364052|creationdate=2019-02-24 13:05:42.92|displayname=Bangun|downvotes=0|id=482406|lastaccessdate=2019-02-24 13:49:28.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40318449|creationdate=2025-02-20 01:37:15.527|displayname=jay jay|downvotes=0|id=1703155|lastaccessdate=2025-02-20 01:37:15.527|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26972318|creationdate=2023-04-06 04:34:04.773|displayname=Tofu_|downvotes=0|id=1350397|lastaccessdate=2023-09-18 08:23:09.777|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16421027|creationdate=2019-07-31 07:35:05.367|displayname=Narendra|downvotes=0|id=581257|lastaccessdate=2019-07-31 07:35:05.367|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41284588|creationdate=2025-04-08 23:11:23.377|displayname=Tuấn anh Huỳnh|downvotes=0|id=1730910|lastaccessdate=2025-04-08 23:11:23.377|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2315559|creationdate=2013-02-01 13:43:56.053|displayname=Arwa Abulwafa|downvotes=0|id=209917|lastaccessdate=2013-02-01 20:29:29.257|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=21000255|creationdate=2021-03-19 09:07:45.417|displayname=Eli|downvotes=0|id=962753|lastaccessdate=2021-03-19 09:07:45.417|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14694887|creationdate=2018-11-10 00:47:42.093|displayname=ancient_polaroid|downvotes=0|id=414168|lastaccessdate=2019-06-04 01:00:38.907|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=7535539|creationdate=2019-07-31 17:36:06.057|displayname=Tanbirul Hashan|downvotes=0|id=581661|lastaccessdate=2023-06-22 09:39:31.263|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2291328|creationdate=2024-03-20 16:51:25.047|displayname=clueless|downvotes=0|id=1484665|lastaccessdate=2024-03-20 16:51:25.047|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Cty TNHH Sự Lựa Chọn Vàng là đối tác chiến lược của tổ chức DKT International, Inc (DKT) tại Việt Nam. Chuyên tiếp thị, phân phối sản phẩm tránh thai an toàn, tiêu chuẩn Mỹ.&lt;/p&gt;
+|accountid=19088822|creationdate=2020-07-16 03:54:58.86|displayname=Golden Choice|downvotes=0|id=813592|lastaccessdate=2020-07-16 03:54:58.86|location=Hà Nội, Vietnam|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4612890|creationdate=2015-10-05 15:56:08.757|displayname=G.-S. Zhou|downvotes=0|id=306797|lastaccessdate=2024-09-16 12:17:47.257|location=China浙江省Ningbo|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=27965114|creationdate=2023-11-02 01:58:15.707|displayname=Hari|downvotes=0|id=1429394|lastaccessdate=2025-06-07 01:31:01.617|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;em&gt;5G R&amp;amp;D Engineer&lt;/em&gt; who is trying to apply &lt;em&gt;Artificial Intelligence&lt;/em&gt; methods to his field with his team and mentors.&lt;/p&gt;
+|accountid=19119958|creationdate=2021-01-11 14:17:21.557|displayname=alperendes|downvotes=0|id=920263|lastaccessdate=2021-01-12 11:45:18.8|location=Turkey|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7353743|creationdate=2020-04-15 05:45:21.903|displayname=Vijay Kumar S|downvotes=0|id=748097|lastaccessdate=2020-10-12 06:03:54.967|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=2878850|creationdate=2020-01-30 04:17:59.583|displayname=NSB Y|downvotes=0|id=695130|lastaccessdate=2025-01-24 02:51:06.79|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37259826|creationdate=2024-11-06 01:02:09.193|displayname=Narmada Nayak|downvotes=0|id=1631145|lastaccessdate=2024-11-06 01:35:30.96|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40353265|creationdate=2025-02-21 06:17:25.887|displayname=לירי רוז|downvotes=0|id=1703980|lastaccessdate=2025-02-21 06:17:25.887|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16411220|creationdate=2019-09-24 02:12:58.283|displayname=Vikas|downvotes=0|id=615607|lastaccessdate=2019-09-24 02:12:58.283|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20056373|creationdate=2020-11-25 05:21:35.343|displayname=Aswin P|downvotes=0|id=892567|lastaccessdate=2020-11-25 05:21:35.343|location=Kidangoor, Kottayam, Kerala, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=10786191|creationdate=2023-07-20 05:30:44.173|displayname=Andrew Han|downvotes=0|id=1391326|lastaccessdate=2023-07-20 05:30:44.173|location=Ningbo, Zhejiang, China|reputation=1|upvotes=0|views=0|

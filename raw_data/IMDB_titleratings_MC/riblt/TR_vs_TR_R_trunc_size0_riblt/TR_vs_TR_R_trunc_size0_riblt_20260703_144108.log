@@ -1,0 +1,31 @@
+Dataset: TR_vs_TR_R_trunc_size0 [RIBLT chunkSize=100 maxSymbols=6000]
+
+=== SOURCE COST ===
+  CPU time      : 128177 ms
+  Heap growth   : 356578640 B
+  RSS growth    : 36638720 B
+
+=== VERIFIER COST ===
+  CPU time      : 129044 ms
+  Heap growth   : 355709648 B
+  RSS growth    : 2048000 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 23637 B
+  Per-round breakdown:
+    Round 0: src→ver 2405 B, ver→src 1 B
+    Round 1: src→ver 2405 B, ver→src 1 B
+    Round 2: src→ver 2405 B, ver→src 1 B
+    Round 3: src→ver 2405 B, ver→src 1 B
+    Round 4: src→ver 2405 B, ver→src 1341 B
+    Round 5: src→ver 10267 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

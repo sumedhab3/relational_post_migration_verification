@@ -1,0 +1,113 @@
+Dataset: U_vs_U_R_wrongval_size0 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 13481.5 ms
+  Heap growth   : 831549360 B
+  RSS growth    : 822173696 B
+
+=== VERIFIER COST ===
+  CPU time      : 13254.6 ms
+  Heap growth   : 797148736 B
+  RSS growth    : 784908288 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 16823378 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 656 B
+    Round 1: src→ver 45498 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=blah blah blah|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=jimiayler|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://www.linkedin.com/in/mmihaljevic" rel="nofollow"&gt;http://www.linkedin.com/in/mmihaljevic&lt;/a&gt;&lt;/p&gt;
+|accountid=210238|creationdate=2012-07-20 10:27:00.353|displayname=blah blah blah|downvotes=0|id=191177|lastaccessdate=2012-09-09 09:16:09.707|location=Zagreb, Croatia|reputation=229|upvotes=0|views=32|
+    aboutme=&lt;p&gt;&lt;a href="http://www.linkedin.com/in/mmihaljevic" rel="nofollow"&gt;http://www.linkedin.com/in/mmihaljevic&lt;/a&gt;&lt;/p&gt;
+|accountid=210238|creationdate=2012-07-20 10:27:00.353|displayname=gizmo|downvotes=0|id=191177|lastaccessdate=2012-09-09 09:16:09.707|location=Zagreb, Croatia|reputation=229|upvotes=0|views=32|
+    aboutme=&lt;p&gt;&lt;a href="https://actuallyhc.com/" rel="nofollow noreferrer"&gt;Actually, Health Chat&lt;/a&gt; developed a free online platform for patients, caregivers, and health care staff  where they can discuss health-related stories and information based on personal experiences. All information is remain strictly confidential between members. We do not share the information with any other groups.&lt;/p&gt;
+|accountid=23148666|creationdate=2021-10-26 12:03:44.96|displayname=Christina William|downvotes=0|id=1090911|lastaccessdate=2021-11-02 12:27:27.853|location=United States|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;&lt;a href="https://actuallyhc.com/" rel="nofollow noreferrer"&gt;Actually, Health Chat&lt;/a&gt; developed a free online platform for patients, caregivers, and health care staff  where they can discuss health-related stories and information based on personal experiences. All information is remain strictly confidential between members. We do not share the information with any other groups.&lt;/p&gt;
+|accountid=23148666|creationdate=2021-10-26 12:03:44.96|displayname=blah blah blah|downvotes=0|id=1090911|lastaccessdate=2021-11-02 12:27:27.853|location=United States|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone :&lt;/strong&gt; +1 903-226-7637&lt;/p&gt;
+&lt;p&gt;Kilgore Foundation Repair, local Kilgore, TX, foundation repair contractors. Hire us for your cement slabs, piers and beams, house leveling, and more. While many homeowners can address repair items alone, not everything works as DIY projects. When you need foundation repair, it’s best to leave it to the experts. You might think a hunk of cement would stay in good condition year after year. However, clay soil, severe thunderstorms, uneven settling, and more, can cause many structural issues. It takes a professional team of repair service contractors to keep your home working well. Whether your house has crawlspaces, wood beams, concrete slabs, and more, we can help. See why more residents pick Kilgore Foundation Repair. Call 903-226-7637.&lt;/p&gt;
+|accountid=22175039|creationdate=2021-12-20 14:07:33.85|displayname=blah blah blah|downvotes=0|id=1119359|lastaccessdate=2021-12-20 14:07:33.85|location=505 Danville Rd, Kilgore, TX 75662, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone :&lt;/strong&gt; +1 903-226-7637&lt;/p&gt;
+&lt;p&gt;Kilgore Foundation Repair, local Kilgore, TX, foundation repair contractors. Hire us for your cement slabs, piers and beams, house leveling, and more. While many homeowners can address repair items alone, not everything works as DIY projects. When you need foundation repair, it’s best to leave it to the experts. You might think a hunk of cement would stay in good condition year after year. However, clay soil, severe thunderstorms, uneven settling, and more, can cause many structural issues. It takes a professional team of repair service contractors to keep your home working well. Whether your house has crawlspaces, wood beams, concrete slabs, and more, we can help. See why more residents pick Kilgore Foundation Repair. Call 903-226-7637.&lt;/p&gt;
+|accountid=22175039|creationdate=2021-12-20 14:07:33.85|displayname=kilgorefoundationrepair|downvotes=0|id=1119359|lastaccessdate=2021-12-20 14:07:33.85|location=505 Danville Rd, Kilgore, TX 75662, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;WEB Developement in My Heart&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Frontend with &lt;em&gt;HTML, CSS, Javscript, ReactJS, NextJS&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Backend with &lt;em&gt;Express&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Database with &lt;strong&gt;MongoDb&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I am a &lt;em&gt;full Stack Developer&lt;/em&gt; with &lt;em&gt;Sufficient knowledge of Python&lt;/em&gt;.&lt;/strong&gt;&lt;/p&gt;
+|accountid=24070493|creationdate=2022-11-02 13:44:35.947|displayname=Shreyansh Gupta|downvotes=0|id=1279233|lastaccessdate=2022-11-19 04:31:25.99|location=Ghazipur, Uttar Pradesh, India|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;WEB Developement in My Heart&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Frontend with &lt;em&gt;HTML, CSS, Javscript, ReactJS, NextJS&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Backend with &lt;em&gt;Express&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Database with &lt;strong&gt;MongoDb&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I am a &lt;em&gt;full Stack Developer&lt;/em&gt; with &lt;em&gt;Sufficient knowledge of Python&lt;/em&gt;.&lt;/strong&gt;&lt;/p&gt;
+|accountid=24070493|creationdate=2022-11-02 13:44:35.947|displayname=blah blah blah|downvotes=0|id=1279233|lastaccessdate=2022-11-19 04:31:25.99|location=Ghazipur, Uttar Pradesh, India|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;.NET Lover. Eager learner. I've completed a BSc in Computer Systems from Heriot Watt University. I have a passion for technology and I thoroughly enjoy programming and learning. In my free time I enjoy playing video games with my friends, and exploring my passion in photography.&lt;/p&gt;
+|accountid=1614893|creationdate=2015-03-03 12:34:15.63|displayname=blah blah blah|downvotes=0|id=285559|lastaccessdate=2026-03-11 13:15:23.527|location=Noord-Holland, Netherlands|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;.NET Lover. Eager learner. I've completed a BSc in Computer Systems from Heriot Watt University. I have a passion for technology and I thoroughly enjoy programming and learning. In my free time I enjoy playing video games with my friends, and exploring my passion in photography.&lt;/p&gt;
+|accountid=1614893|creationdate=2015-03-03 12:34:15.63|displayname=ldam|downvotes=0|id=285559|lastaccessdate=2026-03-11 13:15:23.527|location=Noord-Holland, Netherlands|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=Matthew Stephenson|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=blah blah blah|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;A) I love programming computers.&lt;/p&gt;
+
+&lt;p&gt;B) I've packed a lot of living into my life and love to meet interesting people and do interesting things.&lt;/p&gt;
+
+&lt;p&gt;C) I generally do not like Stack Exchange (too many copy-pasters, weenies, and rep whores).&lt;/p&gt;
+|accountid=16110811|creationdate=2019-08-20 00:21:48.367|displayname=blah blah blah|downvotes=0|id=593229|lastaccessdate=2021-02-02 15:50:57.1|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A) I love programming computers.&lt;/p&gt;
+
+&lt;p&gt;B) I've packed a lot of living into my life and love to meet interesting people and do interesting things.&lt;/p&gt;
+
+&lt;p&gt;C) I generally do not like Stack Exchange (too many copy-pasters, weenies, and rep whores).&lt;/p&gt;
+|accountid=16110811|creationdate=2019-08-20 00:21:48.367|displayname=w3Develops|downvotes=0|id=593229|lastaccessdate=2021-02-02 15:50:57.1|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Android Programmer @ Amex&lt;/p&gt;
+|accountid=1059|creationdate=2009-06-27 00:00:00|displayname=Thierry Roy|downvotes=0|id=1406|lastaccessdate=2024-08-15 17:25:13.303|location=Montreal, Canada|reputation=123|upvotes=3|views=40|
+    aboutme=&lt;p&gt;Android Programmer @ Amex&lt;/p&gt;
+|accountid=1059|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=1406|lastaccessdate=2024-08-15 17:25:13.303|location=Montreal, Canada|reputation=123|upvotes=3|views=40|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=DFW Property Remedies|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=blah blah blah|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;CTO at &lt;a href="https://ramzinex.com/" rel="nofollow noreferrer"&gt;Ramzinex&lt;/a&gt;&lt;/p&gt;
+|accountid=2249888|creationdate=2020-09-27 15:26:06.13|displayname=blah blah blah|downvotes=0|id=857256|lastaccessdate=2020-09-27 15:26:06.13|location=Tehran, Iran|reputation=1|upvotes=0|views=0|

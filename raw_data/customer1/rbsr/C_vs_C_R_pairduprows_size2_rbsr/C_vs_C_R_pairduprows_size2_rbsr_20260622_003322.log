@@ -1,0 +1,26 @@
+Dataset: C_vs_C_R_pairduprows_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 1063.03 ms
+  Heap growth   : 97506864 B
+  RSS growth    : 100126720 B
+
+=== VERIFIER COST ===
+  CPU time      : 1117.49 ms
+  Heap growth   : 96662128 B
+  RSS growth    : 97124352 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 37 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 2000
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

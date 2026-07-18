@@ -1,0 +1,31 @@
+Dataset: ntaxi_vs_ntaxi_R_trunc_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 135862 ms
+  Heap growth   : 9644147840 B
+  RSS growth    : 9410883584 B
+
+=== VERIFIER COST ===
+  CPU time      : 135247 ms
+  Heap growth   : 9762520880 B
+  RSS growth    : 9322303488 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 1883278168 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 14279 B
+    Round 1: src→ver 14282 B, ver→src 255724 B
+    Round 2: src→ver 242022 B, ver→src 4118520 B
+    Round 3: src→ver 3885718 B, ver→src 65929806 B
+    Round 4: src→ver 53331018 B, ver→src 904626523 B
+    Round 5: src→ver 850860239 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

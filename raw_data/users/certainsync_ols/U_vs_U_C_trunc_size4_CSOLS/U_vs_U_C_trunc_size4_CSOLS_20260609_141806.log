@@ -1,0 +1,66 @@
+Dataset: U_vs_U_C_trunc_size4 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 21633.4 ms
+  Heap growth   : 8359365072 B
+  RSS growth    : 7939244032 B
+
+=== VERIFIER COST ===
+  CPU time      : 29943.4 ms
+  Heap growth   : 6215706352 B
+  RSS growth    : 6169354240 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1785772688 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1259805 B
+    Round 2: src→ver 50907856 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 314950
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (314950)
+    aboutme=|accountid=1735008|creationdate=2012-08-09 13:58:36.26|displayname=use|downvotes=0|id=192820|lastaccessdate=2012-08-09 13:58:36.26|location=|reputation=1|upvotes=0|views=9|
+    aboutme=&lt;p&gt;I'm an italian student of Computer Engineering with degree in first level and now attend for the second :)
+I like Java very much&lt;/p&gt;
+|accountid=902632|creationdate=2012-03-21 21:04:02.98|displayname=Jay|downvotes=0|id=181801|lastaccessdate=2022-09-01 18:32:29.817|location=Salerno, Italy|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=2613419|creationdate=2014-11-09 14:24:42.91|displayname=Ali|downvotes=0|id=274999|lastaccessdate=2014-11-09 14:41:14.3|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4629859|creationdate=2016-05-25 10:00:08.827|displayname=Dav|downvotes=0|id=329511|lastaccessdate=2016-05-25 16:18:21.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3406873|creationdate=2013-10-08 08:20:43.773|displayname=Ale|downvotes=0|id=236228|lastaccessdate=2013-10-08 08:20:43.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Working as a webdeveloper at Hapro.&lt;/p&gt;
+&lt;p&gt;Also a cofounder of Flyt IT AS.&lt;/p&gt;
+|accountid=468311|creationdate=2011-08-02 09:02:44.91|displayname=amu|downvotes=0|id=166907|lastaccessdate=2017-05-12 18:18:13.177|location=Norway|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=1984768|creationdate=2012-12-18 05:03:22.457|displayname=spy|downvotes=0|id=204743|lastaccessdate=2019-02-14 07:34:51.547|location=FFFFh:0h|reputation=101|upvotes=3|views=1|
+    aboutme=&lt;p&gt;&lt;strong&gt;Tony Stark&lt;/strong&gt;: My armor was never a distraction or a hobby, it was a cocoon, and now I’m a changed man. You can take away my house, all my tricks and toys, but one thing you can’t take away – &lt;strong&gt;I am Iron Man&lt;/strong&gt;.&lt;/p&gt;
+|accountid=1405483|creationdate=2015-12-11 11:45:21.453|displayname=Gnt|downvotes=0|id=311144|lastaccessdate=2020-08-12 15:00:56.26|location=Hamburg, Germany|reputation=101|upvotes=0|views=0|
+    aboutme=A terrible programmer attempting to be less terrible.&#x0d;
+&#x0d;
+I'm on &lt;a href="http://twitter.com/johnnonolan/" rel="nofollow"&gt;twitter&lt;/a&gt;.|accountid=853|creationdate=2009-06-27 00:00:00|displayname=Joh|downvotes=3|id=1116|lastaccessdate=2018-03-19 20:50:23.523|location=Manchester, United Kingdom|reputation=4128|upvotes=57|views=565|
+    aboutme=|accountid=1604921|creationdate=2012-06-27 09:47:12.753|displayname=use|downvotes=0|id=189368|lastaccessdate=2012-06-27 09:47:12.753|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;code&gt;(ง'̀-'́)ง   ̿ ̿ ̿'̿'\̵͇̿̿\з=(•_•)&lt;/code&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://i.sstatic.net/aTBgX.gif" rel="nofollow noreferrer"&gt;&lt;img src="https://i.sstatic.net/aTBgX.gif" alt="enter image description here"&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=4424564|creationdate=2016-02-13 12:02:06.403|displayname=San|downvotes=0|id=316272|lastaccessdate=2017-02-08 17:05:27.1|location=|reputation=101|upvotes=5|views=49|
+    aboutme=&lt;p&gt;Scientist. Developer. Tinkerer.&lt;/p&gt;
+&lt;p&gt;I develop high-performance algorithms for investigating big data problems in society and the environment.&lt;/p&gt;
+|accountid=391909|creationdate=2015-03-06 21:02:31.267|displayname=Ric|downvotes=3|id=285968|lastaccessdate=2025-04-02 15:41:32.857|location=Boulder, CO, USA|reputation=325|upvotes=54|views=86|
+    aboutme=|accountid=1268884|creationdate=2013-04-24 06:27:26.027|displayname=Sep|downvotes=0|id=220178|lastaccessdate=2019-06-16 10:01:42.123|location=|reputation=131|upvotes=0|views=45|
+    aboutme=&lt;p&gt;Software Engineer for Conoptica AS, programming image recognition/sensor control software for the machine tool industry in C++.&lt;/p&gt;
+|accountid=31528|creationdate=2012-01-30 13:49:50.207|displayname=dar|downvotes=0|id=177858|lastaccessdate=2024-08-31 11:23:44.457|location=Trondheim, Norway|reputation=141|upvotes=13|views=7|
+    aboutme=|accountid=244340|creationdate=2012-07-07 11:50:24.273|displayname=Ste|downvotes=2|id=190105|lastaccessdate=2023-10-24 09:08:00.743|location=|reputation=112|upvotes=3|views=55|
+    aboutme=|accountid=6518502|creationdate=2016-10-24 09:11:33.293|displayname=TC.|downvotes=0|id=342756|lastaccessdate=2016-10-24 09:11:33.293|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=4389249|creationdate=2015-02-21 23:34:16.137|displayname=use|downvotes=0|id=284223|lastaccessdate=2015-02-21 23:34:16.137|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm an experienced software engineer with several years of experience in
+developing software mainly working on web platforms with Microsoft .NET
+stack.
+&lt;a href="https://github.com/mo-esmp" rel="nofollow noreferrer"&gt;https://github.com/mo-esmp&lt;/a&gt;&lt;/p&gt;
+|accountid=1474979|creationdate=2015-09-26 05:06:56.397|displayname=Moh|downvotes=0|id=306210|lastaccessdate=2022-07-25 18:59:46.89|location=Netherlands|reputation=101|upvotes=1|views=1|
+    aboutme=|accountid=7857740|creationdate=2016-04-21 06:42:39.443|displayname=Raj|downvotes=0|id=323426|lastaccessdate=2016-04-21 06:42:39.443|location=Hyderabad, Telangana, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=349611|creationdate=2011-07-12 09:16:17.91|displayname=Sup|downvotes=0|id=165645|lastaccessdate=2011-07-12 09:16:17.91|location=United States|reputation=1|upvotes=0|views=25|
+    aboutme=|accountid=1485272|creationdate=2012-06-17 07:22:45.447|displayname=Zz |downvotes=0|id=188417|lastaccessdate=2012-06-17 07:22:45.447|location=|reputation=1|upvotes=0|views=0|

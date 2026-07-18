@@ -1,0 +1,26 @@
+Dataset: ntaxi_vs_ntaxi_R_trunc_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 133933 ms
+  Heap growth   : 6347984 B
+  RSS growth    : 7843840 B
+
+=== VERIFIER COST ===
+  CPU time      : 135678 ms
+  Heap growth   : 4067072 B
+  RSS growth    : 12189696 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 2724808 B
+  Per-round breakdown:
+    Round 0: src→ver 2724808 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

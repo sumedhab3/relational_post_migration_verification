@@ -1,0 +1,56 @@
+Dataset: U_vs_U_R_wrongval_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 19354.9 ms
+  Heap growth   : 84823952 B
+  RSS growth    : 88940544 B
+
+=== VERIFIER COST ===
+  CPU time      : 19563.4 ms
+  Heap growth   : 50266528 B
+  RSS growth    : 50274304 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 41920008 B
+  Per-round breakdown:
+    Round 0: src→ver 41920008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 29747
+  False negatives : 949
+  False positives : 3045
+  Negative predictive value       : 96.9%
+  Specificity          : 90.7%
+
+  Differing rows (30696)
+    aboutme=|accountid=16217223|creationdate=2019-06-27 17:12:30.813|displayname=Guilherme Henrique|downvotes=0|id=560105|lastaccessdate=2019-06-27 20:20:55.26|location=São Paulo, SP, Brasil|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16544774|creationdate=2019-08-21 02:34:34.333|displayname=Bouwun Tsui|downvotes=0|id=594039|lastaccessdate=2019-08-21 02:34:34.333|location=mars|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18578963|creationdate=2020-11-27 18:33:30.337|displayname=Sham|downvotes=0|id=894151|lastaccessdate=2020-12-14 15:18:50.233|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://westwaydental.vn/" rel="nofollow noreferrer"&gt;https://westwaydental.vn/&lt;/a&gt; - Nha khoa Westway chuyên làm bọc phủ dán sứ, chỉnh niềng răng mắc cái kim loại sứ trong suốt, trồng cấy cắm răng implant, cắt nhấn lợi, nhổ răng khôn, tẩy trắng,điều trị răng hô vẩu móm khớp cắn ngược lệch lạc khấp khểnh.&lt;/p&gt;
+|accountid=21079654|creationdate=2021-03-27 13:14:27.76|displayname=nhakhoawestway|downvo
+    aboutme=|accountid=27199761|creationdate=2022-12-13 09:42:40.91|displayname=FIRA FLASH |downvotes=0|id=1299480|lastaccessdate=2022-12-13 09:42:40.91|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13397690|creationdate=2019-11-26 16:28:26.747|displayname=Hari Krishna|downvotes=0|id=657588|lastaccessdate=2020-02-20 04:01:01.16|location=Hyderabad, Telangana, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Job oriented Certification Training Institute in Bangalore, Chennai, Hyderabad. 100% Guarantee Placement Support.
+&lt;a href="http://www.techzera.com/" rel="nofollow noreferrer"&gt;Best Software &amp;amp; Corporate Training Institute in Bangalore India&lt;/a&gt;&lt;/p&gt;
+|accountid=21403832|creationdate=2021-04-26 05:47:34.847|displayname=Techzerasolution|downvotes=0|id=987657|lastaccessdate=2021-04-26 06:07:33.997|location=Bangalore, Karnataka, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37790102|creationdate=2024-11-22 09:18:26.49|displayname=1800 pay|downvotes=0|id=1642785|lastaccessdate=2024-11-22 09:18:26.49|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26223702|creationdate=2022-09-02 03:24:48.933|displayname=JANKSYN BERTOZZI|downvotes=0|id=1249623|lastaccessdate=2022-09-02 03:24:48.933|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30059667|creationdate=2023-12-04 05:49:37.327|displayname=joncel garcia|downvotes=0|id=1441646|lastaccessdate=2024-03-03 18:52:47.363|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15493009|creationdate=2022-04-01 19:47:53.797|displayname=Lusypher|downvotes=0|id=1173656|lastaccessdate=2022-04-30 15:54:03.187|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Just your everyday average guy. An engineering students learning about automobiles is what I do for my academics but really fun fact that I always felt it empty on edges then I came across data science and thought-provokingly got myself where I can make by automobiles knowledge edgy and also otherwise do some unique new things.&lt;/p&gt;
+
+&lt;p&gt;PS: Don't know but wanted to write something in PS.;p&lt;/p&gt;
+|accountid=12870993|creationdate=2020-11-12 02:55:48.733|displayname=Mehul Gupta|
+    aboutme=|accountid=28168271|creationdate=2024-08-14 16:37:00.04|displayname=Fanzhitianyu|downvotes=0|id=1573529|lastaccessdate=2024-08-14 16:37:00.04|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16884033|creationdate=2020-02-28 03:15:45.963|displayname=Arbiter|downvotes=0|id=713566|lastaccessdate=2020-02-28 03:15:45.963|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Generative artist, architect and urban planner learning code by ear it since 1982.&lt;/p&gt;
+&lt;p&gt;Got my hands dirty with some Basic, AutoLISP, Lingo, HTML, ActionScript, CSS, JavaScript, VBScript, PHP, MySQL, Obj-C, Java and Swift.&lt;/p&gt;
+&lt;p&gt;Usually clean my hands with acrylic on canvas before playing guitar.&lt;/p&gt;
+|accountid=422967|creationdate=2017-02-25 13:13:47.557|displayname=zJorge|downvotes=0|id=352168|lastaccessdate=2022-11-19 00:59:01.403|location=Panama|reputatio
+    aboutme=|accountid=15922334|creationdate=2020-12-15 19:03:57.937|displayname=Charles Hartman|downvotes=0|id=904747|lastaccessdate=2020-12-23 17:39:40.427|location=Colorado, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18059607|creationdate=2020-03-26 07:08:51.583|displayname=dataviz16|downvotes=0|id=730161|lastaccessdate=2020-03-26 07:08:51.583|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31191|creationdate=2017-03-08 17:54:01.537|displayname=Yeroc|downvotes=0|id=353131|lastaccessdate=2025-04-02 16:45:02.213|location=Calgary, Canada|reputation=101|upvotes=4|views=0|
+    aboutme=|accountid=21143066|creationdate=2021-04-03 12:00:56.27|displayname=Sercan Koçal|downvotes=0|id=973137|lastaccessdate=2021-04-03 12:00:56.27|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43537052|creationdate=2025-08-17 06:44:41.713|displayname=Aa LEOM|downvotes=0|id=1797140|lastaccessdate=2025-08-17 06:44:41.713|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22380168|creationdate=2021-11-01 19:36:31.647|displayname=Teimu|downvotes=0|id=1094042|lastaccessdate=2021-11-01 19:36:31.647|location=8704 Hampton Valley Road, Emmitsburg, MD, USA|reputation=1|upvotes=0|views=0|

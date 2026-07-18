@@ -1,0 +1,26 @@
+Dataset: U_vs_U_R_missingrow_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 13447.5 ms
+  Heap growth   : 36612624 B
+  RSS growth    : 23474176 B
+
+=== VERIFIER COST ===
+  CPU time      : 13060.7 ms
+  Heap growth   : 23049344 B
+  RSS growth    : 77070336 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 17816008 B
+  Per-round breakdown:
+    Round 0: src→ver 17816008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

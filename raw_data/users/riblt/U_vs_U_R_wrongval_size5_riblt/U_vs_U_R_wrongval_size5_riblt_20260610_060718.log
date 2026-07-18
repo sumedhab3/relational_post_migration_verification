@@ -1,0 +1,95 @@
+Dataset: U_vs_U_R_wrongval_size5 [RIBLT chunkSize=250000 maxSymbols=15000000]
+
+=== SOURCE COST ===
+  CPU time      : 16403 ms
+  Heap growth   : 1143392960 B
+  RSS growth    : 1092562944 B
+
+=== VERIFIER COST ===
+  CPU time      : 17846.1 ms
+  Heap growth   : 1247734864 B
+  RSS growth    : 1123119104 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 186017929 B
+  Per-round breakdown:
+    Round 0: src→ver 6000005 B, ver→src 1 B
+    Round 1: src→ver 6000005 B, ver→src 1 B
+    Round 2: src→ver 6000005 B, ver→src 1 B
+    Round 3: src→ver 6000005 B, ver→src 1 B
+    Round 4: src→ver 6000005 B, ver→src 1 B
+    Round 5: src→ver 6000005 B, ver→src 3935093 B
+    Round 6: src→ver 146082801 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=|accountid=13812002|creationdate=2020-05-14 06:10:51.81|displayname=blah blah blah|downvotes=0|id=771526|lastaccessdate=2022-03-17 17:44:27.66|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9206711|creationdate=2020-05-11 16:13:33.21|displayname=blah blah blah|downvotes=0|id=769548|lastaccessdate=2023-09-14 02:56:21.283|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=20536485|creationdate=2021-01-25 09:21:21.16|displayname=blah blah blah|downvotes=0|id=928947|lastaccessdate=2022-01-20 10:24:36.6|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=40768862|creationdate=2025-03-08 22:56:26.47|displayname=blah blah blah|downvotes=0|id=1714349|lastaccessdate=2025-03-08 22:56:26.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Doing web programming using HTML, CSS, Bootstrap, JQuery, wordpress, since 2016. I have successfully completed a lots of front-end development projects.&lt;/strong&gt; &lt;/p&gt;
+
+&lt;p&gt;Buyers satisfaction is my first priority. My mission is to deliver high-quality professional services that help my clients to achieve their goals. &lt;/p&gt;
+
+&lt;p&gt;➤ I will-&lt;/p&gt;
+
+&lt;p&gt;•  Make all devices and browser compatible responsive website.&lt;/p&gt;
+
+&lt;p&gt;•  Convert photoshop/illustrator files, MS-office files, image, sketch into responsive HTML/CSS.&lt;/p&gt;
+
+&lt;p&gt;•  Fix bug and errors, responsive issue, UI/UX issue, browser compatibility etc.&lt;/p&gt;
+
+&lt;p&gt;•  Edit and re-make your existing website and improve the previous version of your website.&lt;/p&gt;
+
+&lt;p&gt;•  Follow all of your requirements and make them with professional coding.&lt;/p&gt;
+
+&lt;p&gt;•  Make webpage 100% accurate with your design sample with clean and pixel perfect hand   coding.&lt;/p&gt;
+
+&lt;p&gt;•  Add CSS3 animations, jquery effects, responsive table, responsive mega menu, slider, popup, plugins mouse hover effects etc you need.&lt;/p&gt;
+
+&lt;p&gt;•  Make several version of the webpages if you need.&lt;/p&gt;
+
+&lt;p&gt;•  Show you the files manually or by uploading on github to choose or change anything before delivering.&lt;/p&gt;
+
+&lt;p&gt;•  Continue working and communicating until you satisfied.&lt;/p&gt;
+
+&lt;p&gt;•  Always do my best to brings success on your business.&lt;/p&gt;
+
+&lt;p&gt;➤ Available 24/7 according to buyers need. &lt;/p&gt;
+
+&lt;p&gt;➤ Willing to start projects with buyers expected budget.&lt;/p&gt;
+|accountid=9048185|creationdate=2020-02-14 19:02:53.99|displayname=blah blah blah|downvotes=0|id=705074|lastaccessdate=2020-10-22 01:54:45.697|location=Dhamoirhat Upazila, Bangladesh|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=15106634|creationdate=2019-01-11 18:51:33.587|displayname=blah blah blah|downvotes=0|id=453988|lastaccessdate=2019-01-11 18:51:33.587|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17399066|creationdate=2020-01-24 17:02:50.533|displayname=blah blah blah|downvotes=0|id=692169|lastaccessdate=2020-01-24 17:02:50.533|location=Dongtan 1(il)-dong, 화성시 경기도 대한민국|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18148778|creationdate=2021-03-03 18:32:01.123|displayname=blah blah blah|downvotes=0|id=952703|lastaccessdate=2021-03-03 18:32:01.123|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26491528|creationdate=2022-09-30 11:18:28|displayname=blah blah blah|downvotes=0|id=1262991|lastaccessdate=2022-09-30 11:18:28|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A freelance Fullstack developer and tech lead.&lt;/p&gt;
+|accountid=4102821|creationdate=2019-05-23 09:28:38.01|displayname=blah blah blah|downvotes=0|id=538561|lastaccessdate=2022-04-05 11:24:44.747|location=Israel|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;I know everything but expert on nothing. Except for one thing. I'm expert making things work. My solutions WILL work.&lt;/p&gt;
+|accountid=4286338|creationdate=2019-10-16 21:45:22.367|displayname=blah blah blah|downvotes=0|id=631919|lastaccessdate=2019-10-30 21:58:07.277|location=Gibraltar, Israel, Malta, Everywhere...|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37735710|creationdate=2024-11-20 17:19:27.947|displayname=blah blah blah|downvotes=0|id=1641543|lastaccessdate=2024-11-20 17:19:27.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16075445|creationdate=2019-06-05 07:21:23.583|displayname=blah blah blah|downvotes=0|id=546276|lastaccessdate=2019-08-14 08:32:18.923|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=32529353|creationdate=2025-03-23 13:06:12.267|displayname=blah blah blah|downvotes=0|id=1722072|lastaccessdate=2025-03-23 13:06:12.267|location=Turkey|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=11143918|creationdate=2020-04-22 05:00:16.71|displayname=blah blah blah|downvotes=0|id=754355|lastaccessdate=2020-04-22 05:00:16.71|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=474711|creationdate=2011-08-08 18:09:52.847|displayname=blah blah blah|downvotes=0|id=167241|lastaccessdate=2011-08-08 18:09:52.847|location=|reputation=1|upvotes=0|views=25|
+    aboutme=&lt;p&gt;Currently, am trying to learn JS and Angular.&lt;/p&gt;
+|accountid=14576162|creationdate=2021-08-02 15:09:37.067|displayname=blah blah blah|downvotes=0|id=1046605|lastaccessdate=2021-08-02 15:09:37.067|location=România|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=941484|creationdate=2014-02-11 20:09:47.857|displayname=blah blah blah|downvotes=0|id=251656|lastaccessdate=2020-01-23 22:19:00.79|location=Kansas City, MO, United States|reputation=101|upvotes=0|views=14|
+    aboutme=|accountid=41042984|creationdate=2025-03-28 10:32:59.393|displayname=blah blah blah|downvotes=0|id=1724977|lastaccessdate=2025-03-28 10:32:59.393|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Phil is a developer advocate serving developer communities in Melbourne and all over the world. He is a JavaScript developer, blogger, speaker and sausage dog owner. He can be found hanging out at meetups and conferences, playing with new technologies and APIs or writing open source code.&lt;/p&gt;
+&lt;p&gt;You can find Phil elsewhere online in the following places:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/philnash" rel="nofollow noreferrer"&gt;Twitter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/philnash" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://philna.sh/blog/" rel="nofollow noreferrer"&gt;Phil's blog&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://dev.to/philnash" rel="nofollow noreferrer"&gt;DEV&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=13978|creationdate=2018-06-29 00:15:27.41|displayname=blah blah blah|downvotes=0|id=394614|lastaccessdate=2024-10-05 01:04:31.917|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=21521539|creationdate=2021-05-07 12:57:04.467|displayname=blah blah blah|downvotes=0|id=994787|lastaccessdate=2021-05-07 12:57:04.467|location=|reputation=1|upvotes=0|views=0|

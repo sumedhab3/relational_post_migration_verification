@@ -1,0 +1,97 @@
+Dataset: U_vs_U_C_duprows_size0 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 14203.6 ms
+  Heap growth   : 776339088 B
+  RSS growth    : 789659648 B
+
+=== VERIFIER COST ===
+  CPU time      : 14020.6 ms
+  Heap growth   : 772394752 B
+  RSS growth    : 775241728 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 2764582 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 656 B
+    Round 1: src→ver 666774 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;Currently web (C#/ASP.NET) programmer for a printing business.&lt;br&gt;&lt;br&gt;
+Former computer science college student with a strong background in Java and C#.
+&lt;br&gt;&lt;br&gt;
+I'm a &lt;strong&gt;moderator&lt;/strong&gt; on the &lt;a href="http://android.stackexchange.com/"&gt;Android StackExchange&lt;/a&gt;.  I own a G1 running CM5 and a Motorola Droid running CM6.  I also own a rooted Nook Color and a wifi Motorola Xoom. I currently use a rooted Galaxy Nexus as my main device.
+&lt;br/&gt;&lt;br/&gt;
+You can also find me on &lt;a href="http://www.twitter.com/mandlar" rel="nofollow"&gt;Twitter&lt;/a&gt;.
+&lt;br/&gt;&lt;br/&gt;
+I'm also a new Android developer.  Check out my tipping calculator app called "Tippy Tipper" or my car dock app called "Car Dashboard" &lt;a href="http://www.mandaria.net" rel="nofollow"&gt;here&lt;/a&gt;. The source code for "Tippy Tipper" can be found &lt;a href="http://code.google.com/p/tippytipper/" rel="nofollow"&gt;here&lt;/a&gt;.&lt;/p&gt;
+|accountid=317|creationdate=2009-06-27 00:00:00|displayname=Bryan Denny|downvotes=2|id=396|lastaccessdate=2025-07-29 00:07:05.11|location=Winston-Salem, NC|reputation=364|upvotes=47|views=77|
+    aboutme=&lt;p&gt;President of &lt;a href="https://www.unstoppablesoftware.com" rel="nofollow noreferrer"&gt;Unstoppable Software, Inc.&lt;/a&gt;, a custom software development shop that focuses on building solutions for healthcare, engineering, and industrial companies.  Our ability to "bolt on" to your team to deliver solutions on-time and on-budget set us apart from a the herd of staff aug consultants that it's your problem to manage.  Reach out to us at 513-382-8499 if you'd like to learn more about how we engage for incredible ROI, or read the case studies below to learn just how great that ROI can be:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/portfolio-posts/inspection-fines-management-system/" rel="nofollow noreferrer"&gt;Inspection Fines Management System&lt;/a&gt;: &lt;strong&gt;4000% ROI over two years&lt;/strong&gt;
+&lt;br&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/portfolio-posts/patient-diag-treatment-mgmt-system/" rel="nofollow noreferrer"&gt;Automated Patient Diagnostics System/EMR&lt;/a&gt;: &lt;strong&gt;50%+ productivity and $200,000 annual audit risk reduction&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/portfolio-posts/3d-web-based-cad-system/" rel="nofollow noreferrer"&gt;Sales Enablement Through Automated CAD Design&lt;/a&gt;: &lt;strong&gt;1,000% ROI through lead time reduction from 2 weeks to 5 minutes&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;If you're not ready to engage for a full project, check out some of our micro-engagements which can deliver incredible value in a very short time:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/services/micro" rel="nofollow noreferrer"&gt;Micro Engagements&lt;/a&gt;
+&lt;br&gt;&lt;br&gt;
+sschutte@unstoppablesoftware.com&lt;/p&gt;
+|accountid=118|creationdate=2009-06-27 00:00:00|displayname=Sam Schutte|downvotes=0|id=146|lastaccessdate=2018-02-26 16:12:01.137|location=Cincinnati, OH|reputation=101|upvotes=2|views=56|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=297|creationdate=2009-06-27 00:00:00|displayname=Dave Anderson|downvotes=0|id=371|lastaccessdate=2025-02-17 22:25:05.39|location=Sydney, Australia|reputation=101|upvotes=12|views=22|
+    aboutme=&lt;p&gt;The same thing we do every night, Pinky. Try to take over the world!&lt;/p&gt;
+&lt;p&gt;6502 Assembly is art.&lt;/p&gt;
+|accountid=75|creationdate=2009-06-27 00:00:00|displayname=Michael Stum|downvotes=4|id=91|lastaccessdate=2026-04-15 04:02:37.1|location=|reputation=12541|upvotes=419|views=1146|
+    aboutme=|accountid=88|creationdate=2009-06-27 00:00:00|displayname=EndangeredMassa|downvotes=10|id=106|lastaccessdate=2018-05-12 20:10:10.377|location=Chicago, IL|reputation=628|upvotes=33|views=711|
+    aboutme=&lt;p&gt;Technology and software development leader, focused on SaaS software and web development.&lt;/p&gt;
+|accountid=506|creationdate=2009-06-27 00:00:00|displayname=mabwi|downvotes=0|id=655|lastaccessdate=2010-11-09 13:21:40.77|location=Bowmanville, ON, Canada|reputation=101|upvotes=1|views=15|
+    aboutme=&lt;p&gt;I'm a professional developer that used to work in PHP every day. These days I work primarily with JavaScript-based technologies and Front-End software.&lt;/p&gt;
+|accountid=28|creationdate=2009-06-27 00:00:00|displayname=Power-coder|downvotes=0|id=37|lastaccessdate=2022-07-25 13:40:20.447|location=Georgetown, Canada|reputation=101|upvotes=0|views=18|
+    aboutme=&lt;p&gt;Coder of things #SOreadytohelp&lt;/p&gt;
+|accountid=389|creationdate=2009-06-27 00:00:00|displayname=David Wengier|downvotes=0|id=489|lastaccessdate=2019-10-07 06:16:31.417|location=Melbourne, Australia|reputation=101|upvotes=0|views=37|
+    aboutme=Not much to tell! Professional developer; always looking to learn; huge fan of SO.|accountid=407|creationdate=2009-06-27 00:00:00|displayname=Adam V|downvotes=0|id=517|lastaccessdate=2024-03-26 19:56:05.017|location=Houston, TX|reputation=161|upvotes=0|views=11|
+    aboutme=&lt;p&gt;Software Developer in Ireland, who is fond of asking questions...&lt;/p&gt;
+|accountid=223|creationdate=2009-06-27 00:00:00|displayname=kaybenleroll|downvotes=0|id=277|lastaccessdate=2017-05-12 10:03:29.28|location=Ireland|reputation=2817|upvotes=1|views=151|
+    aboutme=&lt;p&gt;I'm very important. I have many leather-bound books and my apartment smells of rich mahogany.&lt;/p&gt;
+|accountid=502|creationdate=2009-06-27 00:00:00|displayname=Jim Fiorato|downvotes=0|id=650|lastaccessdate=2014-07-11 16:23:17.5|location=Wheaton, Illinois United States|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=581|creationdate=2009-06-27 00:00:00|displayname=dp.|downvotes=0|id=748|lastaccessdate=2021-10-07 02:47:52.737|location=Washington, District of Columbia United States|reputation=499|upvotes=0|views=92|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Security/Compliance/DevOps focused&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href="http://www.linkedin.com/in/slolife" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/slolife&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=538|creationdate=2009-06-27 00:00:00|displayname=slolife|downvotes=0|id=698|lastaccessdate=2019-10-24 18:56:18.027|location=Templeton, CA, United States|reputation=101|upvotes=7|views=46|
+    aboutme=&lt;p&gt;Fool stack developer, living in NC.&lt;/p&gt;
+&lt;p&gt;.NET Core on the back&lt;br /&gt;
+Angular on the front&lt;/p&gt;
+&lt;p&gt;Profile image is from the 1987 movie Predator, between Dillon and Dutch.&lt;br /&gt;
+To me, it emphasizes teamwork.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.patrickhyatt.com" rel="nofollow noreferrer"&gt;Personal blog&lt;/a&gt;&lt;/p&gt;
+|accountid=27|creationdate=2009-06-27 00:00:00|displayname=Pat|downvotes=0|id=36|lastaccessdate=2020-01-15 15:36:55.893|location=NC, United States|reputation=101|upvotes=0|views=40|
+    aboutme=|accountid=247|creationdate=2009-06-27 00:00:00|displayname=Mark Biek|downvotes=0|id=305|lastaccessdate=2024-10-21 13:49:08.613|location=Louisville, KY|reputation=376|upvotes=14|views=171|
+    aboutme=I'm happy, and I know it.&#x0d;
+&#x0d;
+[Clap! Clap!]|accountid=271|creationdate=2009-06-27 00:00:00|displayname=Larsenal|downvotes=1|id=337|lastaccessdate=2023-03-07 18:43:57.047|location=Canyon Country, CA|reputation=109|upvotes=3|views=39|
+    aboutme=&lt;p&gt;Co-Founder of KeyPay - Simple, intuitive, cloud-based payroll system for small to medium Australian businesses&lt;/p&gt;
+|accountid=392|creationdate=2009-06-27 00:00:00|displayname=lomaxx|downvotes=0|id=493|lastaccessdate=2017-06-19 02:12:15.363|location=Australia|reputation=149|upvotes=4|views=16|
+    aboutme=Web developer, Ars Technica columnist.|accountid=135|creationdate=2009-06-27 00:00:00|displayname=John Siracusa|downvotes=0|id=164|lastaccessdate=2020-01-06 12:28:00.983|location=Newton, MA|reputation=849|upvotes=5|views=99|
+    aboutme=Just zis guy, you know?|accountid=119|creationdate=2009-06-27 00:00:00|displayname=Gareth Simpson|downvotes=0|id=147|lastaccessdate=2022-11-11 21:37:55.153|location=North Lincs, UK|reputation=1321|upvotes=10|views=98|
+    aboutme=&lt;p&gt;Developer with background in:&lt;p&gt;
+&lt;p&gt;Assembler, Pascal, Visual Basic, 
+Vb.Net, C#, SQL, .Net,
+and the almighty COBOL!&lt;/p&gt;
+&lt;p&gt;Founder of Dark Sorrow Games&lt;/p&gt;
+|accountid=594|creationdate=2009-06-27 00:00:00|displayname=Martin|downvotes=10|id=770|lastaccessdate=2024-04-08 05:03:55.037|location=Bicester, UK|reputation=220|upvotes=41|views=115|
+    aboutme=&lt;p&gt;Geek, runner&lt;/p&gt;
+|accountid=338|creationdate=2009-06-27 00:00:00|displayname=Brandon Wood|downvotes=1|id=423|lastaccessdate=2025-05-27 22:08:26.66|location=Anchorage, AK, United States|reputation=857|upvotes=25|views=61|

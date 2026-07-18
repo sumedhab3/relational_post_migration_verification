@@ -1,0 +1,114 @@
+Dataset: U_vs_U_C_duprows_size0 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12697.8 ms
+  Heap growth   : 659934272 B
+  RSS growth    : 673710080 B
+
+=== VERIFIER COST ===
+  CPU time      : 12626.5 ms
+  Heap growth   : 642293984 B
+  RSS growth    : 639369216 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;SQL Server → .NET → SharePoint → Informatica PowerCenter → Hadoop → Python / Data analytics&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.linkedin.com/in/marekgrzenkowicz" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; | &lt;a href="http://www.last.fm/user/chopeen" rel="nofollow noreferrer"&gt;Last.fm&lt;/a&gt; | &lt;a href="https://github.com/chopeen" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;&lt;/p&gt;
+|accountid=79|creationdate=2009-06-27 00:00:00|displayname=Marek Grzenkowicz|downvotes=4|id=95|lastaccessdate=2026-03-08 16:13:37.873|location=Poland|reputation=989|upvotes=228|views=208|
+    aboutme=i suck&#x0d;
+&#x0d;
+|accountid=553|creationdate=2009-06-27 00:00:00|displayname=John|downvotes=0|id=718|lastaccessdate=2019-11-13 10:56:03.99|location=Philippines|reputation=101|upvotes=1|views=68|
+    aboutme=&lt;p&gt;Educator. Community Organizer. Consultant.&lt;/p&gt;
+
+&lt;p&gt;I teach Mid- and Senior-level Developers how to be more effective.&lt;/p&gt;
+
+&lt;p&gt;I teach development teams how to be more efficient and focus on the right things.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.jeremyprivett.com" rel="nofollow"&gt;http://www.jeremyprivett.com&lt;/a&gt;&lt;/p&gt;
+|accountid=437|creationdate=2009-06-27 00:00:00|displayname=Jeremy Privett|downvotes=0|id=560|lastaccessdate=2014-10-27 13:39:30.723|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=Tim has been using computers since he was 4, which is now more than 30 years. When he thinks about this it makes him feel old. He loves rollercoasters, big band jazz and movies.&#x0d;
+&#x0d;
+He misses his cat, Molly Millions.&#x0d;
+&#x0d;
+He writes about moving from Delphi to Ruby on Rails in his blog, http://delphitorails.com|accountid=557|creationdate=2009-06-27 00:00:00|displayname=Tim Sullivan|downvotes=0|id=722|lastaccessdate=2018-08-29 14:32:47.37|location=Toronto, Canada|reputation=101|upvotes=2|views=7|
+    aboutme=&lt;p&gt;Engineer at Mozilla&lt;/p&gt;
+|accountid=504|creationdate=2009-06-27 00:00:00|displayname=Ricky|downvotes=0|id=653|lastaccessdate=2011-08-09 17:55:12.623|location=South Florida, Florida United States|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Security/Compliance/DevOps focused&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href="http://www.linkedin.com/in/slolife" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/slolife&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=538|creationdate=2009-06-27 00:00:00|displayname=slolife|downvotes=0|id=698|lastaccessdate=2019-10-24 18:56:18.027|location=Templeton, CA, United States|reputation=101|upvotes=7|views=46|
+    aboutme=&lt;p&gt;Work as Systems Analyst for a company in Portsmouth, United Kingdom. Program mostly using LabVIEW with some Visual Studio and use MS SQL for database. Seem to be doing lots of serial communication code to barcode readers, balances, Andon devices, MFCs (Mass Flow Controllers) and Environmental chambers lately.&lt;/p&gt;
+&lt;p&gt;Playing with Raspberry Pi and Arduino in my spare(?) time.&lt;/p&gt;
+&lt;p&gt;Say hi on twitter &lt;a href="http://twitter.com/swinders" rel="nofollow noreferrer"&gt;@swinders&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Find out more on &lt;a href="http://about.me/swinders" rel="nofollow noreferrer"&gt;about.me&lt;/a&gt; or view my &lt;a href="http://www.linkedin.com/in/stephenswindley" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; Profile&lt;/p&gt;
+&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=150|creationdate=2009-06-27 00:00:00|displayname=Swinders|downvotes=0|id=186|lastaccessdate=2024-09-25 13:47:27.017|location=United Kingdom|reputation=101|upvotes=13|views=42|
+    aboutme=&lt;p&gt;I live over at brianwillis.com&lt;/p&gt;
+
+&lt;p&gt;Come say hi.&lt;/p&gt;
+|accountid=99|creationdate=2009-06-27 00:00:00|displayname=Brian Willis|downvotes=0|id=118|lastaccessdate=2016-01-19 04:05:27.323|location=Wellington, New Zealand|reputation=213|upvotes=17|views=33|
+    aboutme=&lt;p&gt;I'm a co-founder at AppScale, located in Santa Barbara, California. I love programming and learning new programming languages.&lt;/p&gt;
+
+&lt;p&gt;Some open source projects I've been involved in:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://github.com/AppScale/appscale" rel="nofollow"&gt;AppScale&lt;/a&gt; - an open source implementation of the Google App Engine APIs. Runs App Engine apps written in Python, Java, Go, or PHP over Amazon EC2, Google Compute Engine, Eucalyptus, Xen, or KVM.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://active-cloud-db.appspot.com/" rel="nofollow"&gt;Active Cloud DB&lt;/a&gt; - a software-as-a-service that exposes a REST API to any of the databases that AppScale supports (e.g., HBase, Cassandra, MongoDB) or the Datastore that App Engine supports.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.neptune-lang.org/" rel="nofollow"&gt;Neptune&lt;/a&gt; - a domain specific language that automatically configures and deploys high performance computing apps over AppScale. Run your MPI, MapReduce, X10, and other codes automatically over EC2 without needing to know how to start them and configure them!&lt;/p&gt;
+|accountid=337|creationdate=2009-06-27 00:00:00|displayname=Chris Bunch|downvotes=0|id=422|lastaccessdate=2011-10-28 21:28:40.243|location=Santa Barbara, CA|reputation=101|upvotes=3|views=15|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Missoula .NET Users Group Founder&lt;/li&gt;
+&lt;li&gt;Father&lt;/li&gt;
+&lt;li&gt;Husband&lt;/li&gt;
+&lt;li&gt;Ultra runner
+&lt;li&gt;Believer&lt;/li&gt;
+&lt;li&gt;Snowboarder&lt;/li&gt;
+&lt;li&gt;Math Geek&lt;/li&gt;
+&lt;li&gt;Learning Russian&lt;/li&gt;
+&lt;li&gt;Learning Spanish&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=444|creationdate=2009-06-27 00:00:00|displayname=Lance Fisher|downvotes=0|id=571|lastaccessdate=2021-06-27 19:26:36.893|location=Missoula, MT|reputation=481|upvotes=15|views=165|
+    aboutme=&lt;p&gt;ruby makes me happy&lt;/p&gt;
+|accountid=600|creationdate=2009-06-27 00:00:00|displayname=Esteban Araya|downvotes=0|id=781|lastaccessdate=2019-07-13 18:26:08.433|location=United States|reputation=539|upvotes=5|views=41|
+    aboutme=Windows Mobile Code Monkey|accountid=157|creationdate=2009-06-27 00:00:00|displayname=Adam Haile|downvotes=0|id=194|lastaccessdate=2018-07-14 11:24:55.81|location=United States|reputation=191|upvotes=0|views=29|
+    aboutme=&lt;p&gt;Senior developer at &lt;a href="http://www.pwc.com/" rel="nofollow noreferrer"&gt;PwC&lt;/a&gt; using .NET, C#, SQL Server, Angular, React, Typescript.&lt;/p&gt;
+|accountid=597|creationdate=2009-06-27 00:00:00|displayname=Mun|downvotes=0|id=775|lastaccessdate=2016-05-12 03:22:24.823|location=Orlando, FL|reputation=101|upvotes=3|views=11|
+    aboutme=&lt;p&gt;Developer Advocate for &lt;a href="http://developer.atlassian.com" rel="nofollow noreferrer"&gt;Atlassian's Ecosystem platform&lt;/a&gt; and &lt;a href="http://marketplace.atlassian.com" rel="nofollow noreferrer"&gt;Atlassian Marketplace&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Follow me on twitter &lt;a href="http://twitter.com/redwolves" rel="nofollow noreferrer"&gt;@RedWolves&lt;/a&gt;&lt;/p&gt;
+|accountid=500|creationdate=2009-06-27 00:00:00|displayname=RedWolves|downvotes=0|id=648|lastaccessdate=2016-06-25 00:50:17.723|location=Rochester, NY|reputation=371|upvotes=1|views=75|
+    aboutme=Builds strange little websites for money.|accountid=210|creationdate=2009-06-27 00:00:00|displayname=Xenph Yan|downvotes=0|id=264|lastaccessdate=2012-05-07 12:03:06.68|location=Sydney, Australia|reputation=101|upvotes=2|views=66|
+    aboutme=Not much to tell! Professional developer; always looking to learn; huge fan of SO.|accountid=407|creationdate=2009-06-27 00:00:00|displayname=Adam V|downvotes=0|id=517|lastaccessdate=2024-03-26 19:56:05.017|location=Houston, TX|reputation=161|upvotes=0|views=11|
+    aboutme=&lt;p&gt;Geek, Skydiver, Woodworker, Husband, Father. Order of precedence changes at random.&lt;/p&gt;
+|accountid=583|creationdate=2009-06-27 00:00:00|displayname=Adam Tuttle|downvotes=0|id=751|lastaccessdate=2020-02-21 18:16:28.58|location=Philadelphia, PA, USA|reputation=263|upvotes=6|views=117|
+    aboutme=Oh gawd, I never fill these out|accountid=528|creationdate=2009-06-27 00:00:00|displayname=BIBD|downvotes=1|id=685|lastaccessdate=2021-01-15 22:08:41.88|location=Earth, TX|reputation=239|upvotes=10|views=34|
+    aboutme=&lt;p&gt;I'm very important. I have many leather-bound books and my apartment smells of rich mahogany.&lt;/p&gt;
+|accountid=502|creationdate=2009-06-27 00:00:00|displayname=Jim Fiorato|downvotes=0|id=650|lastaccessdate=2014-07-11 16:23:17.5|location=Wheaton, Illinois United States|reputation=101|upvotes=0|views=5|
+    aboutme=C# Developer in Auckland|accountid=189|creationdate=2009-06-27 00:00:00|displayname=Ray|downvotes=0|id=233|lastaccessdate=2019-08-07 01:48:41.947|location=Auckland, New Zealand|reputation=101|upvotes=24|views=46|
+    aboutme=&lt;p&gt;I'm a Software Engineer at Google where I work on machine learning planning systems.&lt;/p&gt;
+
+&lt;p&gt;From 2001-2015 I was the Pixar Tech Lead of the Data Management Group. My 50-year charter was to store and catalog all data and metadata related to the Studio's feature films.  This system ("Templar") is in use to this day.&lt;/p&gt;
+
+&lt;p&gt;From 1997 to 2001 I lived in Beijing, China and was the Chief Software Architect at AsiaInfo, the company that built China's Internet.  While there my software was used to grow the China Internet from 200K to 65M users.  The last I heard they were at 350M+ users.&lt;/p&gt;
+
+&lt;p&gt;I studied computer science and worked in Texas for many years.  I wrote a couple of computer books... the best one was in print for 20 years.&lt;/p&gt;
+
+&lt;p&gt;Feel free to drop me a line!&lt;/p&gt;
+
+&lt;p&gt;marhar@gmail.com&lt;/p&gt;
+|accountid=97|creationdate=2009-06-27 00:00:00|displayname=Mark Harrison|downvotes=13|id=116|lastaccessdate=2026-03-28 23:45:14.99|location=Piedmont, CA|reputation=9138|upvotes=289|views=1189|

@@ -1,0 +1,53 @@
+Dataset: TR_vs_TR_C_missingrow_size5 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 4077.87 ms
+  Heap growth   : 304732176 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 2796.8 ms
+  Heap growth   : 313806464 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 95575004 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2013 B
+    Round 1: src→ver 2016 B, ver→src 35108 B
+    Round 2: src→ver 33672 B, ver→src 564912 B
+    Round 3: src→ver 380456 B, ver→src 6365314 B
+    Round 4: src→ver 2498187 B, ver→src 41803434 B
+    Round 5: src→ver 17900189 B, ver→src 6191161 B
+    Round 6: src→ver 19798505 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 503153
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (503153)
+    average_rating=1.0|num_votes=107|tconst=tt0729157|
+    average_rating=1.0|num_votes=110|tconst=tt0599993|
+    average_rating=1.0|num_votes=114|tconst=tt0729160|
+    average_rating=1.0|num_votes=115|tconst=tt0726384|
+    average_rating=1.0|num_votes=117|tconst=tt0588496|
+    average_rating=1.0|num_votes=117|tconst=tt0588517|
+    average_rating=1.0|num_votes=118|tconst=tt0422585|
+    average_rating=1.0|num_votes=118|tconst=tt0588497|
+    average_rating=1.0|num_votes=118|tconst=tt0588518|
+    average_rating=1.0|num_votes=119|tconst=tt0588499|
+    average_rating=1.0|num_votes=11|tconst=tt0000556|
+    average_rating=1.0|num_votes=11|tconst=tt0392942|
+    average_rating=1.0|num_votes=11|tconst=tt0489054|
+    average_rating=1.0|num_votes=11|tconst=tt0489334|
+    average_rating=1.0|num_votes=11|tconst=tt0565500|
+    average_rating=1.0|num_votes=11|tconst=tt0689319|
+    average_rating=1.0|num_votes=11|tconst=tt0731743|
+    average_rating=1.0|num_votes=11|tconst=tt0775356|
+    average_rating=1.0|num_votes=11|tconst=tt0816020|
+    average_rating=1.0|num_votes=11|tconst=tt0858466|
+    average_rating=1.0|num_votes=11|tconst=tt0888752|

@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 10923.2 ms
+  Heap growth   : 602570832 B
+  RSS growth    : 589651968 B
+
+=== VERIFIER COST ===
+  CPU time      : 10697.4 ms
+  Heap growth   : 601687200 B
+  RSS growth    : 587464704 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 1743064 B
+  Per-round breakdown:
+    Round 0: src→ver 871530 B, ver→src 871530 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

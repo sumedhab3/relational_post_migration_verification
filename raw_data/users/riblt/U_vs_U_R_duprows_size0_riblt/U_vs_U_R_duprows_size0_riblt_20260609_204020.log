@@ -1,0 +1,95 @@
+Dataset: U_vs_U_R_duprows_size0 [RIBLT chunkSize=50 maxSymbols=3000]
+
+=== SOURCE COST ===
+  CPU time      : 14630.3 ms
+  Heap growth   : 743836288 B
+  RSS growth    : 721448960 B
+
+=== VERIFIER COST ===
+  CPU time      : 14267.5 ms
+  Heap growth   : 742956752 B
+  RSS growth    : 718245888 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 6029 B
+  Per-round breakdown:
+    Round 0: src→ver 1205 B, ver→src 1 B
+    Round 1: src→ver 1205 B, ver→src 1 B
+    Round 2: src→ver 1205 B, ver→src 1 B
+    Round 3: src→ver 1205 B, ver→src 1 B
+    Round 4: src→ver 1205 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=|accountid=492708|creationdate=2022-03-13 22:54:01.38|displayname=Fossil|downvotes=0|id=1161647|lastaccessdate=2024-08-11 09:19:19.31|location=The Netherlands|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=38707898|creationdate=2024-12-23 23:30:01.287|displayname=Patrick Ahouansou|downvotes=0|id=1664030|lastaccessdate=2024-12-23 23:30:01.287|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7229118|creationdate=2017-05-18 09:27:11.703|displayname=Mathy Vermeiren|downvotes=0|id=359217|lastaccessdate=2017-05-18 09:27:11.703|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29463215|creationdate=2023-09-17 03:03:12.053|displayname=tiepbui|downvotes=0|id=1412524|lastaccessdate=2023-09-17 03:03:12.053|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13653414|creationdate=2020-03-05 07:48:26.54|displayname=BOB123|downvotes=0|id=717242|lastaccessdate=2021-05-15 06:33:48.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16787500|creationdate=2019-09-28 18:52:32.263|displayname=Colleen Alperin|downvotes=0|id=618782|lastaccessdate=2019-09-28 18:52:32.263|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22062490|creationdate=2022-10-20 22:26:13.04|displayname=Saad Ben|downvotes=0|id=1272677|lastaccessdate=2022-10-20 22:26:13.04|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone :&lt;/strong&gt; +1 903-226-7637&lt;/p&gt;
+&lt;p&gt;Kilgore Foundation Repair, local Kilgore, TX, foundation repair contractors. Hire us for your cement slabs, piers and beams, house leveling, and more. While many homeowners can address repair items alone, not everything works as DIY projects. When you need foundation repair, it’s best to leave it to the experts. You might think a hunk of cement would stay in good condition year after year. However, clay soil, severe thunderstorms, uneven settling, and more, can cause many structural issues. It takes a professional team of repair service contractors to keep your home working well. Whether your house has crawlspaces, wood beams, concrete slabs, and more, we can help. See why more residents pick Kilgore Foundation Repair. Call 903-226-7637.&lt;/p&gt;
+|accountid=22175039|creationdate=2021-12-20 14:07:33.85|displayname=kilgorefoundationrepair|downvotes=0|id=1119359|lastaccessdate=2021-12-20 14:07:33.85|location=505 Danville Rd, Kilgore, TX 75662, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7657139|creationdate=2020-11-25 12:41:59.393|displayname=Trang Le|downvotes=0|id=892781|lastaccessdate=2020-11-27 00:28:46.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Phone No:
++61 2 9186 3700
+Hour:
+24/7
+Services:
+Electrician,
+Electrical outlet &amp;amp; switch installation,
+Electrical outlet &amp;amp; switch relocation,
+Electrical outlet &amp;amp; switch repair,
+Light fixture installation,
+Outdoor lighting installation,
+Electrical fixture installation,
+Electrical fuse changing,
+Electrical inspections,
+Electrical panel repair,
+Electrical panel replacement or upgrading,
+Electrical parts assembly,
+Electrical power restoration,
+Electrical wiring installation,
+Electrical wiring repair,
+Electric car charger installation,
+Fan installation,
+Fan repair,
+General alarm installation,
+General repairs,
+Ground wire installation,
+Installation,
+Light fixture repair,
+Remodeling,
+24/7 emergency electrician,&lt;/p&gt;
+|accountid=27808461|creationdate=2023-02-17 04:32:24.097|displayname=Eastern Suburbs Electrician|downvotes=0|id=1328157|lastaccessdate=2023-02-17 04:32:24.097|location=14 Flood St,  Bondi NSW 2026|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12273085|creationdate=2024-12-23 12:20:55.34|displayname=Tasnim Ragab|downvotes=0|id=1663709|lastaccessdate=2024-12-23 12:20:55.34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;It all started with programmable calculators and a seat at the back of the classroom.&lt;/p&gt;
+&lt;p&gt;I have worked as a computer software engineer several years in my native France, several years in Spain and again several years in UK where I now live, in an eclectic array of businesses where I have seen the good and the bad mixing up with the ugly without tampering my love for the international language of logic...&lt;/p&gt;
+|accountid=225603|creationdate=2011-07-29 10:45:19.457|displayname=GFK|downvotes=0|id=166710|lastaccessdate=2025-07-21 08:48:20.393|location=London, United Kingdom|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=9777650|creationdate=2016-12-04 03:55:43.597|displayname=Yuuya|downvotes=0|id=345456|lastaccessdate=2019-12-03 03:27:32.983|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=44358098|creationdate=2025-10-19 06:50:24.617|displayname=seena|downvotes=0|id=1823515|lastaccessdate=2025-11-02 13:51:40.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=DragonDealz123|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=Matthew Stephenson|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=24039530|creationdate=2023-02-07 03:30:59.473|displayname=manoj |downvotes=0|id=1323090|lastaccessdate=2023-05-14 08:18:23.55|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=vihaan|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=41319216|creationdate=2025-09-07 18:45:41.46|displayname=Ali Abzakh|downvotes=0|id=1806768|lastaccessdate=2025-09-07 18:45:41.46|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=28943505|creationdate=2023-07-05 08:22:49.297|displayname=Riya meghnani |downvotes=0|id=1385659|lastaccessdate=2023-07-26 04:41:22.837|location=|reputation=1|upvotes=0|views=0|

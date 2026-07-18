@@ -1,0 +1,26 @@
+Dataset: ntaxi_vs_ntaxi [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 123520 ms
+  Heap growth   : 897808 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 118503 ms
+  Heap growth   : 12720 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1661 B
+  Per-round breakdown:
+    Round 0: src→ver 1661 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

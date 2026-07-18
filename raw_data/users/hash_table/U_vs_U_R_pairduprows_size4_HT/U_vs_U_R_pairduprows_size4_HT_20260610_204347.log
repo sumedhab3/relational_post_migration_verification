@@ -1,0 +1,51 @@
+Dataset: U_vs_U_R_pairduprows_size4
+
+=== SOURCE COST ===
+  CPU time      : 13478 ms
+  Heap growth   : 736252160 B
+  RSS growth    : 741212160 B
+
+=== VERIFIER COST ===
+  CPU time      : 16761.7 ms
+  Heap growth   : 812667760 B
+  RSS growth    : 854851584 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 311522
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (311522)
+    aboutme=&lt;p&gt;بايوني للأدوات الصحية يقدم منتجات عالية الجودة تشمل الخلاطات و المرايات وأنظمة الشاور بتصاميم متفردة&lt;/p&gt;
+|accountid=40497016|creationdate=2025-02-26 14:09:32.573|displayname=بايوني للأدوات الصحية|downvotes=0|id=1707744|lastaccessdate=2025-02-26 14:09:32.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40496973|creationdate=2025-02-26 14:07:34.883|displayname=Md Rubel Mia|downvotes=0|id=1707743|lastaccessdate=2025-02-26 14:07:34.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30798900|creationdate=2024-04-26 11:25:28.113|displayname=chris Schlösser|downvotes=0|id=1503266|lastaccessdate=2024-04-30 17:41:56.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019829|creationdate=2026-03-31 23:39:46.16|displayname=Bilal Attire|downvotes=0|id=1891161|lastaccessdate=2026-03-31 23:39:46.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019761|creationdate=2026-03-31 23:20:54.88|displayname=Rafaqat Jagsi|downvotes=0|id=1891160|lastaccessdate=2026-04-04 23:08:02.29|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45552629|creationdate=2026-03-31 22:22:42.59|displayname=920111-08-5943-08-01|downvotes=0|id=1891147|lastaccessdate=2026-03-31 22:22:42.59|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019533|creationdate=2026-03-31 22:20:27.767|displayname=Julio Cesar Quiterio|downvotes=0|id=1891146|lastaccessdate=2026-03-31 22:36:32.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23761653|creationdate=2026-03-31 20:48:13.943|displayname=L Mckinney|downvotes=0|id=1891134|lastaccessdate=2026-03-31 20:48:13.943|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44729766|creationdate=2026-03-31 19:57:39.473|displayname=GREATEST EVER|downvotes=0|id=1891122|lastaccessdate=2026-03-31 19:57:39.473|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46017196|creationdate=2026-03-31 19:49:08.383|displayname=user154881|downvotes=0|id=1891121|lastaccessdate=2026-03-31 22:00:46.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46018680|creationdate=2026-03-31 19:23:40.097|displayname=Amyah|downvotes=0|id=1891117|lastaccessdate=2026-03-31 19:23:40.097|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45869058|creationdate=2026-03-31 19:18:14.237|displayname=Zoten|downvotes=0|id=1891116|lastaccessdate=2026-03-31 19:18:14.237|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46018552|creationdate=2026-03-31 19:01:20.97|displayname=Hungry hop|downvotes=0|id=1891112|lastaccessdate=2026-03-31 19:01:20.97|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Hello, I am an apirant developer and hobbyist 3d modeler.&lt;/p&gt;
+|accountid=42518275|creationdate=2025-06-14 04:26:58.517|displayname=michele_lorenzoni|downvotes=0|id=1766287|lastaccessdate=2025-06-14 04:26:58.517|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42532280|creationdate=2025-06-14 03:54:51.413|displayname=tworky Chu|downvotes=0|id=1766284|lastaccessdate=2025-06-14 03:54:51.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42531931|creationdate=2025-06-14 03:09:10.47|displayname=Scott|downvotes=0|id=1766276|lastaccessdate=2025-06-14 03:09:10.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44634945|creationdate=2025-11-11 06:23:55.613|displayname=hema Vishwas|downvotes=0|id=1834551|lastaccessdate=2025-11-17 22:05:28.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Tess Counselling offers compassionate, evidence-based therapy in Melbourne, helping individuals and couples navigate life’s challenges with confidence and clarity. I provide personalised, trauma-informed relationship therapy, specialising in Adult ADHD and relationship dynamics. Whether you’re rebuilding trust, healing from past trauma, or seeking better communication, I create a safe, supportive space to help you reconnect, heal, and grow.&lt;/p&gt;
+|accountid=45716578|creationdate=2026-02-25 05:37:34.343|displayname=Tess Counselling|downvotes=0|id=1879572|lastaccessdate=2026-02-25 05:37:34.343|location=Camberwell|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34631987|creationdate=2024-08-07 11:31:15.27|displayname=Tech Solutioners|downvotes=0|id=1568521|lastaccessdate=2024-08-07 11:31:15.27|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34627983|creationdate=2024-08-07 11:24:22.76|displayname=Thabo chuene|downvotes=0|id=1568517|lastaccessdate=2024-08-07 11:47:48.85|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34038660|creationdate=2024-08-07 11:23:51.973|displayname=Favour Onyeneke|downvotes=0|id=1568515|lastaccessdate=2024-08-07 11:23:51.973|location=|reputation=1|upvotes=0|views=0|

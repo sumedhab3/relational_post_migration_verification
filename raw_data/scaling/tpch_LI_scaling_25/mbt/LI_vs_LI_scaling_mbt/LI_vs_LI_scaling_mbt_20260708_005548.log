@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_scaling [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 1.38255e+06 ms
+  Heap growth   : 86063385728 B
+  RSS growth    : 82631651328 B
+
+=== VERIFIER COST ===
+  CPU time      : 1.37922e+06 ms
+  Heap growth   : 84987418384 B
+  RSS growth    : 81825996800 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 779158374 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 7904 B
+    Round 1: src→ver 777053318 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

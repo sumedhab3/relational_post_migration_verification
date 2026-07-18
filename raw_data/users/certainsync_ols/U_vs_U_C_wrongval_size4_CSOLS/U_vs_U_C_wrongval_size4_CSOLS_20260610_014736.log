@@ -1,0 +1,92 @@
+Dataset: U_vs_U_C_wrongval_size4 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22508.7 ms
+  Heap growth   : 8361216736 B
+  RSS growth    : 7942549504 B
+
+=== VERIFIER COST ===
+  CPU time      : 30499.2 ms
+  Heap growth   : 6222430544 B
+  RSS growth    : 6174658560 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1787691124 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1311701 B
+    Round 2: src→ver 52774396 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=&lt;p&gt;Software Engineer works on JavaScript mostly&lt;/p&gt;
+|accountid=5100044|creationdate=2015-05-26 04:23:42.59|displayname=blah blah blah|downvotes=0|id=294296|lastaccessdate=2016-04-04 11:40:20.43|location=Kochi, Kerala, India|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I love computer programming, music and animals.&lt;/p&gt;
+|accountid=167704|creationdate=2011-05-22 04:56:18.787|displayname=blah blah blah|downvotes=0|id=162443|lastaccessdate=2020-03-26 07:22:51.69|location=|reputation=111|upvotes=4|views=56|
+    aboutme=|accountid=1248139|creationdate=2013-07-31 02:28:56.657|displayname=blah blah blah|downvotes=0|id=229883|lastaccessdate=2019-08-16 12:01:07.597|location=India|reputation=101|upvotes=1|views=2|
+    aboutme=&lt;p&gt;I am a &lt;code&gt;Web developer&lt;/code&gt; who loves to &lt;code&gt;design&lt;/code&gt; and craft beautiful digital products.
+I recently launched a time-lapse screen recording app called &lt;code&gt;lapse&lt;/code&gt;. I am also actively exploring solutions that are present in the apps that we use on daily basis.&lt;/p&gt;
+&lt;p&gt;If you think i am the right person for your job who always try to find an optimal solution to the problems in the digital products. Let's talk.&lt;/p&gt;
+|accountid=5355016|creationdate=2016-03-30 06:39:11.25|displayname=blah blah blah|downvotes=0|id=320370|lastaccessdate=2021-11-20 13:36:31.563|location=hyderabad|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;&lt;strong&gt;Colour Jazz @ &lt;a href="http://colour-science.org/" rel="nofollow"&gt;http://colour-science.org/&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+|accountid=893910|creationdate=2015-07-26 04:49:18.75|displayname=blah blah blah|downvotes=0|id=300088|lastaccessdate=2021-05-07 09:19:06.327|location=New Zealand|reputation=101|upvotes=9|views=0|
+    aboutme=|accountid=493629|creationdate=2014-08-25 12:24:35.37|displayname=blah blah blah|downvotes=0|id=269303|lastaccessdate=2023-02-27 15:49:40.907|location=Jyvaskyla, Finland|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=6501069|creationdate=2015-07-19 01:32:13.653|displayname=blah blah blah|downvotes=0|id=299548|lastaccessdate=2015-09-12 02:56:39.66|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;In a hurry...&lt;/p&gt;
+
+&lt;p&gt;Italian, Web-Development Enthusiastic, love programming (expecially) in PHP, like very much javascript frameworks/libraries (jQuery in particular among them all), like CSS too.&lt;/p&gt;
+
+&lt;p&gt;I'd call myself a self-teaching person driven by the pleasure for discovery, always happy and willing to learn something new (I'm pretty curious)... especially when I can apply it to speed up and automate boring repetitive work tasks, both daily or even occasional ones (yeah, I'm pretty lazy also)...&lt;/p&gt;
+
+&lt;p&gt;Love having fun with my friends and listening to good music... always dreamt playing guitar like David Gilmour...&lt;/p&gt;
+
+&lt;p&gt;Don't like rude/mannerless people, cross-browser related entanglements &gt;:-(&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;&lt;strong&gt;UPDATING: Non-Web related programming I'm passionate with&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;main interests: PHP, Python, C#.NET;&lt;/li&gt;
+&lt;li&gt;(very) secondary interests: C, C++, Java &lt;a href="http://www.johndcook.com/blog/2011/07/19/you-wanted-banana/" rel="nofollow"&gt;(my biggest gripe with Java as stated by someone else)&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;minor/occasional interests: Android SDK, Go, Perl, Ruby, Lua, ... *shell/batch scripting, AHK.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Other interests: SQL, LINQ, XML, ... Excel(+VBA)/Calc.&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;Other non-strictly-IT (but somewhat related) interests: practical science application (= mostly statistics or mathematics with a sprinkling of physics)&lt;/p&gt;
+
+&lt;p&gt;Upcoming interests: &lt;a href="http://www.r-project.org/" rel="nofollow"&gt;R&lt;/a&gt;, &lt;a href="http://julialang.org/" rel="nofollow"&gt;Julia&lt;/a&gt;.&lt;/p&gt;
+|accountid=1081773|creationdate=2015-07-14 14:28:23.927|displayname=blah blah blah|downvotes=1|id=299199|lastaccessdate=2020-07-22 20:39:01.88|location=Italy|reputation=181|upvotes=29|views=73|
+    aboutme=|accountid=3503314|creationdate=2014-07-13 06:46:30.06|displayname=blah blah blah|downvotes=0|id=265695|lastaccessdate=2015-01-20 13:21:55.853|location=Kanpur|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1412955|creationdate=2012-12-02 19:39:56.71|displayname=blah blah blah|downvotes=0|id=203473|lastaccessdate=2012-12-06 10:50:58.09|location=India|reputation=1|upvotes=0|views=70|
+    aboutme=|accountid=1104200|creationdate=2012-01-19 20:29:33.07|displayname=blah blah blah|downvotes=0|id=177234|lastaccessdate=2018-04-18 19:13:17.95|location=|reputation=101|upvotes=0|views=5|
+    aboutme=&lt;p&gt;:)&lt;/p&gt;
+|accountid=115985|creationdate=2013-08-21 14:39:19.24|displayname=blah blah blah|downvotes=0|id=232015|lastaccessdate=2020-01-16 15:22:55.493|location=United States|reputation=87|upvotes=0|views=9|
+    aboutme=|accountid=7369646|creationdate=2016-10-23 03:27:37.937|displayname=blah blah blah|downvotes=0|id=342680|lastaccessdate=2016-10-23 03:27:37.937|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1781734|creationdate=2013-07-19 09:04:42.623|displayname=blah blah blah|downvotes=0|id=228673|lastaccessdate=2023-09-09 08:03:39.313|location=|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;I am a software developer who works mainly with the .Net framework (primarily C#, but also VB.Net and PowerShell). I have &lt;strike&gt;suffered greatly&lt;/strike&gt; &lt;em&gt;a lot of experience&lt;/em&gt; with SharePoint (2003, 2007, 2010, 2013, 2016 and SharePoint Online). I now develop mainly Azure and Microsoft 365 based solutions.&lt;/p&gt;
+&lt;p&gt;You can check out my blog on programming and technology at &lt;a href="http://tangiest.co.uk/" rel="nofollow noreferrer"&gt;tangiest.co.uk&lt;/a&gt;. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Contact Details&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;https://www.andyparkhill.co.uk/p/contact-me.html&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=16356|creationdate=2009-10-29 11:03:09.073|displayname=blah blah blah|downvotes=3|id=138034|lastaccessdate=2023-08-29 13:44:10.11|location=Northern Ireland, United Kingdom|reputation=101|upvotes=8|views=18|
+    aboutme=|accountid=1217476|creationdate=2012-02-28 06:23:21.673|displayname=blah blah blah|downvotes=0|id=179768|lastaccessdate=2020-03-09 12:23:23.537|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=337146|creationdate=2011-05-12 00:36:50.523|displayname=blah blah blah|downvotes=0|id=161849|lastaccessdate=2011-05-12 00:36:50.523|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1462714|creationdate=2012-07-14 07:13:02.903|displayname=blah blah blah|downvotes=0|id=190665|lastaccessdate=2012-07-14 07:31:20.347|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=7770483|creationdate=2016-02-03 21:52:52.25|displayname=blah blah blah|downvotes=0|id=315636|lastaccessdate=2016-02-03 21:52:52.25|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I have 15+ industry experience. I started as freelance programmer in 1999 with Visual Basic and created several desktop applications for local clients. Automating AutoCAD and Adobe Flash using their COM libs in my projects were some of the interesting things I did.&lt;/p&gt;
+&lt;p&gt;After that I started a software company with close friends, here in Nagpur, India and we developed softwares for Windows Mobile and Palm OS platforms. We migrated to developing for iOS and Android when they became the dominant mobile platforms. My company was one of the highly ranked company on outsourcing website rentacoder.com (now aquired by freelancer.com) We worked for clients from all over the globe, specially US, Australia and UK. I ran the company for 11 yrs. till Oct 2014 and after that decided to step away from my company and explore other opportunities.&lt;/p&gt;
+&lt;p&gt;Right now I am into Wordpress, Woocommerce Specifically.&lt;/p&gt;
+|accountid=107709|creationdate=2014-11-14 09:11:57.3|displayname=blah blah blah|downvotes=0|id=275274|lastaccessdate=2016-11-17 11:18:00.6|location=Nagpur, Maharashtra, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=134906|creationdate=2016-02-14 16:46:13.31|displayname=blah blah blah|downvotes=0|id=316317|lastaccessdate=2019-10-07 15:28:20.607|location=|reputation=101|upvotes=0|views=0|

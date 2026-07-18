@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC_R_duprows_size5 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 12910.2 ms
+  Heap growth   : 1135310336 B
+  RSS growth    : 1021939712 B
+
+=== VERIFIER COST ===
+  CPU time      : 15471.7 ms
+  Heap growth   : 938460432 B
+  RSS growth    : 941154304 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 420280537 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 385368 B
+    Round 1: src→ver 417798017 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

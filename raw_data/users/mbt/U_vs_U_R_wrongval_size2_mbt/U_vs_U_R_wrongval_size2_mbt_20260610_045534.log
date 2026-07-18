@@ -1,0 +1,57 @@
+Dataset: U_vs_U_R_wrongval_size2 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 14136 ms
+  Heap growth   : 909606960 B
+  RSS growth    : 900358144 B
+
+=== VERIFIER COST ===
+  CPU time      : 13773.1 ms
+  Heap growth   : 784456336 B
+  RSS growth    : 785674240 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 111237741 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 116120 B
+    Round 1: src→ver 109024469 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=|accountid=36857893|creationdate=2024-10-23 17:57:13.597|displayname=blah blah blah|downvotes=0|id=1622200|lastaccessdate=2024-10-23 17:57:13.597|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34234087|creationdate=2024-07-21 17:31:55.747|displayname=blah blah blah|downvotes=0|id=1556646|lastaccessdate=2024-07-21 17:31:55.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25177169|creationdate=2022-09-28 17:11:23.113|displayname=blah blah blah|downvotes=0|id=1262123|lastaccessdate=2022-09-28 17:11:23.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29566643|creationdate=2025-10-12 21:56:30.777|displayname=blah blah blah|downvotes=0|id=1821005|lastaccessdate=2025-12-30 20:05:02.997|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=25607556|creationdate=2022-06-21 09:35:39.81|displayname=blah blah blah|downvotes=0|id=1212868|lastaccessdate=2023-07-08 20:15:28.493|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=44609167|creationdate=2025-11-08 23:56:47.55|displayname=blah blah blah|downvotes=0|id=1833592|lastaccessdate=2025-11-09 00:23:49.27|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20153348|creationdate=2020-12-07 13:16:15.237|displayname=blah blah blah|downvotes=0|id=899681|lastaccessdate=2020-12-07 13:16:15.237|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=19142242|creationdate=2020-07-23 10:43:48.517|displayname=Elif Mürvet Gürsel|downvotes=0|id=818045|lastaccessdate=2020-07-23 16:40:52.82|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Confortonline.es es una empresa especializada en la venta de colchones y productos para el descanso. Aquí podràs encontrar los mejores complementos para tu hogar como bases y canapés, colchones, almohadas, sofás, e incluso muebles auxiliares.&lt;/p&gt;
+&lt;p&gt;Confortonline.es cuenta con más de 25 años de experiencia en el mundo del descanso y los muebles para el hogar. Formado por grandes profesionales que, en un momento dado, ayudarán a decidir por un determinado producto basado en la experiencia.&lt;/p&gt;
+&lt;p&gt;En Confort Online todos los tipos de bases y canapés de altísima calidad con los precios más baratos. En nuestra tienda podrás encotrar los colchones de alta calidad con los precios más competitivos del sector. También comercializamos almohadas de las mejores marcas y te aconsejamos para que encuentres la que se adapta a tus necesidades. Como no en nuestra tienda no podía faltar el rey del hogar en cuanto a descanso se refiere al sofá.&lt;/p&gt;
+&lt;p&gt;Disponemos de una gran variedad de sofás y sillones adaptados a la necesidad de cada casa.&lt;/p&gt;
+|accountid=20237284|creationdate=2020-12-17 06:48:55.857|displayname=confortonline|downvotes=0|id=905869|lastaccessdate=2020-12-17 06:48:55.857|location=Spain|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Live and let dev. :)&lt;/p&gt;
+|accountid=391039|creationdate=2012-02-14 17:42:51.33|displayname=blah blah blah|downvotes=1|id=178868|lastaccessdate=2021-05-20 13:07:46.627|location=Oklahoma City, OK, USA|reputation=113|upvotes=5|views=38|
+    aboutme=|accountid=40546414|creationdate=2025-02-28 09:04:55.92|displayname=Filip Kafantaris|downvotes=0|id=1708901|lastaccessdate=2025-02-28 11:50:36.623|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40346843|creationdate=2025-02-20 23:12:49.607|displayname=Chikhoui Dz|downvotes=0|id=1703829|lastaccessdate=2025-02-20 23:12:49.607|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40835909|creationdate=2025-03-17 17:26:05.783|displayname=blah blah blah|downvotes=0|id=1718805|lastaccessdate=2025-03-17 17:26:05.783|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32211601|creationdate=2024-05-12 20:37:12.893|displayname=Sssaj|downvotes=0|id=1511323|lastaccessdate=2024-05-12 20:37:12.893|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28279550|creationdate=2023-04-12 19:32:02.78|displayname=Yorai1212|downvotes=0|id=1353188|lastaccessdate=2023-09-04 21:34:33.577|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32020055|creationdate=2024-05-02 00:35:22.867|displayname=Bali Khan|downvotes=0|id=1505991|lastaccessdate=2024-05-02 00:35:22.867|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18737474|creationdate=2020-10-06 14:11:54.877|displayname=Aryman Deshwal|downvotes=0|id=862360|lastaccessdate=2023-07-11 05:44:08.88|location=|reputation=1|upvotes=0|views=16|
+    aboutme=|accountid=22211081|creationdate=2021-07-14 19:37:17.903|displayname=Ray Perlner|downvotes=0|id=1035241|lastaccessdate=2021-07-14 19:37:17.903|location=|reputation=101|upvotes=0|views=9|
+    aboutme=|accountid=26788325|creationdate=2022-10-31 19:08:18.543|displayname=blah blah blah|downvotes=0|id=1278277|lastaccessdate=2022-10-31 19:08:18.543|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a retired Franchisor, Business Consultant, Philanthropist and I run a Think Tank, as well as do&lt;/p&gt;
+|accountid=24338272|creationdate=2022-02-22 08:01:22.31|displayname=blah blah blah|downvotes=0|id=1151131|lastaccessdate=2022-02-22 08:01:22.31|location=|reputation=1|upvotes=0|views=30|
+    aboutme=&lt;p&gt;Moro em Belo Horizonte-MG.
+Iniciante em programção.
+Cursando Engenharia de Software na PUC-MINAS.&lt;/p&gt;
+|accountid=18843407|creationdate=2020-06-15 23:01:47.377|displayname=blah blah blah|downvotes=0|id=794002|lastaccessdate=2020-06-15 23:01:47.377|location=Belo Horizonte|reputation=1|upvotes=0|views=0|

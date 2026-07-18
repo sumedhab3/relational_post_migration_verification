@@ -1,0 +1,80 @@
+Dataset: U_vs_U_R_wrongval_size0 [RIBLT chunkSize=100 maxSymbols=6000]
+
+=== SOURCE COST ===
+  CPU time      : 14665.5 ms
+  Heap growth   : 743944096 B
+  RSS growth    : 720773120 B
+
+=== VERIFIER COST ===
+  CPU time      : 15093.6 ms
+  Heap growth   : 743031616 B
+  RSS growth    : 718880768 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 59489 B
+  Per-round breakdown:
+    Round 0: src→ver 2405 B, ver→src 1 B
+    Round 1: src→ver 2405 B, ver→src 1 B
+    Round 2: src→ver 2405 B, ver→src 1 B
+    Round 3: src→ver 2405 B, ver→src 1 B
+    Round 4: src→ver 2405 B, ver→src 1309 B
+    Round 5: src→ver 46151 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=|accountid=5647551|creationdate=2015-04-25 14:33:58.3|displayname=blah blah blah|downvotes=0|id=289615|lastaccessdate=2015-08-23 15:12:10.757|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=blah blah blah|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=32331789|creationdate=2024-08-01 15:56:56.033|displayname=blah blah blah|downvotes=0|id=1564537|lastaccessdate=2024-08-01 15:56:56.033|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30868760|creationdate=2024-03-20 18:12:39.18|displayname=blah blah blah|downvotes=0|id=1484709|lastaccessdate=2024-03-20 18:12:39.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39626343|creationdate=2025-01-26 09:46:03.047|displayname=blah blah blah|downvotes=0|id=1686246|lastaccessdate=2025-01-26 09:46:03.047|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=blah blah blah|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;WEB Developement in My Heart&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Frontend with &lt;em&gt;HTML, CSS, Javscript, ReactJS, NextJS&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Backend with &lt;em&gt;Express&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Database with &lt;strong&gt;MongoDb&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I am a &lt;em&gt;full Stack Developer&lt;/em&gt; with &lt;em&gt;Sufficient knowledge of Python&lt;/em&gt;.&lt;/strong&gt;&lt;/p&gt;
+|accountid=24070493|creationdate=2022-11-02 13:44:35.947|displayname=blah blah blah|downvotes=0|id=1279233|lastaccessdate=2022-11-19 04:31:25.99|location=Ghazipur, Uttar Pradesh, India|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Ladorax chia sẻ &lt;a href="http://ladorax.com/cach-lam-trang-da/" rel="nofollow noreferrer"&gt;&lt;strong&gt;&lt;em&gt;cách làm trắng da tại nhà&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;
+&lt;br&gt;Địa chỉ: 124 Lương Trúc Đàm – P. Hiệp Tân – Q. Tân phú – TP. HCM
+&lt;br&gt;Email: cskh.andong@gmail.com
+&lt;br&gt;Điện thoại: (08) 3976 0686
+&lt;br&gt;Hotline: 0933 910 866&lt;/p&gt;
+|accountid=13306967|creationdate=2018-04-06 08:41:46|displayname=blah blah blah|downvotes=0|id=387849|lastaccessdate=2018-04-06 08:41:46|location=Vietnam|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=blah blah blah|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=11217315|creationdate=2019-10-28 14:33:16.227|displayname=blah blah blah|downvotes=0|id=639488|lastaccessdate=2019-10-28 14:33:16.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer. Always learning.&lt;/p&gt;
+|accountid=4079813|creationdate=2025-01-03 14:39:04.77|displayname=blah blah blah|downvotes=0|id=1670629|lastaccessdate=2025-01-03 15:08:04.587|location=Madrid, España|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;MERN STACK DEVELOPER&lt;/p&gt;
+|accountid=22501751|creationdate=2022-01-29 07:41:40.243|displayname=blah blah blah|downvotes=0|id=1138240|lastaccessdate=2022-07-22 08:20:44.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23232289|creationdate=2023-09-06 23:36:27.69|displayname=blah blah blah|downvotes=0|id=1408888|lastaccessdate=2023-09-06 23:36:27.69|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16881782|creationdate=2019-10-13 00:16:49.483|displayname=blah blah blah|downvotes=0|id=628938|lastaccessdate=2019-10-13 01:24:16.81|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13746765|creationdate=2022-12-26 13:37:10.083|displayname=blah blah blah|downvotes=0|id=1304932|lastaccessdate=2025-04-28 04:20:11.813|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;CTO at &lt;a href="https://ramzinex.com/" rel="nofollow noreferrer"&gt;Ramzinex&lt;/a&gt;&lt;/p&gt;
+|accountid=2249888|creationdate=2020-09-27 15:26:06.13|displayname=blah blah blah|downvotes=0|id=857256|lastaccessdate=2020-09-27 15:26:06.13|location=Tehran, Iran|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27683432|creationdate=2023-02-25 05:12:59.413|displayname=blah blah blah|downvotes=0|id=1331928|lastaccessdate=2023-02-25 05:12:59.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22616704|creationdate=2021-10-10 14:58:02.623|displayname=blah blah blah|downvotes=0|id=1083102|lastaccessdate=2021-10-10 15:39:52.04|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4246863|creationdate=2019-05-24 02:09:28.66|displayname=blah blah blah|downvotes=0|id=539056|lastaccessdate=2019-05-24 02:09:28.66|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;a href="http://www.linkedin.com/in/mmihaljevic" rel="nofollow"&gt;http://www.linkedin.com/in/mmihaljevic&lt;/a&gt;&lt;/p&gt;
+|accountid=210238|creationdate=2012-07-20 10:27:00.353|displayname=blah blah blah|downvotes=0|id=191177|lastaccessdate=2012-09-09 09:16:09.707|location=Zagreb, Croatia|reputation=229|upvotes=0|views=32|
+    aboutme=|accountid=30003978|creationdate=2024-04-25 20:09:08.47|displayname=blah blah blah|downvotes=0|id=1502907|lastaccessdate=2024-04-25 20:09:08.47|location=|reputation=1|upvotes=0|views=0|

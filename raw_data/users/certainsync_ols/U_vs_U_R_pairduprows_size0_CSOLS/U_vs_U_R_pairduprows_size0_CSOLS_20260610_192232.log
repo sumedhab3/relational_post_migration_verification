@@ -1,0 +1,56 @@
+Dataset: U_vs_U_R_pairduprows_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 16354.6 ms
+  Heap growth   : 4567157920 B
+  RSS growth    : 4348710912 B
+
+=== VERIFIER COST ===
+  CPU time      : 19219 ms
+  Heap growth   : 3492578336 B
+  RSS growth    : 3478245376 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 866802513 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;merge keep&lt;/p&gt;
+|accountid=182657|creationdate=2014-03-22 17:10:20.747|displayname=Pablo Olmos de Aguilera C.|downvotes=0|id=256160|lastaccessdate=2025-11-28 15:15:18.347|location=Santiago, Chile|reputation=101|upvotes=2|views=1|
+    aboutme=|accountid=26387803|creationdate=2022-09-20 07:18:23.15|displayname=Azadeh Dehghan|downvotes=0|id=1258075|lastaccessdate=2022-09-20 07:18:23.15|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18806310|creationdate=2023-01-07 13:49:23.633|displayname=lilo|downvotes=0|id=1309834|lastaccessdate=2023-08-03 08:22:42.093|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20841720|creationdate=2021-03-01 15:55:57.23|displayname=Fernando F|downvotes=0|id=951282|lastaccessdate=2021-03-02 21:13:40.833|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=23061870|creationdate=2021-11-23 12:44:23.42|displayname=Taylor Winnie|downvotes=0|id=1104957|lastaccessdate=2024-06-01 15:23:20.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12655569|creationdate=2024-04-10 10:13:33.3|displayname=Вета Хмелёва|downvotes=0|id=1495088|lastaccessdate=2024-04-10 10:13:33.3|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Engineer mostly like to do Coding, Bug Fixing, Problem Solving, DB Design, SPs, Wired Queries.&lt;/p&gt;
+|accountid=226282|creationdate=2010-12-31 07:02:09.657|displayname=Binil|downvotes=0|id=155178|lastaccessdate=2018-02-21 14:35:15.047|location=Kochi, India|reputation=503|upvotes=16|views=121|
+    aboutme=|accountid=28785165|creationdate=2023-10-04 07:46:28.113|displayname=Great|downvotes=0|id=1418872|lastaccessdate=2023-10-04 07:46:28.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22509399|creationdate=2021-08-19 10:18:18.857|displayname=Holly Brandt|downvotes=0|id=1056010|lastaccessdate=2021-08-19 10:18:18.857|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13416988|creationdate=2019-12-06 06:02:13.327|displayname=Aashutosh Swami|downvotes=0|id=663539|lastaccessdate=2019-12-06 06:02:13.327|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8858721|creationdate=2018-11-30 17:29:24.35|displayname=CircaOwl|downvotes=0|id=427120|lastaccessdate=2021-03-06 23:04:26.917|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Engineer. Interests: coding, AI, Database technologies, DevOps, Hockey&lt;/p&gt;
+|accountid=6966653|creationdate=2017-01-16 18:57:38.36|displayname=Eto Kto|downvotes=0|id=349155|lastaccessdate=2023-09-14 22:41:10.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I teach tech writing at Austin Community College, specializing in courses involving HTML, CSS, MadCap Flare, oXygen, FrameMaker, Woocommerce, Camtasia.&lt;/p&gt;
+&lt;p&gt;David McMurrey, Ph.D.
+Business, Government &amp;amp; Technical Communications
+Austin Community College
+admin@mcmassociates.io
+&lt;a href="https://mcmassociates.io/dmz_index.html" rel="nofollow noreferrer"&gt;https://mcmassociates.io/dmz_index.html&lt;/a&gt;&lt;/p&gt;
+|accountid=26181108|creationdate=2022-08-28 14:39:34.413|displayname=davidmcmurrey|downvotes=0|id=1247403|lastaccessdate=2022-08-28 15:31:23.76|location=Austin, Texas USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28461838|creationdate=2023-04-30 08:52:57.707|displayname=JaeHyeong Park|downvotes=0|id=1360189|lastaccessdate=2023-05-08 07:38:05.383|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15274011|creationdate=2019-09-17 18:06:56.587|displayname=DBA|downvotes=0|id=611854|lastaccessdate=2019-09-17 18:06:56.587|location=MO, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24842726|creationdate=2026-03-05 11:44:03.263|displayname=Rupesh Ghate|downvotes=0|id=1882516|lastaccessdate=2026-03-06 03:34:29.043|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14977902|creationdate=2018-12-19 19:12:17.16|displayname=Gaius-Velleius|downvotes=0|id=442002|lastaccessdate=2018-12-19 19:12:17.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5290018|creationdate=2019-09-19 14:48:30.627|displayname=BasicDeveloper|downvotes=0|id=613204|lastaccessdate=2019-09-19 14:48:30.627|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=42817939|creationdate=2025-07-16 08:54:15.937|displayname=Uvais|downvotes=0|id=1782039|lastaccessdate=2025-07-16 08:54:15.937|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43688631|creationdate=2025-08-27 21:17:35.43|displayname=Mm Mm|downvotes=0|id=1802144|lastaccessdate=2025-08-27 21:17:35.43|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4928570|creationdate=2018-01-22 16:49:59.11|displayname=Aleksandar|downvotes=0|id=380694|lastaccessdate=2018-01-22 16:49:59.11|location=|reputation=1|upvotes=0|views=0|

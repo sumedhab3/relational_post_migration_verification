@@ -1,0 +1,51 @@
+Dataset: U_vs_U_R_wrongval_size4
+
+=== SOURCE COST ===
+  CPU time      : 14296.5 ms
+  Heap growth   : 850953936 B
+  RSS growth    : 863191040 B
+
+=== VERIFIER COST ===
+  CPU time      : 14368.5 ms
+  Heap growth   : 819553232 B
+  RSS growth    : 813563904 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 68349861 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1311700 B
+    Round 1: src→ver 47362693 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=|accountid=46019829|creationdate=2026-03-31 23:39:46.16|displayname=blah blah blah|downvotes=0|id=1891161|lastaccessdate=2026-03-31 23:39:46.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019533|creationdate=2026-03-31 22:20:27.767|displayname=blah blah blah|downvotes=0|id=1891146|lastaccessdate=2026-03-31 22:36:32.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46018548|creationdate=2026-03-31 19:03:08.407|displayname=blah blah blah|downvotes=0|id=1891114|lastaccessdate=2026-03-31 19:03:08.407|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42531885|creationdate=2025-06-14 03:03:36.2|displayname=blah blah blah|downvotes=0|id=1766274|lastaccessdate=2025-06-14 03:03:36.2|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Passion Minds stands as a premier Digital Marketing Agency Europe, delivering comprehensive Digital Marketing Services in Europe tailored for B2B success. Our expert team combines cutting-edge digital strategies with traditional marketing excellence to build powerful brands and drive measurable results.&lt;/p&gt;
+|accountid=43904554|creationdate=2025-11-11 06:59:00.2|displayname=blah blah blah|downvotes=0|id=1834565|lastaccessdate=2025-11-11 09:26:56.897|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=37498817|creationdate=2024-11-13 10:16:15.753|displayname=blah blah blah|downvotes=0|id=1636247|lastaccessdate=2024-11-13 10:16:15.753|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37233407|creationdate=2024-11-13 09:16:12.147|displayname=blah blah blah|downvotes=0|id=1636209|lastaccessdate=2024-11-13 09:16:12.147|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37496603|creationdate=2024-11-13 08:57:49.127|displayname=blah blah blah|downvotes=0|id=1636198|lastaccessdate=2024-11-13 08:57:49.127|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Just an ordinary programmer working with scripting languages, CI/CD, and all things DevOps.&lt;/p&gt;
+|accountid=4599455|creationdate=2024-11-13 10:59:21.473|displayname=blah blah blah|downvotes=0|id=1636278|lastaccessdate=2025-11-19 07:03:26.907|location=~|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Looking for the best online vape store in the UK? Our &lt;strong&gt;&lt;a href="https://bestukvapes.co.uk/" rel="nofollow noreferrer"&gt;online vape shop&lt;/a&gt;&lt;/strong&gt; offers a wide range of top-quality products. Buy vapes online and enjoy unbeatable prices, fast delivery, and exceptional customer service. Discover the convenience of shopping with us and elevate your vaping experience today.&lt;/p&gt;
+|accountid=37495166|creationdate=2024-11-13 08:07:15.22|displayname=blah blah blah|downvotes=0|id=1636161|lastaccessdate=2024-11-13 08:07:15.22|location=London|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=11372038|creationdate=2024-11-13 07:24:15.167|displayname=blah blah blah|downvotes=0|id=1636129|lastaccessdate=2024-11-13 07:24:15.167|location=Chennai, Tamil Nadu, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=37493723|creationdate=2024-11-13 07:13:42.497|displayname=blah blah blah|downvotes=0|id=1636124|lastaccessdate=2025-03-23 13:35:35.463|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=37486408|creationdate=2024-11-13 02:26:16.7|displayname=blah blah blah|downvotes=0|id=1635968|lastaccessdate=2024-11-13 02:26:16.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37480082|creationdate=2024-11-13 02:17:30.777|displayname=blah blah blah|downvotes=0|id=1635962|lastaccessdate=2024-11-13 02:17:30.777|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37487042|creationdate=2024-11-13 02:12:51.423|displayname=blah blah blah|downvotes=0|id=1635960|lastaccessdate=2025-08-23 22:28:39.353|location=Afghanistan|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486708|creationdate=2024-11-13 01:51:15.293|displayname=blah blah blah|downvotes=0|id=1635954|lastaccessdate=2024-11-13 01:51:15.293|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486155|creationdate=2024-11-13 01:24:18.477|displayname=blah blah blah|downvotes=0|id=1635943|lastaccessdate=2024-11-13 01:24:18.477|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37485742|creationdate=2024-11-13 01:00:04.46|displayname=blah blah blah|downvotes=0|id=1635936|lastaccessdate=2025-01-29 07:09:12.303|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=37485705|creationdate=2024-11-13 00:56:58.553|displayname=blah blah blah|downvotes=0|id=1635934|lastaccessdate=2024-11-13 06:04:08.037|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37485556|creationdate=2024-11-13 00:47:05.66|displayname=blah blah blah|downvotes=0|id=1635929|lastaccessdate=2024-11-13 00:47:05.66|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37483153|creationdate=2024-11-12 22:28:16.663|displayname=blah blah blah|downvotes=0|id=1635876|lastaccessdate=2024-11-15 01:57:58.54|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,37 @@
+Dataset: U_vs_U_R_duprows_size4 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 8962.72 ms
+  Heap growth   : 921136 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 9975.38 ms
+  Heap growth   : 13184 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1109 B
+  Per-round breakdown:
+    Round 0: src→ver 1109 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 11
+  False positives : 163962
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (11)
+    ROW_COUNT
+    COL:aboutme:NULLS
+    COL:accountid:SUM
+    COL:creationdate:SUM
+    COL:downvotes:SUM
+    COL:id:SUM
+    COL:lastaccessdate:SUM
+    COL:location:NULLS
+    COL:reputation:SUM
+    COL:upvotes:SUM
+    COL:views:SUM

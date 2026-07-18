@@ -1,0 +1,26 @@
+Dataset: U_vs_U [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 17090.9 ms
+  Heap growth   : 4567158928 B
+  RSS growth    : 4347576320 B
+
+=== VERIFIER COST ===
+  CPU time      : 19288.1 ms
+  Heap growth   : 3492489504 B
+  RSS growth    : 3477569536 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 866802513 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

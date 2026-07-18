@@ -1,0 +1,27 @@
+Dataset: U_vs_U_C_pairduprows_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 20234.7 ms
+  Heap growth   : 839380528 B
+  RSS growth    : 844185600 B
+
+=== VERIFIER COST ===
+  CPU time      : 25162.6 ms
+  Heap growth   : 419211232 B
+  RSS growth    : 419266560 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419200008 B
+  Per-round breakdown:
+    Round 0: src→ver 419200008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 1
+  False positives : 163962
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (1)
+    __IBLT_PEELING_FAILED__

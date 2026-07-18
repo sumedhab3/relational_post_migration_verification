@@ -1,0 +1,125 @@
+Dataset: U_vs_U_C_missingrow_size0 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 13761.6 ms
+  Heap growth   : 791512288 B
+  RSS growth    : 781737984 B
+
+=== VERIFIER COST ===
+  CPU time      : 13569.7 ms
+  Heap growth   : 797196528 B
+  RSS growth    : 783368192 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 5780104 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 8487 B
+    Round 1: src→ver 6861 B, ver→src 130054 B
+    Round 2: src→ver 53207 B, ver→src 980696 B
+    Round 3: src→ver 107756 B, ver→src 1821186 B
+    Round 4: src→ver 127484 B, ver→src 2236942 B
+    Round 5: src→ver 307394 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;
+Personal &lt;em&gt;Achievables&lt;/em&gt;:&lt;br/&gt;
+&lt;img src="https://lh5.ggpht.com/_PYC7cIbOc4Y/SZCc3f7vjGI/AAAAAAAAAdA/JFY6kxnF4tU/s800/Macro%2520Monger%5B1%5D.png" alt="Gold:Macro Monger"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh3.ggpht.com/_PYC7cIbOc4Y/SZCc3UBlX7I/AAAAAAAAAdI/GiQdpCXsmCM/s800/Paper%2520Jockey%5B1%5D.gif" alt="Silver:Paper Jockey"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCc3TxShhI/AAAAAAAAAc4/e4eDNtfC2ts/s800/Clbutic%2520Error%5B1%5D.gif" alt="Bronze:Clbutic Error"&gt;
+&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCcq9EYMfI/AAAAAAAAAcI/65G-aBySf6A/s800/Tape%2520Monkey%5B1%5D.gif" alt="Bronze:Tape Monkey"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Medical Note: I now have irreversible damage to my kidneys and liver after having used this site. &lt;/em&gt;&lt;/p&gt;
+|accountid=564|creationdate=2009-06-27 00:00:00|displayname=Keng|downvotes=10|id=730|lastaccessdate=2020-08-14 13:34:45.26|location=Parts Unknown|reputation=557|upvotes=29|views=104|
+    aboutme=&lt;p&gt;"Part of the challenge of programming is looking at the building blocks provided to you and deciding how to assemble them to build something new. After all, if everything you wanted a program to do already existed ready-made, it wouldn't be called programming any more. It would be called shopping."&lt;br /&gt;-&lt;a href="http://blogs.msdn.com/oldnewthing/archive/2009/08/04/9856634.aspx" rel="nofollow noreferrer"&gt;Raymond Chen&lt;/a&gt;&lt;/p&gt;
+|accountid=246|creationdate=2009-06-27 00:00:00|displayname=McDowell|downvotes=41|id=304|lastaccessdate=2017-06-24 18:13:25.84|location=United Kingdom|reputation=1246|upvotes=303|views=241|
+    aboutme=&lt;p&gt;###&lt;em&gt;&lt;strong&gt;Actively looking for freelance work&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;###About Me:&lt;/p&gt;
+&lt;p&gt;I'm a professional software developer and have spent my time building provisioning and web based self-service systems for IIS, Apache and Citrix XenServer, amongst other things.
+&lt;br/&gt;
+&lt;br/&gt;
+My &lt;a href="http://careers.stackoverflow.com/kev"&gt;Curriculum Vitae&lt;/a&gt; can be viewed on Stack Overflow Careers (might be a bit out of date).
+&lt;br/&gt;
+&lt;br/&gt;
+Stuff I like to listen to at &lt;a href="http://www.last.fm/user/cosmicklev" rel="nofollow noreferrer"&gt;last.fm&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+You can get in touch here: kevin.e.kenny #@# gmail.com (you know what to do with the # and spaces).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;No Survey Emails Please.&lt;/strong&gt;
+&lt;/p&gt;
+&lt;p&gt;
+Also not ashamed to admit I like trains, mostly diesels, late Era 8 (BR Sectorisation) and Era 9 onwards :) I'm also interested in signalling if anyone from Network Rail is looking this far down ;)
+|accountid=335|creationdate=2009-06-27 00:00:00|displayname=Kev|downvotes=873|id=419|lastaccessdate=2026-04-17 02:43:07.157|location=Greater Perthshire, Scotland|reputation=19328|upvotes=1502|views=2251|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=297|creationdate=2009-06-27 00:00:00|displayname=Dave Anderson|downvotes=0|id=371|lastaccessdate=2025-02-17 22:25:05.39|location=Sydney, Australia|reputation=101|upvotes=12|views=22|
+    aboutme=&lt;p&gt;&lt;em&gt;Bonum, Veritas, Pulcher, Techne.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Living. Loving. Forgiving. Never giving up...&lt;/em&gt;&lt;/p&gt;
+|accountid=58|creationdate=2009-06-27 00:00:00|displayname=Dillie-O|downvotes=1|id=71|lastaccessdate=2020-01-20 23:20:52.53|location=Fife Heights, WA|reputation=1647|upvotes=80|views=199|
+    aboutme=&lt;p&gt;&lt;img src="http://media.podcast.askdifferent.net/tracking/profile.gif" alt=""&gt;&lt;/p&gt;
+|accountid=508|creationdate=2009-06-27 00:00:00|displayname=Kyle Cronin|downvotes=56|id=658|lastaccessdate=2020-02-04 07:07:54.47|location=|reputation=38015|upvotes=971|views=3796|
+    aboutme=&lt;p&gt;&lt;li&gt;Co-Founder, CTO of &lt;a href="https://mediocre.com" rel="nofollow noreferrer"&gt;mediocre.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Former Development Manager at &lt;a href="http://www.woot.com/" rel="nofollow noreferrer"&gt;woot.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Twitter &lt;a href="http://twitter.com/smiller/" rel="nofollow noreferrer"&gt;@smiller&lt;/a&gt;&lt;/li&gt;&lt;/p&gt;
+|accountid=200|creationdate=2009-06-27 00:00:00|displayname=Shawn Miller|downvotes=0|id=247|lastaccessdate=2018-11-28 06:25:13.72|location=Lake St. Louis, MO, United States|reputation=101|upvotes=1|views=39|
+    aboutme=&lt;p&gt;.NET developer enjoys technology and keeping up with software development&lt;/p&gt;
+|accountid=401|creationdate=2009-06-27 00:00:00|displayname=SitWalkStand|downvotes=0|id=509|lastaccessdate=2017-11-01 18:24:25.053|location=United States|reputation=101|upvotes=2|views=42|
+    aboutme=&lt;p&gt;71-model developer / software architect working for &lt;a href="https://www.larvik.kommune.no/" rel="nofollow noreferrer"&gt;Larvik Kommune&lt;/a&gt;, living in &lt;a href="https://www.google.com/maps/place/Porsgrunn/@59.1149808,9.5965837,12z/data=!3m1!4b1!4m5!3m4!1s0x46472076f3199f79:0xe38f0629596769e1!8m2!3d59.1385567!4d9.6555147" rel="nofollow noreferrer"&gt;Porsgrunn, Telemark, Norway&lt;/a&gt;.&lt;/p&gt;
+|accountid=213|creationdate=2009-06-27 00:00:00|displayname=Lasse V. Karlsen|downvotes=4|id=267|lastaccessdate=2025-09-16 10:12:59.34|location=Porsgrunn, Norge|reputation=3963|upvotes=49|views=621|
+    aboutme=&lt;p&gt;A strange creature that enjoys web and desktop development, not to mention unhealthy amounts of Halo. One of those rare entities that enjoys both code and UI design.&lt;/p&gt;
+|accountid=384|creationdate=2009-06-27 00:00:00|displayname=Nidonocu|downvotes=0|id=483|lastaccessdate=2021-06-26 18:52:17.51|location=Stafford, United Kingdom|reputation=221|upvotes=9|views=85|
+    aboutme=&lt;p&gt;Advanced Software Engineer at Kroger Technology.&lt;/p&gt;
+&lt;p&gt;Co-Author of HTML, XHTML and CSS All-in-one Desk Reference for Dummies.&lt;/p&gt;
+&lt;p&gt;Graduated from IU with a Bachelors of Media Arts and Science and a Certificate in Applied Computer Science.&lt;/p&gt;
+&lt;p&gt;Tech Editor for Building Facebook Applications for Dummies and Building Websites All-in-one for Dummies 2nd Edition.&lt;/p&gt;
+&lt;p&gt;Creator and maintainer of the (long-since defunct) Status-bar Calculator Firefox and Chrome extensions.&lt;/p&gt;
+&lt;p&gt;Well over a decade of professional JS experience, three years professional Java E-Commerce experience, and four years professional experience with PHP.&lt;/p&gt;
+&lt;p&gt;Taught Server Side Programming with PHP and Mobile Applications Development at IUPUI.&lt;/p&gt;
+|accountid=47|creationdate=2009-06-27 00:00:00|displayname=cmcculloh|downvotes=0|id=58|lastaccessdate=2023-10-06 19:34:47.737|location=Indianapolis, IN|reputation=1388|upvotes=12|views=71|
+    aboutme=&lt;p&gt;Co-Founder of KeyPay - Simple, intuitive, cloud-based payroll system for small to medium Australian businesses&lt;/p&gt;
+|accountid=392|creationdate=2009-06-27 00:00:00|displayname=lomaxx|downvotes=0|id=493|lastaccessdate=2017-06-19 02:12:15.363|location=Australia|reputation=149|upvotes=4|views=16|
+    aboutme=&lt;p&gt;Coder of things #SOreadytohelp&lt;/p&gt;
+|accountid=389|creationdate=2009-06-27 00:00:00|displayname=David Wengier|downvotes=0|id=489|lastaccessdate=2019-10-07 06:16:31.417|location=Melbourne, Australia|reputation=101|upvotes=0|views=37|
+    aboutme=&lt;p&gt;Coding for fun and profit...mostly fun.&lt;/p&gt;
+|accountid=575|creationdate=2009-06-27 00:00:00|displayname=Chris Tybur|downvotes=2|id=741|lastaccessdate=2026-04-10 18:31:13.687|location=Seattle, WA|reputation=100|upvotes=31|views=49|
+    aboutme=&lt;p&gt;Currently web (C#/ASP.NET) programmer for a printing business.&lt;br&gt;&lt;br&gt;
+Former computer science college student with a strong background in Java and C#.
+&lt;br&gt;&lt;br&gt;
+I'm a &lt;strong&gt;moderator&lt;/strong&gt; on the &lt;a href="http://android.stackexchange.com/"&gt;Android StackExchange&lt;/a&gt;.  I own a G1 running CM5 and a Motorola Droid running CM6.  I also own a rooted Nook Color and a wifi Motorola Xoom. I currently use a rooted Galaxy Nexus as my main device.
+&lt;br/&gt;&lt;br/&gt;
+You can also find me on &lt;a href="http://www.twitter.com/mandlar" rel="nofollow"&gt;Twitter&lt;/a&gt;.
+&lt;br/&gt;&lt;br/&gt;
+I'm also a new Android developer.  Check out my tipping calculator app called "Tippy Tipper" or my car dock app called "Car Dashboard" &lt;a href="http://www.mandaria.net" rel="nofollow"&gt;here&lt;/a&gt;. The source code for "Tippy Tipper" can be found &lt;a href="http://code.google.com/p/tippytipper/" rel="nofollow"&gt;here&lt;/a&gt;.&lt;/p&gt;
+|accountid=317|creationdate=2009-06-27 00:00:00|displayname=Bryan Denny|downvotes=2|id=396|lastaccessdate=2025-07-29 00:07:05.11|location=Winston-Salem, NC|reputation=364|upvotes=47|views=77|
+    aboutme=&lt;p&gt;Developer Advocate for &lt;a href="http://developer.atlassian.com" rel="nofollow noreferrer"&gt;Atlassian's Ecosystem platform&lt;/a&gt; and &lt;a href="http://marketplace.atlassian.com" rel="nofollow noreferrer"&gt;Atlassian Marketplace&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Follow me on twitter &lt;a href="http://twitter.com/redwolves" rel="nofollow noreferrer"&gt;@RedWolves&lt;/a&gt;&lt;/p&gt;
+|accountid=500|creationdate=2009-06-27 00:00:00|displayname=RedWolves|downvotes=0|id=648|lastaccessdate=2016-06-25 00:50:17.723|location=Rochester, NY|reputation=371|upvotes=1|views=75|
+    aboutme=&lt;p&gt;Developer for a leading eCommerce platform software company. Tools/frameworks of interest include Adobe AEM, Spring Framework, JPA, REST, JMS, Lucene/SOLR, Maven, and Git.&lt;/p&gt;
+|accountid=611|creationdate=2009-06-27 00:00:00|displayname=Templar|downvotes=0|id=799|lastaccessdate=2020-08-19 15:10:20.11|location=Vancouver, Canada|reputation=101|upvotes=0|views=9|
+    aboutme=&lt;p&gt;Developer living and working in Chandigarh, India.&lt;/p&gt;
+|accountid=376|creationdate=2009-06-27 00:00:00|displayname=sverrejoh|downvotes=1|id=473|lastaccessdate=2011-01-17 11:10:15.153|location=Chandigarh, India|reputation=101|upvotes=4|views=6|
+    aboutme=&lt;p&gt;Developer with background in:&lt;p&gt;
+&lt;p&gt;Assembler, Pascal, Visual Basic, 
+Vb.Net, C#, SQL, .Net,
+and the almighty COBOL!&lt;/p&gt;
+&lt;p&gt;Founder of Dark Sorrow Games&lt;/p&gt;
+|accountid=594|creationdate=2009-06-27 00:00:00|displayname=Martin|downvotes=10|id=770|lastaccessdate=2024-04-08 05:03:55.037|location=Bicester, UK|reputation=220|upvotes=41|views=115|
+    aboutme=&lt;p&gt;Educator. Community Organizer. Consultant.&lt;/p&gt;
+
+&lt;p&gt;I teach Mid- and Senior-level Developers how to be more effective.&lt;/p&gt;
+
+&lt;p&gt;I teach development teams how to be more efficient and focus on the right things.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.jeremyprivett.com" rel="nofollow"&gt;http://www.jeremyprivett.com&lt;/a&gt;&lt;/p&gt;
+|accountid=437|creationdate=2009-06-27 00:00:00|displayname=Jeremy Privett|downvotes=0|id=560|lastaccessdate=2014-10-27 13:39:30.723|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=&lt;p&gt;Engineer at Mozilla&lt;/p&gt;
+|accountid=504|creationdate=2009-06-27 00:00:00|displayname=Ricky|downvotes=0|id=653|lastaccessdate=2011-08-09 17:55:12.623|location=South Florida, Florida United States|reputation=101|upvotes=0|views=4|

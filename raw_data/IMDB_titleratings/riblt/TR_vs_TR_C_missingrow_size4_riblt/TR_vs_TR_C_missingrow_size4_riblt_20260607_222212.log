@@ -1,0 +1,52 @@
+Dataset: TR_vs_TR_C_missingrow_size4 [RIBLT chunkSize=50000 maxSymbols=2000000]
+
+=== SOURCE COST ===
+  CPU time      : 5584.08 ms
+  Heap growth   : 380796496 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 5148.03 ms
+  Heap growth   : 346345632 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 15666312 B
+  Per-round breakdown:
+    Round 0: src→ver 800005 B, ver→src 1 B
+    Round 1: src→ver 800005 B, ver→src 1 B
+    Round 2: src→ver 800005 B, ver→src 1 B
+    Round 3: src→ver 800005 B, ver→src 1 B
+    Round 4: src→ver 800005 B, ver→src 1341741 B
+    Round 5: src→ver 10324542 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 167717
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (167717)
+    average_rating=5.6|num_votes=65|tconst=tt0039359|
+    average_rating=6.7|num_votes=188|tconst=tt0110747|
+    average_rating=8.2|num_votes=11|tconst=tt0014139|
+    average_rating=4.9|num_votes=44|tconst=tt0187054|
+    average_rating=5.5|num_votes=151|tconst=tt0077519|
+    average_rating=6.9|num_votes=14|tconst=tt0237417|
+    average_rating=6.3|num_votes=50358|tconst=tt0107969|
+    average_rating=7.1|num_votes=105|tconst=tt0105964|
+    average_rating=5.8|num_votes=5|tconst=tt0182042|
+    average_rating=5.6|num_votes=11|tconst=tt0003901|
+    average_rating=6.8|num_votes=21|tconst=tt0111015|
+    average_rating=5.7|num_votes=225|tconst=tt0042886|
+    average_rating=5.9|num_votes=49|tconst=tt0016794|
+    average_rating=5.6|num_votes=1223|tconst=tt0207093|
+    average_rating=5.0|num_votes=221|tconst=tt0080450|
+    average_rating=5.0|num_votes=25|tconst=tt0125793|
+    average_rating=6.6|num_votes=494|tconst=tt0107276|
+    average_rating=7.4|num_votes=23|tconst=tt0132396|
+    average_rating=7.1|num_votes=33|tconst=tt0123005|
+    average_rating=7.1|num_votes=31|tconst=tt0075493|
+    average_rating=7.0|num_votes=309|tconst=tt0085839|

@@ -1,0 +1,49 @@
+Dataset: U_vs_U_R_trunc_size4 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12626.2 ms
+  Heap growth   : 879932448 B
+  RSS growth    : 856428544 B
+
+=== VERIFIER COST ===
+  CPU time      : 12135.8 ms
+  Heap growth   : 876672912 B
+  RSS growth    : 857513984 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 50221954 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 46188376 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 317858
+  False negatives : 0
+  False positives : 1200
+  Negative predictive value       : 100.0%
+  Specificity          : 99.6%
+
+  Differing rows (317858)
+    aboutme=|accountid=249241|creationdate=2011-07-26 11:15:22|displayname=use|downvotes=0|id=166466|lastaccessdate=2011-08-17 08:25:00.427|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2933489|creationdate=2013-06-23 06:12:18.57|displayname=Aru|downvotes=0|id=226278|lastaccessdate=2016-04-06 13:37:51.913|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=2616632|creationdate=2013-06-24 02:54:33.763|displayname=ytp|downvotes=0|id=226342|lastaccessdate=2013-06-24 02:54:33.763|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2625037|creationdate=2013-04-11 22:00:08.737|displayname=use|downvotes=0|id=218931|lastaccessdate=2013-04-11 22:00:08.737|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=2298450|creationdate=2013-01-29 14:59:07.393|displayname=use|downvotes=0|id=209581|lastaccessdate=2013-01-29 14:59:07.393|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=3090885|creationdate=2013-07-25 23:19:36.727|displayname=use|downvotes=0|id=229338|lastaccessdate=2019-06-15 01:09:49.787|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1356725|creationdate=2013-04-13 13:41:01.323|displayname=Mar|downvotes=0|id=219101|lastaccessdate=2013-04-13 13:41:01.323|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;When my eyes blur from midget-ninja porn, I kick-it around here.&lt;/p&gt;
+|accountid=2128993|creationdate=2013-01-29 20:28:11.503|displayname=Sol|downvotes=0|id=209618|lastaccessdate=2022-02-14 18:18:50.367|location=Northern Alberta, Canada|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=23056|creationdate=2013-12-04 20:42:59.233|displayname=Tal|downvotes=0|id=243683|lastaccessdate=2024-05-17 20:23:39.357|location=|reputation=101|upvotes=6|views=0|
+    aboutme=|accountid=2098059|creationdate=2013-07-29 10:28:15.347|displayname=pke|downvotes=0|id=229670|lastaccessdate=2024-02-06 15:47:30.133|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=4366938|creationdate=2014-04-22 23:04:37.053|displayname=Noc|downvotes=0|id=259387|lastaccessdate=2014-04-22 23:04:37.053|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=2966353|creationdate=2013-06-28 10:03:17.12|displayname=Atr|downvotes=0|id=226850|lastaccessdate=2014-11-05 01:11:17.47|location=|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=3423785|creationdate=2013-10-11 09:31:18.403|displayname=poo|downvotes=0|id=236553|lastaccessdate=2013-10-11 12:55:13.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2696878|creationdate=2013-05-02 08:45:52.89|displayname=use|downvotes=0|id=221044|lastaccessdate=2013-05-02 09:02:49.6|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=169480|creationdate=2013-09-09 07:35:18.48|displayname=nom|downvotes=0|id=233667|lastaccessdate=2023-02-17 06:37:34.38|location=Jurmala, Latvia|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=3432501|creationdate=2013-10-13 16:34:16.59|displayname=Nay|downvotes=0|id=236706|lastaccessdate=2013-10-13 16:34:16.59|location=India|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=2669367|creationdate=2013-08-01 06:18:36.927|displayname=use|downvotes=0|id=230016|lastaccessdate=2014-11-18 06:41:48.123|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=418171|creationdate=2013-12-05 18:57:50.973|displayname=Cla|downvotes=0|id=243846|lastaccessdate=2013-12-05 18:57:50.973|location=|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=2718976|creationdate=2013-05-03 05:25:03.727|displayname=use|downvotes=0|id=221153|lastaccessdate=2013-05-03 06:22:36.39|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=3259948|creationdate=2013-12-07 13:39:26.153|displayname=use|downvotes=0|id=244036|lastaccessdate=2017-04-07 12:17:25.42|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3006977|creationdate=2013-08-04 09:56:47.65|displayname=dan|downvotes=0|id=230333|lastaccessdate=2024-11-21 13:35:18.877|location=|reputation=49|upvotes=1|views=14|

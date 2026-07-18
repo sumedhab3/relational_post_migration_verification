@@ -1,0 +1,83 @@
+Dataset: U_vs_U_C_trunc_size0
+
+=== SOURCE COST ===
+  CPU time      : 13873.5 ms
+  Heap growth   : 736411696 B
+  RSS growth    : 740298752 B
+
+=== VERIFIER COST ===
+  CPU time      : 14545.1 ms
+  Heap growth   : 701853648 B
+  RSS growth    : 751042560 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19739877 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1220 B
+    Round 1: src→ver 63189 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 304
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (304)
+    aboutme=&lt;p&gt;Developer for a leading eCommerce platform software company. Tools/frameworks of interest include Adobe AEM, Spring Framework, JPA, REST, JMS, Lucene/SOLR, Maven, and Git.&lt;/p&gt;
+|accountid=611|creationdate=2009-06-27 00:00:00|displayname=Tem|downvotes=0|id=799|lastaccessdate=2020-08-19 15:10:20.11|location=Vancouver, Canada|reputation=101|upvotes=0|views=9|
+    aboutme=Software test developer for IBM. Working on functional testing of WebSphere Application Server's web services engine. A budding Free Software advocate who is always interested in new technologies. Learning more every day about Linux and programming in general.|accountid=601|creationdate=2009-06-27 00:00:00|displayname=Sam|downvotes=0|id=782|lastaccessdate=2012-03-02 22:28:36.657|location=Austin, TX|reputation=101|upvotes=2|views=9|
+    aboutme=&lt;p&gt;ruby makes me happy&lt;/p&gt;
+|accountid=600|creationdate=2009-06-27 00:00:00|displayname=Est|downvotes=0|id=781|lastaccessdate=2019-07-13 18:26:08.433|location=United States|reputation=539|upvotes=5|views=41|
+    aboutme=&lt;p&gt;Just your average code monkey (Pan Computratum).&lt;/p&gt;
+|accountid=591|creationdate=2009-06-27 00:00:00|displayname=Nic|downvotes=0|id=765|lastaccessdate=2019-11-19 23:30:54.253|location=Denver, CO|reputation=101|upvotes=4|views=38|
+    aboutme=&lt;p&gt;I'm a software developer at charity: water. I love Python, Django, and jQuery.&lt;/p&gt;
+|accountid=590|creationdate=2009-06-27 00:00:00|displayname=Mat|downvotes=0|id=763|lastaccessdate=2019-10-30 15:08:55.893|location=United States|reputation=151|upvotes=24|views=43|
+    aboutme=&lt;p&gt;Geek, Skydiver, Woodworker, Husband, Father. Order of precedence changes at random.&lt;/p&gt;
+|accountid=583|creationdate=2009-06-27 00:00:00|displayname=Ada|downvotes=0|id=751|lastaccessdate=2020-02-21 18:16:28.58|location=Philadelphia, PA, USA|reputation=263|upvotes=6|views=117|
+    aboutme=|accountid=573|creationdate=2009-06-27 00:00:00|displayname=Ste|downvotes=0|id=739|lastaccessdate=2018-07-09 19:01:12.313|location=United States|reputation=101|upvotes=2|views=4|
+    aboutme=&lt;p&gt;Former Software Developer / Current Teacher&lt;/p&gt;
+|accountid=572|creationdate=2009-06-27 00:00:00|displayname=Dyr|downvotes=0|id=738|lastaccessdate=2010-10-07 15:08:30.32|location=Madison, WI|reputation=101|upvotes=0|views=24|
+    aboutme=I write code for a living and also as a hobby, when I get the chance.  At work I write Java almost exclusively, with a little perl and a smidgin of python thrown in.  Away from work I maintain a couple of small open source projects, written in C for UNIX-like platforms.|accountid=571|creationdate=2009-06-27 00:00:00|displayname=Jas|downvotes=0|id=737|lastaccessdate=2020-08-12 00:34:12.41|location=Atlanta, GA|reputation=101|upvotes=1|views=35|
+    aboutme=&lt;p&gt;I enjoy Programming, Photography, Writing, Cooking, Running, and capitalizing the wrong letters in sentences.&lt;/p&gt;
+|accountid=570|creationdate=2009-06-27 00:00:00|displayname=swi|downvotes=0|id=736|lastaccessdate=2023-10-16 22:49:20.233|location=United States|reputation=333|upvotes=14|views=31|
+    aboutme=&lt;p&gt;I am a web application developer (currently using ASP.NET Core, SQL Server, and PostgreSQL).&lt;/p&gt;
+|accountid=565|creationdate=2009-06-27 00:00:00|displayname=Jon|downvotes=0|id=731|lastaccessdate=2024-09-17 15:54:31.883|location=Roseville, CA|reputation=101|upvotes=28|views=59|
+    aboutme=&lt;p&gt;
+Personal &lt;em&gt;Achievables&lt;/em&gt;:&lt;br/&gt;
+&lt;img src="https://lh5.ggpht.com/_PYC7cIbOc4Y/SZCc3f7vjGI/AAAAAAAAAdA/JFY6kxnF4tU/s800/Macro%2520Monger%5B1%5D.png" alt="Gold:Macro Monger"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh3.ggpht.com/_PYC7cIbOc4Y/SZCc3UBlX7I/AAAAAAAAAdI/GiQdpCXsmCM/s800/Paper%2520Jockey%5B1%5D.gif" alt="Silver:Paper Jockey"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCc3TxShhI/AAAAAAAAAc4/e4eDNtfC2ts/s800/Clbutic%2520Error%5B1%5D.gif" alt="Bronze:Clbutic Error"&gt;
+&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCcq9EYMfI/AAAAAAAAAcI/65G-aBySf6A/s800/Tape%2520Monkey%5B1%5D.gif" alt="Bronze:Tape Monkey"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Medical Note: I now have irreversible damage to my kidneys and liver after having used this site. &lt;/em&gt;&lt;/p&gt;
+|accountid=564|creationdate=2009-06-27 00:00:00|displayname=Ken|downvotes=10|id=730|lastaccessdate=2020-08-14 13:34:45.26|location=Parts Unknown|reputation=557|upvotes=29|views=104|
+    aboutme=&lt;p&gt;Web developer using Ruby on Rails, CoffeeScript, and .Net.&lt;/p&gt;
+|accountid=563|creationdate=2009-06-27 00:00:00|displayname=Sea|downvotes=0|id=729|lastaccessdate=2023-06-09 13:49:20.253|location=United States|reputation=101|upvotes=9|views=11|
+    aboutme=&lt;p&gt;MBA Duke University, 2011&lt;br /&gt;
+Strategy and Finance (Investment)&lt;br /&gt;
+&lt;br /&gt;
+MS Johns Hopkins University, 2007&lt;br /&gt;
+Computer Science&lt;br /&gt;
+&lt;br /&gt;
+BS Rose-Hulman Institute of Technology, 2003&lt;br /&gt;
+Computer Science and Mathematics&lt;br /&gt;&lt;/p&gt;
+|accountid=559|creationdate=2009-06-27 00:00:00|displayname=Bri|downvotes=0|id=725|lastaccessdate=2021-01-03 15:42:20.343|location=Philadelphia, PA|reputation=111|upvotes=1|views=73|
+    aboutme=|accountid=554|creationdate=2009-06-27 00:00:00|displayname=Mar|downvotes=0|id=719|lastaccessdate=2022-12-12 13:34:07.967|location=Tallinn, Estonia|reputation=101|upvotes=0|views=43|
+    aboutme=Not much to say...|accountid=545|creationdate=2009-06-27 00:00:00|displayname=Bra|downvotes=0|id=708|lastaccessdate=2017-09-14 04:16:30.853|location=Newcastle, Australia|reputation=177|upvotes=14|views=69|
+    aboutme=&lt;p&gt;Freelance  developer&lt;/p&gt;
+|accountid=544|creationdate=2009-06-27 00:00:00|displayname=Jaa|downvotes=0|id=706|lastaccessdate=2016-12-22 12:59:49.713|location=Tartu, Tartu County Estonia|reputation=111|upvotes=3|views=51|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Security/Compliance/DevOps focused&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href="http://www.linkedin.com/in/slolife" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/slolife&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=538|creationdate=2009-06-27 00:00:00|displayname=slo|downvotes=0|id=698|lastaccessdate=2019-10-24 18:56:18.027|location=Templeton, CA, United States|reputation=101|upvotes=7|views=46|
+    aboutme=&lt;p&gt;I started out as a professional developer using Delphi and Oracle in a Win32 client-server environment for a manufacturing company.  I worked for five years in consulting, implementing solutions for dozens of clients and using many disparate technologies.  Since then, I've worked for and with the non-profit industry, building applications that help them move their missions forward.  My bread-and-butter is VB.NET and C# against a SQL Server back-end using a SOA architecture.  But I can and will use whatever tool gets the job done, and I've had fun doing so with Angular, jQuery, ASP.NET, PHP, and even my own homemade frameworks to deliver solutions against that platform.&lt;/p&gt;
+|accountid=518|creationdate=2009-06-27 00:00:00|displayname=Jos|downvotes=0|id=672|lastaccessdate=2025-04-02 15:01:35.017|location=South Carolina|reputation=417|upvotes=8|views=109|
+    aboutme=&lt;p&gt;Technology and software development leader, focused on SaaS software and web development.&lt;/p&gt;
+|accountid=506|creationdate=2009-06-27 00:00:00|displayname=mab|downvotes=0|id=655|lastaccessdate=2010-11-09 13:21:40.77|location=Bowmanville, ON, Canada|reputation=101|upvotes=1|views=15|
+    aboutme=&lt;p&gt;Engineer at Mozilla&lt;/p&gt;
+|accountid=504|creationdate=2009-06-27 00:00:00|displayname=Ric|downvotes=0|id=653|lastaccessdate=2011-08-09 17:55:12.623|location=South Florida, Florida United States|reputation=101|upvotes=0|views=4|

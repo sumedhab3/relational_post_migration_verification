@@ -1,0 +1,68 @@
+Dataset: U_vs_U_R_missingrow_size0 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12681.9 ms
+  Heap growth   : 660053360 B
+  RSS growth    : 673464320 B
+
+=== VERIFIER COST ===
+  CPU time      : 12421.6 ms
+  Heap growth   : 642207936 B
+  RSS growth    : 640155648 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13163134 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1308 B
+    Round 1: src→ver 44846 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=|accountid=43801354|creationdate=2025-09-05 02:31:10.4|displayname=zinkonaing FoxyGod|downvotes=0|id=1805758|lastaccessdate=2025-09-05 02:31:10.4|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22651377|creationdate=2021-09-03 20:45:27.153|displayname=Daniel Boyanovsky|downvotes=0|id=1065168|lastaccessdate=2021-09-03 20:45:27.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27667067|creationdate=2023-01-31 14:29:42.963|displayname=Mladja|downvotes=0|id=1320143|lastaccessdate=2023-01-31 14:29:42.963|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=vihaan|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=17160325|creationdate=2019-11-23 09:42:09.46|displayname=jecol|downvotes=0|id=655604|lastaccessdate=2020-04-05 10:23:08.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A) I love programming computers.&lt;/p&gt;
+
+&lt;p&gt;B) I've packed a lot of living into my life and love to meet interesting people and do interesting things.&lt;/p&gt;
+
+&lt;p&gt;C) I generally do not like Stack Exchange (too many copy-pasters, weenies, and rep whores).&lt;/p&gt;
+|accountid=16110811|creationdate=2019-08-20 00:21:48.367|displayname=w3Develops|downvotes=0|id=593229|lastaccessdate=2021-02-02 15:50:57.1|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=32967199|creationdate=2024-06-16 04:07:57.46|displayname=Eduardo Valenzuela|downvotes=0|id=1529668|lastaccessdate=2024-06-16 04:07:57.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22616704|creationdate=2021-10-10 14:58:02.623|displayname=KapilGahlot|downvotes=0|id=1083102|lastaccessdate=2021-10-10 15:39:52.04|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Ladorax chia sẻ &lt;a href="http://ladorax.com/cach-lam-trang-da/" rel="nofollow noreferrer"&gt;&lt;strong&gt;&lt;em&gt;cách làm trắng da tại nhà&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;
+&lt;br&gt;Địa chỉ: 124 Lương Trúc Đàm – P. Hiệp Tân – Q. Tân phú – TP. HCM
+&lt;br&gt;Email: cskh.andong@gmail.com
+&lt;br&gt;Điện thoại: (08) 3976 0686
+&lt;br&gt;Hotline: 0933 910 866&lt;/p&gt;
+|accountid=13306967|creationdate=2018-04-06 08:41:46|displayname=cachlamtrangda|downvotes=0|id=387849|lastaccessdate=2018-04-06 08:41:46|location=Vietnam|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=24039530|creationdate=2023-02-07 03:30:59.473|displayname=manoj |downvotes=0|id=1323090|lastaccessdate=2023-05-14 08:18:23.55|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer. Always learning.&lt;/p&gt;
+|accountid=4079813|creationdate=2025-01-03 14:39:04.77|displayname=Deimoks|downvotes=0|id=1670629|lastaccessdate=2025-01-03 15:08:04.587|location=Madrid, España|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=41319216|creationdate=2025-09-07 18:45:41.46|displayname=Ali Abzakh|downvotes=0|id=1806768|lastaccessdate=2025-09-07 18:45:41.46|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=22815658|creationdate=2022-03-29 20:45:41.03|displayname=Basil R Robinson|downvotes=0|id=1171651|lastaccessdate=2022-03-29 20:45:41.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software consultant, integration architect with companies like &lt;a href="http://www.bskyb.com" rel="nofollow"&gt;Bskyb&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Avid  &lt;a href="http://www.mulesoft.com" rel="nofollow"&gt;Mule Esb&lt;/a&gt; user with companies like &lt;a href="http://www.ricston.com" rel="nofollow"&gt;Ricston.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Blog:&lt;/strong&gt; &lt;a href="http://www.scalabilti.com" rel="nofollow"&gt;www.scalabilit.com&lt;/a&gt; &lt;/p&gt;
+|accountid=429182|creationdate=2023-08-01 16:09:10.603|displayname=Richard Donovan|downvotes=0|id=1395895|lastaccessdate=2023-08-01 16:09:10.603|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Self appointed Internationalization Specialist, author of &lt;a href="http://www.apptranslator.com" rel="nofollow noreferrer"&gt;appTranslator&lt;/a&gt;, which was once a great tool to translate the UI of your programs. No longer since I never took the necessary time to keep it up with recent frameworks...&lt;/p&gt;
+
+&lt;p&gt;Currently managing a great team that develops and operates &lt;a href="http://www.talk2m.com" rel="nofollow noreferrer"&gt;Talk2M&lt;/a&gt;: One of the largest OpenVPN setup worldwide (Yes sir!)&lt;/p&gt;
+|accountid=7193|creationdate=2009-11-11 09:17:41.733|displayname=Serge Wautier|downvotes=0|id=138782|lastaccessdate=2021-01-08 08:44:39.923|location=Belgium|reputation=101|upvotes=9|views=11|
+    aboutme=|accountid=43208170|creationdate=2025-08-03 10:59:19.83|displayname=Matias Scribe|downvotes=0|id=1791354|lastaccessdate=2025-08-03 10:59:19.83|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2920850|creationdate=2021-01-09 08:51:02.437|displayname=ZixMatrix|downvotes=0|id=919038|lastaccessdate=2021-01-09 08:51:02.437|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=34922806|creationdate=2026-01-10 21:20:21.56|displayname=Mike Tester|downvotes=0|id=1861746|lastaccessdate=2026-01-10 21:20:21.56|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=learner|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;a href="https://actuallyhc.com/" rel="nofollow noreferrer"&gt;Actually, Health Chat&lt;/a&gt; developed a free online platform for patients, caregivers, and health care staff  where they can discuss health-related stories and information based on personal experiences. All information is remain strictly confidential between members. We do not share the information with any other groups.&lt;/p&gt;
+|accountid=23148666|creationdate=2021-10-26 12:03:44.96|displayname=Christina William|downvotes=0|id=1090911|lastaccessdate=2021-11-02 12:27:27.853|location=United States|reputation=1|upvotes=0|views=5|

@@ -1,0 +1,65 @@
+Dataset: U_vs_U_C_missingrow_size4 [RIBLT chunkSize=50000 maxSymbols=3000000]
+
+=== SOURCE COST ===
+  CPU time      : 14698 ms
+  Heap growth   : 856885072 B
+  RSS growth    : 830611456 B
+
+=== VERIFIER COST ===
+  CPU time      : 13157 ms
+  Heap growth   : 733830896 B
+  RSS growth    : 705818624 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 59397822 B
+  Per-round breakdown:
+    Round 0: src→ver 800005 B, ver→src 1 B
+    Round 1: src→ver 800005 B, ver→src 1 B
+    Round 2: src→ver 800005 B, ver→src 1 B
+    Round 3: src→ver 800005 B, ver→src 1 B
+    Round 4: src→ver 800005 B, ver→src 1311701 B
+    Round 5: src→ver 54086092 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=|accountid=1848477|creationdate=2012-09-16 12:20:29.387|displayname=Uli Herrmann|downvotes=0|id=195896|lastaccessdate=2024-02-04 21:19:26.943|location=Europe/Berlin|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;&lt;a href="https://arienggoa.wixsite.com/arienggo" rel="nofollow noreferrer"&gt;enter link description here&lt;/a&gt;&lt;/p&gt;
+|accountid=1573411|creationdate=2015-03-19 20:04:35.577|displayname=ARIENGGO|downvotes=0|id=286980|lastaccessdate=2019-06-16 08:11:29.37|location=Probolinggo, Kota Probolinggo, Jawa Timur, Indonesia|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1313801|creationdate=2012-04-15 20:56:24.107|displayname=joschua011|downvotes=0|id=183545|lastaccessdate=2019-01-10 13:16:01.027|location=Austria|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Salesforce Marketing Cloud Expert and Senior Marketing Technology Architect at CloudKettle.&lt;/p&gt;
+
+&lt;p&gt;Subscribe to &lt;a href="https://mc.chat/" rel="nofollow noreferrer"&gt;mc.chat&lt;/a&gt; for my tips and best practices in working with Salesforce Marketing Cloud.&lt;/p&gt;
+
+&lt;p&gt;You can learn more about me at &lt;a href="http://www.linkedin.com/in/eliot" rel="nofollow noreferrer"&gt;linkedin.com/in/eliot&lt;/a&gt;.&lt;/p&gt;
+|accountid=2645087|creationdate=2016-09-06 01:04:50.65|displayname=Eliot Harper|downvotes=0|id=339562|lastaccessdate=2024-08-26 07:03:45.33|location=Australia|reputation=101|upvotes=1|views=3|
+    aboutme=&lt;p&gt;Solving other peoples problems for money
+ #SOreadytohelp&lt;/p&gt;
+|accountid=1164039|creationdate=2012-05-14 21:39:28.83|displayname=raam86|downvotes=21|id=185796|lastaccessdate=2020-03-08 19:43:58.823|location=Israel|reputation=1381|upvotes=117|views=189|
+    aboutme=&lt;p&gt;Its not a big deal.&lt;/p&gt;
+|accountid=83666|creationdate=2010-01-21 06:15:54.337|displayname=zapping|downvotes=0|id=142164|lastaccessdate=2025-05-29 19:05:44.627|location=Florida|reputation=237|upvotes=2|views=18|
+    aboutme=|accountid=482161|creationdate=2014-07-10 13:16:22.893|displayname=Rajan Kumar Tiwari|downvotes=0|id=265553|lastaccessdate=2014-07-10 13:16:22.893|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5211726|creationdate=2014-10-21 23:48:16.557|displayname=Agatheus|downvotes=0|id=273998|lastaccessdate=2014-10-24 21:55:15.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=168148|creationdate=2011-01-27 08:33:55.45|displayname=tomsseisums|downvotes=0|id=156384|lastaccessdate=2025-12-31 01:10:05.637|location=Riga, Latvia|reputation=171|upvotes=7|views=45|
+    aboutme=|accountid=143496|creationdate=2013-01-22 00:01:28.013|displayname=specializt|downvotes=0|id=208834|lastaccessdate=2020-10-22 13:32:36.72|location=somewhere over the rainbow|reputation=101|upvotes=0|views=10|
+    aboutme=|accountid=1156225|creationdate=2013-03-04 05:10:22.567|displayname=gtback|downvotes=0|id=214135|lastaccessdate=2024-11-23 05:18:07.87|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Senior .NET developer&lt;/p&gt;
+|accountid=2648698|creationdate=2016-11-30 14:32:45.66|displayname=Ivan|downvotes=0|id=345239|lastaccessdate=2017-10-10 13:46:06.25|location=Belgrade, Serbia|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1516983|creationdate=2013-03-19 08:18:02.083|displayname=o.schwab|downvotes=0|id=216000|lastaccessdate=2017-10-26 08:25:38.25|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3319108|creationdate=2013-09-18 08:58:59.107|displayname=user2790705|downvotes=0|id=234438|lastaccessdate=2022-08-25 12:26:32.173|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://www.brinkleydentalgroup.com/" rel="nofollow"&gt;Brampton dentists&lt;/a&gt; - Best dentists in Brampton, offering professional and affordable dental services. Call today to book your appointment at 905-840-8384!&lt;/p&gt;
+|accountid=4194931|creationdate=2014-03-19 08:03:01.417|displayname=user255774|downvotes=0|id=255774|lastaccessdate=2014-03-19 08:03:01.417|location=Toronto|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37161|creationdate=2011-09-11 08:10:03.97|displayname=Jim Hurne|downvotes=0|id=169038|lastaccessdate=2025-09-01 16:51:20.683|location=Pittsburgh, PA|reputation=101|upvotes=4|views=0|
+    aboutme=|accountid=7722875|creationdate=2016-04-07 21:49:55.777|displayname=agassaa|downvotes=0|id=321026|lastaccessdate=2017-04-26 07:09:59.833|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=7265715|creationdate=2016-11-25 09:25:35.64|displayname=Frank Revia|downvotes=0|id=344890|lastaccessdate=2021-03-30 03:42:16.207|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Software engineer with knowledge in several areas such as project management, electrical engineering, design, and others.&lt;/p&gt;
+|accountid=1902646|creationdate=2016-03-11 14:32:59.643|displayname=Vini.g.fer|downvotes=0|id=319071|lastaccessdate=2019-05-21 11:39:57.123|location=Porto Alegre, Brazil|reputation=101|upvotes=3|views=0|
+    aboutme=&lt;p&gt;Software developer based in Bergen, Norway. I mostly focus on iOS development and data engineering. Preferred technologies include Go, Swift and Python.&lt;/p&gt;
+|accountid=2001303|creationdate=2015-07-30 19:48:52.26|displayname=oyvindhauge|downvotes=0|id=300483|lastaccessdate=2021-10-01 18:05:53.893|location=Bergen, Norway|reputation=101|upvotes=4|views=0|
+    aboutme=|accountid=2217196|creationdate=2013-01-08 09:22:43.543|displayname=Malisa Page|downvotes=0|id=206614|lastaccessdate=2013-01-08 13:28:03.67|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_duprows_size4 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 137062 ms
+  Heap growth   : 8301068144 B
+  RSS growth    : 8206544896 B
+
+=== VERIFIER COST ===
+  CPU time      : 166201 ms
+  Heap growth   : 9076516752 B
+  RSS growth    : 8987922432 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 32930743 B
+  Per-round breakdown:
+    Round 0: src→ver 15681306 B, ver→src 17249433 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

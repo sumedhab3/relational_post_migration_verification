@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_trunc_size5 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 162380 ms
+  Heap growth   : 10985052560 B
+  RSS growth    : 10355339264 B
+
+=== VERIFIER COST ===
+  CPU time      : 159514 ms
+  Heap growth   : 12464078352 B
+  RSS growth    : 15901388800 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 1932192077 B
+  Per-round breakdown:
+    Round 0: src→ver 134217736 B, ver→src 15298784 B
+    Round 1: src→ver 1782675557 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

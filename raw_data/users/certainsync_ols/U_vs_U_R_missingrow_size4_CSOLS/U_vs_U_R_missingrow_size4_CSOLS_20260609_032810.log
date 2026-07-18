@@ -1,0 +1,54 @@
+Dataset: U_vs_U_R_missingrow_size4 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 23228.6 ms
+  Heap growth   : 8355789312 B
+  RSS growth    : 7914549248 B
+
+=== VERIFIER COST ===
+  CPU time      : 29329.8 ms
+  Heap growth   : 6072998400 B
+  RSS growth    : 6077726720 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1782279422 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1311701 B
+    Round 2: src→ver 47362694 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=|accountid=8260662|creationdate=2016-04-20 04:12:37.62|displayname=Divakar Upadhyay|downvotes=0|id=322400|lastaccessdate=2025-02-11 03:14:25.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Welcome to The Finch Farm Company. We genuinely hope you enjoy your experience shopping with us for your avian pet companions and avian pet supplies. Visit us for : &lt;a href="https://thefinchfarm.com/" rel="nofollow noreferrer"&gt;Exotic birds&lt;/a&gt;&lt;/p&gt;
+|accountid=20645807|creationdate=2021-02-06 09:32:22.967|displayname=The Finch Farm|downvotes=0|id=936828|lastaccessdate=2021-02-06 09:32:22.967|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2601087|creationdate=2013-10-27 08:11:50.093|displayname=Patrik Martinsson|downvotes=0|id=237982|lastaccessdate=2025-07-07 20:20:43.41|location=Sweden|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=22817569|creationdate=2021-09-22 20:10:59.407|displayname=Rick-415|downvotes=0|id=1074104|lastaccessdate=2021-09-22 20:10:59.407|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21704247|creationdate=2023-01-20 06:36:55.2|displayname=x5qrst|downvotes=0|id=1315336|lastaccessdate=2023-01-20 06:36:55.2|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=32775783|creationdate=2024-06-07 19:27:43.713|displayname=EsterAquino|downvotes=0|id=1524379|lastaccessdate=2024-06-07 19:27:43.713|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Enjoy learning new skills and the latest software trends in order to build software solutions.&lt;/p&gt;
+|accountid=18581546|creationdate=2020-08-05 16:35:17.74|displayname=Mark Read|downvotes=0|id=826855|lastaccessdate=2020-08-05 16:35:17.74|location=Derby, UK|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2828216|creationdate=2021-05-25 13:06:50.823|displayname=Arrakis_Surfer|downvotes=0|id=1005376|lastaccessdate=2021-05-25 19:02:47.857|location=Stockholm, Sweden|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=30560403|creationdate=2024-02-16 17:56:09.13|displayname=Rathod Darshna|downvotes=0|id=1469374|lastaccessdate=2024-02-16 17:56:09.13|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34534030|creationdate=2024-08-03 11:05:12.667|displayname=PREM SAGAR GUPTA|downvotes=0|id=1565702|lastaccessdate=2024-08-03 11:05:12.667|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14752985|creationdate=2018-11-14 21:52:19.587|displayname=Shashish Maurya|downvotes=0|id=417016|lastaccessdate=2018-12-13 04:47:43.847|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41509690|creationdate=2025-04-21 06:27:10.47|displayname=srinitata|downvotes=0|id=1736687|lastaccessdate=2025-04-21 06:27:10.47|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=21452359|creationdate=2021-08-03 14:46:23.717|displayname=สิทธิชัย กล้าหาญ|downvotes=0|id=1047179|lastaccessdate=2021-08-03 14:46:23.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Pythonist&lt;/p&gt;
+|accountid=19810096|creationdate=2020-10-31 17:35:05.59|displayname=Mukhtor Rasulov|downvotes=0|id=878386|lastaccessdate=2022-07-27 07:54:53.917|location=Uzbekistan|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=12373649|creationdate=2018-12-20 20:32:44.413|displayname=revi|downvotes=0|id=442675|lastaccessdate=2018-12-20 20:32:44.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16814635|creationdate=2022-05-08 16:51:53.46|displayname=Pablo pelotazos|downvotes=0|id=1191491|lastaccessdate=2022-05-08 16:51:53.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45075196|creationdate=2025-12-21 11:17:07.73|displayname=TrueCactus|downvotes=0|id=1853678|lastaccessdate=2025-12-21 17:49:30.59|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I’m interested in the intersection between visual art, good music and programming- and just creating stuff.
+Currently learning Full Stack MERN&lt;/p&gt;
+|accountid=22516189|creationdate=2025-09-22 17:49:17.11|displayname=BABEKIZULU|downvotes=0|id=1813185|lastaccessdate=2025-09-22 17:49:17.11|location=Nelson Mandela Bay, South Africa|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28408619|creationdate=2023-04-25 07:27:12.383|displayname=Rahul Kumar|downvotes=0|id=1358180|lastaccessdate=2023-04-25 07:27:12.383|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33257178|creationdate=2024-06-26 21:25:50.91|displayname=August Kat|downvotes=0|id=1538097|lastaccessdate=2024-06-26 21:25:50.91|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15903295|creationdate=2019-05-17 15:02:24.077|displayname=Gouirah Farid|downvotes=0|id=534835|lastaccessdate=2019-05-17 15:02:24.077|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,163 @@
+Dataset: U_vs_U_C_wrongval_size2 [RIBLT chunkSize=10000 maxSymbols=600000]
+
+=== SOURCE COST ===
+  CPU time      : 15530.9 ms
+  Heap growth   : 760724288 B
+  RSS growth    : 737591296 B
+
+=== VERIFIER COST ===
+  CPU time      : 15509.8 ms
+  Heap growth   : 759980256 B
+  RSS growth    : 734633984 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 7530791 B
+  Per-round breakdown:
+    Round 0: src→ver 240005 B, ver→src 1 B
+    Round 1: src→ver 240005 B, ver→src 1 B
+    Round 2: src→ver 240005 B, ver→src 1 B
+    Round 3: src→ver 240005 B, ver→src 1 B
+    Round 4: src→ver 240005 B, ver→src 131173 B
+    Round 5: src→ver 6199589 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=A self taught desktop &amp; web developer.  Formerly worked for Golf Digest developing point of sale and golf management software.  Now working for an accounting firm developing web software for clients.|accountid=35144|creationdate=2009-07-19 13:26:26.89|displayname=blah blah blah|downvotes=0|id=131674|lastaccessdate=2025-05-11 14:33:18.817|location=Aspinwall, PA|reputation=135|upvotes=2|views=52|
+    aboutme=|accountid=17532|creationdate=2010-05-21 14:33:53.787|displayname=blah blah blah|downvotes=0|id=147330|lastaccessdate=2020-05-21 21:11:12.637|location=Copenhagen, Denmark|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Dabbler in many fields, expert in few.&lt;/p&gt;
+|accountid=10864|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=20713|lastaccessdate=2020-10-05 00:50:52.13|location=|reputation=101|upvotes=11|views=60|
+    aboutme=&lt;p&gt;iOS and Android software engineer.&lt;/p&gt;
+|accountid=73357|creationdate=2010-04-01 02:30:50.61|displayname=blah blah blah|downvotes=0|id=145556|lastaccessdate=2024-11-26 13:32:24.247|location=Japan|reputation=101|upvotes=36|views=29|
+    aboutme=&lt;p&gt;Interested in almost everything :)&lt;/p&gt;
+
+&lt;p&gt;Good in asking rhetorical questions.&lt;/p&gt;
+|accountid=62791|creationdate=2010-05-25 13:58:39.227|displayname=blah blah blah|downvotes=0|id=147408|lastaccessdate=2023-03-04 14:09:18.08|location=Moscow, Russia|reputation=143|upvotes=1|views=44|
+    aboutme=&lt;p&gt;MSc Computer Science student&lt;/p&gt;
+|accountid=156542|creationdate=2010-06-27 07:12:24.807|displayname=blah blah blah|downvotes=0|id=148347|lastaccessdate=2010-07-16 01:48:25.32|location=New Zealand|reputation=101|upvotes=0|views=20|
+    aboutme=hey|accountid=46956|creationdate=2010-06-28 14:39:55.923|displayname=blah blah blah|downvotes=0|id=148375|lastaccessdate=2010-06-28 14:39:55.923|location=Montreal, Canada|reputation=101|upvotes=0|views=5|
+    aboutme=I'm a Staff Accountant at a regional hospital.&#x0d;
+&lt;br /&gt;&#x0d;
+&#x0d;
+Also found at &lt;a href="http://www.facebook.com/adamjryan" rel="nofollow"&gt;Facebook&lt;/a&gt;|accountid=53864|creationdate=2009-08-28 02:04:19.423|displayname=blah blah blah|downvotes=0|id=134994|lastaccessdate=2010-12-21 01:04:35.657|location=Kirksville, MO|reputation=101|upvotes=40|views=16|
+    aboutme=|accountid=187013|creationdate=2010-11-23 06:18:02.813|displayname=blah blah blah|downvotes=0|id=153779|lastaccessdate=2010-11-23 06:18:02.813|location=|reputation=101|upvotes=1|views=3|
+    aboutme=&lt;p&gt;I'm a continually-learning developer who is always looking at new ideas and trying new tools and techniques.&lt;/p&gt;
+
+&lt;p&gt;I work for Beanstream. My opinions are my own.&lt;/p&gt;
+|accountid=26450|creationdate=2009-08-22 01:41:23.943|displayname=blah blah blah|downvotes=26|id=134410|lastaccessdate=2023-03-28 17:21:05.497|location=Victoria, Canada|reputation=1211|upvotes=1486|views=232|
+    aboutme=My favourites:&#x0d;
+Ubuntu/ZFS&#x0d;
+Java/.NET&#x0d;
+Software Architecture|accountid=7606|creationdate=2009-09-16 07:20:59.417|displayname=blah blah blah|downvotes=0|id=148412|lastaccessdate=2019-03-31 20:26:03.98|location=Netherlands|reputation=339|upvotes=1|views=41|
+    aboutme=|accountid=161859|creationdate=2010-09-25 06:04:25.03|displayname=blah blah blah|downvotes=0|id=151699|lastaccessdate=2010-09-26 08:34:36.637|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=15853|creationdate=2010-09-05 22:21:42.127|displayname=blah blah blah|downvotes=0|id=150928|lastaccessdate=2015-01-21 15:57:11.403|location=Perkasie, PA, USA|reputation=111|upvotes=0|views=44|
+    aboutme=&lt;p&gt;Do you create anything, or just criticize others work and belittle their motivations?
+-- Steve Jobs&lt;/p&gt;
+|accountid=127853|creationdate=2010-08-05 15:05:05.4|displayname=blah blah blah|downvotes=0|id=149664|lastaccessdate=2019-07-10 07:56:30.817|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=97802|creationdate=2010-06-23 23:13:54.023|displayname=blah blah blah|downvotes=0|id=148232|lastaccessdate=2014-01-02 10:45:19.083|location=|reputation=101|upvotes=0|views=63|
+    aboutme=|accountid=150072|creationdate=2010-09-05 17:20:37.33|displayname=blah blah blah|downvotes=0|id=150923|lastaccessdate=2020-09-02 16:08:35.843|location=Ireland|reputation=141|upvotes=0|views=24|
+    aboutme=&lt;p&gt;Clearly a dragon. &lt;a href="http://my.pronoun.is/she" rel="nofollow noreferrer"&gt;http://my.pronoun.is/she&lt;/a&gt;&lt;/p&gt;
+|accountid=14960|creationdate=2010-08-15 20:05:10.59|displayname=blah blah blah|downvotes=0|id=150088|lastaccessdate=2025-12-15 09:26:58.307|location=Netherlands|reputation=101|upvotes=4|views=12|
+    aboutme=|accountid=10067|creationdate=2009-12-23 19:16:02.187|displayname=blah blah blah|downvotes=0|id=140907|lastaccessdate=2021-09-27 12:06:17.283|location=Columbus, OH|reputation=101|upvotes=3|views=6|
+    aboutme=&lt;p&gt;Currently am on a contract, building APIs for the Valuation Office Agency, transforming the way agents interact with the VOA.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Coursera certificate - &lt;strong&gt;Functional Programming Principles in Scala&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Coursera certificate - &lt;strong&gt;Functional Program Design in Scala&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Oracle Certified Associate&lt;/em&gt;, Java SE 7 Programmer&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Oracle Certified Professional&lt;/em&gt;, Java SE 7 Programmer II&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Oracle Certified Expert&lt;/em&gt;, Java EE6 Web Component Developer&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;&lt;a href="https://github.com/PeterPerhac" rel="nofollow noreferrer"&gt;github.com/PeterPerhac&lt;/a&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;h2&gt;July 2018 update:&lt;/h2&gt;
+
+&lt;p&gt;Books currently on my desk: (see my &lt;a href="https://www.goodreads.com/user/show/13889000-peter-perhac" rel="nofollow noreferrer"&gt;goodreads&lt;/a&gt; for up-to-date info)&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Functional and Reactive Domain Modeling&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Practical Vim&lt;/strong&gt;, 2nd Edition&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;(Great) books I parked (for now):&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Reactive Messaging Patterns with the Actor Model&lt;/strong&gt;: Applications and Integration in Scala and Akka&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functional Programming in Scala&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Learn You a Haskell&lt;/strong&gt; for Great Good&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A Practical Guide to Ubuntu Linux&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Domain-Driven Design&lt;/strong&gt;: Tackling Complexity in the Heart of Software&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Plan to look into:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Play framework&lt;/li&gt;
+&lt;li&gt;Linux administration&lt;/li&gt;
+&lt;li&gt;Dale Carnegie books (various)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Read cover-to-cover:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Advanced Scala with Cats&lt;/li&gt;
+&lt;li&gt;Clean Code&lt;/li&gt;
+&lt;li&gt;Release It! - Design and Deploy Production-Ready Software&lt;/li&gt;
+&lt;li&gt;The Phonix Project&lt;/li&gt;
+&lt;li&gt;Spring in Action (3rd edition)&lt;/li&gt;
+&lt;li&gt;Pragmatic Scala - Create Expressive, Concise, and Scalable Applications&lt;/li&gt;
+&lt;li&gt;UML distilled, 2nd edition&lt;/li&gt;
+&lt;li&gt;Pro C# 2010 and the .NET 4 Platform&lt;/li&gt;
+&lt;li&gt;The Art of Unit Testing: With Examples in C#&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Read selectively:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The Well-Grounded Java Developer&lt;/strong&gt; - Vital Techniques of Java 7 and polyglot programming&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Switch&lt;/strong&gt; - how to change things when change is hard&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Practical Unit Testing&lt;/strong&gt; with JUnit and Mockito&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Effective Java&lt;/strong&gt;, second edition&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Java Concurrency in Practice&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;hr/&gt;
+Nationality: Slovak&lt;/p&gt;
+|accountid=30014|creationdate=2009-12-07 22:47:35.42|displayname=blah blah blah|downvotes=0|id=140044|lastaccessdate=2024-11-08 09:53:08.36|location=Hove, United Kingdom|reputation=167|upvotes=27|views=112|
+    aboutme=|accountid=33073|creationdate=2009-08-17 23:02:31.453|displayname=blah blah blah|downvotes=0|id=133939|lastaccessdate=2010-02-14 19:12:45.27|location=|reputation=101|upvotes=3|views=3|
+    aboutme=&lt;p&gt;&lt;p&gt;A rabbi, a priest, and a minister walk into a bar.  The bartender asks what he can get them.&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;The minister says, "nothing for me, I don't drink."&lt;/p&gt;
+
+&lt;p&gt;The rabbi says, "nothing for me, I should be getting home to my wife."&lt;/p&gt;
+
+&lt;p&gt;The priest says, "nothing for me, I have to think up a punchline."&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;Why did the blond feed pizza to her dog?&lt;/p&gt;
+
+&lt;p&gt;Because blonds are stereotypically regarded as dim-witted, and feeding pizza to a dog is a foolish thing to do, barring some extenuating circumstances.&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;What's the difference between a leopard and the Prime Minister of Canada?&lt;/p&gt;
+
+&lt;p&gt;A lot of things.  For one, the Prime Minister of Canada is not, at present, a leopard.  In fact, he is not a jungle cat of any sort.  I'm fairly certain jungle cats can't hold political office in Canada, although I'm not really an expert on Canadian election law.&lt;/p&gt;
+
+&lt;p&gt;&lt;hr&gt;
+&lt;p&gt;How many StackOverflow users does it take to screw in a light bulb?&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;Hopefully one.  I mean, it's not particularly difficult to screw in a light bulb, right?&lt;/p&gt;
+|accountid=12214|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=123|id=23921|lastaccessdate=2010-02-19 12:48:57.557|location=Maryland|reputation=21830|upvotes=634|views=3960|

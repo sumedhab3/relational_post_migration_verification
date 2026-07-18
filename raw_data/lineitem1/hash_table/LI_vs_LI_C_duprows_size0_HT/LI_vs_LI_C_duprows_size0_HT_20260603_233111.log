@@ -1,0 +1,47 @@
+Dataset: LI_vs_LI_C_duprows_size0
+
+=== SOURCE COST ===
+  CPU time      : 56095.2 ms
+  Heap growth   : 7698644992 B
+  RSS growth    : 4120903680 B
+
+=== VERIFIER COST ===
+  CPU time      : 61258.1 ms
+  Heap growth   : 3490709504 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 2059403264 B
+  Per-round breakdown:
+    Round 0: src→ver 2059403264 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 600
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (600)
+    l_comment=nal ideas. final instr|l_commitdate=1995-12-22|l_discount=0.04|l_extendedprice=13195.00|l_linenumber=6|l_linestatus=O|l_orderkey=135|l_partkey=115000|l_quantity=13.00|l_receiptdate=1995-11-17|l_returnflag=N|l_shipdate=1995-11-12|l_shipinstruct=NONE                     |l_shipmode=FOB       |l_suppkey=2534|l_tax=0.02|
+    l_comment=usly final excuses boost slyly blithe|l_commitdate=1997-03-20|l_discount=0.06|l_extendedprice=84687.75|l_linenumber=2|l_linestatus=O|l_orderkey=484|l_partkey=31950|l_quantity=45.00|l_receiptdate=1997-04-19|l_returnflag=N|l_shipdate=1997-04-09|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=9460|l_tax=0.07|
+    l_comment= regular, regular ideas. even, bra|l_commitdate=1997-04-29|l_discount=0.07|l_extendedprice=1408.36|l_linenumber=1|l_linestatus=O|l_orderkey=583|l_partkey=144364|l_quantity=1.00|l_receiptdate=1997-06-28|l_returnflag=N|l_shipdate=1997-06-17|l_shipinstruct=NONE                     |l_shipmode=TRUCK     |l_suppkey=4365|l_tax=0.07|
+    l_comment=nal theodolites. deposits cajole s|l_commitdate=1993-12-13|l_discount=0.10|l_extendedprice=56695.60|l_linenumber=2|l_linestatus=F|l_orderkey=256|l_partkey=118399|l_quantity=40.00|l_receiptdate=1993-12-02|l_returnflag=A|l_shipdate=1993-11-30|l_shipinstruct=NONE                     |l_shipmode=FOB       |l_suppkey=3422|l_tax=0.01|
+    l_comment=y above the carefully final accounts|l_commitdate=1996-12-29|l_discount=0.05|l_extendedprice=59897.60|l_linenumber=3|l_linestatus=O|l_orderkey=357|l_partkey=164807|l_quantity=32.00|l_receiptdate=1997-02-14|l_returnflag=N|l_shipdate=1997-01-28|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=9840|l_tax=0.07|
+    l_comment= carefully express ins|l_commitdate=1995-09-02|l_discount=0.04|l_extendedprice=15594.66|l_linenumber=3|l_linestatus=O|l_orderkey=483|l_partkey=87745|l_quantity=9.00|l_receiptdate=1995-09-13|l_returnflag=N|l_shipdate=1995-09-10|l_shipinstruct=NONE                     |l_shipmode=AIR       |l_suppkey=254|l_tax=0.03|
+    l_comment=ts above the slyly regular requests x-ray q|l_commitdate=1994-11-30|l_discount=0.04|l_extendedprice=34718.84|l_linenumber=2|l_linestatus=F|l_orderkey=295|l_partkey=91344|l_quantity=26.00|l_receiptdate=1995-01-06|l_returnflag=R|l_shipdate=1994-12-13|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=8872|l_tax=0.03|
+    l_comment= the carefully regular |l_commitdate=1995-12-22|l_discount=0.06|l_extendedprice=13418.23|l_linenumber=3|l_linestatus=O|l_orderkey=35|l_partkey=120896|l_quantity=7.00|l_receiptdate=1996-01-29|l_returnflag=N|l_shipdate=1996-01-19|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=8433|l_tax=0.04|
+    l_comment=ove the final foxes detect slyly fluffily|l_commitdate=1994-02-05|l_discount=0.01|l_extendedprice=43972.25|l_linenumber=1|l_linestatus=F|l_orderkey=290|l_partkey=5351|l_quantity=35.00|l_receiptdate=1994-04-27|l_returnflag=R|l_shipdate=1994-04-01|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=352|l_tax=0.02|
+    l_comment=ts against the ironic, even theodolites eng|l_commitdate=1992-10-11|l_discount=0.08|l_extendedprice=42415.56|l_linenumber=3|l_linestatus=F|l_orderkey=549|l_partkey=65213|l_quantity=36.00|l_receiptdate=1992-09-12|l_returnflag=R|l_shipdate=1992-09-11|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=5214|l_tax=0.04|
+    l_comment= slyly ironic decoys abou|l_commitdate=1992-06-14|l_discount=0.04|l_extendedprice=31893.48|l_linenumber=3|l_linestatus=F|l_orderkey=130|l_partkey=11860|l_quantity=18.00|l_receiptdate=1992-07-29|l_returnflag=A|l_shipdate=1992-07-04|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=MAIL      |l_suppkey=1861|l_tax=0.08|
+    l_comment=out the blithely ironic deposits slee|l_commitdate=1993-12-17|l_discount=0.08|l_extendedprice=23303.25|l_linenumber=4|l_linestatus=F|l_orderkey=358|l_partkey=96557|l_quantity=15.00|l_receiptdate=1993-10-23|l_returnflag=A|l_shipdate=1993-10-04|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=1576|l_tax=0.08|
+    l_comment=le. deposits after the ideas nag unusual pa|l_commitdate=1996-03-23|l_discount=0.06|l_extendedprice=38702.16|l_linenumber=1|l_linestatus=O|l_orderkey=454|l_partkey=117595|l_quantity=24.00|l_receiptdate=1996-05-20|l_returnflag=N|l_shipdate=1996-04-26|l_shipinstruct=NONE                     |l_shipmode=TRUCK     |l_suppkey=5129|l_tax=0.01|
+    l_comment=carefully caref|l_commitdate=1998-03-20|l_discount=0.07|l_extendedprice=33562.98|l_linenumber=1|l_linestatus=O|l_orderkey=198|l_partkey=56061|l_quantity=33.00|l_receiptdate=1998-01-10|l_returnflag=N|l_shipdate=1998-01-05|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=TRUCK     |l_suppkey=6062|l_tax=0.02|
+    l_comment=refully blithely bold acco|l_commitdate=1993-08-27|l_discount=0.10|l_extendedprice=23231.84|l_linenumber=4|l_linestatus=F|l_orderkey=132|l_partkey=28082|l_quantity=23.00|l_receiptdate=1993-06-23|l_returnflag=A|l_shipdate=1993-06-16|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=5589|l_tax=0.00|
+    l_comment=the slyly ironic pinto beans. fi|l_commitdate=1993-11-18|l_discount=0.09|l_extendedprice=60375.42|l_linenumber=3|l_linestatus=F|l_orderkey=259|l_partkey=23514|l_quantity=42.00|l_receiptdate=1993-11-12|l_returnflag=R|l_shipdate=1993-10-20|l_shipinstruct=NONE                     |l_shipmode=TRUCK     |l_suppkey=3515|l_tax=0.00|
+    l_comment=uses across the blithe dependencies cajol|l_commitdate=1995-12-24|l_discount=0.07|l_extendedprice=28226.40|l_linenumber=2|l_linestatus=O|l_orderkey=227|l_partkey=174102|l_quantity=24.00|l_receiptdate=1996-02-12|l_returnflag=N|l_shipdate=1996-02-03|l_shipinstruct=COLLECT COD              |l_shipmode=SHIP      |l_suppkey=1654|l_tax=0.07|
+    l_comment= requests. final accounts x-ray beside the|l_commitdate=1998-07-06|l_discount=0.02|l_extendedprice=15295.20|l_linenumber=1|l_linestatus=O|l_orderkey=390|l_partkey=106523|l_quantity=10.00|l_receiptdate=1998-06-23|l_returnflag=N|l_shipdate=1998-05-26|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=9034|l_tax=0.05|
+    l_comment=special packages shall have to doze blit|l_commitdate=1993-06-07|l_discount=0.08|l_extendedprice=60410.63|l_linenumber=2|l_linestatus=F|l_orderkey=321|l_partkey=140433|l_quantity=41.00|l_receiptdate=1993-07-09|l_returnflag=R|l_shipdate=1993-06-21|l_shipinstruct=NONE                     |l_shipmode=REG AIR   |l_suppkey=5462|l_tax=0.07|
+    l_comment=s cajole. |l_commitdate=1998-04-22|l_discount=0.04|l_extendedprice=58841.42|l_linenumber=6|l_linestatus=O|l_orderkey=71|l_partkey=195635|l_quantity=34.00|l_receiptdate=1998-03-30|l_returnflag=N|l_shipdate=1998-03-05|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=674|l_tax=0.01|
+    l_comment=regular excuses-- fluffily ruthl|l_commitdate=1994-02-13|l_discount=0.07|l_extendedprice=82069.20|l_linenumber=3|l_linestatus=F|l_orderkey=258|l_partkey=161762|l_quantity=45.00|l_receiptdate=1994-03-30|l_returnflag=R|l_shipdate=1994-03-04|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=1763|l_tax=0.07|

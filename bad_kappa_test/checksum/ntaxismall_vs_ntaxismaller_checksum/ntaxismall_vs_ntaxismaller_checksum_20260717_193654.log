@@ -1,0 +1,43 @@
+Dataset: ntaxismall_vs_ntaxismaller [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 79.8508 ms
+  Heap growth   : 895968 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 80.6744 ms
+  Heap growth   : 10560 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 505 B
+  Per-round breakdown:
+    Round 0: src→ver 505 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 17
+  False negatives : 1000
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (17)
+    __CHECKSUM_MISMATCH__:dropoff_latitude
+    __CHECKSUM_MISMATCH__:dropoff_longitude
+    __CHECKSUM_MISMATCH__:extra
+    __CHECKSUM_MISMATCH__:fare_amount
+    __CHECKSUM_MISMATCH__:id
+    __CHECKSUM_MISMATCH__:passenger_count
+    __CHECKSUM_MISMATCH__:payment_type
+    __CHECKSUM_MISMATCH__:pickup_latitude
+    __CHECKSUM_MISMATCH__:pickup_longitude
+    __CHECKSUM_MISMATCH__:ratecodeid
+    __CHECKSUM_MISMATCH__:tip_amount
+    __CHECKSUM_MISMATCH__:tolls_amount
+    __CHECKSUM_MISMATCH__:total_amount
+    __CHECKSUM_MISMATCH__:tpep_dropoff_datetime
+    __CHECKSUM_MISMATCH__:tpep_pickup_datetime
+    __CHECKSUM_MISMATCH__:trip_distance
+    __CHECKSUM_MISMATCH__:vendorid

@@ -1,0 +1,75 @@
+Dataset: U_vs_U_C_missingrow_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13204.6 ms
+  Heap growth   : 779990368 B
+  RSS growth    : 785666048 B
+
+=== VERIFIER COST ===
+  CPU time      : 11415.3 ms
+  Heap growth   : 641960080 B
+  RSS growth    : 622460928 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 67203075 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1311700 B
+    Round 1: src→ver 52774395 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=|accountid=152198|creationdate=2016-12-01 16:12:08.78|displayname=Peteris|downvotes=5|id=345315|lastaccessdate=2023-06-09 15:32:08.683|location=Riga, Latvia|reputation=99|upvotes=110|views=1|
+    aboutme=|accountid=1380097|creationdate=2012-10-30 20:31:42.16|displayname=Laian Alsabbagh|downvotes=0|id=200786|lastaccessdate=2012-10-31 16:35:15.227|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;h3&gt;Stats:&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Freelance Web Developer &lt;/li&gt;
+&lt;li&gt;&lt;a href="http://teamtreehouse.com" rel="nofollow"&gt;Team Treehouse&lt;/a&gt; Community Moderator&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;My Open Source Contributions&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/zurb/foundation-sites" rel="nofollow"&gt;Zurb Foundation Sites&lt;/a&gt;&lt;/strong&gt; &lt;a href="https://github.com/zurb/foundation-sites/commits?author=colin-marshall" rel="nofollow"&gt;(My Commits)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/olefredrik/FoundationPress/" rel="nofollow"&gt;FoundationPress WordPress Starter Theme&lt;/a&gt;&lt;/strong&gt; &lt;a href="https://github.com/olefredrik/FoundationPress/commits?author=colin-marshall" rel="nofollow"&gt;(My Commits)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=3272997|creationdate=2015-12-09 08:40:51.26|displayname=Colin Marshall|downvotes=0|id=310951|lastaccessdate=2016-05-21 04:09:46.13|location=Missoula, MT|reputation=101|upvotes=18|views=0|
+    aboutme=|accountid=2244673|creationdate=2014-02-22 16:39:35.907|displayname=user1978335|downvotes=0|id=253132|lastaccessdate=2015-06-27 00:04:29.817|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1270919|creationdate=2012-02-24 18:29:04.193|displayname=Brad Andrews|downvotes=0|id=179568|lastaccessdate=2018-12-31 12:34:35.36|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=50535|creationdate=2009-09-14 17:42:43.037|displayname=Chris Thompson|downvotes=0|id=135856|lastaccessdate=2025-10-27 15:32:51.233|location=Nashville, TN|reputation=326|upvotes=1|views=79|
+    aboutme=&lt;p&gt;Android Developer since 2012&lt;BR&gt; 
+From Taipei , Taiwan&lt;/p&gt;
+|accountid=1326139|creationdate=2013-10-05 10:09:46.083|displayname=Nevin Chen|downvotes=0|id=235979|lastaccessdate=2019-08-15 11:26:53.687|location=taipei|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=4414420|creationdate=2014-05-02 14:21:33.553|displayname=user77235|downvotes=0|id=259893|lastaccessdate=2014-05-02 15:33:48.637|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Life:&lt;br&gt;
+I am happily married and we have a wonderful baby girl.&lt;br&gt;
+School:&lt;br&gt;
+I have a BS in Physics with a minor in Computer Science.&lt;br&gt;
+Work:&lt;br&gt;
+I am a Software Engineer for Orbit Logic Inc.&lt;br&gt;&lt;/p&gt;
+|accountid=505072|creationdate=2010-07-30 19:45:15.477|displayname=Jack|downvotes=0|id=149310|lastaccessdate=2010-08-23 17:13:32.98|location=Maryland|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=2479189|creationdate=2013-04-08 08:55:48.91|displayname=John Nguyen|downvotes=0|id=218433|lastaccessdate=2015-10-22 19:07:19.94|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I am a designer, developer, and problem solver. I make websites and stuff. I work with brazen startups, modest individuals, earnest small business, and everyone in between. I care as much about how things look as how they work. I enjoy writing and teaching what I know. The best part about my job is constantly learning new things.&lt;/p&gt;
+|accountid=797552|creationdate=2016-03-26 17:00:54.58|displayname=emersonthis|downvotes=0|id=320105|lastaccessdate=2023-08-28 02:06:56.72|location=Portland, OR, United States|reputation=101|upvotes=3|views=0|
+    aboutme=&lt;p&gt;Lead engineer at Induxive
+&lt;a href="http://induxive.com" rel="nofollow noreferrer"&gt;http://induxive.com&lt;/a&gt;&lt;/p&gt;
+|accountid=67775|creationdate=2011-11-25 09:18:40.797|displayname=Chris Harrison|downvotes=0|id=173391|lastaccessdate=2024-08-08 20:44:03.123|location=Exeter, United Kingdom|reputation=101|upvotes=2|views=44|
+    aboutme=&lt;p&gt;Meticulous and curious (INTP personality) &lt;em&gt;full stack developer&lt;/em&gt; who wishes to improve processes, produce efficient and ergonomic deliverables, and make the life of users better. Regularly questions himself and explores the unknown to find original solutions.&lt;/p&gt;
+|accountid=1297852|creationdate=2013-03-30 11:39:50.5|displayname=Diti|downvotes=1|id=217323|lastaccessdate=2025-02-07 10:46:18.047|location=Paris, France|reputation=101|upvotes=1|views=23|
+    aboutme=&lt;p&gt;I Guy who loves javascript&lt;/p&gt;
+|accountid=2001546|creationdate=2013-01-24 17:27:38.887|displayname=SuperKael|downvotes=0|id=209117|lastaccessdate=2020-03-17 02:55:50.067|location=Georgia|reputation=1|upvotes=0|views=40|
+    aboutme=&lt;p&gt;Graduate student in cryptology.&lt;/p&gt;
+|accountid=3794540|creationdate=2014-03-20 18:59:29.717|displayname=fkraiem|downvotes=0|id=255965|lastaccessdate=2019-11-10 20:12:58.47|location=Sendai, Japan|reputation=301|upvotes=5|views=13|
+    aboutme=|accountid=517207|creationdate=2014-04-07 05:29:25.26|displayname=Evgeniy Generalov|downvotes=0|id=257940|lastaccessdate=2019-03-20 14:13:09.85|location=Minsk, Belarus|reputation=101|upvotes=1|views=3|
+    aboutme=|accountid=2840842|creationdate=2015-06-01 16:34:28.47|displayname=Chang Mad|downvotes=0|id=295038|lastaccessdate=2015-06-01 16:34:28.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6024462|creationdate=2015-03-30 16:28:07.037|displayname=Seth Wolter|downvotes=0|id=287709|lastaccessdate=2015-03-30 17:35:21.25|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1588338|creationdate=2014-02-12 04:03:38.61|displayname=theMayer|downvotes=0|id=251689|lastaccessdate=2024-12-19 17:41:30.08|location=|reputation=927|upvotes=14|views=110|
+    aboutme=|accountid=69261|creationdate=2011-03-23 00:45:09.33|displayname=Aaron Newton|downvotes=0|id=159180|lastaccessdate=2022-06-12 04:31:29.117|location=Sydney, Australia|reputation=101|upvotes=5|views=37|
+    aboutme=|accountid=1418065|creationdate=2012-04-19 09:55:43.5|displayname=chris6523|downvotes=0|id=183843|lastaccessdate=2017-07-21 10:41:25.553|location=|reputation=101|upvotes=0|views=1|

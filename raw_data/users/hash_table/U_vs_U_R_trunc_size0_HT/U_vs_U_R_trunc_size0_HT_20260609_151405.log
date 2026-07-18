@@ -1,0 +1,51 @@
+Dataset: U_vs_U_R_trunc_size0
+
+=== SOURCE COST ===
+  CPU time      : 14187 ms
+  Heap growth   : 736367904 B
+  RSS growth    : 741138432 B
+
+=== VERIFIER COST ===
+  CPU time      : 14535.8 ms
+  Heap growth   : 701839024 B
+  RSS growth    : 750256128 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19720574 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1284 B
+    Round 1: src→ver 43822 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 320
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (320)
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=Kaw|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32331789|creationdate=2024-08-01 15:56:56.033|displayname=Rau|downvotes=0|id=1564537|lastaccessdate=2024-08-01 15:56:56.033|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44358098|creationdate=2025-10-19 06:50:24.617|displayname=see|downvotes=0|id=1823515|lastaccessdate=2025-11-02 13:51:40.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Plumbing installations are categorized into underground rough-in, aboveground rough-in phases, and the finishing phase. &lt;a href="https://profixersdubai.com/plumbing-repair/" rel="nofollow noreferrer"&gt;Professional Plumbers Dubai&lt;/a&gt; The underground rough-in phase requires the plumbing company to locate the plumbing systems that connect the building systems to the public systems. The majority of the plumbing installations are done at the aboveground rough-in phase. These installations include showers, bathtubs, and water line installation. &lt;a href="https://profixersdubai.com/water-heater-repair/" rel="nofollow noreferrer"&gt;Water Heater Repair Dubai&lt;/a&gt; The finishing phase involves checking leakages on appliances and fixtures. Replacement is done for damaged pipes.&lt;/p&gt;
+|accountid=25560601|creationdate=2024-07-11 08:04:02.813|displayname=pro|downvotes=0|id=1549007|lastaccessdate=2024-07-11 08:04:02.813|location=Dubai|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19896793|creationdate=2026-01-29 10:03:45.237|displayname=far|downvotes=0|id=1869590|lastaccessdate=2026-01-29 10:03:45.237|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41715274|creationdate=2025-05-01 01:32:39.853|displayname=Kam|downvotes=0|id=1741454|lastaccessdate=2025-05-01 01:32:39.853|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=32967199|creationdate=2024-06-16 04:07:57.46|displayname=Edu|downvotes=0|id=1529668|lastaccessdate=2024-06-16 04:07:57.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38707898|creationdate=2024-12-23 23:30:01.287|displayname=Pat|downvotes=0|id=1664030|lastaccessdate=2024-12-23 23:30:01.287|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41575542|creationdate=2025-04-23 17:27:57.38|displayname=has|downvotes=0|id=1737977|lastaccessdate=2025-04-23 17:27:57.38|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24842726|creationdate=2026-03-05 11:44:03.263|displayname=Rup|downvotes=0|id=1882516|lastaccessdate=2026-03-06 03:34:29.043|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Encuentra las Mejores Propiedades de Alquiler en Málaga con Flexsirent.com | Proceso de Arrendamiento Sin Complicaciones y Hogar Ideal en Zonas Prime&lt;/p&gt;
+|accountid=41130406|creationdate=2025-04-05 16:48:50.45|displayname=fle|downvotes=0|id=1729215|lastaccessdate=2025-04-05 17:13:48.483|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=23031775|creationdate=2024-12-12 10:36:44.017|displayname=one|downvotes=0|id=1656400|lastaccessdate=2025-08-20 22:57:39.357|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=30205397|creationdate=2023-12-23 18:50:21.553|displayname=Fai|downvotes=0|id=1449828|lastaccessdate=2023-12-24 11:38:31.627|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Elite Proteins brings you the best protein powders and bodybuilding supplements to support muscle growth, and powerful performance—naturally.&lt;/p&gt;
+|accountid=44900817|creationdate=2025-12-05 04:56:54.603|displayname=Eli|downvotes=0|id=1845477|lastaccessdate=2025-12-05 05:12:13.493|location=Delhi|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30868760|creationdate=2024-03-20 18:12:39.18|displayname=Met|downvotes=0|id=1484709|lastaccessdate=2024-03-20 18:12:39.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38025702|creationdate=2024-11-30 05:47:32.653|displayname=3ss|downvotes=0|id=1648104|lastaccessdate=2024-11-30 06:39:01.533|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=28943505|creationdate=2023-07-05 08:22:49.297|displayname=Riy|downvotes=0|id=1385659|lastaccessdate=2023-07-26 04:41:22.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29463215|creationdate=2023-09-17 03:03:12.053|displayname=tie|downvotes=0|id=1412524|lastaccessdate=2023-09-17 03:03:12.053|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13972243|creationdate=2023-09-06 13:16:06.36|displayname=Har|downvotes=0|id=1408744|lastaccessdate=2023-10-31 19:34:55.533|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27830827|creationdate=2023-02-20 08:42:03.133|displayname=Mus|downvotes=0|id=1329499|lastaccessdate=2023-02-20 08:42:03.133|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28785165|creationdate=2023-10-04 07:46:28.113|displayname=Gre|downvotes=0|id=1418872|lastaccessdate=2023-10-04 07:46:28.113|location=|reputation=1|upvotes=0|views=0|

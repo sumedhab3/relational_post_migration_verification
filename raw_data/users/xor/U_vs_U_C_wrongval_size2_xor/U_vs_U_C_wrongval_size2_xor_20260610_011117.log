@@ -1,0 +1,84 @@
+Dataset: U_vs_U_C_wrongval_size2 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 11980.2 ms
+  Heap growth   : 781042528 B
+  RSS growth    : 778014720 B
+
+=== VERIFIER COST ===
+  CPU time      : 12320.9 ms
+  Heap growth   : 778878656 B
+  RSS growth    : 756707328 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 10076587 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 6043009 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32645
+  False negatives : 0
+  False positives : 147
+  Negative predictive value       : 100.0%
+  Specificity          : 99.6%
+
+  Differing rows (32645)
+    aboutme=|accountid=6961|creationdate=2010-03-30 20:49:34.647|displayname=blah blah blah|downvotes=0|id=145478|lastaccessdate=2010-09-09 19:41:18.67|location=|reputation=101|upvotes=9|views=2|
+    aboutme=&lt;p&gt;I work at &lt;a href="http://www.twitter.com/jobs" rel="nofollow"&gt;Twitter&lt;/a&gt;, formerly &lt;a href="http://www.tweetdeck.com" rel="nofollow"&gt;TweetDeck&lt;/a&gt;. I've been known to dabble in distributed systems.&lt;/p&gt;
+
+&lt;p&gt;I'm &lt;a href="http://twitter.com/rlotun" rel="nofollow"&gt;@rlotun&lt;/a&gt; on Twitter.&lt;/p&gt;
+|accountid=30832|creationdate=2010-03-30 21:37:16.92|displayname=blah blah blah|downvotes=0|id=145480|lastaccessdate=2010-12-22 11:52:59.46|location=San Francisco, CA|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=115944|creationdate=2010-03-30 23:31:00.347|displayname=blah blah blah|downvotes=0|id=145484|lastaccessdate=2018-09-24 09:53:09.7|location=|reputation=111|upvotes=2|views=47|
+    aboutme=|accountid=40322|creationdate=2010-03-30 23:46:55.987|displayname=blah blah blah|downvotes=0|id=145485|lastaccessdate=2016-02-20 22:19:21.477|location=Orlando, FL|reputation=121|upvotes=1|views=50|
+    aboutme=What can I say?  I look good in orange skin and green hair.....|accountid=23334|creationdate=2010-03-31 00:42:48.66|displayname=blah blah blah|downvotes=0|id=145486|lastaccessdate=2020-08-24 15:48:36.68|location=Naperville, IL|reputation=101|upvotes=1|views=1|
+    aboutme=&lt;p&gt;Hi, my name is Dave.  I am a Unix System Administrator and hobbyist programmer.  Listed below are a few subjects I am familiar with...&lt;/p&gt;
+
+&lt;p&gt;Operating Systems:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Linux &lt;/li&gt;
+&lt;li&gt;AIX&lt;/li&gt;
+&lt;li&gt;Solaris &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Programming Languages:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;C++ &lt;/li&gt;
+&lt;li&gt;Ruby&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=116565|creationdate=2010-03-31 01:08:11.733|displayname=blah blah blah|downvotes=0|id=145487|lastaccessdate=2011-11-22 03:06:12.2|location=Bellevue, WA|reputation=203|upvotes=5|views=42|
+    aboutme=Well I'm a PC geek that's trying to get more advanced skill then how to run around windows blindfolded|accountid=93141|creationdate=2010-03-31 01:29:21.817|displayname=blah blah blah|downvotes=0|id=145488|lastaccessdate=2020-05-02 03:00:10.233|location=Canada|reputation=29|upvotes=0|views=51|
+    aboutme=|accountid=113819|creationdate=2010-03-31 02:21:24.897|displayname=blah blah blah|downvotes=0|id=145489|lastaccessdate=2025-10-28 18:11:43.507|location=|reputation=163|upvotes=8|views=52|
+    aboutme=|accountid=116578|creationdate=2010-03-31 02:39:04.51|displayname=blah blah blah|downvotes=0|id=145490|lastaccessdate=2021-11-11 19:44:29.327|location=Chile|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I enjoy coding like an excellent beer. My particular passion and experience lies in the realm of modeling and code generation. In the late 80s and early 90s, I was involved in early modeling and code generation tools that reached the marketplace, including a tool that modeled FORTRAN programs and generated FORTRAN for parallel supercomputer architectures, and a tool that managed Shlaer-Mellor models and generated C++ code. Over the years, I have applied Shlaer-Mellor, UML, and custom modeling and various code generation techniques to greatly benefit the development of enterprise applications.&lt;/p&gt;
+
+&lt;p&gt;My current passion and endeavor is to foster the evolution of model oriented development.  In particular, I am passionate about evolving the Mo+ model oriented programming language and related model driven development tools, with as much community input as possible to achieve higher levels in the ability to create and maintain code. The open source site is at moplus.codeplex.com, and the Mo+ membership site is at modelorientedplus.com.&lt;/p&gt;
+|accountid=116576|creationdate=2010-03-31 03:08:37.623|displayname=blah blah blah|downvotes=1|id=145492|lastaccessdate=2017-11-09 22:06:58.763|location=Seattle, WA|reputation=410|upvotes=78|views=99|
+    aboutme=|accountid=90052|creationdate=2010-03-31 06:00:47.597|displayname=blah blah blah|downvotes=8|id=145495|lastaccessdate=2025-01-25 16:48:56.497|location=Paris, France|reputation=704|upvotes=95|views=153|
+    aboutme=&lt;p&gt;JSONModel: &lt;a href="https://github.com/icanzilb/JSONModel" rel="nofollow noreferrer"&gt;https://github.com/icanzilb/JSONModel&lt;/a&gt; &lt;br/&gt;
+TaskQueue: &lt;a href="https://github.com/icanzilb/TaskQueue" rel="nofollow noreferrer"&gt;https://github.com/icanzilb/TaskQueue&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Tutorials: &lt;a href="http://www.raywenderlich.com/u/icanzilb" rel="nofollow noreferrer"&gt;http://www.raywenderlich.com/u/icanzilb&lt;/a&gt;&lt;br/&gt;
+Blog: &lt;a href="http://www.touch-code-magazine.com" rel="nofollow noreferrer"&gt;http://www.touch-code-magazine.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://twitter.com/icanzilb" rel="nofollow noreferrer"&gt;https://twitter.com/icanzilb&lt;/a&gt;&lt;/p&gt;
+|accountid=72068|creationdate=2010-03-31 06:35:55.58|displayname=blah blah blah|downvotes=0|id=145496|lastaccessdate=2016-04-19 16:04:05.567|location=Europe|reputation=153|upvotes=0|views=37|
+    aboutme=Not null|accountid=1157|creationdate=2010-03-31 06:49:26.92|displayname=blah blah blah|downvotes=0|id=145497|lastaccessdate=2015-01-06 18:18:45.023|location=Seattle, WA|reputation=311|upvotes=0|views=72|
+    aboutme=|accountid=6559|creationdate=2010-03-31 06:57:42.127|displayname=blah blah blah|downvotes=0|id=145499|lastaccessdate=2010-03-31 06:57:42.127|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;a Public Sector Keyboard Jockey in cowboy land&lt;/p&gt;
+|accountid=67222|creationdate=2010-04-02 01:42:44.967|displayname=blah blah blah|downvotes=0|id=145663|lastaccessdate=2023-04-11 17:33:19.47|location=Texas|reputation=101|upvotes=2|views=3|
+    aboutme=third continent and counting...|accountid=105460|creationdate=2010-04-02 02:22:56.587|displayname=blah blah blah|downvotes=0|id=145664|lastaccessdate=2023-04-19 23:45:25.763|location=Brookline, MA|reputation=411|upvotes=1|views=37|
+    aboutme=&lt;p&gt;email: george.polevoy@gmail.com&lt;br&gt;
+blog: &lt;a href="http://few-lines-of-code.blogspot.com/" rel="nofollow noreferrer"&gt;http://few-lines-of-code.blogspot.com/&lt;/a&gt;&lt;br&gt;
+open source: &lt;a href="https://github.com/george-polevoy/JumboExcel" rel="nofollow noreferrer"&gt;JumboExcel&lt;/a&gt; project.  &lt;/p&gt;
+
+&lt;p&gt;C# developer, interested in Strategic Design, Continuous Integration and server application performance.&lt;/p&gt;
+|accountid=59254|creationdate=2010-03-31 07:00:46.8|displayname=blah blah blah|downvotes=0|id=145500|lastaccessdate=2018-06-28 15:27:47.087|location=Moscow, Russia|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;Developer&lt;/p&gt;
+|accountid=59405|creationdate=2010-03-31 07:14:01.947|displayname=blah blah blah|downvotes=1|id=145502|lastaccessdate=2011-06-08 20:16:53.843|location=Bangalore, India|reputation=101|upvotes=1|views=2|
+    aboutme=|accountid=57525|creationdate=2010-03-31 07:44:26.04|displayname=blah blah blah|downvotes=2|id=145504|lastaccessdate=2022-03-25 13:34:06.257|location=Queens, NY, United States|reputation=1730|upvotes=133|views=189|
+    aboutme=|accountid=62772|creationdate=2010-03-31 09:20:22.377|displayname=blah blah blah|downvotes=0|id=145506|lastaccessdate=2021-06-16 12:02:56.413|location=London, United Kingdom|reputation=101|upvotes=2|views=0|
+    aboutme=|accountid=19118|creationdate=2010-03-31 09:21:40.453|displayname=blah blah blah|downvotes=0|id=145507|lastaccessdate=2025-08-15 07:17:11.03|location=Essen, Germany|reputation=329|upvotes=6|views=40|

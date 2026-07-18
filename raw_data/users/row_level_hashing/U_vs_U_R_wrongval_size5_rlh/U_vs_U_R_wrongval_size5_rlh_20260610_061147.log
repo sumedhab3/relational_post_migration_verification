@@ -1,0 +1,53 @@
+Dataset: U_vs_U_R_wrongval_size5 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13219.3 ms
+  Heap growth   : 1070751840 B
+  RSS growth    : 1106259968 B
+
+=== VERIFIER COST ===
+  CPU time      : 13264.2 ms
+  Heap growth   : 977416432 B
+  RSS growth    : 828276736 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 159199784 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 3935092 B
+    Round 1: src→ver 142147712 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=|accountid=29041571|creationdate=2024-06-22 00:19:16.983|displayname=blah blah blah|downvotes=0|id=1534260|lastaccessdate=2025-02-20 11:43:08.597|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14487536|creationdate=2020-05-10 12:36:55.943|displayname=blah blah blah|downvotes=0|id=768631|lastaccessdate=2020-05-10 12:36:55.943|location=Turin, Italy|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=184908|creationdate=2010-09-16 16:44:00.55|displayname=blah blah blah|downvotes=0|id=151362|lastaccessdate=2025-01-24 06:59:09.76|location=Seattle, WA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=17420134|creationdate=2021-03-31 07:17:30.34|displayname=blah blah blah|downvotes=0|id=971149|lastaccessdate=2021-06-28 13:04:09.423|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=18590433|creationdate=2020-08-26 11:50:54.077|displayname=blah blah blah|downvotes=0|id=839139|lastaccessdate=2020-09-02 11:30:00.163|location=Pakistan Town, Rawalpindi, Pakistan|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42723478|creationdate=2025-06-25 15:49:59.01|displayname=blah blah blah|downvotes=0|id=1771615|lastaccessdate=2025-06-25 15:49:59.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19380025|creationdate=2020-08-26 16:20:11.147|displayname=blah blah blah|downvotes=0|id=839294|lastaccessdate=2020-08-28 04:13:45.2|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1896627|creationdate=2012-10-05 06:05:08.117|displayname=blah blah blah|downvotes=0|id=197619|lastaccessdate=2012-10-15 19:54:11.6|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24125588|creationdate=2022-02-01 20:00:28.223|displayname=blah blah blah|downvotes=0|id=1139964|lastaccessdate=2022-02-01 20:00:28.223|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7644937|creationdate=2025-09-09 21:36:14.983|displayname=blah blah blah|downvotes=0|id=1807751|lastaccessdate=2025-09-24 20:01:45.477|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=19863536|creationdate=2020-11-07 20:33:34.41|displayname=blah blah blah|downvotes=0|id=882480|lastaccessdate=2020-11-07 20:33:34.41|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Munich based developer, 25 yrs old. Learning about webscraping at the moment. Always happy to meet developers in this area or others to have an exchange :)&lt;/p&gt;
+|accountid=15683942|creationdate=2020-09-09 11:03:05.733|displayname=blah blah blah|downvotes=0|id=846906|lastaccessdate=2020-09-09 11:03:05.733|location=München, Deutschland|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=42234248|creationdate=2025-05-28 03:23:46.38|displayname=blah blah blah|downvotes=0|id=1758222|lastaccessdate=2025-05-28 03:23:46.38|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6689185|creationdate=2016-06-21 08:22:58.617|displayname=blah blah blah|downvotes=0|id=333290|lastaccessdate=2022-01-12 09:47:02.967|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20428776|creationdate=2021-01-12 23:40:56.667|displayname=blah blah blah|downvotes=0|id=921279|lastaccessdate=2021-01-27 15:27:28.903|location=|reputation=1|upvotes=0|views=37|
+    aboutme=|accountid=30655246|creationdate=2024-02-29 06:20:42.387|displayname=blah blah blah|downvotes=0|id=1475316|lastaccessdate=2024-02-29 06:20:42.387|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29422145|creationdate=2023-09-12 11:15:38.073|displayname=blah blah blah|downvotes=0|id=1410739|lastaccessdate=2023-09-12 11:15:38.073|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A full stack web developer.&lt;/p&gt;
+&lt;p&gt;Professional experience with PHP and Laravel.&lt;/p&gt;
+&lt;p&gt;Aspiring to be a constant learner.&lt;/p&gt;
+|accountid=22368754|creationdate=2023-06-05 18:43:54.263|displayname=blah blah blah|downvotes=0|id=1374531|lastaccessdate=2023-06-05 18:43:54.263|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;I dabble with both Biology and Computer Science. Unfortunately that makes me a jack of both trades and a master of none. I try my best to adhere to the goals of StackOverflow and ask good quality questions. Please don't be a self-righteous prick if you don't like my question; kindly help me improve it.&lt;/p&gt;
+|accountid=7770650|creationdate=2016-05-25 15:15:46.67|displayname=blah blah blah|downvotes=0|id=329564|lastaccessdate=2024-05-19 13:49:30.653|location=Boston, MA, United States|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16688764|creationdate=2019-09-13 07:07:19.057|displayname=blah blah blah|downvotes=0|id=609323|lastaccessdate=2019-09-13 07:07:19.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3245278|creationdate=2019-01-03 09:40:44.717|displayname=blah blah blah|downvotes=0|id=448855|lastaccessdate=2019-01-03 09:40:44.717|location=|reputation=1|upvotes=0|views=0|

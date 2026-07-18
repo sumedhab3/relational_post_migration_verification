@@ -1,0 +1,65 @@
+Dataset: U_vs_U_C_trunc_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17152.8 ms
+  Heap growth   : 1819488 B
+  RSS growth    : 5894144 B
+
+=== VERIFIER COST ===
+  CPU time      : 15815 ms
+  Heap growth   : 506832 B
+  RSS growth    : 966656 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419208 B
+  Per-round breakdown:
+    Round 0: src→ver 419208 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 244
+  False negatives : 26
+  False positives : 60
+  Negative predictive value       : 90.4%
+  Specificity          : 80.3%
+
+  Differing rows (270)
+    aboutme=|accountid=269|creationdate=2009-06-27 00:00:00|displayname=Wedge|downvotes=3|id=332|lastaccessdate=2024-05-09 01:18:11.35|location=Seattle, WA|reputation=373|upvotes=21|views=121|
+    aboutme=&lt;p&gt;Professional and hobbyist developer&lt;/p&gt;
+|accountid=285|creationdate=2009-06-27 00:00:00|displayname=Dinah|downvotes=2|id=356|lastaccessdate=2022-06-09 14:42:29.303|location=North Carolina|reputation=835|upvotes=44|views=176|
+    aboutme=&lt;p&gt;I'm both a Mac and Windows user. I like programming web applications. My languages of choice are Python, Javascript and C#.&lt;/p&gt;
+|accountid=45|creationdate=2009-06-27 00:00:00|displayname=doekman|downvotes=0|id=56|lastaccessdate=2025-01-06 07:30:32.937|location=Groningen, Netherlands|reputation=209|upvotes=8|views=64|
+    aboutme=Software Developer at Negative predictive value Estimating and Graduate Student at Washington State University Vancouver|accountid=257|creationdate=2009-06-27 00:00:00|displayname=Joseph Sturtevant|downvotes=0|id=317|lastaccessdate=2016-04-20 02:51:10.617|location=Vancouver, WA|reputation=101|upvotes=1|views=5|
+    aboutme=&lt;p&gt;&lt;em&gt;Bonum, Veritas, Pulcher, Techne.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Living. Loving. Forgiving. Never giving up...&lt;/em&gt;&lt;/p&gt;
+|accountid=58|creationdate=2009-06-27 00:00:00|displayname=Dillie-O|downvotes=1|id=71|lastaccessdate=2020-01-20 23:20:52.53|location=Fife Heights, WA|reputation=1647|upvotes=80|views=199|
+    aboutme=&lt;p&gt;The desire to attempt the impossible is a key trait of most great programmers.&lt;/p&gt;
+|accountid=96|creationdate=2009-06-27 00:00:00|displayname=Unkwntech|downvotes=3|id=115|lastaccessdate=2025-09-17 20:47:56.81|location=Madison, Wisconsin, United States|reputation=190|upvotes=78|views=131|
+    aboutme=&lt;p&gt;softwaremachen&lt;/p&gt;
+|accountid=477|creationdate=2009-06-27 00:00:00|displayname=Neall|downvotes=0|id=619|lastaccessdate=2010-07-16 12:44:26.547|location=Columbus, Ohio, United States|reputation=101|upvotes=0|views=42|
+    aboutme=Although I currently work mainly on the Microsoft .net stack, I have experience with Java, Perl, PHP and many others in the past.|accountid=499|creationdate=2009-06-27 00:00:00|displayname=lfoust|downvotes=0|id=646|lastaccessdate=2019-07-29 21:00:48.64|location=Duvall, Washington United States|reputation=101|upvotes=7|views=24|
+    aboutme=|accountid=554|creationdate=2009-06-27 00:00:00|displayname=Marie Fischer|downvotes=0|id=719|lastaccessdate=2022-12-12 13:34:07.967|location=Tallinn, Estonia|reputation=101|upvotes=0|views=43|
+    aboutme=&lt;p&gt;Just your average code monkey (Pan Computratum).&lt;/p&gt;
+|accountid=591|creationdate=2009-06-27 00:00:00|displayname=Nicholas Trandem|downvotes=0|id=765|lastaccessdate=2019-11-19 23:30:54.253|location=Denver, CO|reputation=101|upvotes=4|views=38|
+    aboutme=&lt;p&gt;The same thing we do every night, Pinky. Try to take over the world!&lt;/p&gt;
+&lt;p&gt;6502 Assembly is art.&lt;/p&gt;
+|accountid=75|creationdate=2009-06-27 00:00:00|displayname=Michael Stum|downvotes=4|id=91|lastaccessdate=2026-04-15 04:02:37.1|location=|reputation=12541|upvotes=419|views=1146|
+    aboutme=I am a software engineer whose job includes coding in about every language that's ever been involved in the web.  C, C++, PHP, Java, Javascript, Python, and Perl.|accountid=61|creationdate=2009-06-27 00:00:00|displayname=Ryan Ahearn|downvotes=0|id=75|lastaccessdate=2020-09-14 15:07:08.533|location=Baltimore, MD|reputation=101|upvotes=0|views=8|
+    aboutme=Not much to tell! Professional developer; always looking to learn; huge fan of SO.|accountid=407|creationdate=2009-06-27 00:00:00|displayname=Adam V|downvotes=0|id=517|lastaccessdate=2024-03-26 19:56:05.017|location=Houston, TX|reputation=161|upvotes=0|views=11|
+    aboutme=Rock &amp; roller. Tech dabbler. Information addict.|accountid=404|creationdate=2009-06-27 00:00:00|displayname=Jason Sparks|downvotes=0|id=512|lastaccessdate=2012-06-10 23:37:59.003|location=United States|reputation=101|upvotes=0|views=36|
+    aboutme=I am a programmer|accountid=534|creationdate=2009-06-27 00:00:00|displayname=pelleg|downvotes=0|id=692|lastaccessdate=2020-02-27 16:00:30.487|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=programming student|accountid=130|creationdate=2009-06-27 00:00:00|displayname=deuseldorf|downvotes=0|id=159|lastaccessdate=2016-08-11 20:46:05.14|location=Worcester, MA|reputation=101|upvotes=11|views=6|
+    aboutme=&lt;p&gt;A strange creature that enjoys web and desktop development, not to mention unhealthy amounts of Halo. One of those rare entities that enjoys both code and UI design.&lt;/p&gt;
+|accountid=384|creationdate=2009-06-27 00:00:00|displayname=Nidonocu|downvotes=0|id=483|lastaccessdate=2021-06-26 18:52:17.51|location=Stafford, United Kingdom|reputation=221|upvotes=9|views=85|
+    aboutme=PHP developer|accountid=609|creationdate=2009-06-27 00:00:00|displayname=ejunker|downvotes=0|id=796|lastaccessdate=2017-09-06 13:29:28.463|location=Des Moines, IA|reputation=101|upvotes=1|views=2|
+    aboutme=&lt;p&gt;Co-Founder of KeyPay - Simple, intuitive, cloud-based payroll system for small to medium Australian businesses&lt;/p&gt;
+|accountid=392|creationdate=2009-06-27 00:00:00|displayname=lomaxx|downvotes=0|id=493|lastaccessdate=2017-06-19 02:12:15.363|location=Australia|reputation=149|upvotes=4|views=16|
+    aboutme=&lt;p&gt;Freelance software developer living in the UK.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://boncey.org/" rel="nofollow"&gt;http://boncey.org/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://twitter.com/boncey" rel="nofollow"&gt;http://twitter.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/boncey" rel="nofollow"&gt;https://github.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=123|creationdate=2009-06-27 00:00:00|displayname=Darren Greaves|downvotes=0
+    aboutme=Windows programmer for a medical device company|accountid=266|creationdate=2009-06-27 00:00:00|displayname=Luke|downvotes=0|id=327|lastaccessdate=2016-02-23 10:12:38.177|location=Santa Ana, CA|reputation=101|upvotes=2|views=30|

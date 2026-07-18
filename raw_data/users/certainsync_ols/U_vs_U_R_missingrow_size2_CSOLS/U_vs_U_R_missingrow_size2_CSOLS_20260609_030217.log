@@ -1,0 +1,58 @@
+Dataset: U_vs_U_R_missingrow_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 16925.5 ms
+  Heap growth   : 4580311264 B
+  RSS growth    : 4361396224 B
+
+=== VERIFIER COST ===
+  CPU time      : 19820.6 ms
+  Heap growth   : 3490690096 B
+  RSS growth    : 3471495168 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 871697463 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 131173 B
+    Round 1: src→ver 4763777 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=516921|creationdate=2020-02-15 20:12:58.343|displayname=Peter Rhone|downvotes=0|id=705605|lastaccessdate=2020-02-15 20:12:58.343|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45157199|creationdate=2025-12-31 04:53:04.737|displayname=Wally Lewanowitsch|downvotes=0|id=1857253|lastaccessdate=2025-12-31 04:53:04.737|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18047017|creationdate=2020-03-26 06:03:48.523|displayname=Khang Tran|downvotes=0|id=730136|lastaccessdate=2020-03-26 06:03:48.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16804905|creationdate=2019-10-01 15:20:28.703|displayname=favour2000|downvotes=0|id=620684|lastaccessdate=2019-10-01 15:20:28.703|location=New York, NY, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;My code my passion...&lt;/p&gt;
+|accountid=5823998|creationdate=2021-06-09 04:58:50.18|displayname=Yasas|downvotes=0|id=1015969|lastaccessdate=2021-06-09 04:58:50.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15931915|creationdate=2019-05-14 04:13:32.573|displayname=Frank Hansen|downvotes=0|id=532101|lastaccessdate=2019-05-14 04:13:32.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19977027|creationdate=2022-08-29 22:33:02.393|displayname=curviture|downvotes=0|id=1248045|lastaccessdate=2022-08-29 22:33:02.393|location=Armenia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37649724|creationdate=2025-01-25 01:31:18.677|displayname=Aksentije Topalović|downvotes=0|id=1685459|lastaccessdate=2025-01-25 01:31:18.677|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40983846|creationdate=2025-03-25 20:06:18.653|displayname=Esteban|downvotes=0|id=1723472|lastaccessdate=2025-03-25 20:06:18.653|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42762313|creationdate=2025-06-27 18:59:42.43|displayname=Kenny|downvotes=0|id=1772846|lastaccessdate=2025-07-21 09:16:41.89|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14933428|creationdate=2019-01-02 00:19:20.79|displayname=J. Parmenter|downvotes=0|id=448039|lastaccessdate=2019-01-02 00:19:20.79|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;De addiction Centre in Himachal is the first de addiction center started in paranoia in-salon district for alcoholics and for all those who are victims of any addiction. Website: &lt;a href="https://deaddictioncentrehimachal.com/" rel="nofollow noreferrer"&gt;https://deaddictioncentrehimachal.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=23028345|creationdate=2021-10-14 06:46:06.4|displayname=De addiction Centre Himachal|downvotes=0|id=1084830|lastaccessdate=2021-10-14 06:46:06.4|location=Himachal Pradesh|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=17244581|creationdate=2019-12-05 14:05:04.94|displayname=gberghoff|downvotes=0|id=663160|lastaccessdate=2019-12-16 18:40:36.767|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=42054372|creationdate=2025-06-18 10:52:16.797|displayname=Artem|downvotes=0|id=1768158|lastaccessdate=2025-06-18 10:52:16.797|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;CS Student&lt;/p&gt;
+|accountid=21076623|creationdate=2021-08-26 07:26:59.233|displayname=Sneha B|downvotes=0|id=1059681|lastaccessdate=2021-08-26 07:26:59.233|location=India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Công Ty An Toàn Việt cung cấp thiết bị bảo hộ hàng đầu tại TPHCM, đặc biệt là Khẩu Trang đảm bảo các tiêu chí: Chính hãng, Giá tốt, An toàn và Chất lượng. Phù hợp cho nhân viên làm việc trong môi trường bụi mịn, hóa chất, vi khuẩn...
+Thông tin liên hệ:
+Địa chỉ: 340 Hà Huy Giáp, KP3B, P.Thạnh Lộc, Q.12, TP.HCM
+Hotline: 0905 906 186
+Website: &lt;a href="https://www.antoanviet.vn/collections/khau-trang" rel="nofollow noreferrer"&gt;https://www.antoanviet.vn/collections/khau-trang&lt;/a&gt;
+Trang chủ: &lt;a href="https://www.antoanviet.vn/" rel="nofollow noreferrer"&gt;https://www.antoanviet.vn/&lt;/a&gt;
+#antoanviet #daydaiantoan #daydaiantoanantoanviet #daydaiantoanchinhhang #daydaiantoancaocap #daydaiantoantphcm #thietbitrencao&lt;/p&gt;
+|accountid=43680200|creationdate=2025-08-27 08:45:50.83|displayname=Khẩu Trang An Toàn Việt|downvotes=0|id=1801859|lastaccessdate=2025-10-23 07:07:24.493|location=345/54 Hà Huy Giáp, KP.3B, Thạnh Lộc, Quận 12, TP. Hồ Chí Minh|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=26387803|creationdate=2022-09-20 07:18:23.15|displayname=Azadeh Dehghan|downvotes=0|id=1258075|lastaccessdate=2022-09-20 07:18:23.15|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45426969|creationdate=2026-01-27 05:48:18.027|displayname=Danilo Jr Gamis|downvotes=0|id=1868518|lastaccessdate=2026-01-27 05:48:18.027|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2846388|creationdate=2022-08-05 18:38:01.947|displayname=Codengine|downvotes=0|id=1237212|lastaccessdate=2022-08-05 18:38:01.947|location=Dhaka, Bangladesh|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17624103|creationdate=2021-02-14 05:56:40.497|displayname=VisionedCap3395|downvotes=0|id=941567|lastaccessdate=2021-02-14 05:56:40.497|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15242886|creationdate=2020-03-02 00:34:18.63|displayname=8_BIT|downvotes=0|id=715062|lastaccessdate=2021-09-28 06:02:32.69|location=Howell, MI, USA|reputation=1|upvotes=0|views=2|

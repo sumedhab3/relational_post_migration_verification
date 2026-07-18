@@ -1,0 +1,57 @@
+Dataset: U_vs_U_C_trunc_size5 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13189.7 ms
+  Heap growth   : 1067143280 B
+  RSS growth    : 1093816320 B
+
+=== VERIFIER COST ===
+  CPU time      : 12608.9 ms
+  Heap growth   : 958941328 B
+  RSS growth    : 813678592 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 155456000 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 3803660 B
+    Round 1: src→ver 138535360 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 950914
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (950914)
+    aboutme=|accountid=16394761|creationdate=2019-08-04 20:27:17.53|displayname=mg |downvotes=0|id=584042|lastaccessdate=2019-08-23 20:39:28.343|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1473748|creationdate=2019-07-12 13:43:49.12|displayname=Prz|downvotes=0|id=569483|lastaccessdate=2026-02-22 10:40:21.57|location=Wrocław, Polska|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3004566|creationdate=2019-10-27 18:53:55.243|displayname=Noa|downvotes=0|id=639030|lastaccessdate=2022-06-12 15:23:19.54|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=16847007|creationdate=2019-10-08 07:52:00.77|displayname=lun|downvotes=0|id=625340|lastaccessdate=2019-10-08 07:52:00.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2986420|creationdate=2014-01-08 11:36:18.153|displayname=Mar|downvotes=0|id=247249|lastaccessdate=2015-11-02 13:51:40.48|location=Houston, TX, USA|reputation=123|upvotes=1|views=11|
+    aboutme=|accountid=14408917|creationdate=2018-11-24 14:07:31.65|displayname=Abd|downvotes=0|id=422542|lastaccessdate=2019-01-23 21:16:17.527|location=Ukraine|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=1527704|creationdate=2019-05-19 07:35:36.983|displayname=tit|downvotes=0|id=535658|lastaccessdate=2019-05-19 07:35:36.983|location=Burgos, Spain|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Young c# programmer looking for answers :D&lt;/p&gt;
+|accountid=14600764|creationdate=2018-12-05 14:29:33.603|displayname=J.J|downvotes=0|id=432180|lastaccessdate=2019-02-10 11:11:58.117|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Coding, some more coding, finish up with some coding, then a nap on the beach.&lt;/p&gt;
+|accountid=3594|creationdate=2011-06-28 08:14:22.247|displayname=Cra|downvotes=0|id=164484|lastaccessdate=2021-05-13 05:09:42.347|location=Perth, Australia|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Embedded systems developer and
+Mechanical Engineering Grad student&lt;/p&gt;
+|accountid=1387848|creationdate=2012-11-02 23:26:06.153|displayname=Ant|downvotes=0|id=201098|lastaccessdate=2020-08-06 15:49:05.86|location=|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Mechanics, Python and More...&lt;/p&gt;
+|accountid=3819812|creationdate=2017-05-19 10:27:23.487|displayname=Dar|downvotes=0|id=359291|lastaccessdate=2017-05-19 10:27:23.487|location=Chennai, Tamil Nadu, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=451802|creationdate=2011-11-29 17:24:15.16|displayname=Pan|downvotes=0|id=173666|lastaccessdate=2016-12-20 21:31:15.567|location=Greece|reputation=101|upvotes=0|views=43|
+    aboutme=|accountid=13411650|creationdate=2019-09-25 00:16:38.007|displayname=R F|downvotes=0|id=616320|lastaccessdate=2019-09-25 00:16:38.007|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Enduro Rush is an explosive supplement to give your body all the nutrients required to enhance the energy level and stamina of your body to have extensive workouts. As per enduro rush reviews it is an unique supplement. To get more info visit here: &lt;a href="http://www.healthyapplechat.com/enduro-rush-reviews/" rel="nofollow noreferrer"&gt;http://www.healthyapplechat.com/enduro-rush-reviews/&lt;/a&gt;&lt;/p&gt;
+|accountid=11170993|creationdate=2017-06-22 06:01:49.26|displayname=end|downvotes=0|id=361561|lastaccessdate=2017-06-22 06:01:49.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15790697|creationdate=2019-04-22 09:07:14.287|displayname=pim|downvotes=0|id=519083|lastaccessdate=2019-04-22 09:07:14.287|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;an IT student in Cavite, Philippines.
+am interested to learn new things to better my skills in web development.&lt;/p&gt;
+|accountid=466458|creationdate=2012-06-09 16:01:06.283|displayname=Yas|downvotes=0|id=187721|lastaccessdate=2012-06-09 16:01:06.283|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=14763478|creationdate=2019-06-06 21:05:19.107|displayname=Nic|downvotes=0|id=547411|lastaccessdate=2019-06-06 21:05:19.107|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2464526|creationdate=2013-11-21 11:31:01.477|displayname=Lin|downvotes=1|id=242452|lastaccessdate=2025-04-13 18:09:43.953|location=|reputation=100|upvotes=40|views=46|
+    aboutme=|accountid=3483725|creationdate=2013-10-24 14:08:52.023|displayname=moh|downvotes=0|id=237767|lastaccessdate=2013-10-24 14:57:01.017|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3149322|creationdate=2013-08-08 04:13:30.34|displayname=jdm|downvotes=0|id=230781|lastaccessdate=2017-09-22 00:29:35.6|location=Atlanta, Georgia|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Full time Ruby on Rails programmer. Love to explore new things and take up challenges. :-)&lt;/p&gt;
+|accountid=464216|creationdate=2013-01-30 11:18:00.787|displayname=shw|downvotes=0|id=209682|lastaccessdate=2017-08-24 11:30:35.1|location=India|reputation=101|upvotes=6|views=18|

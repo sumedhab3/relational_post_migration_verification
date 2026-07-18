@@ -73,13 +73,22 @@ To input data, you need a postgres database. Then, create a ```config.json``` fi
     },
     "datasets": [
         {
-            "name":                        "log_name",
+            "name":                        "log_name1",
             "d":                           1000,
             "source_query":                "SELECT * FROM source_table",
             "verifier_query":              "SELECT * FROM target_table",
             "ground_truth_source_query":   "SELECT * FROM source_table",
             "ground_truth_verifier_query": "SELECT * FROM target_table"
-        }
+        },
+        {
+            "name":                        "log_name2",
+            "d":                           1000,
+            "source_query":                "SELECT * FROM source_table",
+            "verifier_query":              "SELECT * FROM target_table",
+            "ground_truth_source_query":   "SELECT * FROM source_table",
+            "ground_truth_verifier_query": "SELECT * FROM target_table"
+        },
+        ...
     ]
 }
 ```
@@ -148,3 +157,6 @@ Each generated `<source_name>_..._size<n>` table can be referenced as the
 `verifier_query` (and, since the corruption is known, as
 `ground_truth_verifier_query`) target in `config.json`, with `source_query`
 pointing back at the original `source_name` table — see [Input Data](#input-data) above.
+
+## Raw Data
+All runs done are stored in the `raw_data` directory.

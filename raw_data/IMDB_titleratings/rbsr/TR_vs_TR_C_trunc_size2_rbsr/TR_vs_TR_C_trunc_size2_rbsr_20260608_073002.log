@@ -1,0 +1,53 @@
+Dataset: TR_vs_TR_C_trunc_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 3845.99 ms
+  Heap growth   : 236015376 B
+  RSS growth    : 219738112 B
+
+=== VERIFIER COST ===
+  CPU time      : 3811.5 ms
+  Heap growth   : 259711264 B
+  RSS growth    : 251281408 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 26785410 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2007 B
+    Round 1: src→ver 2010 B, ver→src 35120 B
+    Round 2: src→ver 31318 B, ver→src 524938 B
+    Round 3: src→ver 298413 B, ver→src 4931473 B
+    Round 4: src→ver 984980 B, ver→src 16232185 B
+    Round 5: src→ver 2753003 B, ver→src 980311 B
+    Round 6: src→ver 9615 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 33542
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (33542)
+    average_rating=4|num_votes=101|tconst=tt0001050|
+    average_rating=4|num_votes=101|tconst=tt0028725|
+    average_rating=4|num_votes=102|tconst=tt0000945|
+    average_rating=4|num_votes=102|tconst=tt0002045|
+    average_rating=4|num_votes=102|tconst=tt0010006|
+    average_rating=4|num_votes=104|tconst=tt0032112|
+    average_rating=4|num_votes=105|tconst=tt0030659|
+    average_rating=4|num_votes=106|tconst=tt0000093|
+    average_rating=4|num_votes=106|tconst=tt0000497|
+    average_rating=4|num_votes=106|tconst=tt0021083|
+    average_rating=4|num_votes=106|tconst=tt0031351|
+    average_rating=4|num_votes=1070|tconst=tt0026683|
+    average_rating=4|num_votes=108|tconst=tt0005475|
+    average_rating=4|num_votes=109|tconst=tt0002919|
+    average_rating=4|num_votes=10|tconst=tt0000926|
+    average_rating=4|num_votes=10|tconst=tt0001648|
+    average_rating=4|num_votes=10|tconst=tt0001712|
+    average_rating=4|num_votes=10|tconst=tt0002286|
+    average_rating=4|num_votes=10|tconst=tt0003010|
+    average_rating=4|num_votes=10|tconst=tt0005415|
+    average_rating=4|num_votes=10|tconst=tt0005769|

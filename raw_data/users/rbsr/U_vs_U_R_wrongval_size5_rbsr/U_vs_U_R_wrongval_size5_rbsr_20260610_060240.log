@@ -1,0 +1,661 @@
+Dataset: U_vs_U_R_wrongval_size5 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 17365.4 ms
+  Heap growth   : 2011544608 B
+  RSS growth    : 1795461120 B
+
+=== VERIFIER COST ===
+  CPU time      : 18637.1 ms
+  Heap growth   : 2266196816 B
+  RSS growth    : 1545883648 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 1369899648 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 8367 B
+    Round 1: src→ver 8370 B, ver→src 151642 B
+    Round 2: src→ver 143852 B, ver→src 2601102 B
+    Round 3: src→ver 2466470 B, ver→src 42134216 B
+    Round 4: src→ver 39813975 B, ver→src 673494823 B
+    Round 5: src→ver 609076794 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=
+
+
+
+
+
+
+
+
+
+
+
+&lt;p&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;/p&gt;
+|accountid=436435|creationdate=2013-11-25 06:04:23.757|displayname=Casper|downvotes=0|id=242756|lastaccessdate=2024-12-17 08:40:29.447|location=Finland|reputation=101|upvotes=8|views=0|
+    aboutme=
+
+
+
+
+
+
+
+
+
+
+
+&lt;p&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;/p&gt;
+|accountid=436435|creationdate=2013-11-25 06:04:23.757|displayname=blah blah blah|downvotes=0|id=242756|lastaccessdate=2024-12-17 08:40:29.447|location=Finland|reputation=101|upvotes=8|views=0|
+    aboutme=
+
+
+
+
+
+
+
+
+let graph = {};   // full graph
+let nodes = new vis.DataSet();
+let edges = new vis.DataSet();
+
+fetch("lineage_graph.json")
+.then(r =&gt; r.json())
+.then(data =&gt; {
+
+    graph.nodes = data.nodes;
+    graph.edges = data.edges;
+
+    // starting node
+    let start = data.nodes[0];
+
+    nodes.add({id:start,label:start});
+});
+
+let container = document.getElementById("network");
+
+let network = new vis.Network(
+    container,
+    {nodes:nodes, edges:edges},
+    {physics:false}
+);
+
+// expand neighbors on click
+network.on("click", function(params){
+
+    if(params.nodes.length===0) return;
+
+    let node = params.nodes[0];
+
+    graph.edges.forEach(e =&gt; {
+
+        if(e[0]===node){
+
+            if(!nodes.get(e[1])){
+                nodes.add({id:e[1],label:e[1]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+        if(e[1]===node){
+
+            if(!nodes.get(e[0])){
+                nodes.add({id:e[0],label:e[0]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+    });
+
+});
+
+
+
+
+|accountid=20408054|creationdate=2025-09-12 06:00:02.633|displayname=Brij Bhushan Maurya|downvotes=0|id=1808808|lastaccessdate=2025-12-12 11:53:13.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+
+
+
+
+
+
+let graph = {};   // full graph
+let nodes = new vis.DataSet();
+let edges = new vis.DataSet();
+
+fetch("lineage_graph.json")
+.then(r =&gt; r.json())
+.then(data =&gt; {
+
+    graph.nodes = data.nodes;
+    graph.edges = data.edges;
+
+    // starting node
+    let start = data.nodes[0];
+
+    nodes.add({id:start,label:start});
+});
+
+let container = document.getElementById("network");
+
+let network = new vis.Network(
+    container,
+    {nodes:nodes, edges:edges},
+    {physics:false}
+);
+
+// expand neighbors on click
+network.on("click", function(params){
+
+    if(params.nodes.length===0) return;
+
+    let node = params.nodes[0];
+
+    graph.edges.forEach(e =&gt; {
+
+        if(e[0]===node){
+
+            if(!nodes.get(e[1])){
+                nodes.add({id:e[1],label:e[1]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+        if(e[1]===node){
+
+            if(!nodes.get(e[0])){
+                nodes.add({id:e[0],label:e[0]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+    });
+
+});
+
+
+
+
+|accountid=20408054|creationdate=2025-09-12 06:00:02.633|displayname=blah blah blah|downvotes=0|id=1808808|lastaccessdate=2025-12-12 11:53:13.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+  
+  
+  REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+  
+
+
+  
+    REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+    প্রকৃত সমাজ পরিবর্তনের একটি উদ্যোগ&lt;/p&gt;
+  
+  
+    আমাদের সম্পর্কে
+    &lt;p&gt;RCSO একটি সমাজসেবা সংস্থা, যার লক্ষ্য হলো সমাজের অসহায়, দরিদ্র জনগোষ্ঠীর পাশে দাঁড়ানো। আমরা দরিদ্র ছাত্র-ছাত্রীদের শিক্ষা সহায়তা, ত্রাণ বিতরণ এবং মানবিক কাজে অংশ নিয়ে একটি ন্যায়ভিত্তিক সমাজ গড়ার জন্য কাজ করছি।&lt;/p&gt;
+  
+  
+    কার্যক্রম
+    
+      &lt;li&gt;দরিদ্র ছাত্রছাত্রীদের শিক্ষা উপকরণ ও সহায়তা প্রদান&lt;/li&gt;
+      &lt;li&gt;ত্রাণ বিতরণ কার্যক্রম&lt;/li&gt;
+      &lt;li&gt;খাদ্য ও বস্ত্র বিতরণ&lt;/li&gt;
+      &lt;li&gt;মানবিক সচেতনতামূলক প্রোগ্রাম&lt;/li&gt;
+    
+  
+  
+    যোগাযোগ
+    &lt;p&gt;আমাদের সাথে যোগাযোগ করুন:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;ফোন: ০১XXXXXXXXX&lt;/li&gt;
+      &lt;li&gt;ইমেইল: rcso@example.com&lt;/li&gt;
+      &lt;li&gt;ফেসবুক: facebook.com/rcso&lt;/li&gt;
+    &lt;/ul&gt;
+  
+  
+    &lt;p&gt;&amp;copy; 2025 REAL CHANGE OF SOCIETY ORGANISATION (RCSO). সর্বস্বত্ব সংরক্ষিত।&lt;/p&gt;
+  
+
+
+|accountid=41855883|creationdate=2025-05-08 10:27:37.427|displayname=REAL CHANGE OF SOCIETY ORG|downvotes=0|id=1744946|lastaccessdate=2025-05-08 10:43:03.59|location=Kaliarcira,shantiram,sundorgonj, Gaibandha|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+  
+  
+  REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+  
+
+
+  
+    REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+    প্রকৃত সমাজ পরিবর্তনের একটি উদ্যোগ&lt;/p&gt;
+  
+  
+    আমাদের সম্পর্কে
+    &lt;p&gt;RCSO একটি সমাজসেবা সংস্থা, যার লক্ষ্য হলো সমাজের অসহায়, দরিদ্র জনগোষ্ঠীর পাশে দাঁড়ানো। আমরা দরিদ্র ছাত্র-ছাত্রীদের শিক্ষা সহায়তা, ত্রাণ বিতরণ এবং মানবিক কাজে অংশ নিয়ে একটি ন্যায়ভিত্তিক সমাজ গড়ার জন্য কাজ করছি।&lt;/p&gt;
+  
+  
+    কার্যক্রম
+    
+      &lt;li&gt;দরিদ্র ছাত্রছাত্রীদের শিক্ষা উপকরণ ও সহায়তা প্রদান&lt;/li&gt;
+      &lt;li&gt;ত্রাণ বিতরণ কার্যক্রম&lt;/li&gt;
+      &lt;li&gt;খাদ্য ও বস্ত্র বিতরণ&lt;/li&gt;
+      &lt;li&gt;মানবিক সচেতনতামূলক প্রোগ্রাম&lt;/li&gt;
+    
+  
+  
+    যোগাযোগ
+    &lt;p&gt;আমাদের সাথে যোগাযোগ করুন:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;ফোন: ০১XXXXXXXXX&lt;/li&gt;
+      &lt;li&gt;ইমেইল: rcso@example.com&lt;/li&gt;
+      &lt;li&gt;ফেসবুক: facebook.com/rcso&lt;/li&gt;
+    &lt;/ul&gt;
+  
+  
+    &lt;p&gt;&amp;copy; 2025 REAL CHANGE OF SOCIETY ORGANISATION (RCSO). সর্বস্বত্ব সংরক্ষিত।&lt;/p&gt;
+  
+
+
+|accountid=41855883|creationdate=2025-05-08 10:27:37.427|displayname=blah blah blah|downvotes=0|id=1744946|lastaccessdate=2025-05-08 10:43:03.59|location=Kaliarcira,shantiram,sundorgonj, Gaibandha|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+    
+    
+    Simulate Movement
+    
+        #mover {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            width: 50px;
+            height: 50px;
+            background-color: red;
+        }
+    
+
+
+    
+&lt;pre&gt;&lt;code&gt;&amp;lt;script&amp;gt;
+    let xPos = 50;
+    let direction = 1;
+
+    function moveElement() {
+        const element = document.getElementById(&amp;quot;mover&amp;quot;);
+        xPos += direction * 10;
+
+        if (xPos &amp;gt; 200 || xPos &amp;lt; 50) {
+            direction *= -1; // Reverse direction
+        }
+
+        element.style.left = xPos + &amp;quot;px&amp;quot;;
+    }
+
+    setInterval(moveElement, 1000); // Move the element every second
+&amp;lt;/script&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+
+
+|accountid=36607559|creationdate=2024-10-16 05:50:13.493|displayname=Yan-Ying Liao|downvotes=0|id=1616961|lastaccessdate=2024-10-16 05:50:13.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+    
+    
+    Simulate Movement
+    
+        #mover {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            width: 50px;
+            height: 50px;
+            background-color: red;
+        }
+    
+
+
+    
+&lt;pre&gt;&lt;code&gt;&amp;lt;script&amp;gt;
+    let xPos = 50;
+    let direction = 1;
+
+    function moveElement() {
+        const element = document.getElementById(&amp;quot;mover&amp;quot;);
+        xPos += direction * 10;
+
+        if (xPos &amp;gt; 200 || xPos &amp;lt; 50) {
+            direction *= -1; // Reverse direction
+        }
+
+        element.style.left = xPos + &amp;quot;px&amp;quot;;
+    }
+
+    setInterval(moveElement, 1000); // Move the element every second
+&amp;lt;/script&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+
+
+|accountid=36607559|creationdate=2024-10-16 05:50:13.493|displayname=blah blah blah|downvotes=0|id=1616961|lastaccessdate=2024-10-16 05:50:13.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+&lt;p&gt;&lt;a href="https://git.io/typing-svg" rel="nofollow noreferrer"&gt;&lt;img src="https://readme-typing-svg.demolab.com?font=Raleway&amp;weight=600&amp;size=50&amp;duration=1&amp;pause=1500&amp;color=2BE642&amp;center=true&amp;vCenter=true&amp;width=1080&amp;height=150&amp;lines=%3C%F0%9F%91%8BHello%2C+World!%2F%3E;%3C%F0%9F%91%8BAyubowan%2C+World!%2F%3E;%3C%F0%9F%91%8BHola%2C+World!%2F%3E;%3C%F0%9F%91%8BN%C7%90+h%C7%8Eo%2C+World!%2F%3E;%3C%F0%9F%91%8BCiao%2C+World!%2F%3E;%3C%F0%9F%91%8BNamasthe%2C+World!%2F%3E" alt="Typing SVG" /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;pre class="lang-python prettyprint-override"&gt;&lt;code&gt;$ npm &amp;amp;&amp;amp; pip i scienmanas
+Collecting scienmanas
+  Downloading scienmanas-0.1.tar.gz (5.7 kB)
+  Preparing metadata (node_modules &amp;amp;&amp;amp; venv) ... done
+
+Installing collected packages: scienmanas
+Successfully installed scienmanas, 0 vulnerability, ∞ warnings
+
+$ npm run deploy &amp;amp;&amp;amp; python main.py
+
+&amp;gt;&amp;gt;&amp;gt; Server starting...
+&amp;gt;&amp;gt;&amp;gt; Server active at github.com/scienmanas :)
+
+{
+  &amp;quot;About&amp;quot;: &amp;quot;Hi, Manas this side &amp;quot;,
+  &amp;quot;I'm&amp;quot;: &amp;quot;Crazy Engineer (Jugaadu) ️&amp;quot;,
+  &amp;quot;Designation&amp;quot;: &amp;quot;Software Engineer &amp;quot;,
+  &amp;quot;Learning&amp;quot;: &amp;quot;Machine Learning , micro-services architecture and go lang&amp;quot;,
+  &amp;quot;Looking to&amp;quot;: &amp;quot;Collaborate on Open-Source projects (GenAI) &amp;quot;,
+  &amp;quot;Loves to&amp;quot;: &amp;quot;Read in silence , travel ✈️, and spend time with close ones ❤️&amp;quot;,
+  &amp;quot;Reach me at&amp;quot;: &amp;quot; iamscientistmanas@gmail.com&amp;quot;
+}
+
+&amp;gt;&amp;gt;&amp;gt; exit()
+&lt;/code&gt;&lt;/pre&gt;
+|accountid=28622463|creationdate=2025-07-16 06:27:58.67|displayname=Manas|downvotes=0|id=1781985|lastaccessdate=2025-07-17 06:01:38.07|location=Bengaluru|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+&lt;p&gt;&lt;a href="https://git.io/typing-svg" rel="nofollow noreferrer"&gt;&lt;img src="https://readme-typing-svg.demolab.com?font=Raleway&amp;weight=600&amp;size=50&amp;duration=1&amp;pause=1500&amp;color=2BE642&amp;center=true&amp;vCenter=true&amp;width=1080&amp;height=150&amp;lines=%3C%F0%9F%91%8BHello%2C+World!%2F%3E;%3C%F0%9F%91%8BAyubowan%2C+World!%2F%3E;%3C%F0%9F%91%8BHola%2C+World!%2F%3E;%3C%F0%9F%91%8BN%C7%90+h%C7%8Eo%2C+World!%2F%3E;%3C%F0%9F%91%8BCiao%2C+World!%2F%3E;%3C%F0%9F%91%8BNamasthe%2C+World!%2F%3E" alt="Typing SVG" /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;pre class="lang-python prettyprint-override"&gt;&lt;code&gt;$ npm &amp;amp;&amp;amp; pip i scienmanas
+Collecting scienmanas
+  Downloading scienmanas-0.1.tar.gz (5.7 kB)
+  Preparing metadata (node_modules &amp;amp;&amp;amp; venv) ... done
+
+Installing collected packages: scienmanas
+Successfully installed scienmanas, 0 vulnerability, ∞ warnings
+
+$ npm run deploy &amp;amp;&amp;amp; python main.py
+
+&amp;gt;&amp;gt;&amp;gt; Server starting...
+&amp;gt;&amp;gt;&amp;gt; Server active at github.com/scienmanas :)
+
+{
+  &amp;quot;About&amp;quot;: &amp;quot;Hi, Manas this side &amp;quot;,
+  &amp;quot;I'm&amp;quot;: &amp;quot;Crazy Engineer (Jugaadu) ️&amp;quot;,
+  &amp;quot;Designation&amp;quot;: &amp;quot;Software Engineer &amp;quot;,
+  &amp;quot;Learning&amp;quot;: &amp;quot;Machine Learning , micro-services architecture and go lang&amp;quot;,
+  &amp;quot;Looking to&amp;quot;: &amp;quot;Collaborate on Open-Source projects (GenAI) &amp;quot;,
+  &amp;quot;Loves to&amp;quot;: &amp;quot;Read in silence , travel ✈️, and spend time with close ones ❤️&amp;quot;,
+  &amp;quot;Reach me at&amp;quot;: &amp;quot; iamscientistmanas@gmail.com&amp;quot;
+}
+
+&amp;gt;&amp;gt;&amp;gt; exit()
+&lt;/code&gt;&lt;/pre&gt;
+|accountid=28622463|creationdate=2025-07-16 06:27:58.67|displayname=blah blah blah|downvotes=0|id=1781985|lastaccessdate=2025-07-17 06:01:38.07|location=Bengaluru|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+    
+    
+
+
+    
+        
+            A page that will help you to become Rich in 2025
+        
+        
+            97% of People Ignore This, But It Creates Millionaires.
+        
+        
+            
+                The 8+8+8 Rule:
+            
+            
+                Distribute your day (24 hours) into 8+8+8 hours to make a good balance sheet of your life.
+            
+            
+                8 hours of hard work&lt;/li&gt;
+                8 hours of good sleep&lt;/li&gt;
+                8 hours dedicated to the 3Fs, 3Hs, and 3Ss&lt;/li&gt;
+            
+            
+                3Fs are Family, Friends, Faith
+            
+            
+                3Hs are Health, Hygiene, Hobby
+            
+            
+                3Ss are Soul, Service, Smile
+            
+        
+    
+
+
+|accountid=41079874|creationdate=2025-03-30 09:42:14.89|displayname=Ankur Dhuper|downvotes=0|id=1725911|lastaccessdate=2025-03-30 09:42:14.89|location=Azamgarh|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+    
+    
+
+
+    
+        
+            A page that will help you to become Rich in 2025
+        
+        
+            97% of People Ignore This, But It Creates Millionaires.
+        
+        
+            
+                The 8+8+8 Rule:
+            
+            
+                Distribute your day (24 hours) into 8+8+8 hours to make a good balance sheet of your life.
+            
+            
+                8 hours of hard work&lt;/li&gt;
+                8 hours of good sleep&lt;/li&gt;
+                8 hours dedicated to the 3Fs, 3Hs, and 3Ss&lt;/li&gt;
+            
+            
+                3Fs are Family, Friends, Faith
+            
+            
+                3Hs are Health, Hygiene, Hobby
+            
+            
+                3Ss are Soul, Service, Smile
+            
+        
+    
+
+
+|accountid=41079874|creationdate=2025-03-30 09:42:14.89|displayname=blah blah blah|downvotes=0|id=1725911|lastaccessdate=2025-03-30 09:42:14.89|location=Azamgarh|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;You have your way. I have my way. As for the right way, the correct way, and the only way, it does not exist.&lt;br&gt;
+  -Nietzsche&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=297929|creationdate=2017-01-23 20:58:46.66|displayname=Dan|downvotes=2|id=349683|lastaccessdate=2025-02-14 13:02:48.317|location=|reputation=99|upvotes=3|views=1|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;You have your way. I have my way. As for the right way, the correct way, and the only way, it does not exist.&lt;br&gt;
+  -Nietzsche&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=297929|creationdate=2017-01-23 20:58:46.66|displayname=blah blah blah|downvotes=2|id=349683|lastaccessdate=2025-02-14 13:02:48.317|location=|reputation=99|upvotes=3|views=1|
+    aboutme=
+
+&lt;h1&gt;Pronouns: She/Her/Hers (but I don't mind they/them -- don't stress out!)&lt;/h1&gt;
+
+&lt;p&gt;&lt;strong&gt;I approve of using indicated pronouns; I disapprove of SE (1) firing a Jewish Moderator right before high holidays with no notice and (2) slandering her as a bigot in newspapers.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;I just am trying to make it easier to document our organization-specific applications for JAWS users (a screen-reader), MAGic users (a screen magnifier), and Dragon Command Users (often mobility impaired users).   Most of our end-users are keyboard-only. &lt;/p&gt;
+
+&lt;p&gt;We're normally stuck in Microsoft Office, but we are expanding to some DAISY Digital Audio Book format (See &lt;a href="http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html" rel="nofollow noreferrer"&gt;http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;My goal is to simplify the documentation process by improving our templates, creating macros,  and automating anything possible!&lt;/p&gt;
+
+&lt;p&gt;Thank you.&lt;/p&gt;
+
+&lt;p&gt;(Oh, and I'm a HUGE fan of &lt;strong&gt;Wildbow's &lt;a href="https://parahumans.wordpress.com/" rel="nofollow noreferrer"&gt;Worm&lt;/a&gt;/&lt;a href="https://www.parahumans.net/about/" rel="nofollow noreferrer"&gt;Ward&lt;/a&gt;&lt;/strong&gt; webserials , but none of my friends in real life are into it.   The "&lt;a href="http://www.doofmedia.com/weve-got-ward/" rel="nofollow noreferrer"&gt;We've Got Ward&lt;/a&gt;" podcast helps, though.  )&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;I'm working on my "podcast empire" -- as of today (May 7, 2019), things are still being migrated &amp;amp; set up, but 2 major portions coming into being are 1) &lt;strong&gt;Alphabetical April&lt;/strong&gt; (5 minute writing snippets) and 2) &lt;strong&gt;Pact&lt;/strong&gt; (by wildbow) &lt;em&gt;Liveread&lt;/em&gt; and &lt;em&gt;Audiobook&lt;/em&gt;.   The Liveread is Tuesdays/Thursdays, 8PM EDST on &lt;strong&gt;&lt;a href="http://mixlr.com/write-o-rama" rel="nofollow noreferrer"&gt;http://mixlr.com/write-o-rama&lt;/a&gt;&lt;/strong&gt; (archived on the showreel on Mixlr, but also distributed (soon) as a regular podcast.  The Edited Audiobook will be a few weeks delayed behind that, but also a podcast.  &lt;/p&gt;
+
+&lt;p&gt;Update as of Oct 1 -- Depression strikes again -- no updates, only one episode of ABC April is out. Sorry.&lt;br&gt;
+&lt;em&gt;Update Oct 24: And apparently I lost my URL -- depression = missing renewal deadlines. sigh.&lt;/em&gt;&lt;/p&gt;
+|accountid=15319645|creationdate=2019-02-21 18:38:21.55|displayname=April  Salutes Monica C.|downvotes=33|id=480776|lastaccessdate=2020-06-19 13:02:31.983|location=Baltimore, MD, USA|reputation=3062|upvotes=813|views=566|
+    aboutme=
+
+&lt;h1&gt;Pronouns: She/Her/Hers (but I don't mind they/them -- don't stress out!)&lt;/h1&gt;
+
+&lt;p&gt;&lt;strong&gt;I approve of using indicated pronouns; I disapprove of SE (1) firing a Jewish Moderator right before high holidays with no notice and (2) slandering her as a bigot in newspapers.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;I just am trying to make it easier to document our organization-specific applications for JAWS users (a screen-reader), MAGic users (a screen magnifier), and Dragon Command Users (often mobility impaired users).   Most of our end-users are keyboard-only. &lt;/p&gt;
+
+&lt;p&gt;We're normally stuck in Microsoft Office, but we are expanding to some DAISY Digital Audio Book format (See &lt;a href="http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html" rel="nofollow noreferrer"&gt;http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;My goal is to simplify the documentation process by improving our templates, creating macros,  and automating anything possible!&lt;/p&gt;
+
+&lt;p&gt;Thank you.&lt;/p&gt;
+
+&lt;p&gt;(Oh, and I'm a HUGE fan of &lt;strong&gt;Wildbow's &lt;a href="https://parahumans.wordpress.com/" rel="nofollow noreferrer"&gt;Worm&lt;/a&gt;/&lt;a href="https://www.parahumans.net/about/" rel="nofollow noreferrer"&gt;Ward&lt;/a&gt;&lt;/strong&gt; webserials , but none of my friends in real life are into it.   The "&lt;a href="http://www.doofmedia.com/weve-got-ward/" rel="nofollow noreferrer"&gt;We've Got Ward&lt;/a&gt;" podcast helps, though.  )&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;I'm working on my "podcast empire" -- as of today (May 7, 2019), things are still being migrated &amp;amp; set up, but 2 major portions coming into being are 1) &lt;strong&gt;Alphabetical April&lt;/strong&gt; (5 minute writing snippets) and 2) &lt;strong&gt;Pact&lt;/strong&gt; (by wildbow) &lt;em&gt;Liveread&lt;/em&gt; and &lt;em&gt;Audiobook&lt;/em&gt;.   The Liveread is Tuesdays/Thursdays, 8PM EDST on &lt;strong&gt;&lt;a href="http://mixlr.com/write-o-rama" rel="nofollow noreferrer"&gt;http://mixlr.com/write-o-rama&lt;/a&gt;&lt;/strong&gt; (archived on the showreel on Mixlr, but also distributed (soon) as a regular podcast.  The Edited Audiobook will be a few weeks delayed behind that, but also a podcast.  &lt;/p&gt;
+
+&lt;p&gt;Update as of Oct 1 -- Depression strikes again -- no updates, only one episode of ABC April is out. Sorry.&lt;br&gt;
+&lt;em&gt;Update Oct 24: And apparently I lost my URL -- depression = missing renewal deadlines. sigh.&lt;/em&gt;&lt;/p&gt;
+|accountid=15319645|creationdate=2019-02-21 18:38:21.55|displayname=blah blah blah|downvotes=33|id=480776|lastaccessdate=2020-06-19 13:02:31.983|location=Baltimore, MD, USA|reputation=3062|upvotes=813|views=566|
+    aboutme=
+
+&lt;h2&gt;// me in 10 seconds&lt;/h2&gt;
+
+&lt;p&gt;Hello. I'm Alec. I'm a Swiss IT student living in Switzerland with a passion for technology and Internet companies. I currently work at the School of Engineering and Architecture of Fribourg.&lt;/p&gt;
+
+&lt;h2&gt;// my favourite quote&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;A clever person solves a problem. A wise person avoids it.&lt;/p&gt;
+  
+  &lt;p&gt;-- Albert Einstein&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2&gt;// my preferences&lt;/h2&gt;
+
+&lt;pre&gt;&lt;code&gt;{
+    "ide": "IntelliJ",
+    "os": "OSX",
+    "text_editor": "vim",
+    "versionning": "git",
+    "what_i_am_currently_learning": "Meteor",
+    "phone": "Pixel 2 XL",
+    "favorite_language": "Javascript"
+}
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Don't do &lt;a href="http://www.theverge.com/tldr/2016/5/4/11593084/dont-get-busted-copying-code-from-stack-overflow" rel="nofollow noreferrer"&gt;that&lt;/a&gt;.&lt;/p&gt;
+|accountid=5690861|creationdate=2016-10-07 12:51:16.93|displayname=Alec von Barnekow|downvotes=0|id=341632|lastaccessdate=2018-10-29 14:20:31.903|location=Switzerland|reputation=101|upvotes=1|views=0|
+    aboutme=
+
+&lt;h2&gt;// me in 10 seconds&lt;/h2&gt;
+
+&lt;p&gt;Hello. I'm Alec. I'm a Swiss IT student living in Switzerland with a passion for technology and Internet companies. I currently work at the School of Engineering and Architecture of Fribourg.&lt;/p&gt;
+
+&lt;h2&gt;// my favourite quote&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;A clever person solves a problem. A wise person avoids it.&lt;/p&gt;
+  
+  &lt;p&gt;-- Albert Einstein&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2&gt;// my preferences&lt;/h2&gt;
+
+&lt;pre&gt;&lt;code&gt;{
+    "ide": "IntelliJ",
+    "os": "OSX",
+    "text_editor": "vim",
+    "versionning": "git",
+    "what_i_am_currently_learning": "Meteor",
+    "phone": "Pixel 2 XL",
+    "favorite_language": "Javascript"
+}
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Don't do &lt;a href="http://www.theverge.com/tldr/2016/5/4/11593084/dont-get-busted-copying-code-from-stack-overflow" rel="nofollow noreferrer"&gt;that&lt;/a&gt;.&lt;/p&gt;
+|accountid=5690861|creationdate=2016-10-07 12:51:16.93|displayname=blah blah blah|downvotes=0|id=341632|lastaccessdate=2018-10-29 14:20:31.903|location=Switzerland|reputation=101|upvotes=1|views=0|
+    aboutme=
+
+&lt;h2&gt;Other Links&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Stack Exchange is now openly publishing the &lt;a href="http://meta.stackexchange.com/questions/177269/please-upload-dmca-takedowns-to-the-chilling-effects-clearinghouse"&gt;DMCA Notices&lt;/a&gt; they receive on &lt;a href="https://www.chillingeffects.org" rel="nofollow noreferrer"&gt;Chilling Effects&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://blog.stackoverflow.com/2010/01/stack-overflow-where-we-hate-fun/"&gt;We Hate Fun&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://www.w3fools.com/" rel="nofollow noreferrer"&gt;W3Fools - A W3Schools Intervention&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;XKCD&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="http://xkcd.com/1244/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/six_words.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1316/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/inexplicable.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1319/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/automation.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=1953742|creationdate=2013-07-08 15:40:58.437|displayname=DanteTheEgregore|downvotes=15|id=227680|lastaccessdate=2023-06-02 14:33:41.787|location=Missouri, United States|reputation=1727|upvotes=227|views=198|
+    aboutme=
+
+&lt;h2&gt;Other Links&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Stack Exchange is now openly publishing the &lt;a href="http://meta.stackexchange.com/questions/177269/please-upload-dmca-takedowns-to-the-chilling-effects-clearinghouse"&gt;DMCA Notices&lt;/a&gt; they receive on &lt;a href="https://www.chillingeffects.org" rel="nofollow noreferrer"&gt;Chilling Effects&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://blog.stackoverflow.com/2010/01/stack-overflow-where-we-hate-fun/"&gt;We Hate Fun&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://www.w3fools.com/" rel="nofollow noreferrer"&gt;W3Fools - A W3Schools Intervention&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;XKCD&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="http://xkcd.com/1244/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/six_words.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1316/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/inexplicable.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1319/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/automation.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=1953742|creationdate=2013-07-08 15:40:58.437|displayname=blah blah blah|downvotes=15|id=227680|lastaccessdate=2023-06-02 14:33:41.787|location=Missouri, United States|reputation=1727|upvotes=227|views=198|
+    aboutme=
+
+&lt;hr&gt;
+|accountid=8318177|creationdate=2017-04-20 14:47:31.923|displayname=blah blah blah|downvotes=0|id=357348|lastaccessdate=2019-06-02 08:43:09.84|location=Null Island|reputation=173|upvotes=11|views=38|

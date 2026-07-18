@@ -1,0 +1,26 @@
+Dataset: ntaxi_vs_ntaxi_R_missingrow_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 149972 ms
+  Heap growth   : 2725703008 B
+  RSS growth    : 2729136128 B
+
+=== VERIFIER COST ===
+  CPU time      : 141174 ms
+  Heap growth   : 2041018560 B
+  RSS growth    : 2015641600 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1362400008 B
+  Per-round breakdown:
+    Round 0: src→ver 1362400008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

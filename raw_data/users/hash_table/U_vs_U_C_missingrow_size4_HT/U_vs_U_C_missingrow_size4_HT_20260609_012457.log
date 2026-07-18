@@ -1,0 +1,63 @@
+Dataset: U_vs_U_C_missingrow_size4
+
+=== SOURCE COST ===
+  CPU time      : 13962.6 ms
+  Heap growth   : 856305872 B
+  RSS growth    : 863997952 B
+
+=== VERIFIER COST ===
+  CPU time      : 12944.1 ms
+  Heap growth   : 696212320 B
+  RSS growth    : 694812672 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 73761563 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1311700 B
+    Round 1: src→ver 52774395 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=&lt;p&gt;Geographer,Open Source Geek, Mapper, supporting @QGIS_BR , @OpenStreetMap enthusiast and volunteer. With interests in Open-Source &amp;amp; Open-geodata.&lt;/p&gt;
+|accountid=3170576|creationdate=2015-07-20 03:30:03.9|displayname=Narcélio de Sá Pereira Filho|downvotes=0|id=299604|lastaccessdate=2018-04-11 19:48:39.567|location=Fortaleza, Brazil|reputation=1|upvotes=0|views=32|
+    aboutme=|accountid=8225236|creationdate=2016-05-05 10:27:15.64|displayname=William Luyima|downvotes=0|id=326940|lastaccessdate=2016-05-05 22:45:46.37|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://stackexchange.com/users/320797"&gt;
+&lt;img src="http://stackexchange.com/users/flair/320797.png??theme=clean" width="208" height="58" alt="profile for Pramod Karandikar on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for Pramod Karandikar on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+|accountid=320797|creationdate=2015-02-20 05:41:35.32|displayname=Pramod Karandikar|downvotes=0|id=284083|lastaccessdate=2022-03-29 04:03:51.367|location=Pune, India|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Loitering around the globe and Computer Science is my dear sponsor.&lt;/p&gt;
+|accountid=65427|creationdate=2010-10-10 10:07:10.66|displayname=stim|downvotes=0|id=152173|lastaccessdate=2020-01-20 08:28:32.303|location=Issaquah, WA, USA|reputation=101|upvotes=2|views=73|
+    aboutme=software developer|accountid=47291|creationdate=2009-10-12 05:57:01.7|displayname=CsTamas|downvotes=0|id=137137|lastaccessdate=2011-02-24 10:30:12.29|location=Budapest, Hungary|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;Wit greit pauer kams... greit pauer&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=5103386|creationdate=2014-09-29 18:24:47.63|displayname=Hatman|downvotes=0|id=271591|lastaccessdate=2018-03-17 16:54:52.88|location=|reputation=21|upvotes=12|views=162|
+    aboutme=&lt;p&gt;Swag.&lt;/p&gt;
+|accountid=1123196|creationdate=2012-11-18 23:35:33.97|displayname=Jacob Palmer|downvotes=0|id=202385|lastaccessdate=2012-11-18 23:52:16.313|location=|reputation=351|upvotes=0|views=116|
+    aboutme=|accountid=3328088|creationdate=2013-09-20 02:36:29.543|displayname=user2797604|downvotes=0|id=234614|lastaccessdate=2013-09-20 03:36:46.263|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I love to cook. I love *nix and vi(m).&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://stackexchange.com/users/892809/deesbek"&gt;profile for Deesbek on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites http://stackexchange.com/users/flair/892809.png&lt;/a&gt;&lt;/p&gt;
+|accountid=892809|creationdate=2013-10-11 16:02:37.127|displayname=Deesbek|downvotes=0|id=236586|lastaccessdate=2018-10-18 03:50:43.39|location=Vail, CO, United States|reputation=101|upvotes=16|views=1|
+    aboutme=|accountid=14919|creationdate=2011-01-27 18:07:18.29|displayname=abombss|downvotes=0|id=156408|lastaccessdate=2020-03-12 20:14:55.537|location=United States|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=1996627|creationdate=2013-04-21 05:29:15.263|displayname=Iceman|downvotes=0|id=219864|lastaccessdate=2020-04-27 19:42:51.253|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=42027|creationdate=2010-03-22 01:54:25.48|displayname=thrillscience|downvotes=4|id=144995|lastaccessdate=2019-11-19 22:26:55.3|location=|reputation=152|upvotes=52|views=127|
+    aboutme=|accountid=1979716|creationdate=2012-12-25 18:18:57.52|displayname=Anıl Tanrıverdi|downvotes=0|id=205519|lastaccessdate=2012-12-25 18:18:57.52|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Technology enthusiast.Currently fiddling  with wpf&lt;/p&gt;
+|accountid=76017|creationdate=2010-12-12 02:34:44.613|displayname=biju|downvotes=0|id=154511|lastaccessdate=2021-10-11 08:48:47.487|location=Thiruvananthapuram, India|reputation=451|upvotes=22|views=125|
+    aboutme=|accountid=33663|creationdate=2010-12-22 03:14:34.313|displayname=DanTilkin|downvotes=0|id=154898|lastaccessdate=2025-10-06 14:34:51.3|location=New York, NY|reputation=111|upvotes=2|views=89|
+    aboutme=&lt;p&gt;I'm a beginning web designer. Thanks for having me here.&lt;/p&gt;
+|accountid=123412|creationdate=2010-12-22 03:05:03.38|displayname=sdleihssirhc|downvotes=0|id=154897|lastaccessdate=2013-01-30 22:18:44.16|location=United States|reputation=113|upvotes=0|views=34|
+    aboutme=|accountid=8260662|creationdate=2016-04-20 04:12:37.62|displayname=Divakar Upadhyay|downvotes=0|id=322400|lastaccessdate=2025-02-11 03:14:25.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2469571|creationdate=2015-03-06 17:00:40.58|displayname=Dhry|downvotes=0|id=285949|lastaccessdate=2016-11-11 04:10:37.583|location=Arizona, United States|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a Lecturer in the mathematics department at Duke University.&lt;/p&gt;
+|accountid=512239|creationdate=2014-02-11 01:15:17.71|displayname=Brian Fitzpatrick|downvotes=1|id=251530|lastaccessdate=2025-05-14 04:08:06.39|location=Durham, NC|reputation=101|upvotes=5|views=0|
+    aboutme=|accountid=7063956|creationdate=2015-10-05 01:24:08.8|displayname=user54|downvotes=0|id=306743|lastaccessdate=2015-11-11 18:18:24.357|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1987998|creationdate=2012-10-29 11:21:56.877|displayname=user1782732|downvotes=0|id=200630|lastaccessdate=2016-04-05 07:32:06.833|location=|reputation=1|upvotes=0|views=0|

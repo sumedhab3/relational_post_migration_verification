@@ -1,0 +1,63 @@
+Dataset: U_vs_U_R_missingrow_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17480.8 ms
+  Heap growth   : 1295584 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 17727.1 ms
+  Heap growth   : 205472 B
+  RSS growth    : 393216 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 157208 B
+  Per-round breakdown:
+    Round 0: src→ver 157208 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 148
+  False negatives : 15
+  False positives : 15
+  Negative predictive value       : 90.8%
+  Specificity          : 90.8%
+
+  Differing rows (163)
+    aboutme=|accountid=17360761|creationdate=2019-12-21 19:46:52.453|displayname=user12577087|downvotes=0|id=672877|lastaccessdate=2019-12-21 20:04:13.17|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7623237|creationdate=2016-04-27 11:26:37.97|displayname=Dan|downvotes=0|id=325631|lastaccessdate=2016-04-27 11:26:37.97|location=|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=16211861|creationdate=2019-06-26 22:58:38.72|displayname=ประวิณ วิชานำ|downvotes=0|id=559510|lastaccessdate=2019-06-26 22:58:38.72|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16881782|creationdate=2019-10-13 00:16:49.483|displayname=Rhencel Bediones|downvotes=0|id=628938|lastaccessdate=2019-10-13 01:24:16.81|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1109013|creationdate=2026-01-12 18:20:32.26|displayname=Rash|downvotes=0|id=1862490|lastaccessdate=2026-01-12 18:20:32.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43208170|creationdate=2025-08-03 10:59:19.83|displayname=Matias Scribe|downvotes=0|id=1791354|lastaccessdate=2025-08-03 10:59:19.83|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=Matthew Stephenson|downvotes=0|id=343132|lastaccess
+    aboutme=|accountid=391160|creationdate=2014-01-12 15:49:34.6|displayname=tahwos|downvotes=1|id=247733|lastaccessdate=2025-03-18 10:39:51.32|location=|reputation=121|upvotes=0|views=54|
+    aboutme=|accountid=2534715|creationdate=2013-03-25 17:27:07.663|displayname=Martin Thee Drummer|downvotes=0|id=216788|lastaccessdate=2013-04-09 21:23:39.637|location=|reputation=1|upvotes=0|views=95|
+    aboutme=|accountid=22815658|creationdate=2022-03-29 20:45:41.03|displayname=Basil R Robinson|downvotes=0|id=1171651|lastaccessdate=2022-03-29 20:45:41.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29772303|creationdate=2023-10-28 06:19:50.463|displayname=Jesse Elias|downvotes=0|id=1427717|lastaccessdate=2023-10-28 19:09:46.687|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better di
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone :&lt;/strong&gt; +1 903-226-7637&lt;/p&gt;
+&lt;p&gt;Kilgore Foundation Repair, local Kilgore, TX, foundation repair contractors. Hire us for your cement slabs, piers and beams, house leveling, and more. While many homeowners can address repair items alone, not everything works as DIY projects. When you need foundation repair, it’s best to leave it to the experts. You might think a hunk of cement would stay in good condition year after year. However, clay soil, severe t
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=jimiayler|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=25455899|creationdate=2022-06-02 12:43:59.787|displayname=cliv|downvotes=0|id=1203429|lastaccessdate=2022-06-02 12:43:59.787|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37370936|creationdate=2024-11-09 13:47:22.81|displayname=Arijeet Karmakar|downvotes=0|id=1633588|lastaccessdate=2024-11-09 13:47:22.81|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=learner|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=vihaan|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=25273978|creationdate=2022-05-14 13:33:15.383|displayname=Pi and Mash|downvotes=0|id=1194444|lastaccessdate=2022-05-17 10:14:18.757|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;java script&lt;/p&gt;
+&lt;p&gt;react&lt;/p&gt;
+&lt;p&gt;python&lt;/p&gt;
+&lt;p&gt;node.js&lt;/p&gt;
+|accountid=24945874|creationdate=2022-05-02 18:46:32.797|displayname=pouya|downvotes=0|id=1188650|lastaccessdate=2022-05-18 16:41:04.327|location=iran|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7229118|creationdate=2017-05-18 09:27:11.703|displayname=Mathy Vermeiren|downvotes=0|id=359217|lastaccessdate=2017-05-18 09:27:11.703|location=|reputation=1|upvotes=0|views=0|

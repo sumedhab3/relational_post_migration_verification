@@ -1,0 +1,65 @@
+Dataset: U_vs_U_R_trunc_size0 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 14042.3 ms
+  Heap growth   : 777387632 B
+  RSS growth    : 794767360 B
+
+=== VERIFIER COST ===
+  CPU time      : 13714.7 ms
+  Heap growth   : 772311776 B
+  RSS growth    : 774504448 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 3306666 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 1280 B
+    Round 1: src→ver 1208234 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 320
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (320)
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=DragonDealz123|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7467702|creationdate=2019-08-02 00:02:10.747|displayname=RyGuy|downvotes=0|id=582520|lastaccessdate=2020-10-07 22:13:04.63|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3145563|creationdate=2013-08-07 09:32:44.763|displayname=Chris|downvotes=0|id=230681|lastaccessdate=2023-09-08 06:23:39.54|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30868760|creationdate=2024-03-20 18:12:39.18|displayname=Met|downvotes=0|id=1484709|lastaccessdate=2024-03-20 18:12:39.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Electronic Engineer, Developer and Programmer. SW/HW&lt;/p&gt;
+|accountid=14401328|creationdate=2024-03-10 04:45:13.857|displayname=DSa|downvotes=0|id=1479652|lastaccessdate=2024-03-10 04:45:13.857|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13956546|creationdate=2019-01-21 14:33:38.083|displayname=Nav|downvotes=0|id=459855|lastaccessdate=2020-03-21 01:26:27.713|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7657139|creationdate=2020-11-25 12:41:59.393|displayname=Tra|downvotes=0|id=892781|lastaccessdate=2020-11-27 00:28:46.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24746215|creationdate=2022-03-30 17:48:38.137|displayname=Sanjana sharma|downvotes=0|id=1172252|lastaccessdate=2022-04-01 01:09:38.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5187699|creationdate=2022-03-14 21:50:22.58|displayname=coc|downvotes=0|id=1162343|lastaccessdate=2022-07-11 17:35:10.95|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13653414|creationdate=2020-03-05 07:48:26.54|displayname=BOB123|downvotes=0|id=717242|lastaccessdate=2021-05-15 06:33:48.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1315174|creationdate=2012-03-11 12:17:34.99|displayname=Ed Banger|downvotes=0|id=181006|lastaccessdate=2012-03-11 16:10:57.16|location=|reputation=1|upvotes=0|views=25|
+    aboutme=&lt;p&gt;&lt;strong&gt;WEB Developement in My Heart&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Frontend with &lt;em&gt;HTML, CSS, Javscript, ReactJS, NextJS&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Backend with &lt;em&gt;Express&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Database with &lt;strong&gt;MongoDb&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I am a &lt;em&gt;full Stack Developer&lt;/em&gt; with &lt;em&gt;Sufficient knowledge of Python&lt;/em&gt;.&lt;/strong&gt;&lt;/p&gt;
+|accountid=24070493|creationdate=2022-11-02 13:44:35.947|displayname=Shr|downvotes=0|id=1279233|lastaccessdate=2022-11-19 04:31:25.99|location=Ghazipur, Uttar Pradesh, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=27759195|creationdate=2023-02-11 08:32:05.953|displayname=Zhassulan Kaitanov|downvotes=0|id=1325224|lastaccessdate=2023-02-11 08:32:05.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18917672|creationdate=2020-06-24 00:14:04.137|displayname=kiek|downvotes=0|id=799608|lastaccessdate=2020-06-24 00:35:06.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software consultant, integration architect with companies like &lt;a href="http://www.bskyb.com" rel="nofollow"&gt;Bskyb&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Avid  &lt;a href="http://www.mulesoft.com" rel="nofollow"&gt;Mule Esb&lt;/a&gt; user with companies like &lt;a href="http://www.ricston.com" rel="nofollow"&gt;Ricston.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Blog:&lt;/strong&gt; &lt;a href="http://www.scalabilti.com" rel="nofollow"&gt;www.scalabilit.com&lt;/a&gt; &lt;/p&gt;
+|accountid=429182|creationdate=2023-08-01 16:09:10.603|displayname=Ric|downvotes=0|id=1395895|lastaccessdate=2023-08-01 16:09:10.603|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=5647551|creationdate=2015-04-25 14:33:58.3|displayname=pri|downvotes=0|id=289615|lastaccessdate=2015-08-23 15:12:10.757|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;A) I love programming computers.&lt;/p&gt;
+
+&lt;p&gt;B) I've packed a lot of living into my life and love to meet interesting people and do interesting things.&lt;/p&gt;
+
+&lt;p&gt;C) I generally do not like Stack Exchange (too many copy-pasters, weenies, and rep whores).&lt;/p&gt;
+|accountid=16110811|creationdate=2019-08-20 00:21:48.367|displayname=w3D|downvotes=0|id=593229|lastaccessdate=2021-02-02 15:50:57.1|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=4246863|creationdate=2019-05-24 02:09:28.66|displayname=Yuk|downvotes=0|id=539056|lastaccessdate=2019-05-24 02:09:28.66|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=27645517|creationdate=2023-02-17 14:16:08.487|displayname=learner|downvotes=0|id=1328416|lastaccessdate=2023-02-17 18:09:21.24|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=21783926|creationdate=2021-05-31 12:03:57.177|displayname=rrrares|downvotes=0|id=1008876|lastaccessdate=2021-08-13 12:17:24.173|location=|reputation=1|upvotes=0|views=16|

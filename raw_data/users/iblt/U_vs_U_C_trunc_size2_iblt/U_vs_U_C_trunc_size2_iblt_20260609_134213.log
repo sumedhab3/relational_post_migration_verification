@@ -1,0 +1,59 @@
+Dataset: U_vs_U_C_trunc_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 18505.4 ms
+  Heap growth   : 84823504 B
+  RSS growth    : 89186304 B
+
+=== VERIFIER COST ===
+  CPU time      : 18805.3 ms
+  Heap growth   : 50747488 B
+  RSS growth    : 50655232 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 41920008 B
+  Per-round breakdown:
+    Round 0: src→ver 41920008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 26230
+  False negatives : 1494
+  False positives : 4936
+  Negative predictive value       : 94.6%
+  Specificity          : 84.2%
+
+  Differing rows (27724)
+    aboutme=LOL|accountid=44695|creationdate=2010-10-01 20:08:50.77|displayname=Billy Hamlin|downvotes=0|id=151920|lastaccessdate=2019-01-30 19:50:37.78|location=South Carolina|reputation=1|upvotes=0|views=29|
+    aboutme=|accountid=59707|creationdate=2009-11-03 15:32:14.22|displayname=enguerran|downvotes=0|id=138301|lastaccessdate=2018-04-14 20:01:38.543|location=|reputation=101|upvotes=1|views=4|
+    aboutme=&lt;ol&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/mishunika" rel="nofollow"&gt;Twitter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/mishunika" rel="nofollow"&gt;github&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://www.zap.md/" rel="nofollow"&gt;ZAP&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://www.taximetrist.md/" rel="nofollow"&gt;taximetrist&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+|accountid=161303|creationdate=2010-11-28 07:50:48.113|displayname=mishunika|downvotes=0|id=15396
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=I have a degree in Computer Science.  This teaches you nothing about making real world programs.|accountid=1642|creationdate=2009-06-27 00:00:00|displayname=Joseph|downvotes=0|id=2209|lastaccessdate=2023-12-15 16:58:58.743|location=Anderson, SC|reputation=163|upvotes=2|views=37|
+    aboutme=|accountid=25503|creationdate=2010-11-04 18:15:48.71|displayname=Bruno Martinez|downvotes=0|id=153138|lastaccessdate=2024-11-18 17:57:26.17|location=Uruguay|reputation=101|upvotes=1|views=1|
+    aboutme=&lt;p&gt;Software developer for 13+ years primarily on full-stack web projects. Self-published 2 mobile games using Unity3d. Well-versed in a variety of technologies and languages but working primarily in C# and TypeScript. BA in Comp Sci from Harding University.&lt;/p&gt;
+|accountid=35700|creationdate=2010-01-08 09:04:59.517|displayname=McAden|downvotes=0|id=141527|lastaccessdate=2024-04-22 17:26:57.227|location=Sherwood, AR, USA|reputation=101|upvotes=2|views=0|
+    aboutme=Internet Evangelist and Critic|accountid=18527|creationdate=2009-06-27 00:00:00|displayname=Maciej Łebkowski|downvotes=0|id=42522|lastaccessdate=2025-02-07 12:50:10.057|location=Warsaw, Poland|reputation=101|upvotes=2|views=9|
+    aboutme=&lt;p&gt;Developer of &lt;a href="https://tortoisesvn.net" rel="nofollow noreferrer"&gt;TortoiseSVN&lt;/a&gt; and some other &lt;a href="https://tools.stefankueng.com" rel="nofollow noreferrer"&gt;tools&lt;/a&gt;:&lt;/p&gt;
+
+&lt;p&gt;Me on &lt;a href="https://www.ohloh.net/accounts/Stefan" rel="nofollow noreferrer"&gt;Ohloh&lt;/a&gt;&lt;/p&gt;
+|accountid=20186|creationdate=2009-09-14 11:29:29.98|displayname=Stefan|downvotes=0|id=135839|lastaccessdate=2025-05-11 05:28:48.76|location=Altstätten, Swit
+    aboutme=|accountid=32358|creationdate=2010-10-11 19:16:55.593|displayname=ketiko|downvotes=0|id=152212|lastaccessdate=2018-11-02 08:39:52.117|location=Greece|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=504983|creationdate=2010-06-17 15:22:13.863|displayname=Jeremy|downvotes=0|id=148009|lastaccessdate=2010-06-18 13:14:35.237|location=|reputation=11|upvotes=0|views=8|
+    aboutme=|accountid=18102|creationdate=2009-09-22 15:29:32.237|displayname=Patrick Harrington|downvotes=0|id=136252|lastaccessdate=2018-08-08 02:17:54.817|location=United States|reputation=101|upvotes=1|views=4|
+    aboutme=|accountid=30477|creationdate=2010-03-31 20:01:49.25|displayname=Adam|downvotes=0|id=145534|lastaccessdate=2020-11-04 23:13:46.747|location=Wales, United Kingdom|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://github.com/asdal" rel="nofollow noreferrer"&gt;Adventures on github&lt;/a&gt; and &lt;a href="https://hoplings.com/" rel="nofollow noreferrer"&gt;Hoplings&lt;/a&gt;&lt;/p&gt;
+|accountid=58535|creationdate=2009-09-19 20:49:24.537|displayname=Asad|downvotes=0|id=136156|lastaccessdate=2019-10-18 04:25:09.727|location=England, United Kingdom|reputation=215|upvotes=7|views=79|
+    aboutme=|accountid=12652|creationdate=2009-06-27 00:00:00|displayname=Duncan|downvotes=0|id=25035|lastaccessdate=2015-09-10 16:10:13.157|location=Midlands, UK|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=13854|creationdate=2009-07-15 19:23:29.14|displayname=Mathew|downvotes=0|id=131301|lastaccessdate=2009-07-15 19:23:29.14|location=|reputation=179|upvotes=0|views=41|
+    aboutme=|accountid=30118|creationdate=2009-08-20 08:56:26.243|displayname=Per Noalt|downvotes=0|id=134229|lastaccessdate=2019-08-02 14:25:05.133|location=Sweden|reputation=101|upvotes=1|views=3|
+    aboutme=|accountid=60636|creationdate=2010-08-31 17:02:34.683|displayname=Phil Peace|downvotes=0|id=150700|lastaccessdate=2026-02-19 08:45:29.293|location=Proxima Centuri|reputation=121|upvotes=0|views=46|
+    aboutme=&lt;p&gt;Full-stack Developer at Cigent Technology, Inc.&lt;/p&gt;
+|accountid=31148|creationdate=2009-08-01 02:39:48.053|displayname=David Glass|downvotes=0|id=147295|lastaccessdate=2025-02-12 20:15:28.703|location=Cape Coral, FL|reputation=101|upvotes=2|views=14|
+    aboutme=|accountid=21194|creationdate=2009-06-27 00:00:00|displayname=Kevin Nisbet|downvotes=0|id=51330|lastaccessdate=2010-07-26 00:00:42.267|location=California|reputation=161|upvotes=1|views=40|
+    aboutme=|accountid=158435|creationdate=2010-08-05 19:21:11.317|displayname=Tomasz Wysocki|downvotes=0|id=149700|lastaccessdate=2022-04-18 06:39:32.893|location=Warsaw, Poland|reputation=101|upvotes=0|views=3|

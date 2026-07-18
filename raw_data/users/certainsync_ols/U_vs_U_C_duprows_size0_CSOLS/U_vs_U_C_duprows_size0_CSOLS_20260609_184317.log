@@ -1,0 +1,98 @@
+Dataset: U_vs_U_C_duprows_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 16812.5 ms
+  Heap growth   : 4567159104 B
+  RSS growth    : 4349165568 B
+
+=== VERIFIER COST ===
+  CPU time      : 19665.5 ms
+  Heap growth   : 3492544992 B
+  RSS growth    : 3477544960 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 866802513 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=Although I currently work mainly on the Microsoft .net stack, I have experience with Java, Perl, PHP and many others in the past.|accountid=499|creationdate=2009-06-27 00:00:00|displayname=lfoust|downvotes=0|id=646|lastaccessdate=2019-07-29 21:00:48.64|location=Duvall, Washington United States|reputation=101|upvotes=7|views=24|
+    aboutme=&lt;p&gt;Educator. Community Organizer. Consultant.&lt;/p&gt;
+
+&lt;p&gt;I teach Mid- and Senior-level Developers how to be more effective.&lt;/p&gt;
+
+&lt;p&gt;I teach development teams how to be more efficient and focus on the right things.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.jeremyprivett.com" rel="nofollow"&gt;http://www.jeremyprivett.com&lt;/a&gt;&lt;/p&gt;
+|accountid=437|creationdate=2009-06-27 00:00:00|displayname=Jeremy Privett|downvotes=0|id=560|lastaccessdate=2014-10-27 13:39:30.723|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=&lt;p&gt;iOS engineer&lt;/p&gt;
+|accountid=425|creationdate=2009-06-27 00:00:00|displayname=bpapa|downvotes=11|id=543|lastaccessdate=2022-06-16 01:15:33.187|location=New York, New York United States|reputation=1638|upvotes=45|views=216|
+    aboutme=&lt;p&gt;Manager, Builder Tools @ Amazon. I'm hiring! Previously Engineering Director @ Inmar; Qorvo, Volvo. Author of &lt;a href="https://github.com/rexm/handlebars.net" rel="nofollow noreferrer"&gt;Handlebars.Net&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;
+Connect with me on &lt;a href="http://twitter.com/rexm" rel="nofollow noreferrer"&gt;Twitter @rexm&lt;/a&gt; or &lt;a href="http://github.com/rexm" rel="nofollow noreferrer"&gt;GitHub @rexm&lt;/a&gt;, or directly at rex@rexmorgan.net.&lt;/p&gt;
+&lt;p&gt;Opinions mine, not Amazon's. He/him.&lt;/p&gt;
+|accountid=55|creationdate=2009-06-27 00:00:00|displayname=Rex M|downvotes=25|id=67|lastaccessdate=2023-03-06 19:23:44.33|location=United States|reputation=4665|upvotes=315|views=337|
+    aboutme=&lt;p&gt;Work as Systems Analyst for a company in Portsmouth, United Kingdom. Program mostly using LabVIEW with some Visual Studio and use MS SQL for database. Seem to be doing lots of serial communication code to barcode readers, balances, Andon devices, MFCs (Mass Flow Controllers) and Environmental chambers lately.&lt;/p&gt;
+&lt;p&gt;Playing with Raspberry Pi and Arduino in my spare(?) time.&lt;/p&gt;
+&lt;p&gt;Say hi on twitter &lt;a href="http://twitter.com/swinders" rel="nofollow noreferrer"&gt;@swinders&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Find out more on &lt;a href="http://about.me/swinders" rel="nofollow noreferrer"&gt;about.me&lt;/a&gt; or view my &lt;a href="http://www.linkedin.com/in/stephenswindley" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; Profile&lt;/p&gt;
+&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=150|creationdate=2009-06-27 00:00:00|displayname=Swinders|downvotes=0|id=186|lastaccessdate=2024-09-25 13:47:27.017|location=United Kingdom|reputation=101|upvotes=13|views=42|
+    aboutme=I'm a programmer currently working on a ruby on rails intranet site.|accountid=588|creationdate=2009-06-27 00:00:00|displayname=salt.racer|downvotes=0|id=757|lastaccessdate=2011-07-12 18:09:27.927|location=California|reputation=101|upvotes=1|views=23|
+    aboutme=|accountid=331|creationdate=2009-06-27 00:00:00|displayname=Steve T|downvotes=1|id=415|lastaccessdate=2025-10-11 03:53:19.887|location=|reputation=343|upvotes=12|views=62|
+    aboutme=&lt;p&gt;###&lt;em&gt;&lt;strong&gt;Actively looking for freelance work&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;###About Me:&lt;/p&gt;
+&lt;p&gt;I'm a professional software developer and have spent my time building provisioning and web based self-service systems for IIS, Apache and Citrix XenServer, amongst other things.
+&lt;br/&gt;
+&lt;br/&gt;
+My &lt;a href="http://careers.stackoverflow.com/kev"&gt;Curriculum Vitae&lt;/a&gt; can be viewed on Stack Overflow Careers (might be a bit out of date).
+&lt;br/&gt;
+&lt;br/&gt;
+Stuff I like to listen to at &lt;a href="http://www.last.fm/user/cosmicklev" rel="nofollow noreferrer"&gt;last.fm&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+You can get in touch here: kevin.e.kenny #@# gmail.com (you know what to do with the # and spaces).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;No Survey Emails Please.&lt;/strong&gt;
+&lt;/p&gt;
+&lt;p&gt;
+Also not ashamed to admit I like trains, mostly diesels, late Era 8 (BR Sectorisation) and Era 9 onwards :) I'm also interested in signalling if anyone from Network Rail is looking this far down ;)
+|accountid=335|creationdate=2009-06-27 00:00:00|displayname=Kev|downvotes=873|id=419|lastaccessdate=2026-04-17 02:43:07.157|location=Greater Perthshire, Scotland|reputation=19328|upvotes=1502|views=2251|
+    aboutme=C# Developer in Auckland|accountid=189|creationdate=2009-06-27 00:00:00|displayname=Ray|downvotes=0|id=233|lastaccessdate=2019-08-07 01:48:41.947|location=Auckland, New Zealand|reputation=101|upvotes=24|views=46|
+    aboutme=&lt;p&gt;I like to code.&lt;/p&gt;
+|accountid=313|creationdate=2009-06-27 00:00:00|displayname=Dan Herbert|downvotes=0|id=392|lastaccessdate=2025-11-10 17:44:49.917|location=San Francisco Bay Area, CA, USA|reputation=1001|upvotes=92|views=93|
+    aboutme=&lt;p&gt;Former Software Developer / Current Teacher&lt;/p&gt;
+|accountid=572|creationdate=2009-06-27 00:00:00|displayname=DyreSchlock|downvotes=0|id=738|lastaccessdate=2010-10-07 15:08:30.32|location=Madison, WI|reputation=101|upvotes=0|views=24|
+    aboutme=&lt;p&gt;Excuse any English mistakes :-)&lt;/p&gt;
+
+&lt;p&gt;I am on &lt;a href="http://twitter.com/genezys" rel="nofollow noreferrer"&gt;Twitter&lt;/a&gt;&lt;/p&gt;
+|accountid=214|creationdate=2009-06-27 00:00:00|displayname=Vincent Robert|downvotes=1|id=268|lastaccessdate=2021-05-20 10:19:41.987|location=Paris, France|reputation=235|upvotes=28|views=57|
+    aboutme=&lt;p&gt;I enjoy pizza.&lt;/p&gt;
+|accountid=112|creationdate=2009-06-27 00:00:00|displayname=bentsai|downvotes=0|id=139|lastaccessdate=2020-06-17 02:45:44.497|location=Pittsburgh, PA|reputation=101|upvotes=6|views=38|
+    aboutme=&lt;p&gt;I'm a co-founder at AppScale, located in Santa Barbara, California. I love programming and learning new programming languages.&lt;/p&gt;
+
+&lt;p&gt;Some open source projects I've been involved in:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://github.com/AppScale/appscale" rel="nofollow"&gt;AppScale&lt;/a&gt; - an open source implementation of the Google App Engine APIs. Runs App Engine apps written in Python, Java, Go, or PHP over Amazon EC2, Google Compute Engine, Eucalyptus, Xen, or KVM.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://active-cloud-db.appspot.com/" rel="nofollow"&gt;Active Cloud DB&lt;/a&gt; - a software-as-a-service that exposes a REST API to any of the databases that AppScale supports (e.g., HBase, Cassandra, MongoDB) or the Datastore that App Engine supports.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.neptune-lang.org/" rel="nofollow"&gt;Neptune&lt;/a&gt; - a domain specific language that automatically configures and deploys high performance computing apps over AppScale. Run your MPI, MapReduce, X10, and other codes automatically over EC2 without needing to know how to start them and configure them!&lt;/p&gt;
+|accountid=337|creationdate=2009-06-27 00:00:00|displayname=Chris Bunch|downvotes=0|id=422|lastaccessdate=2011-10-28 21:28:40.243|location=Santa Barbara, CA|reputation=101|upvotes=3|views=15|
+    aboutme=Web developer, Ars Technica columnist.|accountid=135|creationdate=2009-06-27 00:00:00|displayname=John Siracusa|downvotes=0|id=164|lastaccessdate=2020-01-06 12:28:00.983|location=Newton, MA|reputation=849|upvotes=5|views=99|
+    aboutme=&lt;p&gt;Geek, runner&lt;/p&gt;
+|accountid=338|creationdate=2009-06-27 00:00:00|displayname=Brandon Wood|downvotes=1|id=423|lastaccessdate=2025-05-27 22:08:26.66|location=Anchorage, AK, United States|reputation=857|upvotes=25|views=61|
+    aboutme=&lt;p&gt;My team and I help businesses launch new digital products and services.&lt;/p&gt;
+|accountid=265|creationdate=2009-06-27 00:00:00|displayname=Ian Robinson|downvotes=0|id=326|lastaccessdate=2016-11-20 15:58:27.407|location=United States|reputation=143|upvotes=7|views=23|
+    aboutme=Not much to tell! Professional developer; always looking to learn; huge fan of SO.|accountid=407|creationdate=2009-06-27 00:00:00|displayname=Adam V|downvotes=0|id=517|lastaccessdate=2024-03-26 19:56:05.017|location=Houston, TX|reputation=161|upvotes=0|views=11|
+    aboutme=&lt;p&gt;I'm a software developer at charity: water. I love Python, Django, and jQuery.&lt;/p&gt;
+|accountid=590|creationdate=2009-06-27 00:00:00|displayname=Matt Miller|downvotes=0|id=763|lastaccessdate=2019-10-30 15:08:55.893|location=United States|reputation=151|upvotes=24|views=43|
+    aboutme=Not much to say...|accountid=545|creationdate=2009-06-27 00:00:00|displayname=Brad Leach|downvotes=0|id=708|lastaccessdate=2017-09-14 04:16:30.853|location=Newcastle, Australia|reputation=177|upvotes=14|views=69|
+    aboutme=&lt;p&gt;Coding for fun and profit...mostly fun.&lt;/p&gt;
+|accountid=575|creationdate=2009-06-27 00:00:00|displayname=Chris Tybur|downvotes=2|id=741|lastaccessdate=2026-04-10 18:31:13.687|location=Seattle, WA|reputation=100|upvotes=31|views=49|

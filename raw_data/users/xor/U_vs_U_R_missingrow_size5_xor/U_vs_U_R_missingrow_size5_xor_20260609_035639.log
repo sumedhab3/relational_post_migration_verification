@@ -1,0 +1,58 @@
+Dataset: U_vs_U_R_missingrow_size5 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12394.1 ms
+  Heap growth   : 1176616000 B
+  RSS growth    : 1057476608 B
+
+=== VERIFIER COST ===
+  CPU time      : 8363.1 ms
+  Heap growth   : 721349664 B
+  RSS growth    : 713228288 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 145036235 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 1411770 B
+    Round 1: src→ver 141607676 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 490003
+  False negatives : 0
+  False positives : 1883
+  Negative predictive value       : 100.0%
+  Specificity          : 99.6%
+
+  Differing rows (490003)
+    aboutme=&lt;p&gt;I like to learn about SQL Server and like to share troubleshooting Ideas about SQL Server database&lt;/p&gt;
+|accountid=6579595|creationdate=2020-03-25 18:47:06.067|displayname=Puran Kandpal|downvotes=0|id=729872|lastaccessdate=2020-03-25 19:28:31.12|location=Delhi, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18055953|creationdate=2020-03-25 18:50:10.257|displayname=Blazhenov Ignatiy|downvotes=0|id=729873|lastaccessdate=2020-03-25 19:05:34.14|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18056011|creationdate=2020-03-25 18:59:07.2|displayname=TL1|downvotes=0|id=729876|lastaccessdate=2020-03-25 22:12:33.123|location=United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18056080|creationdate=2020-03-25 19:09:11.453|displayname=Peter Wong|downvotes=0|id=729880|lastaccessdate=2020-03-25 19:09:11.453|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1929994|creationdate=2020-03-25 19:10:12.06|displayname=soulkingbrook|downvotes=0|id=729881|lastaccessdate=2020-03-25 19:10:12.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8133502|creationdate=2020-03-25 19:15:40.563|displayname=GrumpyCoder|downvotes=0|id=729882|lastaccessdate=2020-03-25 19:15:40.563|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Focused and Self Motivated.
+Confident and like to work with team.
+Able to discuss and present issues.
+Like Honesty and Punctuality.
+Can Communicate in Urdu and English&lt;/p&gt;
+|accountid=8193098|creationdate=2020-01-18 07:20:21.953|displayname=Shahroz Khan|downvotes=0|id=688044|lastaccessdate=2020-01-21 11:24:31.803|location=|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=17556790|creationdate=2020-01-18 07:27:21.457|displayname=Mateusz Kosciuszko|downvotes=0|id=688047|lastaccessdate=2020-01-18 07:27:21.457|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556669|creationdate=2020-01-18 07:28:33.74|displayname=Syncoders Tutorial|downvotes=0|id=688048|lastaccessdate=2020-04-28 07:14:24.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16114930|creationdate=2020-01-18 07:35:19.657|displayname=Williams|downvotes=0|id=688050|lastaccessdate=2020-01-18 07:35:19.657|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=17521166|creationdate=2020-01-18 07:38:15.203|displayname=guillaume|downvotes=0|id=688051|lastaccessdate=2020-02-29 17:19:24.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556874|creationdate=2020-01-18 07:41:33.157|displayname=Michelle Epperson|downvotes=0|id=688052|lastaccessdate=2020-01-18 07:41:33.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Postdoc researcher&lt;/p&gt;
+|accountid=10276191|creationdate=2020-01-18 07:43:37.153|displayname=SonerAlbayrak|downvotes=0|id=688053|lastaccessdate=2025-04-04 16:07:37.157|location=Amsterdam, Netherlands|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=17556945|creationdate=2020-01-18 07:56:45.187|displayname=Anuni|downvotes=0|id=688057|lastaccessdate=2020-01-19 13:16:55.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556993|creationdate=2020-01-18 08:10:07.103|displayname=kuma_loveliver|downvotes=0|id=688060|lastaccessdate=2020-01-18 08:10:07.103|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a Senior Software Engineer at PHARMARUN, a leading platform for healthcare services. In this role, I excel as a Full Stack developer, seamlessly merging frontend and backend expertise to create dynamic and user-centric applications. My focus lies in enhancing design, optimizing user experience, and ensuring robust functionality. As a result of my efforts, the platform has achieved a 65% increase in service delivery and a 20% reduction in customer complaints.&lt;/p&gt;
+&lt;p&gt;With almost a decade of experience in the IT industry, I possess a deep proficiency in Full Stack development, with expertise in designing visually appealing and intuitive user interfaces and implementing scalable and efficient backend architectures using JavaScript, NodeJs, React, Typescript, NestJS, MongoDB, and relational databases. I also have a strong background in collaborating with cross-functional teams and business stakeholders to understand and address their unique requirements, and leading projects involving CRM systems, reconciliation applications, health applications, e-commerce platforms, and other business automation tools.&lt;/p&gt;
+&lt;p&gt;I hold a Bachelor of Science in Computer Science from Ajayi Crowther University, and I am passionate about technology and its potential for the world of development. In my free time, I enjoy watching movies, sports and exploring new places. I am open to relocation on a global level and also 100% remote opportunities in React, NextJs, Node/Express or any other Full Stack technologies. Please feel free to reach out to me at boladebode@gmail.com to discuss further.&lt;/p&gt;
+|accountid=6745684|creationdate=2020-01-18 08:17:51.51|displayname=Akinniyi Akinbode Bolade|downvotes=0|id=688063|lastaccessdate=2024-06-24 21:08:16.56|location=Lagos, Nigeria|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=13581447|creationdate=2019-10-01 13:17:51.227|displayname=user9797291|downvotes=0|id=620601|lastaccessdate=2020-04-27 05:04:02.607|location=Rydalmere NSW, Australia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16798668|creationdate=2019-10-01 13:18:11.43|displayname=Mikhail Tiulkin|downvotes=0|id=620602|lastaccessdate=2019-10-01 13:18:11.43|location=Москва, Россия|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16803925|creationdate=2019-10-01 13:20:26.833|displayname=William  Micheal|downvotes=0|id=620605|lastaccessdate=2019-10-01 13:20:26.833|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7531231|creationdate=2019-10-01 13:32:27.75|displayname=Paweł Szmajda|downvotes=0|id=620609|lastaccessdate=2019-10-01 13:32:27.75|location=Southampton, UK|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=418552|creationdate=2019-10-01 13:32:36.603|displayname=Alex Gonzalez|downvotes=0|id=620610|lastaccessdate=2025-03-10 09:29:34.203|location=|reputation=101|upvotes=0|views=1|

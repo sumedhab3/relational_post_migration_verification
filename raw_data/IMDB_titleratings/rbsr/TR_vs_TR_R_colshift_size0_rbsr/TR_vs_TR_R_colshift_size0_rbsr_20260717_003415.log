@@ -1,0 +1,31 @@
+Dataset: TR_vs_TR_R_colshift_size0 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 3443.1 ms
+  Heap growth   : 229160720 B
+  RSS growth    : 219009024 B
+
+=== VERIFIER COST ===
+  CPU time      : 3364.97 ms
+  Heap growth   : 229385296 B
+  RSS growth    : 215445504 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 837372 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2023 B
+    Round 1: src→ver 1140 B, ver→src 19761 B
+    Round 2: src→ver 6734 B, ver→src 112673 B
+    Round 3: src→ver 16018 B, ver→src 267359 B
+    Round 4: src→ver 21240 B, ver→src 355522 B
+    Round 5: src→ver 34865 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,90 @@
+Dataset: U_vs_U_C_wrongval_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22094.7 ms
+  Heap growth   : 8255783872 B
+  RSS growth    : 7825944576 B
+
+=== VERIFIER COST ===
+  CPU time      : 29750.9 ms
+  Heap growth   : 6107854880 B
+  RSS growth    : 6092890112 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1739804621 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 131173 B
+    Round 2: src→ver 6068421 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=&lt;p&gt;I am a software developer who works mainly with the .Net framework (primarily C#, but also VB.Net and PowerShell). I have &lt;strike&gt;suffered greatly&lt;/strike&gt; &lt;em&gt;a lot of experience&lt;/em&gt; with SharePoint (2003, 2007, 2010, 2013, 2016 and SharePoint Online). I now develop mainly Azure and Microsoft 365 based solutions.&lt;/p&gt;
+&lt;p&gt;You can check out my blog on programming and technology at &lt;a href="http://tangiest.co.uk/" rel="nofollow noreferrer"&gt;tangiest.co.uk&lt;/a&gt;. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Contact Details&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;https://www.andyparkhill.co.uk/p/contact-me.html&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=16356|creationdate=2009-10-29 11:03:09.073|displayname=blah blah blah|downvotes=3|id=138034|lastaccessdate=2023-08-29 13:44:10.11|location=Northern Ireland, United Kingdom|reputation=101|upvotes=8|views=18|
+    aboutme=I'm the founder of a small consultancy company where we focus mainly on &lt;a href="http://www.iola.dk/" rel="nofollow"&gt;web 2.0 with django&lt;/a&gt;. I'm also the founder of the website  &lt;a href="http://www.yayart.com" rel="nofollow"&gt;YayArt&lt;/a&gt;, that sells prints of digital art.&#x0d;
+&lt;br/&gt;&#x0d;
+&lt;br/&gt;&#x0d;
+&lt;a href="http://people.iola.dk/arj/" rel="nofollow"&gt;My blog&lt;/a&gt;|accountid=7938|creationdate=2010-02-20 14:01:20.72|displayname=blah blah blah|downvotes=0|id=143648|lastaccessdate=2011-01-13 10:09:33.213|location=Aalborg, Denmark|reputation=101|upvotes=2|views=2|
+    aboutme=&lt;p&gt;.NET Developer&lt;/p&gt;
+|accountid=1780|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=2441|lastaccessdate=2024-07-25 11:45:32.933|location=|reputation=101|upvotes=18|views=51|
+    aboutme=|accountid=188524|creationdate=2010-09-17 12:22:00.323|displayname=blah blah blah|downvotes=0|id=151393|lastaccessdate=2019-10-25 10:48:28.323|location=|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I currently work at &lt;a href="http://www.red-gate.com/" rel="nofollow noreferrer"&gt;Redgate&lt;/a&gt; developing ingeniously simple software.&lt;/p&gt;
+|accountid=37701|creationdate=2009-11-23 08:32:51.433|displayname=blah blah blah|downvotes=0|id=139361|lastaccessdate=2025-01-09 11:17:59.607|location=Cambridge, United Kingdom|reputation=101|upvotes=0|views=29|
+    aboutme=|accountid=52206|creationdate=2010-02-04 17:51:30.57|displayname=blah blah blah|downvotes=0|id=142839|lastaccessdate=2021-04-26 17:42:58.913|location=|reputation=101|upvotes=0|views=38|
+    aboutme=|accountid=104331|creationdate=2010-06-14 10:46:53.66|displayname=blah blah blah|downvotes=0|id=147916|lastaccessdate=2015-02-23 21:02:56.48|location=Makarska, Croatia|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;pre&gt;
+1+1=10
+
+while(a!=b) max(a,b)-=min(a,b);
+
+concat (x:xs) ys = x:concat xs ys
+concat [] ys = ys
+&lt;/pre&gt;
+|accountid=54615|creationdate=2010-09-21 09:11:39.157|displayname=blah blah blah|downvotes=0|id=151516|lastaccessdate=2018-06-28 08:49:51.293|location=Budapest, Hungary|reputation=101|upvotes=10|views=4|
+    aboutme=&lt;p&gt;Most of my interest and expertise is in software written in Python and C/C++. I've been writing computer code most of my adult life, beginning my senior year in high school working at a part-time NASA job utilizing a &lt;a href="https://en.wikipedia.org/wiki/CDC_7600" rel="nofollow noreferrer"&gt;CDC 7600&lt;/a&gt; (generally regarded as the &lt;a href="https://en.wikipedia.org/wiki/CDC_7600#Reception_and_usage" rel="nofollow noreferrer"&gt;fastest supercomputer in the world&lt;/a&gt; at the time), punched cards, and FORTRAN IV, soon followed by a mixture of &lt;a href="https://en.wikipedia.org/wiki/Applesoft_BASIC" rel="nofollow noreferrer"&gt;Applesoft BASIC&lt;/a&gt; and 6502 assembler on a 64K &lt;a href="https://en.wikipedia.org/wiki/Apple_II_series" rel="nofollow noreferrer"&gt;Apple II&lt;/a&gt; personal computer purchased while attending &lt;a href="https://en.wikipedia.org/wiki/California_State_University,_Northridge" rel="nofollow noreferrer"&gt;college&lt;/a&gt; in California.&lt;/p&gt;
+&lt;p&gt;I currently live in the state of Washington in the USA, at the base of the western foothills of the Cascade mountains, near a small town named Enumclaw, which lies south of Seattle and east of Tacoma.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NOTE:&lt;/strong&gt; Please don't contact me via LinkedIn to ask to be added to my network.&lt;/p&gt;
+|accountid=145428|creationdate=2010-09-07 16:18:42.377|displayname=blah blah blah|downvotes=3|id=150985|lastaccessdate=2022-07-30 22:37:50.2|location=Seattle, WA|reputation=163|upvotes=47|views=122|
+    aboutme=|accountid=25503|creationdate=2010-11-04 18:15:48.71|displayname=blah blah blah|downvotes=0|id=153138|lastaccessdate=2024-11-18 17:57:26.17|location=Uruguay|reputation=101|upvotes=1|views=1|
+    aboutme=|accountid=505328|creationdate=2010-11-15 23:17:05.71|displayname=blah blah blah|downvotes=0|id=153481|lastaccessdate=2010-11-15 23:17:05.71|location=Colorado|reputation=1|upvotes=0|views=21|
+    aboutme=|accountid=109560|creationdate=2010-07-29 21:24:55.467|displayname=blah blah blah|downvotes=0|id=149285|lastaccessdate=2017-10-30 02:46:49.41|location=Argentina|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Nothing is true; everything is permitted.&lt;/p&gt;
+|accountid=23505|creationdate=2010-04-01 13:40:33.737|displayname=blah blah blah|downvotes=0|id=145608|lastaccessdate=2024-05-06 09:13:53.953|location=Sweden|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=505305|creationdate=2010-11-08 14:22:24.363|displayname=blah blah blah|downvotes=0|id=153243|lastaccessdate=2010-11-08 15:07:08.087|location=|reputation=1|upvotes=0|views=66|
+    aboutme=I'm a programmer. If you couldn't have guessed based on my use of this site.|accountid=2024|creationdate=2010-03-11 20:25:48.1|displayname=blah blah blah|downvotes=0|id=144510|lastaccessdate=2014-10-01 13:46:35.867|location=United States|reputation=101|upvotes=4|views=4|
+    aboutme=Ph.D. in Mathematics. My specialty was guaranteed accuracy in numerical linear algebra.&lt;br/&gt;&lt;br/&gt;&#x0d;
+&#x0d;
+&#x0d;
+I know and use different computer languages (at least 10). My favorite and mostly used languages are C#, C and C++.&lt;br/&gt;&lt;br/&gt;&#x0d;
+&#x0d;
+I have intensive experience with Windows NT systems since October 1992 Beta of Windows NT 3.1. All time I tried study different Windows API and internals from both programming and administrative site. In 1993 was one of the first beta tester on Microsoft SMS 1.0 in Europa with visits of developers in Redmond and so on. Since the time I know good problems of software installation and deployment.&lt;br/&gt;&lt;br/&gt;&#x0d;
+&#x0d;
+I worked a long time as IT consulting (for a large companies) for different technologies (mostly from Microsoft) in both back-end and front-end, but software development is my favor. Because of that I developed a lot of different tools for IT administrators. Since I have a daughter and later a son I implement mostly projects with software development to see more my family.&lt;br/&gt;&lt;br/&gt;&#x0d;
+&#x0d;
+In software development I developed different stuffs from driver development, NT services development up to COM, DCOM, RPC development and different Network technology.&lt;br/&gt;&lt;br/&gt;&#x0d;
+&#x0d;
+I have very broad spectrum of interest. Currently I mostly interesting in: WFC RESTfull services, ASP.NET MVC, Security, jQuery, jqGrid, JavaScript. I am s perfectionist and like to search and use for the best, optimizes technologies, which perfect match to the solving problem.&lt;br/&gt;&lt;br/&gt;&#x0d;
+&#x0d;
+I like to find and solve problems. Complex problems I like mostly. My typical projects are on the edge between software development and complex IT requirements from the administrative side.&lt;br/&gt;&lt;br/&gt;&#x0d;
+&#x0d;
+Since more as 10 years self-employed. My our small company is OK soft GmbH.|accountid=122241|creationdate=2010-05-28 00:22:35.82|displayname=blah blah blah|downvotes=0|id=147495|lastaccessdate=2019-11-07 21:22:02.257|location=Wachtberg, Germany|reputation=133|upvotes=13|views=126|
+    aboutme=&lt;p&gt;Oracle Apex and PL/SQL developer at &lt;a href="http://suntrada.com" rel="nofollow"&gt;Suntrada&lt;/a&gt;&lt;/p&gt;
+|accountid=2920|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=4138|lastaccessdate=2015-08-31 20:49:24.74|location=Colorado Springs, CO|reputation=101|upvotes=0|views=55|
+    aboutme=&lt;p&gt;Amateur developer addicted to developing Toy Programs just only for fun. Only Hobbyist Amateur developing. No Professional nor Professionalism here.&lt;/p&gt;
+|accountid=129777|creationdate=2010-07-07 07:37:15.657|displayname=blah blah blah|downvotes=0|id=148583|lastaccessdate=2021-05-05 18:38:52.223|location=Novemberland|reputation=287|upvotes=0|views=159|
+    aboutme=&lt;p&gt;&lt;p&gt;You probably know me best from &lt;a href="http://thedailywtf.com/" rel="nofollow"&gt;The Daily WTF&lt;/a&gt;.&lt;/p&gt;
+|accountid=504806|creationdate=2009-08-14 12:28:08.313|displayname=blah blah blah|downvotes=6|id=133733|lastaccessdate=2011-02-16 19:48:20.957|location=Berea, OH|reputation=5405|upvotes=107|views=1445|
+    aboutme=|accountid=195721|creationdate=2010-09-03 08:34:52.473|displayname=blah blah blah|downvotes=0|id=150844|lastaccessdate=2020-09-04 07:51:53.163|location=Ryde, Australia|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=87754|creationdate=2010-04-15 19:47:17.72|displayname=blah blah blah|downvotes=0|id=146142|lastaccessdate=2019-08-14 10:13:56.407|location=|reputation=254|upvotes=0|views=11|

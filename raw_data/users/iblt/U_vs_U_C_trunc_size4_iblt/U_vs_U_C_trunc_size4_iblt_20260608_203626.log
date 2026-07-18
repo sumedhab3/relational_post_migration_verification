@@ -1,0 +1,57 @@
+Dataset: U_vs_U_C_trunc_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 19525.4 ms
+  Heap growth   : 629779920 B
+  RSS growth    : 633827328 B
+
+=== VERIFIER COST ===
+  CPU time      : 23095.2 ms
+  Heap growth   : 405557600 B
+  RSS growth    : 398385152 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 314400008 B
+  Per-round breakdown:
+    Round 0: src→ver 314400008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 280104
+  False negatives : 10070
+  False positives : 34846
+  Negative predictive value       : 96.5%
+  Specificity          : 88.9%
+
+  Differing rows (290174)
+    aboutme=&lt;p&gt;Technical Lead&lt;/p&gt;
+|accountid=315631|creationdate=2011-05-25 05:39:09.957|displayname=DannyNunez|downvotes=0|id=162597|lastaccessdate=2011-05-25 05:39:09.957|location=Portland, OR, United States|reputation=1|upvotes=0|views=28|
+    aboutme=I'm primarily a C# and Java developer. I also know Objective-C and have done some work with the iPhone SDK. I know some PHP, ASP.net, C++, and dabbled in some other languages.|accountid=7818|creationdate=2010-03-22 18:47:26.383|displayname=Joel|downvotes=0|id=145066|lastaccessdate=2011-12-19 20:11:48.68|location=Utah|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=3872581|creationdate=2015-03-05 18:43:45.03|displayname=Daniel Way|downvotes=0|id=285848|lastaccessdate=2015-07-23 03:31:07.37|location=Iowa|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1408996|creationdate=2015-07-19 01:46:13.77|displayname=lucian|downvotes=0|id=299551|lastaccessdate=2024-01-27 17:39:58.497|location=|reputation=131|upvotes=1|views=52|
+    aboutme=|accountid=122511|creationdate=2010-04-15 12:43:32.12|displayname=user146123|downvotes=0|id=146123|lastaccessdate=2010-04-15 12:43:32.12|location=|reputation=101|upvotes=0|views=29|
+    aboutme=|accountid=8202935|creationdate=2016-06-18 08:20:44.173|displayname=Dan Dan|downvotes=0|id=333003|lastaccessdate=2021-03-11 18:04:10.837|location=|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;&lt;a href="https://brightopen.eu/" rel="nofollow noreferrer"&gt;Bright Open&lt;/a&gt; for business&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pleasant experiences make life delightful. Painful experiences lead to growth.&lt;/p&gt;
+&lt;p&gt;~ Anthony de Mello&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=222918|creationdate=2016-03-28 18:29:43.57|displayname=Robert Cutajar|downvotes=0|id=320239|lastaccessdate=2021-12-09 19:44:37.063|location=Prague, Czechia|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;I am Btech final year student. My stream is Computer Science And Engineering.
+Currently i am working on my project "Information Retrieval" .&lt;/p&gt;
+|accountid=1742583|creationdate=2012-08-13 08:31:18.773|displayname=Mamtesh Kumar|downvotes=0|id=193123|lastaccessdate=2012-08-13 08:31:18.773|location=Bhubaneswar, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9495439|creationdate=2016-10-22 22:03:01.5|displayname=Tanner Oliver|downvotes=0|id=342667|lastaccessdate=2016-10-22 22:03:01.5|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=62914|creationdate=2012-03-27 21:36:04.997|displayname=null_radix|downvotes=0|id=182228|lastaccessdate=2012-03-27 21:36:04.997|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=65919|creationdate=2009-10-27 11:12:49.533|displayname=ty812|downvotes=0|id=137904|lastaccessdate=2017-03-07 11:41:24.757|location=Baden-Wurttemberg, Germany|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=8057049|creationdate=2016-09-13 15:05:03.503|displayname=PesaThe|downvotes=0|id=340070|lastaccessdate=2022-05-06 07:16:03.57|location=|reputation=100|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm a .NET developer and consultant for companies in the DFW area.&lt;/p&gt;
+|accountid=34403|creationdate=2009-12-17 00:59:14.767|displayname=Benjamin Anderson|downvotes=0|id=140520|lastaccessdate=2022-11-03 15:15:54.51|location=Plano, TX|reputation=101|upvotes=4|views=3|
+    aboutme=|accountid=2433586|creationdate=2013-07-10 13:12:54.587|displayname=Biboy|downvotes=0|id=227886|lastaccessdate=2015-06-12 16:34:38.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2853609|creationdate=2014-02-18 16:55:38.687|displayname=user2450263|downvotes=0|id=252543|lastaccessdate=2019-09-24 04:42:52.04|location=|reputation=191|upvotes=8|views=40|
+    aboutme=|accountid=5673241|creationdate=2015-01-23 15:41:47.667|displayname=Dhwani Shah|downvotes=0|id=281316|lastaccessdate=2015-01-23 15:41:47.667|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1001892|creationdate=2013-12-21 23:42:24.62|displayname=Layla Renee|downvotes=0|id=245587|lastaccessdate=2025-07-29 16:55:32.333|location=North Eastern USA|reputation=101|upvotes=10|views=3|
+    aboutme=|accountid=467192|creationdate=2012-01-14 13:46:00.577|displayname=nemesv|downvotes=135|id=176897|lastaccessdate=2024-08-19 08:26:08.58|location=Hungary|reputation=304|upvotes=107|views=120|
+    aboutme=|accountid=1585341|creationdate=2013-05-22 14:37:40.84|displayname=user223097|downvotes=0|id=223097|lastaccessdate=2015-01-23 22:39:46.72|location=|reputation=5|upvotes=0|views=75|
+    aboutme=|accountid=2012383|creationdate=2012-11-27 07:11:10.49|displayname=Zika|downvotes=0|id=203037|lastaccessdate=2012-11-27 07:11:10.49|location=Indonesia|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer using PHP, JS, HTML, CSS, MySQL, Angular, Bootstrap, jQuery.&lt;/p&gt;
+|accountid=7436852|creationdate=2016-05-04 22:14:17.283|displayname=Geodin|downvotes=0|id=326856|lastaccessdate=2016-09-14 19:27:23.567|location=Kansas City|reputation=1|upvotes=0|views=30|

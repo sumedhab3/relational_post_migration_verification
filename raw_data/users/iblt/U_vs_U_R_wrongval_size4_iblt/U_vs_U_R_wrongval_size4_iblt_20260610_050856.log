@@ -1,0 +1,52 @@
+Dataset: U_vs_U_R_wrongval_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 20922.9 ms
+  Heap growth   : 839380880 B
+  RSS growth    : 843784192 B
+
+=== VERIFIER COST ===
+  CPU time      : 23861.8 ms
+  Heap growth   : 508880048 B
+  RSS growth    : 501972992 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419200008 B
+  Per-round breakdown:
+    Round 0: src→ver 419200008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 298437
+  False negatives : 8723
+  False positives : 29487
+  Negative predictive value       : 97.2%
+  Specificity          : 91.0%
+
+  Differing rows (307160)
+    aboutme=|accountid=34230324|creationdate=2024-10-21 20:27:04.65|displayname=Janis Vavere|downvotes=0|id=1620763|lastaccessdate=2024-10-21 20:27:04.65|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19316972|creationdate=2020-10-04 16:29:42.74|displayname=confusedallthetime|downvotes=0|id=861252|lastaccessdate=2020-10-19 16:51:03.93|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45689612|creationdate=2026-02-22 13:21:26.653|displayname=Sheha Dana|downvotes=0|id=1878604|lastaccessdate=2026-02-23 03:01:54.41|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23112844|creationdate=2024-06-10 10:51:32.957|displayname=Martyn Double|downvotes=0|id=1525465|lastaccessdate=2024-06-10 10:51:32.957|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1463975|creationdate=2025-01-07 18:33:22.7|displayname=justjulian|downvotes=0|id=1673392|lastaccessdate=2025-01-07 18:33:22.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39543079|creationdate=2025-01-23 10:46:47.493|displayname=Ben114|downvotes=0|id=1684315|lastaccessdate=2025-01-23 10:46:47.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37137522|creationdate=2024-12-31 01:22:17.603|displayname=فردین مردانی|downvotes=0|id=1668438|lastaccessdate=2024-12-31 01:22:17.603|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20818380|creationdate=2021-02-26 14:09:23.307|displayname=yidaoqi|downvotes=0|id=949621|lastaccessdate=2021-02-26 14:24:42.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27180499|creationdate=2022-12-07 16:44:39.91|displayname=JuveGeek|downvotes=0|id=1296956|lastaccessdate=2022-12-07 16:44:39.91|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=240091|creationdate=2010-12-11 21:46:04.727|displayname=mupan|downvotes=0|id=154501|lastaccessdate=2010-12-11 21:46:04.727|location=Bigelow, MN|reputation=1|upvotes=0|views=54|
+    aboutme=|accountid=9273562|creationdate=2024-06-13 07:47:10.343|displayname=Jesper Johansson|downvotes=0|id=1527578|lastaccessdate=2024-06-18 07:08:03.16|location=Sverige|reputation=101|upvotes=1|views=42|
+    aboutme=|accountid=15880817|creationdate=2019-09-23 04:31:22.627|displayname=Heena Lanjewar|downvotes=0|id=614992|lastaccessdate=2019-09-23 04:31:22.627|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=18539788|creationdate=2020-06-04 04:47:17.413|displayname=Ma- Latif|downvotes=0|id=786088|lastaccessdate=2020-06-04 04:47:17.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17926727|creationdate=2020-03-07 21:03:27.903|displayname=Dom|downvotes=0|id=718831|lastaccessdate=2020-03-09 02:39:13.097|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Pesoq is good loan app in philippines, you are allowed to download pesoq to android and ios, create loan now.
+Address:  7 P. Jacinto St., Bagbaguin, Caloocan City, Philippines
+Website: &lt;a href="https://www.pesoq.site/" rel="nofollow noreferrer"&gt;https://www.pesoq.site/&lt;/a&gt;&lt;/p&gt;
+|accountid=28201510|creationdate=2023-04-03 09:42:03.51|displayname=Pesoq|downvotes=0|id=1349095|lastaccessdate=2023-04-03 09:42:03.51|location=7 P. Jacinto St., Bagbaguin, Caloocan City, Philippines|
+    aboutme=&lt;p&gt;Items prices that fit your budget. Popular delivery on 1 - 2 days Our team on hand seven days a week. All things home, all in one place. &lt;a href="https://www.bosfer.com/" rel="nofollow noreferrer"&gt;https://www.bosfer.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=26521951|creationdate=2022-10-11 06:41:55.91|displayname=Bsfl LLC|downvotes=0|id=1267845|lastaccessdate=2022-10-11 06:41:55.91|location=Florida|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37036228|creationdate=2024-10-29 14:21:13.413|displayname=Chhun Rathana|downvotes=0|id=1626251|lastaccessdate=2024-10-29 14:21:13.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm just here for the reputation&lt;/p&gt;
+|accountid=8237538|creationdate=2016-08-15 22:16:03.403|displayname=user165525|downvotes=0|id=338256|lastaccessdate=2016-08-15 22:36:41.653|location=New York, NY, United States|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=8327556|creationdate=2020-09-17 11:28:35.16|displayname=Vivek Mittal|downvotes=0|id=851675|lastaccessdate=2020-09-17 11:28:35.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22051026|creationdate=2021-06-25 13:08:52.857|displayname=Joshua|downvotes=0|id=1025179|lastaccessdate=2021-06-25 13:08:52.857|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22232192|creationdate=2021-07-17 08:42:47.09|displayname=k41n05|downvotes=0|id=1036512|lastaccessdate=2024-05-10 08:58:29.92|location=|reputation=1|upvotes=0|views=0|

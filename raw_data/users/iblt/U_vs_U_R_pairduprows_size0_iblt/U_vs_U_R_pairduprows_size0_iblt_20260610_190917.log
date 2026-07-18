@@ -1,0 +1,50 @@
+Dataset: U_vs_U_R_pairduprows_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17267.7 ms
+  Heap growth   : 1819584 B
+  RSS growth    : 5894144 B
+
+=== VERIFIER COST ===
+  CPU time      : 17339.1 ms
+  Heap growth   : 512800 B
+  RSS growth    : 925696 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419208 B
+  Per-round breakdown:
+    Round 0: src→ver 419208 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 300
+  False negatives : 26
+  False positives : 26
+  Negative predictive value       : 92.0%
+  Specificity          : 92.0%
+
+  Differing rows (326)
+    aboutme=|accountid=4528141|creationdate=2014-05-27 11:34:34.263|displayname=Imdaman|downvotes=0|id=261178|lastaccessdate=2014-05-27 11:34:34.263|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32039503|creationdate=2024-05-03 01:43:21.86|displayname=user187840|downvotes=0|id=1506504|lastaccessdate=2024-05-03 01:43:21.86|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1355118|creationdate=2014-02-27 15:16:44.183|displayname=Jawad ZOULGAMI|downvotes=0|id=253820|lastaccessdate=2014-02-27 15:16:44.183|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38653749|creationdate=2024-12-21 17:01:35.697|displayname=M H|downvotes=0|id=1662693|lastaccessdate=2024-12-21 17:01:35.697|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;UPSC gives opportunity to serve country by clearing its prestigious exam and we help you to achieve this dream by providing success mantras for IAS preparation. We do help in preparation of NDA Exam also and serving on number one in the industry.&lt;/p&gt;
+|accountid=10968889|creationdate=2017-09-16 06:10:46.573|displayname=upsc|downvotes=0|id=370467|lastaccessdate=2017-12-18 07:16:49.763|location=India|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=34922806|creationdate=2026-01-10 21:20:21.56|displayname=Mike Tester|downvotes=0|id=1861746|lastaccessdate=2026-01-10 21:20:21.56|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11217315|creationdate=2019-10-28 14:33:16.227|displayname=russsell phillips|downvotes=0|id=639488|lastaccessdate=2019-10-28 14:33:16.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Just another friendly computer science student!&lt;/p&gt;
+|accountid=2581558|creationdate=2014-01-22 06:07:43.247|displayname=Kodiack|downvotes=0|id=248678|lastaccessdate=2015-04-12 14:54:53.543|location=Wellington, New Zealand|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27105274|creationdate=2022-12-01 01:21:16.83|displayname=Krom Bong|downvotes=0|id=1293872|lastaccessdate=2022-12-06 01:47:51.503|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=25328461|creationdate=2022-05-18 21:43:34.62|displayname=nameisnoname|downvotes=0|id=1196437|lastaccessdate=2022-05-18 21:43:34.62|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26463081|creationdate=2022-09-27 20:41:55.84|displayname=Sammi Farah|downvotes=0|id=1261640|lastaccessdate=2023-01-12 05:02:46.137|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=14797291|creationdate=2018-11-21 15:14:51.473|displayname=Real คุณชาย|downvotes=0|id=420997|lastaccessdate=2018-11-21 15:14:51.473|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41015798|creationdate=2025-04-03 04:40:00.24|displayname=spammer|downvotes=0|id=1727820|lastaccessdate=2025-04-03 04:40:00.24|location=DELHI|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9148888|creationdate=2023-07-30 16:00:27.52|displayname=Jochen Martin Eppler|downvotes=0|id=1395098|lastaccessdate=2023-07-30 16:00:27.52|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13416988|creationdate=2019-12-06 06:02:13.327|displayname=Aashutosh Swami|downvotes=0|id=663539|lastaccessdate=2019-12-06 06:02:13.327|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=Kawika Mahi|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23089293|creationdate=2022-12-31 19:50:13.507|displayname=SHAWON MOLLAH|downvotes=0|id=1307061|lastaccessdate=2026-04-05 00:10:41.563|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15561957|creationdate=2019-05-21 07:05:17.447|displayname=Yozamu|downvotes=0|id=536964|lastaccessdate=2019-10-09 05:52:27.777|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=25556206|creationdate=2022-06-14 18:31:23.947|displayname=Shyam Desai|downvotes=0|id=1209457|lastaccessdate=2022-06-14 18:31:23.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22072653|creationdate=2021-06-28 11:55:18.987|displayname=Alexandru Andronic|downvotes=0|id=1026565|lastaccessdate=2021-06-28 11:55:18.987|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Electronic Engineer, Developer and Programmer. SW/HW&lt;/p&gt;
+|accountid=14401328|creationdate=2024-03-10 04:45:13.857|displayname=DSalomon|downvotes=0|id=1479652|lastaccessdate=2024-03-10 04:45:13.857|location=|reputation=1|upvotes=0|views=0|

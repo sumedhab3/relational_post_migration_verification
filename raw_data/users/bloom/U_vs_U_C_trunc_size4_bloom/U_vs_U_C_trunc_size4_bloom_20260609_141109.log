@@ -1,0 +1,48 @@
+Dataset: U_vs_U_C_trunc_size4 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 13353.7 ms
+  Heap growth   : 886649376 B
+  RSS growth    : 867303424 B
+
+=== VERIFIER COST ===
+  CPU time      : 13017.3 ms
+  Heap growth   : 887836144 B
+  RSS growth    : 864104448 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 55649207 B
+  Per-round breakdown:
+    Round 0: src→ver 2459445 B, ver→src 2459445 B
+    Round 1: src→ver 50730317 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 313922
+  False negatives : 0
+  False positives : 1028
+  Negative predictive value       : 100.0%
+  Specificity          : 99.7%
+
+  Differing rows (313922)
+    aboutme=...|accountid=495|creationdate=2009-06-27 00:00:00|displayname=tbr|downvotes=0|id=637|lastaccessdate=2018-03-29 13:38:36.22|location=|reputation=605|upvotes=0|views=40|
+    aboutme=|accountid=27672|creationdate=2009-06-27 00:00:00|displayname=Mof|downvotes=0|id=73278|lastaccessdate=2010-02-12 16:37:03.557|location=Sweden|reputation=101|upvotes=19|views=9|
+    aboutme=|accountid=17607|creationdate=2009-06-27 00:00:00|displayname=lua|downvotes=1|id=39578|lastaccessdate=2026-04-19 00:44:06.64|location=|reputation=101|upvotes=46|views=8|
+    aboutme=|accountid=249241|creationdate=2011-07-26 11:15:22|displayname=use|downvotes=0|id=166466|lastaccessdate=2011-08-17 08:25:00.427|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=411889|creationdate=2011-08-15 10:08:33|displayname=use|downvotes=0|id=167602|lastaccessdate=2024-01-03 06:46:48.89|location=|reputation=283|upvotes=9|views=48|
+    aboutme=|accountid=1444362|creationdate=2012-06-22 16:33:03|displayname=APR|downvotes=0|id=188992|lastaccessdate=2017-07-14 17:26:17.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1572867|creationdate=2012-07-04 04:59:41|displayname=Ren|downvotes=0|id=189855|lastaccessdate=2013-07-04 05:47:53.873|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1150392|creationdate=2012-10-29 09:41:58|displayname=use|downvotes=0|id=200619|lastaccessdate=2012-10-30 10:43:34.107|location=|reputation=1|upvotes=0|views=15|
+    aboutme=|accountid=2349252|creationdate=2013-02-10 10:34:34|displayname=use|downvotes=0|id=210786|lastaccessdate=2013-02-10 10:34:34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=475063|creationdate=2013-03-04 04:31:43|displayname=Dav|downvotes=0|id=214132|lastaccessdate=2023-12-31 00:44:14.643|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2933489|creationdate=2013-06-23 06:12:18.57|displayname=Aru|downvotes=0|id=226278|lastaccessdate=2016-04-06 13:37:51.913|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=993001|creationdate=2013-07-24 19:33:35.17|displayname=Aar|downvotes=0|id=229172|lastaccessdate=2023-05-11 17:25:51.453|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=1193354|creationdate=2013-09-05 21:21:11.25|displayname=pet|downvotes=0|id=233423|lastaccessdate=2024-08-21 06:28:22.84|location=|reputation=181|upvotes=2|views=37|
+    aboutme=|accountid=2298450|creationdate=2013-01-29 14:59:07.393|displayname=use|downvotes=0|id=209581|lastaccessdate=2013-01-29 14:59:07.393|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=424225|creationdate=2013-07-25 22:47:15.993|displayname=Eva|downvotes=0|id=229331|lastaccessdate=2025-05-11 14:46:07.157|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=2936138|creationdate=2013-06-26 04:49:18.643|displayname=use|downvotes=0|id=226557|lastaccessdate=2013-06-26 05:10:47.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1374759|creationdate=2013-01-29 18:57:54.767|displayname=Wil|downvotes=0|id=209610|lastaccessdate=2013-08-13 18:04:18.38|location=|reputation=131|upvotes=0|views=43|
+    aboutme=|accountid=124587|creationdate=2013-01-29 21:02:33.663|displayname=rgi|downvotes=0|id=209620|lastaccessdate=2017-09-26 13:04:39.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2065755|creationdate=2013-04-16 15:46:00.163|displayname=use|downvotes=0|id=219354|lastaccessdate=2025-07-24 05:07:38.467|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2649492|creationdate=2013-04-17 19:10:22.557|displayname=loo|downvotes=0|id=219494|lastaccessdate=2013-04-17 20:37:08.34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2723755|creationdate=2013-07-29 11:52:06.647|displayname=Far|downvotes=0|id=229678|lastaccessdate=2013-11-29 18:19:07.033|location=|reputation=101|upvotes=0|views=3|

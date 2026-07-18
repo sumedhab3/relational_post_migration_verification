@@ -1,0 +1,87 @@
+Dataset: U_vs_U_C_wrongval_size0 [RIBLT chunkSize=100 maxSymbols=6000]
+
+=== SOURCE COST ===
+  CPU time      : 14499 ms
+  Heap growth   : 743990160 B
+  RSS growth    : 720830464 B
+
+=== VERIFIER COST ===
+  CPU time      : 14576.6 ms
+  Heap growth   : 743071680 B
+  RSS growth    : 718401536 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 82275 B
+  Per-round breakdown:
+    Round 0: src→ver 2405 B, ver→src 1 B
+    Round 1: src→ver 2405 B, ver→src 1 B
+    Round 2: src→ver 2405 B, ver→src 1 B
+    Round 3: src→ver 2405 B, ver→src 1 B
+    Round 4: src→ver 2405 B, ver→src 1309 B
+    Round 5: src→ver 68937 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;I founded &lt;a href="http://meta.judaism.stackexchange.com/questions/1/where-did-all-these-posts-come-from"&gt;mi.yodeya&lt;/a&gt;.
+&lt;br&gt;
+I'm also a public transit technologist.
+&lt;br&gt;
+Major Jewish communal credentials:&lt;br /&gt;
+Mashgiach Emeritus, MIT Hillel Kosher Kitchens;&lt;br /&gt;
+Gabbai Emeritus, MIT Orthodox Minyan.&lt;/p&gt;
+&lt;p&gt;Keep these XKCD messages handy at all times:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;For communication: &lt;a href="http://xkcd.com/169" rel="nofollow noreferrer"&gt;169&lt;/a&gt;, &lt;a href="https://xkcd.com/1984" rel="nofollow noreferrer"&gt;1984&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;For professionalism: &lt;a href="http://xkcd.com/277" rel="nofollow noreferrer"&gt;277&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;For self-preservation: &lt;a href="http://xkcd.com/386" rel="nofollow noreferrer"&gt;386&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;For civility: &lt;a href="http://xkcd.com/438/" rel="nofollow noreferrer"&gt;438&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;For teaching: &lt;a href="http://xkcd.com/1053" rel="nofollow noreferrer"&gt;1053&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Contact me off-line at lo_yodeya@ (my personal domain, listed under &amp;quot;Website&amp;quot; in this profile).&lt;/p&gt;
+|accountid=146|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=33|id=179|lastaccessdate=2026-01-26 15:34:06.36|location=Silver Spring, MD|reputation=10084|upvotes=434|views=655|
+    aboutme=&lt;p&gt;A strange creature that enjoys web and desktop development, not to mention unhealthy amounts of Halo. One of those rare entities that enjoys both code and UI design.&lt;/p&gt;
+|accountid=384|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=483|lastaccessdate=2021-06-26 18:52:17.51|location=Stafford, United Kingdom|reputation=221|upvotes=9|views=85|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Security/Compliance/DevOps focused&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href="http://www.linkedin.com/in/slolife" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/slolife&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=538|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=698|lastaccessdate=2019-10-24 18:56:18.027|location=Templeton, CA, United States|reputation=101|upvotes=7|views=46|
+    aboutme=i suck&#x0d;
+&#x0d;
+|accountid=553|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=718|lastaccessdate=2019-11-13 10:56:03.99|location=Philippines|reputation=101|upvotes=1|views=68|
+    aboutme=PHP developer|accountid=609|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=796|lastaccessdate=2017-09-06 13:29:28.463|location=Des Moines, IA|reputation=101|upvotes=1|views=2|
+    aboutme=&lt;p&gt;Professionally, I’m a software engineer specializing in software engineering processes and practices. I work with product development teams, organizational leaders, and other stakeholders to streamline development and delivery processes and improve interactions between the people building software systems. I have experience with various types of software, ranging from embedded systems to desktop applications to web applications.&lt;/p&gt;
+&lt;p&gt;Outside of my professional activities, I enjoy running and have completed numerous races between 5k and half marathon distances, with the 5k and 10k distances being my favorites. I occasionally attend local theater and musical performances. I enjoy playing board, card, and video games to unwind and relax.&lt;/p&gt;
+&lt;p&gt;Find me on &lt;a href="https://www.linkedin.com/in/thomasjowens/" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt;, &lt;a href="https://x.com/TomOwens" rel="nofollow noreferrer"&gt;X&lt;/a&gt;, &lt;a href="https://mastodon.social/@TomOwens" rel="nofollow noreferrer"&gt;Mastodon&lt;/a&gt;, &lt;a href="https://bsky.app/profile/thomasowens.bsky.social" rel="nofollow noreferrer"&gt;Bluesky&lt;/a&gt;, &lt;a href="https://www.reddit.com/user/TomOwens" rel="nofollow noreferrer"&gt;Reddit&lt;/a&gt;, &lt;a href="https://thomasjowens.medium.com/" rel="nofollow noreferrer"&gt;Medium&lt;/a&gt;, &lt;a href="https://github.com/ThomasOwens" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;, &lt;a href="https://www.quora.com/profile/Thomas-Owens-3" rel="nofollow noreferrer"&gt;Quora&lt;/a&gt;, &lt;a href="https://ieee-collabratec.ieee.org/app/p/ThomasOwens62853" rel="nofollow noreferrer"&gt;IEEE Collabratec&lt;/a&gt;, &lt;a href="https://www.projectmanagement.com/profile/ThomasOwens/" rel="nofollow noreferrer"&gt;ProjectManagement.com&lt;/a&gt;, &lt;a href="https://www.instagram.com/thomas_j_owens/" rel="nofollow noreferrer"&gt;Instagram&lt;/a&gt;, and &lt;a href="https://www.threads.net/@thomas_j_owens" rel="nofollow noreferrer"&gt;Threads&lt;/a&gt;. Support my freely available (CC BY and CC BY-SA) content through &lt;a href="https://www.buymeacoffee.com/ThomasOwens" rel="nofollow noreferrer"&gt;Buy me a Coffee&lt;/a&gt;, &lt;a href="https://www.patreon.com/thomasjowens?fan_landing=true&amp;amp;view_as=public" rel="nofollow noreferrer"&gt;Patreon&lt;/a&gt;, or &lt;a href="https://www.amazon.com/hz/wishlist/ls/3IJE9HCMA6LBN" rel="nofollow noreferrer"&gt;my Amazon Wishlist&lt;/a&gt;.&lt;/p&gt;
+|accountid=445|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=130|id=572|lastaccessdate=2026-04-19 23:56:21.96|location=Rochester, NY, United States|reputation=65412|upvotes=1067|views=3618|
+    aboutme=Microsoft employee working on the Entity Framework.&#x0d;
+&#x0d;
+Creator of LightSpeed, NHaml, Inflector.NET, PowerShell Gadget &amp; VS File Explorer.&#x0d;
+&#x0d;
+Twitter: http://twitter.com/anpete|accountid=467|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=608|lastaccessdate=2008-08-07 10:23:46.307|location=Canada|reputation=101|upvotes=0|views=19|
+    aboutme=&lt;p&gt;I'm a C# developer for a direct sales company called &lt;a href="http://www.stampinup.com/" rel="nofollow"&gt;Stampin' Up!&lt;/a&gt; located in Riverton, UT.&lt;/p&gt;
+|accountid=491|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=633|lastaccessdate=2023-06-09 15:14:52.16|location=Herriman, UT|reputation=101|upvotes=2|views=42|
+    aboutme=|accountid=584|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=752|lastaccessdate=2019-10-30 13:13:01.88|location=Detroit, MI, United States|reputation=101|upvotes=0|views=16|
+    aboutme=|accountid=269|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=3|id=332|lastaccessdate=2024-05-09 01:18:11.35|location=Seattle, WA|reputation=373|upvotes=21|views=121|
+    aboutme=I am a programmer|accountid=534|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=692|lastaccessdate=2020-02-27 16:00:30.487|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=I'm a soon-to-be IT Professional currently working towards my B.S. in Computer Science at Clarkson University.  I like programming in PHP, Java and C# (among others), performing server administration tasks and scripting in various languages (VB, Bash, PHP, etc.). |accountid=217|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=271|lastaccessdate=2011-05-09 12:44:55.527|location=New York, NY|reputation=101|upvotes=0|views=5|
+    aboutme=&lt;p&gt;I enjoy pizza.&lt;/p&gt;
+|accountid=112|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=139|lastaccessdate=2020-06-17 02:45:44.497|location=Pittsburgh, PA|reputation=101|upvotes=6|views=38|
+    aboutme=I'm a computer engineering student at the University of Waterloo.|accountid=44|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=2|id=55|lastaccessdate=2020-04-01 17:18:59.37|location=Toronto, Ontario, Canada|reputation=1224|upvotes=5|views=93|
+    aboutme=|accountid=328|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=411|lastaccessdate=2019-07-20 18:06:39.48|location=Columbus, OH|reputation=101|upvotes=0|views=11|
+    aboutme=&lt;p&gt;"Part of the challenge of programming is looking at the building blocks provided to you and deciding how to assemble them to build something new. After all, if everything you wanted a program to do already existed ready-made, it wouldn't be called programming any more. It would be called shopping."&lt;br /&gt;-&lt;a href="http://blogs.msdn.com/oldnewthing/archive/2009/08/04/9856634.aspx" rel="nofollow noreferrer"&gt;Raymond Chen&lt;/a&gt;&lt;/p&gt;
+|accountid=246|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=41|id=304|lastaccessdate=2017-06-24 18:13:25.84|location=United Kingdom|reputation=1246|upvotes=303|views=241|
+    aboutme=|accountid=259|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=319|lastaccessdate=2021-01-27 20:03:19.07|location=Brighton, United Kingdom|reputation=131|upvotes=4|views=49|
+    aboutme=&lt;p&gt;Co-Founder of KeyPay - Simple, intuitive, cloud-based payroll system for small to medium Australian businesses&lt;/p&gt;
+|accountid=392|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=493|lastaccessdate=2017-06-19 02:12:15.363|location=Australia|reputation=149|upvotes=4|views=16|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=297|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=371|lastaccessdate=2025-02-17 22:25:05.39|location=Sydney, Australia|reputation=101|upvotes=12|views=22|
+    aboutme=Good times.|accountid=490|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=632|lastaccessdate=2024-06-05 15:29:12.733|location=Broomfield, CO|reputation=339|upvotes=0|views=50|
+    aboutme=Fantomen|accountid=241|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=298|lastaccessdate=2022-11-28 08:41:49.95|location=Sweden|reputation=171|upvotes=0|views=24|

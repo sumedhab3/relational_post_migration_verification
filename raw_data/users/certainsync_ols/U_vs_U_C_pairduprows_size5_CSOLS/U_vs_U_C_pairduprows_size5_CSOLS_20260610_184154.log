@@ -1,0 +1,36 @@
+Dataset: U_vs_U_C_pairduprows_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 71315.9 ms
+  Heap growth   : 53236980896 B
+  RSS growth    : 35552649216 B
+
+=== VERIFIER COST ===
+  CPU time      : 181602 ms
+  Heap growth   : 42565758944 B
+  RSS growth    : 26911793152 B
+
+=== COMMUNICATION ===
+  Rounds        : 10
+  Total bytes   : 8668025139 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1 B
+    Round 2: src→ver 866802513 B, ver→src 1 B
+    Round 3: src→ver 866802513 B, ver→src 1 B
+    Round 4: src→ver 866802513 B, ver→src 1 B
+    Round 5: src→ver 866802513 B, ver→src 1 B
+    Round 6: src→ver 866802513 B, ver→src 1 B
+    Round 7: src→ver 866802513 B, ver→src 1 B
+    Round 8: src→ver 866802513 B, ver→src 1 B
+    Round 9: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 1
+  False positives : 491886
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (1)
+    __CS_OLS_PEELING_FAILED__

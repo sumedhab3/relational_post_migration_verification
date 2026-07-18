@@ -1,0 +1,27 @@
+Dataset: U_vs_U_R_missingrow_size5
+
+=== SOURCE COST ===
+  CPU time      : 13012.6 ms
+  Heap growth   : 1147013744 B
+  RSS growth    : 1117384704 B
+
+=== VERIFIER COST ===
+  CPU time      : 9671.71 ms
+  Heap growth   : 672893584 B
+  RSS growth    : 719192064 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 165758272 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 3935092 B
+    Round 1: src→ver 142147712 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

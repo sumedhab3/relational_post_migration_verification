@@ -1,0 +1,151 @@
+Dataset: U_vs_U_C_trunc_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 21536.9 ms
+  Heap growth   : 8255553104 B
+  RSS growth    : 7826456576 B
+
+=== VERIFIER COST ===
+  CPU time      : 29597 ms
+  Heap growth   : 6105840480 B
+  RSS growth    : 6090567680 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1739551231 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 124669 B
+    Round 2: src→ver 5821535 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31166
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31166)
+    aboutme=A terrible programmer attempting to be less terrible.&#x0d;
+&#x0d;
+I'm on &lt;a href="http://twitter.com/johnnonolan/" rel="nofollow"&gt;twitter&lt;/a&gt;.|accountid=853|creationdate=2009-06-27 00:00:00|displayname=Joh|downvotes=3|id=1116|lastaccessdate=2018-03-19 20:50:23.523|location=Manchester, United Kingdom|reputation=4128|upvotes=57|views=565|
+    aboutme=|accountid=110282|creationdate=2010-08-23 13:27:40.517|displayname=Zha|downvotes=0|id=150352|lastaccessdate=2018-01-23 03:27:09.32|location=New York, NY|reputation=133|upvotes=0|views=31|
+    aboutme=&lt;p&gt;Danish .Net developer, working as a Team Lead and architect on large-scale e-commerce solutions. Co-founder and core group member of a local danish user group (ONUG).&lt;/p&gt;
+|accountid=12754|creationdate=2010-02-26 22:25:03.69|displayname=Luh|downvotes=0|id=143944|lastaccessdate=2018-03-12 10:09:21.78|location=Odense, Syddanmark, Denmark|reputation=101|upvotes=0|views=1|
+    aboutme=SmugMug Sorcerer|accountid=56182|creationdate=2010-10-29 19:29:24.707|displayname=big|downvotes=0|id=152930|lastaccessdate=2011-04-01 19:27:03.977|location=|reputation=101|upvotes=0|views=24|
+    aboutme=Unix geek in a Windows world|accountid=112911|creationdate=2010-05-19 11:40:46.783|displayname=con|downvotes=0|id=147226|lastaccessdate=2020-01-24 22:10:00.94|location=Pennsylvania|reputation=101|upvotes=3|views=0|
+    aboutme=&lt;p&gt;CTO @ RxFood.co, python, http, vim, javascript, postgres, bash, motorcycles, toronto, startups&lt;/p&gt;
+&lt;p&gt;Twitter: &lt;a href="http://twitter.com/wolever" rel="nofollow noreferrer"&gt;http://twitter.com/wolever&lt;/a&gt;&lt;br /&gt;
+Email: david@wolever.net&lt;br /&gt;
+Blog: &lt;a href="http://blog.codekills.net" rel="nofollow noreferrer"&gt;http://blog.codekills.net&lt;/a&gt;&lt;br /&gt;
+GPG: &lt;a href="http://pgp.cs.uu.nl/stats/B230230D.html" rel="nofollow noreferrer"&gt;B230230D&lt;/a&gt;&lt;br /&gt;
+GitHub: &lt;a href="https://github.com/wolever" rel="nofollow noreferrer"&gt;https://github.com/wolever&lt;/a&gt;&lt;br /&gt;
+StackOverflow: &lt;a href="http://stackoverflow.com/users/71522/wolever"&gt;http://stackoverflow.com/users/71522/wolever&lt;/a&gt;&lt;br /&gt;
+Resume: &lt;a href="http://careers.stackoverflow.com/wolever"&gt;http://careers.stackoverflow.com/wolever&lt;/a&gt;&lt;br /&gt;
+LinkedIn: &lt;a href="http://www.linkedin.com/in/wolever" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/wolever&lt;/a&gt;&lt;br /&gt;
+Reddit: &lt;a href="http://www.reddit.com/user/wolever" rel="nofollow noreferrer"&gt;http://www.reddit.com/user/wolever&lt;/a&gt;&lt;br /&gt;
+Callsign: VA3WVR&lt;/p&gt;
+|accountid=27199|creationdate=2009-09-22 00:10:29.597|displayname=Dav|downvotes=2|id=136226|lastaccessdate=2019-04-02 11:52:25.05|location=Toronto, Canada|reputation=317|upvotes=14|views=57|
+    aboutme=|accountid=238809|creationdate=2010-11-15 07:27:44.21|displayname=fly|downvotes=0|id=153455|lastaccessdate=2022-06-29 13:10:16.53|location=Germany|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Programmer/system manager&lt;/p&gt;
+|accountid=9418|creationdate=2010-04-09 16:14:23.86|displayname=Ste|downvotes=0|id=145943|lastaccessdate=2020-10-29 12:37:19.44|location=London, United Kingdom|reputation=101|upvotes=2|views=56|
+    aboutme=&lt;p&gt;I'm the CTO of &lt;a href="http://chefsteps.com" rel="nofollow"&gt;ChefSteps.com&lt;/a&gt;.  I'm also the author of the James Beard Award finalist cookbook &lt;a href="http://rads.stackoverflow.com/amzn/click/1558327452" rel="nofollow"&gt;&lt;em&gt;Herbivoracious: A Flavor Revolution with 150 Vibrant and Original Vegetarian Recipes&lt;/em&gt;&lt;/a&gt;. My personal site is &lt;a href="http://herbivoracious.com" rel="nofollow"&gt;Herbivoracious.com&lt;/a&gt;.&lt;/p&gt;
+|accountid=505186|creationdate=2010-09-09 03:32:01.227|displayname=Mic|downvotes=0|id=151036|lastaccessdate=2016-02-23 00:28:56.427|location=Seattle, WA|reputation=101|upvotes=0|views=39|
+    aboutme=|accountid=2763|creationdate=2010-01-07 16:41:29.293|displayname=use|downvotes=0|id=141490|lastaccessdate=2010-01-07 16:41:29.293|location=|reputation=141|upvotes=0|views=32|
+    aboutme=|accountid=5784|creationdate=2009-08-25 13:08:16.693|displayname=Chr|downvotes=0|id=134660|lastaccessdate=2021-03-08 14:53:53.163|location=Denmark|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=109518|creationdate=2010-06-30 15:56:01.263|displayname=cry|downvotes=0|id=148432|lastaccessdate=2020-11-30 19:23:29.613|location=United States|reputation=101|upvotes=2|views=4|
+    aboutme=&lt;p&gt;My name is Andrey.&lt;/p&gt;
+&lt;p&gt;My site is &lt;a href="http://eduzerone.com" rel="nofollow noreferrer"&gt;http://eduzerone.com&lt;/a&gt;&lt;/p&gt;
+|accountid=176267|creationdate=2010-09-07 14:43:00.47|displayname=Che|downvotes=0|id=150978|lastaccessdate=2021-03-20 13:30:56.653|location=Ukraine|reputation=101|upvotes=0|views=2|
+    aboutme=Programmer from Paraguay, South America. Love C/C++/C#, Scheme and Java.|accountid=26091|creationdate=2009-08-22 15:13:01.377|displayname=Pab|downvotes=0|id=134437|lastaccessdate=2022-05-20 15:25:36.71|location=Asuncion, Paraguay|reputation=123|upvotes=44|views=43|
+    aboutme=|accountid=86069|creationdate=2010-01-04 18:53:43.68|displayname=nai|downvotes=0|id=150794|lastaccessdate=2024-03-19 05:40:54.88|location=Latvia|reputation=625|upvotes=16|views=134|
+    aboutme=&lt;p&gt;Founder/CEO of &lt;a href="http://profoundry.us" rel="nofollow noreferrer"&gt;Profoundry LLC&lt;/a&gt; in Abilene, Texas. Core team member of &lt;a href="https://material.angularjs.org/latest/" rel="nofollow noreferrer"&gt;Angular Material&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Building awesome things with Angular, Ruby on Rails, PostgreSQL, and vim (the best damn editor on the planet).&lt;/p&gt;
+
+&lt;p&gt;Check out my mad &lt;a href="http://www.dungeonsanddevelopers.com/#_a2b2c2de3hi2jklm2nopqr2suvx2y2_17_Topher%20Fangio" rel="nofollow noreferrer"&gt;skillz&lt;/a&gt;!&lt;/p&gt;
+|accountid=31143|creationdate=2009-10-01 18:54:43.857|displayname=Top|downvotes=0|id=136658|lastaccessdate=2018-08-22 21:08:20.177|location=Abilene, TX, United States|reputation=195|upvotes=7|views=43|
+    aboutme=&lt;p&gt;I hang out &lt;a href="http://news.ycombinator.com/user?id=niyazpk" rel="nofollow noreferrer"&gt;here&lt;/a&gt;.&lt;/p&gt;
+|accountid=149|creationdate=2009-07-15 08:15:36.477|displayname=Niy|downvotes=0|id=131130|lastaccessdate=2020-07-28 17:38:52.033|location=Vancouver, BC, Canada|reputation=309|upvotes=0|views=90|
+    aboutme=&lt;p&gt;Author of the Ruby &lt;a href="https://github.com/wconrad/ftpd" rel="nofollow noreferrer"&gt;ftpd&lt;/a&gt; gem.&lt;/p&gt;
+
+&lt;p&gt;Autobiography, in code:&lt;/p&gt;
+
+&lt;p&gt;1976:&lt;/p&gt;
+
+&lt;pre&gt;
+C       WORKING FOR A LIVING
+        IDAY = IDAY + 1
+        IDOLLAR = IDOLLAR + 1
+&lt;/pre&gt;
+
+&lt;p&gt;1978:&lt;/p&gt;
+
+&lt;pre&gt;
+100 REM WORKING FOR A LIVING
+110 D = D + 1
+120 M = M + 1
+&lt;/pre&gt;
+
+&lt;p&gt;1979:&lt;/p&gt;
+
+&lt;pre&gt;
+        ; Working for a living
+        INC DAY
+        INC DOLLAR
+&lt;/pre&gt;
+
+&lt;p&gt;1984:&lt;/p&gt;
+
+&lt;pre&gt;
+(* Working for a living *)
+day := day + 1
+dollar := dollar + 1
+&lt;/pre&gt;
+
+&lt;p&gt;1986:&lt;/p&gt;
+
+&lt;pre&gt;
+/* Working for a living */
+day++, dollar++;
+&lt;/pre&gt;
+
+&lt;p&gt;1988:&lt;/p&gt;
+
+&lt;pre&gt;
+// Working for a living
+day.another(); dollar.another();
+&lt;/pre&gt;
+
+&lt;p&gt;1999:&lt;/p&gt;
+
+&lt;pre&gt;
+// Working for a living
+public interface WorkForALiving {
+  void another_day();
+  void another_dollar();
+}
+&lt;/pre&gt;
+
+&lt;p&gt;2003:&lt;/p&gt;
+
+&lt;pre&gt;
+# Working for a living
+[day, dollar].each { |o| o.another }
+&lt;/pre&gt;
+
+&lt;p&gt;2011:&lt;/p&gt;
+
+&lt;pre&gt;
+# Working for a living
+[day, dollar].each(&amp;:another)
+&lt;/pre&gt;
+|accountid=85750|creationdate=2010-01-15 17:52:05.347|displayname=Way|downvotes=11|id=141929|lastaccessdate=2025-11-10 21:00:34.423|location=Phoenix, AZ, United States|reputation=433|upvotes=300|views=119|
+    aboutme=|accountid=1332|creationdate=2010-02-28 12:11:46.867|displayname=use|downvotes=0|id=143988|lastaccessdate=2010-02-28 12:11:46.867|location=|reputation=101|upvotes=0|views=0|
+    aboutme=I'm a software developer for a GIS consultant.|accountid=71623|creationdate=2010-05-22 01:05:03.907|displayname=sme|downvotes=0|id=147345|lastaccessdate=2020-07-14 16:45:21.797|location=Pennsylvania|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Father, husband, gamer, gardener, cook, and programmer with three dogs and delusions of software engineerhood.  &lt;/p&gt;
+
+&lt;p&gt;After a lifetime of creating software solutions for the proprietary (and even occasionally classified) communities, I am now branching out, and am publishing a few things to: &lt;a href="https://bitbucket.org/ccperkins/ferriludium/overview" rel="nofollow noreferrer"&gt;ferriludium on bitbucket&lt;/a&gt; (Note that I am ccperkins there, as cperkins was taken)&lt;/p&gt;
+
+&lt;p&gt;And of course still #SOreadytohelp.&lt;/p&gt;
+|accountid=51094|creationdate=2009-08-29 02:18:01.457|displayname=CPe|downvotes=1|id=135069|lastaccessdate=2020-02-02 17:44:42.36|location=Connecticut|reputation=269|upvotes=15|views=122|

@@ -1,0 +1,56 @@
+Dataset: U_vs_U_C_wrongval_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 21151 ms
+  Heap growth   : 839380864 B
+  RSS growth    : 843788288 B
+
+=== VERIFIER COST ===
+  CPU time      : 23690.8 ms
+  Heap growth   : 515254688 B
+  RSS growth    : 508010496 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419200008 B
+  Per-round breakdown:
+    Round 0: src→ver 419200008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 291436
+  False negatives : 11152
+  False positives : 36488
+  Negative predictive value       : 96.3%
+  Specificity          : 88.9%
+
+  Differing rows (302588)
+    aboutme=|accountid=2001315|creationdate=2015-08-05 07:42:53.003|displayname=ydobonebi|downvotes=0|id=300891|lastaccessdate=2024-10-26 19:31:04.977|location=|reputation=181|upvotes=4|views=21|
+    aboutme=|accountid=1137308|creationdate=2011-12-30 19:10:16.7|displayname=Limeni|downvotes=0|id=175988|lastaccessdate=2011-12-30 19:10:16.7|location=|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Extensive hands on experience in software architecture, design and development for highly salable and available application. &lt;br/&gt;&lt;/p&gt;
+|accountid=362377|creationdate=2012-11-27 06:13:16.25|displayname=Deepak Rohilla|downvotes=0|id=203031|lastaccessdate=2016-03-06 21:18:47.057|location=Noida, Uttar Pradesh, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2418101|creationdate=2014-03-04 06:38:29.91|displayname=user2111725|downvotes=0|id=254263|lastaccessdate=2014-03-04 06:38:29.91|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=55697|creationdate=2010-06-01 14:22:25.527|displayname=mvaz|downvotes=0|id=147563|lastaccessdate=2019-08-16 19:02:03.623|location=Germany|reputation=101|upvotes=0|views=6|
+    aboutme=&lt;p&gt;You can find links to my talks and contact info at my website. &lt;a href="https://marwano.com" rel="nofollow noreferrer"&gt;https://marwano.com&lt;/a&gt;&lt;/p&gt;
+|accountid=1879174|creationdate=2012-11-02 19:50:36.703|displayname=Marwan Alsabbagh|downvotes=0|id=201088|lastaccessdate=2023-09-29 19:01:26.617|location=Bahrain|reputation=111|upvotes=18|views=15|
+    aboutme=|accountid=8878995|creationdate=2016-07-23 20:08:02.6|displayname=Kyrian Kyky|downvotes=0|id=335767|lastaccessdate=2021-03-15 19:58:42.1|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I'm just here for the reputation&lt;/p&gt;
+|accountid=8237538|creationdate=2016-08-15 22:16:03.403|displayname=user165525|downvotes=0|id=338256|lastaccessdate=2016-08-15 22:36:41.653|location=New York, NY, United States|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Projet manager and Javascript backend web developer. #SOreadytohelp&lt;/p&gt;
+|accountid=1328640|creationdate=2013-08-27 09:07:30.45|displayname=ksugiarto|downvotes=0|id=232506|lastaccessdate=2021-08-16 20:25:04.297|location=Surabaya, Indonesia|reputation=121|upvotes=6|views=69|
+    aboutme=|accountid=4640014|creationdate=2014-08-29 09:14:33.103|displayname=ChristopherCois|downvotes=0|id=269580|lastaccessdate=2014-08-29 09:14:33.103|location=Johannesburg, South Africa|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1308640|creationdate=2012-05-11 15:38:25.823|displayname=user1257114|downvotes=0|id=185598|lastaccessdate=2020-06-12 10:28:34.347|location=|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=5293328|creationdate=2015-12-15 00:04:28.65|displayname=Mithoron|downvotes=35|id=311383|lastaccessdate=2026-04-20 15:52:11.203|location=|reputation=100|upvotes=43|views=78|
+    aboutme=|accountid=1486580|creationdate=2012-05-14 22:07:19.17|displayname=nookuser2012|downvotes=0|id=185797|lastaccessdate=2012-05-29 23:33:04.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4831988|creationdate=2016-05-18 20:46:32.35|displayname=user3899966|downvotes=0|id=328780|lastaccessdate=2016-05-23 15:38:57.653|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1934658|creationdate=2012-10-17 08:13:27.127|displayname=Farfarak|downvotes=0|id=199593|lastaccessdate=2012-10-17 08:13:27.127|location=UK|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Digital Marketing Manager @ NGINX&lt;/p&gt;
+|accountid=5554796|creationdate=2015-09-10 06:04:23.453|displayname=Patrick Nommensen|downvotes=0|id=305133|lastaccessdate=2016-02-02 23:24:21.81|location=Silicon Valley|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Python, C#, F#, Rust.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/fscheck/FsCheck" rel="nofollow noreferrer"&gt;https://github.com/fscheck/FsCheck&lt;/a&gt; maintainer&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://meadowrun.io" rel="nofollow noreferrer"&gt;https://meadowrun.io&lt;/a&gt; maintainer&lt;/p&gt;
+|accountid=27383|creationdate=2012-06-08 01:57:13.557|displayname=Kurt Schelfthout|downvotes=0|id=187598|lastaccessdate=2015-05-27 07:55:52.527|location=London|reputation=101|upvotes=2|vi
+    aboutme=|accountid=1147310|creationdate=2013-12-10 13:22:44.717|displayname=Gijs Overvliet|downvotes=0|id=244345|lastaccessdate=2021-09-10 12:14:26.007|location=|reputation=131|upvotes=5|views=33|
+    aboutme=|accountid=3088985|creationdate=2013-08-20 15:53:27.74|displayname=smurf brainy|downvotes=0|id=231915|lastaccessdate=2013-08-20 15:53:27.74|location=|reputation=13|upvotes=0|views=103|
+    aboutme=&lt;p&gt;French system developer working for EasyMile, an autonomous driving company. I design and lead the implementation of a tailored Linux distribution for the vehicles based on Yocto, with a strong focus on computer and network security.&lt;/p&gt;
+|accountid=327638|creationdate=2012-07-16 15:35:58.533|displayname=yadutaf|downvotes=0|id=190813|lastaccessdate=2018-11-07 13:51:16.207|location=Toulouse, France|reputation=101|upvotes=1|views=33|

@@ -1,0 +1,56 @@
+Dataset: U_vs_U_R_trunc_size4 [RIBLT chunkSize=100000 maxSymbols=6000000]
+
+=== SOURCE COST ===
+  CPU time      : 17449.5 ms
+  Heap growth   : 881571152 B
+  RSS growth    : 850554880 B
+
+=== VERIFIER COST ===
+  CPU time      : 17346.9 ms
+  Heap growth   : 875996224 B
+  RSS growth    : 836349952 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 60909629 B
+  Per-round breakdown:
+    Round 0: src→ver 2400005 B, ver→src 1 B
+    Round 1: src→ver 2400005 B, ver→src 1 B
+    Round 2: src→ver 2400005 B, ver→src 1 B
+    Round 3: src→ver 2400005 B, ver→src 1 B
+    Round 4: src→ver 2400005 B, ver→src 1276237 B
+    Round 5: src→ver 47633363 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 319058
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (319058)
+    aboutme=|accountid=39653890|creationdate=2025-01-27 10:32:32.32|displayname=Man|downvotes=0|id=1686949|lastaccessdate=2025-01-27 10:32:32.32|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Working as an Asst. Teacher in a private English Medium School..&lt;/p&gt;
+|accountid=15837991|creationdate=2021-08-02 04:03:11.02|displayname=Sou|downvotes=0|id=1046270|lastaccessdate=2021-08-02 04:03:11.02|location=Kolkata, West Bengal, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16268060|creationdate=2019-07-10 00:53:21.42|displayname=Yvo|downvotes=0|id=567595|lastaccessdate=2019-07-10 00:53:21.42|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Victor Eronmosele is a software engineer who has worked with diverse teams across the world. He has experience with building web applications and mobile applications. He has worked in full-time roles and he has also consulted as a freelancer for companies and startups.&lt;/p&gt;
+&lt;p&gt;He is experienced with project architecture, leading teams, and application testing.&lt;/p&gt;
+|accountid=15300599|creationdate=2021-05-31 14:51:00.107|displayname=Vic|downvotes=1|id=1008981|lastaccessdate=2025-10-18 13:50:38.217|location=Nigeria|reputation=100|upvotes=6|views=3|
+    aboutme=|accountid=30850979|creationdate=2025-03-18 08:51:38.153|displayname=Gin|downvotes=0|id=1719116|lastaccessdate=2025-03-18 08:51:38.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40086198|creationdate=2025-02-11 17:33:07.113|displayname=Rah|downvotes=0|id=1697484|lastaccessdate=2025-02-11 17:33:07.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28632619|creationdate=2023-05-19 04:40:23.807|displayname=Joy|downvotes=0|id=1367594|lastaccessdate=2023-05-19 04:40:23.807|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18303218|creationdate=2020-04-16 06:26:24.82|displayname=Jac|downvotes=0|id=749087|lastaccessdate=2020-04-16 06:26:24.82|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3233428|creationdate=2013-12-10 05:51:24.463|displayname=use|downvotes=0|id=244267|lastaccessdate=2013-12-10 11:28:25.86|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=6162850|creationdate=2022-08-10 04:16:18.017|displayname=lin|downvotes=0|id=1239127|lastaccessdate=2022-08-10 04:16:18.017|location=China|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21118940|creationdate=2021-03-31 20:30:21.863|displayname=jbu|downvotes=0|id=971584|lastaccessdate=2021-04-12 00:34:52.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16159183|creationdate=2019-09-24 04:54:47.31|displayname=Nir|downvotes=0|id=615658|lastaccessdate=2019-09-24 04:54:47.31|location=Chennai, Tamil Nadu, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16876861|creationdate=2019-10-12 03:42:46.453|displayname=Cj |downvotes=0|id=628446|lastaccessdate=2019-10-12 03:42:46.453|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30746230|creationdate=2024-03-11 12:20:53.06|displayname=Pit|downvotes=0|id=1480212|lastaccessdate=2024-03-11 12:20:53.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26641012|creationdate=2022-10-16 16:07:35.727|displayname=Rat|downvotes=0|id=1270323|lastaccessdate=2022-10-16 16:07:35.727|location=Indonesia|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=14002965|creationdate=2018-07-21 06:48:41.057|displayname=Bos|downvotes=0|id=397551|lastaccessdate=2018-07-21 10:19:58.273|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;I'm a Software developer, father, podcast host @codefiction&lt;/p&gt;
+|accountid=191170|creationdate=2020-04-02 07:52:51.58|displayname=Bar|downvotes=0|id=736928|lastaccessdate=2022-03-18 19:16:11.493|location=Istanbul, Turkey|reputation=101|upvotes=0|views=9|
+    aboutme=|accountid=19430033|creationdate=2020-09-02 18:56:21.007|displayname=Joh|downvotes=0|id=843277|lastaccessdate=2020-10-18 20:16:24.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25852099|creationdate=2022-07-20 10:02:00.23|displayname=BON|downvotes=0|id=1227138|lastaccessdate=2022-07-20 10:02:00.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5372619|creationdate=2019-11-15 05:32:39.443|displayname=Ken|downvotes=0|id=650475|lastaccessdate=2019-11-15 06:01:23.82|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1391700|creationdate=2015-03-30 08:30:12.463|displayname=Axi|downvotes=0|id=287677|lastaccessdate=2015-08-30 17:28:56.97|location=|reputation=1|upvotes=0|views=0|

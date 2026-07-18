@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_wrongval_size2 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 3641.59 ms
+  Heap growth   : 208318768 B
+  RSS growth    : 199614464 B
+
+=== VERIFIER COST ===
+  CPU time      : 3550.93 ms
+  Heap growth   : 209728320 B
+  RSS growth    : 196038656 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 5925623 B
+  Per-round breakdown:
+    Round 0: src→ver 2515778 B, ver→src 2515778 B
+    Round 1: src→ver 894067 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

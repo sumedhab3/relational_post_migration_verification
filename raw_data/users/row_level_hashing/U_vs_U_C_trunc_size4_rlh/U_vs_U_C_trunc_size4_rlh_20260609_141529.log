@@ -1,0 +1,68 @@
+Dataset: U_vs_U_C_trunc_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12588.8 ms
+  Heap growth   : 778186864 B
+  RSS growth    : 834490368 B
+
+=== VERIFIER COST ===
+  CPU time      : 12440.9 ms
+  Heap growth   : 763871168 B
+  RSS growth    : 701104128 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 65284639 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1259804 B
+    Round 1: src→ver 50907855 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 314950
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (314950)
+    aboutme=|accountid=2986420|creationdate=2014-01-08 11:36:18.153|displayname=Mar|downvotes=0|id=247249|lastaccessdate=2015-11-02 13:51:40.48|location=Houston, TX, USA|reputation=123|upvotes=1|views=11|
+    aboutme=&lt;p&gt;Coding, some more coding, finish up with some coding, then a nap on the beach.&lt;/p&gt;
+|accountid=3594|creationdate=2011-06-28 08:14:22.247|displayname=Cra|downvotes=0|id=164484|lastaccessdate=2021-05-13 05:09:42.347|location=Perth, Australia|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Embedded systems developer and
+Mechanical Engineering Grad student&lt;/p&gt;
+|accountid=1387848|creationdate=2012-11-02 23:26:06.153|displayname=Ant|downvotes=0|id=201098|lastaccessdate=2020-08-06 15:49:05.86|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=451802|creationdate=2011-11-29 17:24:15.16|displayname=Pan|downvotes=0|id=173666|lastaccessdate=2016-12-20 21:31:15.567|location=Greece|reputation=101|upvotes=0|views=43|
+    aboutme=&lt;p&gt;an IT student in Cavite, Philippines.
+am interested to learn new things to better my skills in web development.&lt;/p&gt;
+|accountid=466458|creationdate=2012-06-09 16:01:06.283|displayname=Yas|downvotes=0|id=187721|lastaccessdate=2012-06-09 16:01:06.283|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2464526|creationdate=2013-11-21 11:31:01.477|displayname=Lin|downvotes=1|id=242452|lastaccessdate=2025-04-13 18:09:43.953|location=|reputation=100|upvotes=40|views=46|
+    aboutme=|accountid=3483725|creationdate=2013-10-24 14:08:52.023|displayname=moh|downvotes=0|id=237767|lastaccessdate=2013-10-24 14:57:01.017|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3149322|creationdate=2013-08-08 04:13:30.34|displayname=jdm|downvotes=0|id=230781|lastaccessdate=2017-09-22 00:29:35.6|location=Atlanta, Georgia|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Full time Ruby on Rails programmer. Love to explore new things and take up challenges. :-)&lt;/p&gt;
+|accountid=464216|creationdate=2013-01-30 11:18:00.787|displayname=shw|downvotes=0|id=209682|lastaccessdate=2017-08-24 11:30:35.1|location=India|reputation=101|upvotes=6|views=18|
+    aboutme=|accountid=142722|creationdate=2011-11-02 06:06:29.387|displayname=Def|downvotes=0|id=171808|lastaccessdate=2021-11-17 20:52:38.92|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;MSSQL Analyst (distribution Ops), working my way up through the Power Platform, over a decade of (basic but consistent) sysadmin experience, etc.&lt;/p&gt;
+|accountid=3363558|creationdate=2016-04-28 03:39:17.16|displayname=Chr|downvotes=0|id=325753|lastaccessdate=2023-08-08 00:58:17.467|location=MA, United States|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Java EE Developer, Architect and Consultant; Clean Code Developer and Software Craftsman&lt;/p&gt;
+|accountid=894953|creationdate=2011-10-05 12:35:21.417|displayname=Gan|downvotes=0|id=170326|lastaccessdate=2018-01-18 09:52:02.957|location=Frankfurt am Main|reputation=101|upvotes=2|views=2|
+    aboutme=|accountid=7718663|creationdate=2016-01-27 08:13:19.84|displayname=use|downvotes=0|id=315140|lastaccessdate=2016-01-27 08:13:19.84|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1274133|creationdate=2012-04-13 11:14:15.173|displayname=Sad|downvotes=0|id=183427|lastaccessdate=2019-11-22 23:06:18.037|location=Denver, CO, USA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=291839|creationdate=2011-02-20 18:32:45.633|displayname=Spa|downvotes=30|id=157574|lastaccessdate=2025-05-02 15:47:23.18|location=Chicago, IL|reputation=1767|upvotes=114|views=160|
+    aboutme=&lt;p&gt;Bachelor of Electronic Engineering from the Universidad Nacional de Ingenieria, Lima, Peru, ranked 1st in graduating class. Also, I am a member of the IEEE Student Branch in the chapter of Circuits and Systems. My main research fields are Signal Processing and Control Systems, FPGA-Based Systems and Real-Time Systems. Some of my hobbies include Programming and Operative Systems.&lt;/p&gt;
+|accountid=5982823|creationdate=2016-06-08 21:13:39.483|displayname=Den|downvotes=0|id=332063|lastaccessdate=2016-06-08 21:13:39.483|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;About Me-&lt;/strong&gt;
+&lt;a href="https://shailendrapathakbits.wordpress.com/" rel="nofollow"&gt;https://shailendrapathakbits.wordpress.com/&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;**-**I am born-passionate (Passion to achieve something great  is in my DNA)****&lt;/p&gt;
+|accountid=1417218|creationdate=2013-11-22 05:42:45.65|displayname=sha|downvotes=0|id=242516|lastaccessdate=2021-11-19 17:02:19.163|location=India|reputation=101|upvotes=0|views=22|
+    aboutme=&lt;p&gt;It turns out if you join stackoverflow early enough you just collect reputation point dividends forever. Engineering leader. Computers and people are neat.&lt;/p&gt;
+|accountid=29028|creationdate=2009-09-28 15:15:33.793|displayname=Jam|downvotes=0|id=136497|lastaccessdate=2018-12-21 19:21:39.65|location=Utah, United States|reputation=101|upvotes=5|views=1|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Application Development&lt;/li&gt;
+&lt;li&gt;Systems Integration&lt;/li&gt;
+&lt;li&gt;Linux, Unix, IBM Midrange Systems specialist&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=23229|creationdate=2010-05-15 16:10:24.963|displayname=jam|downvotes=0|id=147109|lastaccessdate=2019-09-30 12:57:21.457|location=United States|reputation=111|upvotes=2|views=63|
+    aboutme=|accountid=1844637|creationdate=2013-07-23 13:16:02.89|displayname=Zen|downvotes=0|id=229007|lastaccessdate=2013-07-23 21:54:49.2|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;SDE&lt;/p&gt;
+|accountid=1877709|creationdate=2015-03-15 22:52:37.52|displayname=Ani|downvotes=0|id=286628|lastaccessdate=2020-06-18 20:49:45.557|location=Canada|reputation=1|upvotes=0|views=0|

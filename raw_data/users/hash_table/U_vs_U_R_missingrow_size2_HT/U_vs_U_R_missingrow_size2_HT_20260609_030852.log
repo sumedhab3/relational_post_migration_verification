@@ -1,0 +1,56 @@
+Dataset: U_vs_U_R_missingrow_size2
+
+=== SOURCE COST ===
+  CPU time      : 14199.8 ms
+  Heap growth   : 749570848 B
+  RSS growth    : 740503552 B
+
+=== VERIFIER COST ===
+  CPU time      : 14743.2 ms
+  Heap growth   : 701263472 B
+  RSS growth    : 744357888 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 24570416 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 131172 B
+    Round 1: src→ver 4763776 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=15024532|creationdate=2018-12-29 00:12:46.173|displayname=Sam|downvotes=0|id=446382|lastaccessdate=2020-07-17 23:50:28.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16208520|creationdate=2019-06-26 12:53:34.02|displayname=Karuppasamy B|downvotes=0|id=559179|lastaccessdate=2019-06-26 12:53:34.02|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16206961|creationdate=2019-06-26 08:23:00.46|displayname=jethva aditya|downvotes=0|id=559024|lastaccessdate=2019-06-26 08:23:00.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8260662|creationdate=2016-04-20 04:12:37.62|displayname=Divakar Upadhyay|downvotes=0|id=322400|lastaccessdate=2025-02-11 03:14:25.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14990401|creationdate=2018-12-28 16:31:56.237|displayname=Jacob Miller|downvotes=0|id=446207|lastaccessdate=2018-12-28 16:31:56.237|location=Washington, DC, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2633209|creationdate=2019-02-19 00:54:01.933|displayname=hiad|downvotes=0|id=478707|lastaccessdate=2020-11-13 15:00:35.64|location=|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;I'm a RnD Engineer in the Telecomms industry. Involved in very diverse solutions and projects, working with stuff from drone autopilots, to mobile development, desktop applications, to AI implementations etc... learning new skill sets as required.&lt;/p&gt;
+|accountid=3831208|creationdate=2019-07-08 14:35:15.957|displayname=Paul|downvotes=0|id=566567|lastaccessdate=2022-03-14 14:21:43.063|location=South Africa|reputation=101|upvotes=0|views=24|
+    aboutme=|accountid=15871714|creationdate=2019-06-26 02:40:23.673|displayname=Dmarco V|downvotes=0|id=558859|lastaccessdate=2019-06-26 02:40:23.673|location=Hangzhou, 浙江省中国|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Vietnamtravellog cổng thông tin về lễ hội, sự kiện, ẩm thực khi du lịch trên 63 tỉnh thành Việt nam, du lịch hà nội, đà nẵng, phú quốc, long an, bắc ninh...&lt;/p&gt;
+|accountid=20917102|creationdate=2021-03-10 07:59:12.033|displayname=phvietnamtravellog|downvotes=0|id=956766|lastaccessdate=2021-03-10 07:59:12.033|location=Hanoi, Hoàn Kiếm, Hanoi, Vietnam|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Welcome to &amp;quot;Mehndi World,&amp;quot; where our devotion to henna artistry knows no bounds. Our website, &lt;a href="https://mehndiworld.in/" rel="nofollow noreferrer"&gt;https://mehndiworld.in/&lt;/a&gt;, we curate an exquisite collection of henna designs that serve as a testament to cultural diversity and contemporary creativity. Delve into our digital sanctuary, where you'll find a treasure trove of mesmerizing Mehndi Designs, meticulously crafted to inspire both seasoned artists and aficionados alike. Our passionate team of artisans pours heart and soul into each creation, bridging the gap between tradition and innovation to ensure that the timeless allure of Mehndi reaches everyone. Join us on a journey of self-expression and cultural enchantment at Mehndi, where every design tells a story and every stroke is a masterpiece.&lt;/p&gt;
+|accountid=32214055|creationdate=2024-05-13 02:14:27.043|displayname=Mehndi World|downvotes=0|id=1511403|lastaccessdate=2024-05-13 02:14:27.043|location=No.47, 5th Main Road, Hanumanthappa Road, Gandhi Nagar, Bangalore - 560009, India|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;[This information is available on a subscription basis only.]&lt;/p&gt;
+|accountid=39968|creationdate=2012-03-09 18:21:20.62|displayname=takteek|downvotes=0|id=180925|lastaccessdate=2020-09-28 09:41:12.513|location=California|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=13697383|creationdate=2019-06-24 23:36:41.173|displayname=Karl Blank|downvotes=0|id=558074|lastaccessdate=2019-06-24 23:36:41.173|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;spam&lt;/p&gt;
+|accountid=23890831|creationdate=2022-01-10 09:25:42.333|displayname=Spammer go home|downvotes=0|id=1128419|lastaccessdate=2022-01-10 09:25:42.333|location=spam|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=14663141|creationdate=2019-04-19 08:49:16.677|displayname=mark vozofskian|downvotes=0|id=517610|lastaccessdate=2019-11-14 09:37:49.507|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16191937|creationdate=2019-06-24 05:39:11.053|displayname=TianTian|downvotes=0|id=557538|lastaccessdate=2019-06-24 05:39:11.053|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8712635|creationdate=2016-06-27 11:43:14.11|displayname=max|downvotes=0|id=333873|lastaccessdate=2016-06-27 11:43:14.11|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14814443|creationdate=2018-11-24 12:27:45.627|displayname=Levani  Ramazashvili|downvotes=0|id=422514|lastaccessdate=2019-03-11 10:35:27.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Bethesda Spine &amp;amp; Posture is among only a few chiropractors in DC Metro area, specializing in Chiropractic BioPhysics.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.bethesdaspineandposture.com/" rel="nofollow noreferrer"&gt;https://www.bethesdaspineandposture.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=27326387|creationdate=2022-12-22 11:37:38.34|displayname=Scolibrace Maryland|downvotes=0|id=1303441|lastaccessdate=2022-12-24 08:24:09.803|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a coder by hobby only. my profession is no where related to my hobby :)&lt;/p&gt;
+|accountid=15012051|creationdate=2018-12-26 18:42:13.3|displayname=William Christopher|downvotes=0|id=445213|lastaccessdate=2018-12-26 18:42:13.3|location=New Delhi, Delhi, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15956532|creationdate=2019-05-17 08:30:13.833|displayname=Big|downvotes=0|id=534556|lastaccessdate=2019-05-17 08:30:13.833|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22864854|creationdate=2021-09-26 13:42:06.333|displayname=ahmaddened|downvotes=0|id=1075851|lastaccessdate=2021-09-26 13:42:06.333|location=|reputation=1|upvotes=0|views=0|

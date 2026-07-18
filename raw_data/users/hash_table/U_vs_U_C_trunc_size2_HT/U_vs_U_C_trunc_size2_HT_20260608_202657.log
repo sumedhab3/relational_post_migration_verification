@@ -1,0 +1,76 @@
+Dataset: U_vs_U_C_trunc_size2
+
+=== SOURCE COST ===
+  CPU time      : 14582.3 ms
+  Heap growth   : 750693104 B
+  RSS growth    : 741904384 B
+
+=== VERIFIER COST ===
+  CPU time      : 14920.8 ms
+  Heap growth   : 714445680 B
+  RSS growth    : 756547584 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 25621670 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 124668 B
+    Round 1: src→ver 5821534 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31166
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31166)
+    aboutme=&lt;p&gt;Hello I am a software engineer in Denver, Colorado, USA.  I primarily use C# however I like to think of myself as language agnostic.  I enjoy development in C#, C++, Java, PHP, and many other languages on many platforms like PC, Mobile, and Micro-controllers.&lt;/p&gt;
+
+&lt;p&gt;I have a BS in CIS with a specialization in Software Engineering and an MS in Software Engineering.&lt;/p&gt;
+|accountid=171963|creationdate=2010-12-02 18:46:25.04|displayname=Cra|downvotes=0|id=154149|lastaccessdate=2014-09-03 22:46:51.337|location=Denver, CO|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Engineer from Beijing, China, interesting with C#, J2EE and MySQL.&lt;/p&gt;
+|accountid=251194|creationdate=2010-12-02 18:32:52.237|displayname=Lu |downvotes=0|id=154148|lastaccessdate=2016-04-22 03:52:55.38|location=Beijing, China|reputation=101|upvotes=0|views=5|
+    aboutme=&lt;p&gt;iPhone Application developer,
+Associate Consultant 
+in Seal Infotech, T.nagar, Chennai.&lt;/p&gt;
+|accountid=79861|creationdate=2010-12-02 17:58:24.297|displayname=Man|downvotes=0|id=154146|lastaccessdate=2016-11-03 23:26:18.243|location=Chennai, India|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=236940|creationdate=2010-12-02 17:27:03.313|displayname=Jin|downvotes=0|id=154145|lastaccessdate=2016-07-14 19:22:10.943|location=New York, NY|reputation=101|upvotes=1|views=3|
+    aboutme=&lt;p&gt;Lead Programmer&lt;/p&gt;
+|accountid=251053|creationdate=2010-12-02 16:54:47.87|displayname=Law|downvotes=0|id=154144|lastaccessdate=2010-12-02 16:54:47.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=167996|creationdate=2010-12-02 15:12:58.713|displayname=Luc|downvotes=0|id=154140|lastaccessdate=2010-12-02 15:12:58.713|location=|reputation=1|upvotes=0|views=17|
+    aboutme=&lt;h1&gt;SOreadytohelp&lt;/h1&gt;
+|accountid=59286|creationdate=2010-12-02 13:45:52.75|displayname=Ale|downvotes=0|id=154138|lastaccessdate=2024-12-11 19:21:51.243|location=|reputation=297|upvotes=26|views=30|
+    aboutme=|accountid=159584|creationdate=2010-12-02 13:01:42.957|displayname=Dav|downvotes=0|id=154137|lastaccessdate=2016-08-25 00:43:21.973|location=|reputation=101|upvotes=0|views=6|
+    aboutme=|accountid=157828|creationdate=2010-12-02 12:06:20.783|displayname=Per|downvotes=0|id=154136|lastaccessdate=2013-09-06 11:08:39.163|location=Oslo, Norway|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=242618|creationdate=2010-12-02 11:59:40.443|displayname=Amr|downvotes=0|id=154135|lastaccessdate=2010-12-02 11:59:40.443|location=Bangalore, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=232361|creationdate=2010-12-02 11:14:08.197|displayname=Fab|downvotes=0|id=154133|lastaccessdate=2013-02-28 22:25:42.833|location=Berlin, Germany|reputation=1|upvotes=0|views=19|
+    aboutme=|accountid=250857|creationdate=2010-12-02 10:36:48.387|displayname=Roe|downvotes=0|id=154131|lastaccessdate=2010-12-02 10:36:48.387|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I'm a web developer currently working with Ruby on Rails and JavaScript. Most of my projects right now use extensive use of the ExtJS JavaScript framework.&lt;/p&gt;
+|accountid=54975|creationdate=2010-12-02 10:28:40.713|displayname=rwi|downvotes=0|id=154129|lastaccessdate=2019-12-15 04:34:52.223|location=Davis, CA|reputation=101|upvotes=0|views=8|
+    aboutme=&lt;p&gt;Currently working as a C# senior developer on an industry-leading asset management platform. I specialise in grid / distributed high performance computing, with experience both in investment banks and in research, working on the Large Hadron Collider at CERN.&lt;/p&gt;
+|accountid=165987|creationdate=2010-12-02 08:31:04.03|displayname=Tim|downvotes=0|id=154124|lastaccessdate=2019-10-18 10:06:39.897|location=United Kingdom|reputation=101|upvotes=1|views=35|
+    aboutme=|accountid=250459|creationdate=2010-12-02 06:37:43.307|displayname=use|downvotes=0|id=154121|lastaccessdate=2010-12-02 06:37:43.307|location=|reputation=1|upvotes=0|views=23|
+    aboutme=Interested in solving real world problems.|accountid=46128|creationdate=2010-12-02 06:17:38.277|displayname=Raj|downvotes=0|id=154120|lastaccessdate=2020-10-25 01:39:29.423|location=Chennai, India|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;Hello, I'm Jonathan! &lt;/p&gt;
+
+&lt;p&gt;Experienced in Front End Development (HTML, CSS, ES6, Angular, React), Back End Development (C#, Java, NodeJS) and Software Engineering (OOP, RDBMS, TDD and beginning to branch into FP).&lt;/p&gt;
+
+&lt;p&gt;Additionally trained and experienced in Interaction Design (User Research, Sketching, Wireframing, Prototyping, Accessibility).&lt;/p&gt;
+
+&lt;p&gt;Focused on user needs, with an emphasis on relationships, empathy, evidence and results. I enjoy working in diverse, multi-disciplinary teams, learning and sharing knowledge.&lt;/p&gt;
+
+&lt;p&gt;Made significant and lasting contributions to several high-impact projects in Australia, for: Bupa (2010), Westpac (2013), Service NSW (2015) and the Digital Transformation Agency (2017).&lt;/p&gt;
+
+&lt;p&gt;Worked remotely for 5+ clients (including production support and across time-zones), with high self-motivation, productivity and communication (over email, IM and pull-requests).&lt;/p&gt;
+
+&lt;p&gt;• Continuously programming since 2000 •&lt;/p&gt;
+|accountid=11972|creationdate=2010-12-02 02:29:11.287|displayname=jon|downvotes=0|id=154115|lastaccessdate=2024-04-19 11:04:34.88|location=Australia|reputation=131|upvotes=4|views=53|
+    aboutme=&lt;p&gt;I'm a scientist by training, a software developer by choice, and an IT generalist by way of over 15 years' experience in various IT-related endeavors.&lt;/p&gt;
+
+&lt;p&gt;I'm partial to Java, XML and Linux (mostly Red Hat-flavored).&lt;/p&gt;
+|accountid=155793|creationdate=2010-12-02 01:50:24.757|displayname=mls|downvotes=0|id=154113|lastaccessdate=2011-02-23 02:18:03.773|location=Florida|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=215917|creationdate=2010-12-02 01:26:39.197|displayname=ora|downvotes=0|id=154111|lastaccessdate=2025-05-12 19:13:33.81|location=Baltimore, MD|reputation=101|upvotes=2|views=44|
+    aboutme=|accountid=29465|creationdate=2010-12-02 01:03:39.35|displayname=Odr|downvotes=0|id=154110|lastaccessdate=2020-02-03 15:27:17.66|location=|reputation=123|upvotes=1|views=8|
+    aboutme=&lt;p&gt;Card carryin', T-shirt wearin', Tithe payin' member of the Cult of Non-Conformity&lt;/p&gt;
+|accountid=250546|creationdate=2010-12-02 00:11:12.743|displayname=Ore|downvotes=0|id=154109|lastaccessdate=2010-12-02 00:11:12.743|location=Georgia|reputation=1|upvotes=0|views=2|

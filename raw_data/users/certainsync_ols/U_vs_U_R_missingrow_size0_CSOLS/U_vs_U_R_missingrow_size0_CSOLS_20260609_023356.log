@@ -1,0 +1,88 @@
+Dataset: U_vs_U_R_missingrow_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 16765.4 ms
+  Heap growth   : 4567264528 B
+  RSS growth    : 4348153856 B
+
+=== VERIFIER COST ===
+  CPU time      : 19380.6 ms
+  Heap growth   : 3492451120 B
+  RSS growth    : 3477602304 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866848669 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1309 B
+    Round 1: src→ver 44847 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=|accountid=26387803|creationdate=2022-09-20 07:18:23.15|displayname=Azadeh Dehghan|downvotes=0|id=1258075|lastaccessdate=2022-09-20 07:18:23.15|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23061870|creationdate=2021-11-23 12:44:23.42|displayname=Taylor Winnie|downvotes=0|id=1104957|lastaccessdate=2024-06-01 15:23:20.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28785165|creationdate=2023-10-04 07:46:28.113|displayname=Great|downvotes=0|id=1418872|lastaccessdate=2023-10-04 07:46:28.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13416988|creationdate=2019-12-06 06:02:13.327|displayname=Aashutosh Swami|downvotes=0|id=663539|lastaccessdate=2019-12-06 06:02:13.327|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8858721|creationdate=2018-11-30 17:29:24.35|displayname=CircaOwl|downvotes=0|id=427120|lastaccessdate=2021-03-06 23:04:26.917|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Engineer. Interests: coding, AI, Database technologies, DevOps, Hockey&lt;/p&gt;
+|accountid=6966653|creationdate=2017-01-16 18:57:38.36|displayname=Eto Kto|downvotes=0|id=349155|lastaccessdate=2023-09-14 22:41:10.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28461838|creationdate=2023-04-30 08:52:57.707|displayname=JaeHyeong Park|downvotes=0|id=1360189|lastaccessdate=2023-05-08 07:38:05.383|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24842726|creationdate=2026-03-05 11:44:03.263|displayname=Rupesh Ghate|downvotes=0|id=1882516|lastaccessdate=2026-03-06 03:34:29.043|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14977902|creationdate=2018-12-19 19:12:17.16|displayname=Gaius-Velleius|downvotes=0|id=442002|lastaccessdate=2018-12-19 19:12:17.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25556827|creationdate=2022-06-16 14:40:01.863|displayname=Nolan Martin|downvotes=0|id=1210538|lastaccessdate=2025-10-08 18:30:33.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29062523|creationdate=2023-07-21 08:25:54.06|displayname=jose eduardo Gutierrez|downvotes=0|id=1391852|lastaccessdate=2023-07-21 08:25:54.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13653414|creationdate=2020-03-05 07:48:26.54|displayname=BOB123|downvotes=0|id=717242|lastaccessdate=2021-05-15 06:33:48.92|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13972243|creationdate=2023-09-06 13:16:06.36|displayname=Hardik Vekariya|downvotes=0|id=1408744|lastaccessdate=2023-10-31 19:34:55.533|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28943505|creationdate=2023-07-05 08:22:49.297|displayname=Riya meghnani |downvotes=0|id=1385659|lastaccessdate=2023-07-26 04:41:22.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Phone No:
++61 2 9186 3700
+Hour:
+24/7
+Services:
+Electrician,
+Electrical outlet &amp;amp; switch installation,
+Electrical outlet &amp;amp; switch relocation,
+Electrical outlet &amp;amp; switch repair,
+Light fixture installation,
+Outdoor lighting installation,
+Electrical fixture installation,
+Electrical fuse changing,
+Electrical inspections,
+Electrical panel repair,
+Electrical panel replacement or upgrading,
+Electrical parts assembly,
+Electrical power restoration,
+Electrical wiring installation,
+Electrical wiring repair,
+Electric car charger installation,
+Fan installation,
+Fan repair,
+General alarm installation,
+General repairs,
+Ground wire installation,
+Installation,
+Light fixture repair,
+Remodeling,
+24/7 emergency electrician,&lt;/p&gt;
+|accountid=27808461|creationdate=2023-02-17 04:32:24.097|displayname=Eastern Suburbs Electrician|downvotes=0|id=1328157|lastaccessdate=2023-02-17 04:32:24.097|location=14 Flood St,  Bondi NSW 2026|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22965920|creationdate=2022-01-27 14:22:27.877|displayname=Mohzcrea8me|downvotes=0|id=1137354|lastaccessdate=2024-08-03 09:16:16.68|location=Nigeria|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=Matthew Stephenson|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=25273978|creationdate=2022-05-14 13:33:15.383|displayname=Pi and Mash|downvotes=0|id=1194444|lastaccessdate=2022-05-17 10:14:18.757|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15251441|creationdate=2020-06-14 06:18:51.53|displayname=Aaron P|downvotes=0|id=792867|lastaccessdate=2020-06-14 06:18:51.53|location=Philippines|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=17779761|creationdate=2022-09-06 17:31:51.537|displayname=ChaoticSurfer|downvotes=0|id=1251670|lastaccessdate=2022-09-06 17:31:51.537|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14225458|creationdate=2021-02-24 22:19:39.433|displayname=Ahmed Hisham إبن هشام|downvotes=0|id=948547|lastaccessdate=2021-02-24 22:19:39.433|location=Egypt|reputation=1|upvotes=0|views=0|

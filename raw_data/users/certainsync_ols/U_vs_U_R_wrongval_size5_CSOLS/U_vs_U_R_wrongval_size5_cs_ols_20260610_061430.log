@@ -1,0 +1,58 @@
+Dataset: U_vs_U_R_wrongval_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22711.4 ms
+  Heap growth   : 8651918064 B
+  RSS growth    : 8100929536 B
+
+=== VERIFIER COST ===
+  CPU time      : 31780.7 ms
+  Heap growth   : 6428273216 B
+  RSS growth    : 6405926912 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1879687833 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 3935093 B
+    Round 2: src→ver 142147713 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=&lt;p&gt;I am a Computer Science student. My main interests are &lt;strong&gt;Algorithms&lt;/strong&gt;, &lt;strong&gt;Language Design&lt;/strong&gt;, &lt;strong&gt;Artificial Intelligence&lt;/strong&gt;. I am very keen on &lt;strong&gt;Functional Programming&lt;/strong&gt; also.&lt;/p&gt;
+|accountid=16281295|creationdate=2019-07-09 01:39:34.567|displayname=blah blah blah|downvotes=0|id=566842|lastaccessdate=2025-12-21 20:05:59.977|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=20903285|creationdate=2021-03-10 15:35:21.753|displayname=blah blah blah|downvotes=0|id=957029|lastaccessdate=2021-03-10 15:35:21.753|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30349923|creationdate=2024-06-05 21:17:24.317|displayname=blah blah blah|downvotes=0|id=1523398|lastaccessdate=2024-06-07 09:13:25.75|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Trường huấn luyện chó Trung Đức chuyên nhận huấn luyện chó cảnh, huấn luyện chó nghiệp vụ ở mọi lứa tuổi chuyên nghiệp, uy tín tại Tphcm. Chúng tôi nhận chăm sóc, nuôi giữ chó và bán các giống chó đẹp đã qua huấn luyện. Liên hệ qua Hotline: 0965.898.285 - 0981040607 để biết thêm thông tin chi tiết.&lt;/p&gt;
+|accountid=21197245|creationdate=2021-04-09 04:44:37.31|displayname=blah blah blah|downvotes=0|id=976878|lastaccessdate=2021-04-09 04:44:37.31|location=Hồ Chí Minh, Thành phố Hồ Chí Minh, Việt Nam|reputation=1|upvotes=0|views=16|
+    aboutme=|accountid=42042481|creationdate=2025-05-31 03:06:31.153|displayname=blah blah blah|downvotes=0|id=1759671|lastaccessdate=2025-06-02 08:13:32.09|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;We, &lt;strong&gt;&lt;a href="https://www.akggroupindia.com/" rel="nofollow noreferrer"&gt;AKG Group India&lt;/a&gt;&lt;/strong&gt; of companies established in the year of 1986 as an acknowledged leading producer of pipes, fittings, profiles and engineering plastic extruded &amp;amp; molded products. AKG offers widest and most comprehensive range of plastic products in India.&lt;/p&gt;
+|accountid=40669997|creationdate=2025-03-05 04:51:16.083|displayname=blah blah blah|downvotes=0|id=1711946|lastaccessdate=2025-03-05 04:51:16.083|location=B-23, Sector 85 Noida 201305|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=35144226|creationdate=2024-08-25 16:05:52.35|displayname=blah blah blah|downvotes=0|id=1580955|lastaccessdate=2024-08-25 16:05:52.35|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2761217|creationdate=2021-01-26 21:09:46.953|displayname=blah blah blah|downvotes=0|id=930015|lastaccessdate=2021-01-26 21:09:46.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43699072|creationdate=2025-08-28 15:16:44.21|displayname=blah blah blah|downvotes=0|id=1802459|lastaccessdate=2025-09-02 17:02:57.047|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31688751|creationdate=2024-04-19 18:02:00.11|displayname=blah blah blah|downvotes=0|id=1499872|lastaccessdate=2024-04-19 18:02:00.11|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30273637|creationdate=2024-06-25 05:01:41.45|displayname=blah blah blah|downvotes=0|id=1536543|lastaccessdate=2025-05-29 10:17:21.263|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=39723791|creationdate=2025-01-29 15:33:48.66|displayname=blah blah blah|downvotes=0|id=1688562|lastaccessdate=2025-01-29 15:33:48.66|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44768301|creationdate=2025-11-27 10:23:58.367|displayname=blah blah blah|downvotes=0|id=1842078|lastaccessdate=2026-02-20 07:18:21.217|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Currently programming  : Java, Python, NodeJS, HTML, and JS.&lt;/p&gt;
+&lt;p&gt;Currently learning : Rust.&lt;/p&gt;
+|accountid=11808716|creationdate=2018-07-18 08:26:46.32|displayname=blah blah blah|downvotes=0|id=397214|lastaccessdate=2018-07-18 08:26:46.32|location=United Kingdom|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a &lt;code&gt;Web developer&lt;/code&gt; who loves to &lt;code&gt;design&lt;/code&gt; and craft beautiful digital products.
+I recently launched a time-lapse screen recording app called &lt;code&gt;lapse&lt;/code&gt;. I am also actively exploring solutions that are present in the apps that we use on daily basis.&lt;/p&gt;
+&lt;p&gt;If you think i am the right person for your job who always try to find an optimal solution to the problems in the digital products. Let's talk.&lt;/p&gt;
+|accountid=5355016|creationdate=2016-03-30 06:39:11.25|displayname=blah blah blah|downvotes=0|id=320370|lastaccessdate=2021-11-20 13:36:31.563|location=hyderabad|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=42366008|creationdate=2025-11-15 22:55:20.333|displayname=blah blah blah|downvotes=0|id=1836829|lastaccessdate=2026-03-07 21:15:51.2|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6842617|creationdate=2025-01-28 02:18:32.573|displayname=blah blah blah|downvotes=0|id=1687426|lastaccessdate=2025-01-28 02:18:32.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29152759|creationdate=2024-10-10 14:00:50.947|displayname=blah blah blah|downvotes=0|id=1613123|lastaccessdate=2024-10-10 14:00:50.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15536150|creationdate=2019-03-15 11:40:18.023|displayname=blah blah blah|downvotes=0|id=495008|lastaccessdate=2022-01-12 14:02:50.86|location=Portugal|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=10837529|creationdate=2024-05-14 18:48:39.213|displayname=blah blah blah|downvotes=0|id=1512404|lastaccessdate=2024-05-14 18:48:39.213|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I am a recently graduated Software Engineer. During my time at school, I developed multiple projects learning technologies like Flutter, Angular, C#, Java, Python, and so on. I have a big interest in developing Mobile and Web Applications.&lt;/p&gt;
+|accountid=17164981|creationdate=2022-03-24 16:17:06.767|displayname=blah blah blah|downvotes=0|id=1169047|lastaccessdate=2022-03-31 16:15:41.79|location=México|reputation=1|upvotes=0|views=0|

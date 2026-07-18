@@ -1,0 +1,32 @@
+Dataset: FC_vs_FC_R_wrongval_size4 [RIBLT chunkSize=30000 maxSymbols=1800000]
+
+=== SOURCE COST ===
+  CPU time      : 10857.9 ms
+  Heap growth   : 739457328 B
+  RSS growth    : 713347072 B
+
+=== VERIFIER COST ===
+  CPU time      : 11159.7 ms
+  Heap growth   : 737249712 B
+  RSS growth    : 710541312 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 56400569 B
+  Per-round breakdown:
+    Round 0: src→ver 720005 B, ver→src 1 B
+    Round 1: src→ver 720005 B, ver→src 1 B
+    Round 2: src→ver 720005 B, ver→src 1 B
+    Round 3: src→ver 720005 B, ver→src 1 B
+    Round 4: src→ver 720005 B, ver→src 1 B
+    Round 5: src→ver 720005 B, ver→src 464813 B
+    Round 6: src→ver 51615721 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

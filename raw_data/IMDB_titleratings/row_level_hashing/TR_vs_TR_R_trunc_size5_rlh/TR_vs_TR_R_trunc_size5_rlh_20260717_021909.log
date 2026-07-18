@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_trunc_size5 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 3497.3 ms
+  Heap growth   : 333105040 B
+  RSS growth    : 371007488 B
+
+=== VERIFIER COST ===
+  CPU time      : 3355.9 ms
+  Heap growth   : 357137696 B
+  RSS growth    : 350523392 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 44340360 B
+  Per-round breakdown:
+    Round 0: src→ver 13417420 B, ver→src 4025228 B
+    Round 1: src→ver 26897712 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

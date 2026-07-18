@@ -1,0 +1,86 @@
+Dataset: U_vs_U_R_wrongval_size4 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22150.6 ms
+  Heap growth   : 8355805936 B
+  RSS growth    : 7931396096 B
+
+=== VERIFIER COST ===
+  CPU time      : 30427.7 ms
+  Heap growth   : 6210886464 B
+  RSS growth    : 6165889024 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1782279422 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1311701 B
+    Round 2: src→ver 47362694 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=&lt;p&gt;I am a Computer Science student. My main interests are &lt;strong&gt;Algorithms&lt;/strong&gt;, &lt;strong&gt;Language Design&lt;/strong&gt;, &lt;strong&gt;Artificial Intelligence&lt;/strong&gt;. I am very keen on &lt;strong&gt;Functional Programming&lt;/strong&gt; also.&lt;/p&gt;
+|accountid=16281295|creationdate=2019-07-09 01:39:34.567|displayname=blah blah blah|downvotes=0|id=566842|lastaccessdate=2025-12-21 20:05:59.977|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=2761217|creationdate=2021-01-26 21:09:46.953|displayname=blah blah blah|downvotes=0|id=930015|lastaccessdate=2021-01-26 21:09:46.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31688751|creationdate=2024-04-19 18:02:00.11|displayname=blah blah blah|downvotes=0|id=1499872|lastaccessdate=2024-04-19 18:02:00.11|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30273637|creationdate=2024-06-25 05:01:41.45|displayname=blah blah blah|downvotes=0|id=1536543|lastaccessdate=2025-05-29 10:17:21.263|location=|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;Currently programming  : Java, Python, NodeJS, HTML, and JS.&lt;/p&gt;
+&lt;p&gt;Currently learning : Rust.&lt;/p&gt;
+|accountid=11808716|creationdate=2018-07-18 08:26:46.32|displayname=blah blah blah|downvotes=0|id=397214|lastaccessdate=2018-07-18 08:26:46.32|location=United Kingdom|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15881494|creationdate=2019-05-08 15:06:41.523|displayname=blah blah blah|downvotes=0|id=528880|lastaccessdate=2019-05-08 15:06:41.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;In a hurry...&lt;/p&gt;
+
+&lt;p&gt;Italian, Web-Development Enthusiastic, love programming (expecially) in PHP, like very much javascript frameworks/libraries (jQuery in particular among them all), like CSS too.&lt;/p&gt;
+
+&lt;p&gt;I'd call myself a self-teaching person driven by the pleasure for discovery, always happy and willing to learn something new (I'm pretty curious)... especially when I can apply it to speed up and automate boring repetitive work tasks, both daily or even occasional ones (yeah, I'm pretty lazy also)...&lt;/p&gt;
+
+&lt;p&gt;Love having fun with my friends and listening to good music... always dreamt playing guitar like David Gilmour...&lt;/p&gt;
+
+&lt;p&gt;Don't like rude/mannerless people, cross-browser related entanglements &gt;:-(&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;&lt;strong&gt;UPDATING: Non-Web related programming I'm passionate with&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;main interests: PHP, Python, C#.NET;&lt;/li&gt;
+&lt;li&gt;(very) secondary interests: C, C++, Java &lt;a href="http://www.johndcook.com/blog/2011/07/19/you-wanted-banana/" rel="nofollow"&gt;(my biggest gripe with Java as stated by someone else)&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;minor/occasional interests: Android SDK, Go, Perl, Ruby, Lua, ... *shell/batch scripting, AHK.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Other interests: SQL, LINQ, XML, ... Excel(+VBA)/Calc.&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;Other non-strictly-IT (but somewhat related) interests: practical science application (= mostly statistics or mathematics with a sprinkling of physics)&lt;/p&gt;
+
+&lt;p&gt;Upcoming interests: &lt;a href="http://www.r-project.org/" rel="nofollow"&gt;R&lt;/a&gt;, &lt;a href="http://julialang.org/" rel="nofollow"&gt;Julia&lt;/a&gt;.&lt;/p&gt;
+|accountid=1081773|creationdate=2015-07-14 14:28:23.927|displayname=blah blah blah|downvotes=1|id=299199|lastaccessdate=2020-07-22 20:39:01.88|location=Italy|reputation=181|upvotes=29|views=73|
+    aboutme=|accountid=32430664|creationdate=2024-05-22 16:58:54.383|displayname=blah blah blah|downvotes=0|id=1516515|lastaccessdate=2024-05-22 16:58:54.383|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39736835|creationdate=2025-01-30 02:06:27.79|displayname=blah blah blah|downvotes=0|id=1688850|lastaccessdate=2025-01-30 02:06:27.79|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Casino site Baccarat Sitewin ⭐️The best 100% safe baccarat site in Korea⭐️Casino⭐️Baccarat⭐️Online Casino⭐️Go ⭐️Safe Playground⭐️Food Verification⭐️Common Money⭐ Only introduces the #1 site in the casino industry such as new coupons&lt;/p&gt;
+|accountid=22548593|creationdate=2021-08-24 03:42:27.94|displayname=blah blah blah|downvotes=0|id=1058402|lastaccessdate=2021-08-24 03:42:27.94|location=|reputation=1|upvotes=0|views=8|
+    aboutme=|accountid=45827157|creationdate=2026-03-09 11:12:44.683|displayname=blah blah blah|downvotes=0|id=1883823|lastaccessdate=2026-03-09 11:12:44.683|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23777771|creationdate=2021-12-29 21:19:18.767|displayname=blah blah blah|downvotes=0|id=1123365|lastaccessdate=2021-12-29 21:34:23.26|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=9155694|creationdate=2019-07-30 06:26:25.883|displayname=blah blah blah|downvotes=0|id=580483|lastaccessdate=2019-10-06 18:01:39.35|location=|reputation=1|upvotes=0|views=22|
+    aboutme=|accountid=18460953|creationdate=2024-07-28 17:45:44.843|displayname=blah blah blah|downvotes=0|id=1561631|lastaccessdate=2025-12-24 16:46:27.39|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I turn designs into Application&lt;/p&gt;
+|accountid=12931283|creationdate=2019-08-06 10:30:23.633|displayname=blah blah blah|downvotes=0|id=585043|lastaccessdate=2022-09-21 11:01:54.16|location=Noida, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2702625|creationdate=2024-12-12 16:01:23.15|displayname=blah blah blah|downvotes=0|id=1656570|lastaccessdate=2024-12-12 16:01:23.15|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=18255355|creationdate=2020-04-11 19:43:32.6|displayname=blah blah blah|downvotes=0|id=745325|lastaccessdate=2020-04-11 19:58:55.807|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15373659|creationdate=2019-06-05 09:52:09.797|displayname=blah blah blah|downvotes=0|id=546355|lastaccessdate=2019-06-24 08:46:33.677|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2035934|creationdate=2017-10-22 13:55:30.077|displayname=blah blah blah|downvotes=0|id=373306|lastaccessdate=2021-10-13 20:31:47.05|location=London, United Kingdom|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=15108411|creationdate=2019-01-12 10:08:12.187|displayname=blah blah blah|downvotes=0|id=454266|lastaccessdate=2019-01-12 10:08:12.187|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Chuyên mục việc làm Mua Bán là nơi bạn có thể đăng tin rao vặt tuyển dụng, tìm việc làm uy tín với đa dạng lĩnh vực, ngành nghề như  việc làm lao động phổ thông, lái xe, phụ xe, giúp việc nhà,  bảo vệ, kế toán,...
+Website: &lt;a href="https://muaban.net/viec-lam/viec-tim-nguoi" rel="nofollow noreferrer"&gt;https://muaban.net/viec-lam/viec-tim-nguoi&lt;/a&gt;
+Phone: 19006868
+Email: trogiup@muaban.net
+Địa chỉ: Số 28-30 Đường số 2, khu phố Hưng Gia 5, phường Tân Phong, Quận 7, TP. Hồ Chí Minh&lt;/p&gt;
+|accountid=25570835|creationdate=2022-06-16 10:25:59.42|displayname=blah blah blah|downvotes=0|id=1210370|lastaccessdate=2022-06-16 10:25:59.42|location=Số 28-30 Đường số 2, khu phố Hưng Gia 5, phường Tân Phong, Quận 7, TP. Hồ Chí Minh|reputation=1|upvotes=0|views=1|

@@ -1,0 +1,32 @@
+Dataset: U_vs_U_R_missingrow_size4 [RIBLT chunkSize=42500 maxSymbols=2550000]
+
+=== SOURCE COST ===
+  CPU time      : 14254.7 ms
+  Heap growth   : 866689344 B
+  RSS growth    : 830828544 B
+
+=== VERIFIER COST ===
+  CPU time      : 13109.5 ms
+  Heap growth   : 752366640 B
+  RSS growth    : 722227200 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 56106126 B
+  Per-round breakdown:
+    Round 0: src→ver 1020005 B, ver→src 1 B
+    Round 1: src→ver 1020005 B, ver→src 1 B
+    Round 2: src→ver 1020005 B, ver→src 1 B
+    Round 3: src→ver 1020005 B, ver→src 1 B
+    Round 4: src→ver 1020005 B, ver→src 1 B
+    Round 5: src→ver 1020005 B, ver→src 1311701 B
+    Round 6: src→ver 48674390 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

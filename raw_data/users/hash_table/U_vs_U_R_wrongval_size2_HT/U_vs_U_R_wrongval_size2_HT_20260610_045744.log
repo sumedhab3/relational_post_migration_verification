@@ -1,0 +1,79 @@
+Dataset: U_vs_U_R_wrongval_size2
+
+=== SOURCE COST ===
+  CPU time      : 14256.6 ms
+  Heap growth   : 749627072 B
+  RSS growth    : 742023168 B
+
+=== VERIFIER COST ===
+  CPU time      : 14783 ms
+  Heap growth   : 713806320 B
+  RSS growth    : 756547584 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 24570416 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 131172 B
+    Round 1: src→ver 4763776 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=&lt;p&gt;Explore the exclusive world of Ashton Hawks with our diverse portfolio of luxury properties. Offering discreet, personalized real estate services in Hong Kong, Bangkok, and Vietnam, we cater to the discerning tastes of the ultra-affluent.&lt;/p&gt;
+&lt;p&gt;Services:&lt;/p&gt;
+&lt;p&gt;海外樓盤, 海外物業, 阿聯酋樓盤, 阿聯酋物業, 泰國樓盤, 泰國物業, 英國樓盤, 英國物業, 馬來西亞樓盤, 馬來西亞物業&lt;/p&gt;
+&lt;p&gt;Social Media:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.facebook.com/AshtonHawksLuxuryProperties/" rel="nofollow noreferrer"&gt;https://www.facebook.com/AshtonHawksLuxuryProperties/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.instagram.com/ashton_hawks_hk/" rel="nofollow noreferrer"&gt;https://www.instagram.com/ashton_hawks_hk/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/@ashtonhawks4052" rel="nofollow noreferrer"&gt;https://www.youtube.com/@ashtonhawks4052&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/company/ashton-hawks/" rel="nofollow noreferrer"&gt;https://www.linkedin.com/company/ashton-hawks/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/Ashton_Hawks" rel="nofollow noreferrer"&gt;https://x.com/Ashton_Hawks&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Phone Number:&lt;/p&gt;
+&lt;p&gt;(852) 2155 4421&lt;/p&gt;
+&lt;p&gt;(852) 5226 1138&lt;/p&gt;
+&lt;p&gt;Website:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.ashtonhawks.com/" rel="nofollow noreferrer"&gt;https://www.ashtonhawks.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Address :&lt;/p&gt;
+&lt;p&gt;Rm 2506A, 25/f, Bank of America Tower, 12 Harcourt Rd, Admiralty, Hong Kong&lt;/p&gt;
+|accountid=37502744|creationdate=2024-11-13 12:35:10.34|displayname=blah blah blah|downvotes=0|id=1636339|lastaccessdate=2024-11-13 12:35:10.34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37500540|creationdate=2024-11-13 11:21:56.287|displayname=blah blah blah|downvotes=0|id=1636296|lastaccessdate=2024-11-13 11:21:56.287|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27993015|creationdate=2024-11-13 09:19:46.68|displayname=blah blah blah|downvotes=0|id=1636213|lastaccessdate=2024-11-13 09:19:46.68|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37495505|creationdate=2024-11-13 08:26:32.29|displayname=blah blah blah|downvotes=0|id=1636175|lastaccessdate=2024-11-13 08:26:32.29|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Read Our Frequently Asked Questions &amp;amp;  Photos On Equipment Rental. Rentzeasy Is An Online Rental Marketplace For Multi-category Consumer &amp;amp; Commercial Products.&lt;/p&gt;
+|accountid=37489033|creationdate=2024-11-13 03:51:42.017|displayname=blah blah blah|downvotes=0|id=1636008|lastaccessdate=2024-11-13 03:51:42.017|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34303111|creationdate=2024-11-13 03:21:54.77|displayname=blah blah blah|downvotes=0|id=1635993|lastaccessdate=2024-11-13 03:21:54.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486708|creationdate=2024-11-13 01:51:15.293|displayname=blah blah blah|downvotes=0|id=1635954|lastaccessdate=2024-11-13 01:51:15.293|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37145411|creationdate=2024-11-12 23:34:52.807|displayname=blah blah blah|downvotes=0|id=1635910|lastaccessdate=2024-12-24 23:23:43.127|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Multidisciplinary designer/developer with background in video, 3D and real-time visuals.
+Currently focused on non-profit video streaming platform aejaa.com, developing the frontend and backend of the video streaming service. Main technologies in use: touchdesigner with python, html/css, javascript, typescript, react, nginx, nodejs, express, docker. Fan of teamwork, system architecture design and open-minded people.&lt;/p&gt;
+|accountid=20876759|creationdate=2024-11-12 17:02:09.327|displayname=blah blah blah|downvotes=0|id=1635715|lastaccessdate=2024-11-12 17:02:09.327|location=Berlin, Germany|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37464549|creationdate=2024-11-12 12:10:32.5|displayname=blah blah blah|downvotes=0|id=1635534|lastaccessdate=2024-11-12 12:10:32.5|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37463377|creationdate=2024-11-12 11:20:09.773|displayname=blah blah blah|downvotes=0|id=1635512|lastaccessdate=2024-11-12 11:20:09.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37460369|creationdate=2024-11-12 09:30:26.227|displayname=blah blah blah|downvotes=0|id=1635433|lastaccessdate=2024-11-12 09:30:26.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Rio Grande Fence Company, located in Frankfort, KY, has been a trusted provider of commercial, residential, and temporary fencing solutions since 1960. Our commitment to quality and customer service sets us apart in the industry.&lt;/p&gt;
+&lt;p&gt;We serve a diverse clientele including homeowners, business owners, construction managers, and event managers, offering a comprehensive range of fencing options to meet various needs. Whether it's enhancing security, defining property boundaries, or managing crowd control, we have the expertise and resources to deliver.&lt;/p&gt;
+&lt;p&gt;At Rio Grande Fence Company, we take pride in our competitive pricing without compromising on quality. Our team of certified fence professionals and contractors ensures that every project is completed to the highest standards, on time, and within budget.&lt;/p&gt;
+&lt;p&gt;With a legacy of excellence spanning over six decades, our mission remains unchanged - to deliver quality products and services in a timely and professional manner, every time. Our commitment to excellence is reflected in the trust placed in us by our clients and the communities we serve.&lt;/p&gt;
+&lt;p&gt;Looking ahead, Rio Grande Fence Company continues to innovate and expand, staying at the forefront of the fencing industry. Whether it's a small residential project or a large-scale commercial installation, you can rely on us for all your fencing needs.&lt;/p&gt;
+&lt;p&gt;Address: 2101 Commercial Dr, Frankfort, KY 40601, USA&lt;/p&gt;
+&lt;p&gt;Phone: 502-223-5722&lt;/p&gt;
+|accountid=37459808|creationdate=2024-11-12 09:11:07.503|displayname=blah blah blah|downvotes=0|id=1635427|lastaccessdate=2024-11-14 06:46:10.237|location=Frankfort, KY|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=37438316|creationdate=2024-11-11 17:31:46.957|displayname=blah blah blah|downvotes=0|id=1634997|lastaccessdate=2024-11-11 17:31:46.957|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a relatively new indie game dev that knows how to code (and therefore needs help with) HTML, JavaScript, Java and C.&lt;/p&gt;
+|accountid=30592180|creationdate=2024-11-11 03:13:31.557|displayname=blah blah blah|downvotes=0|id=1634480|lastaccessdate=2024-11-11 03:13:31.557|location=111 kristen dr EXT Chelmsford MA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37414069|creationdate=2024-11-11 02:09:00.16|displayname=blah blah blah|downvotes=0|id=1634451|lastaccessdate=2024-11-11 15:03:58.033|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3570712|creationdate=2024-11-10 23:09:59.78|displayname=blah blah blah|downvotes=0|id=1634381|lastaccessdate=2024-11-10 23:09:59.78|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=37408303|creationdate=2024-11-10 21:10:11.05|displayname=blah blah blah|downvotes=0|id=1634341|lastaccessdate=2024-11-10 21:10:11.05|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3674701|creationdate=2024-11-10 19:44:37.923|displayname=blah blah blah|downvotes=0|id=1634303|lastaccessdate=2024-11-10 19:44:37.923|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Bạn Đang Tìm Kiếm Giải Pháp Đầu Tư Hiệu Quả Trong Thị Trường Chứng Khoán?&lt;/p&gt;
+&lt;p&gt;Trong bối cảnh thị trường tài chính đầy biến động, việc tìm ra hướng đầu tư vừa an toàn vừa mang lại lợi nhuận cao không hề dễ dàng. Dịch vụ &lt;a href="https://taichinhchungkhoan.com" rel="nofollow noreferrer"&gt;tư vấn đầu tư chứng khoán&lt;/a&gt; của chúng tôi sẽ là người đồng hành đáng tin cậy, giúp bạn vượt qua thách thức và đạt được mục tiêu tài chính dài hạn.&lt;/p&gt;
+&lt;p&gt;Chúng tôi cung cấp giải pháp đầu tư hiệu quả từ cơ bản đến chuyên sâu, giúp bạn chinh phục thị trường chứng khoán &amp;amp; các tài sản số khác. Mở rộng tầm nhìn, xây dựng tương lai tài chính bền vững – bắt đầu hành trình tích lũy tài sản ngay hôm nay.&lt;/p&gt;
+|accountid=37402163|creationdate=2024-11-10 16:07:32.083|displayname=blah blah blah|downvotes=0|id=1634214|lastaccessdate=2024-11-10 16:07:32.083|location=Vietnam|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Partner with Bookkeeping Startups to experience dependable, forward-thinking financial services provided by industry experts. We specialize in delivering comprehensive, tailored bookkeeping and accounting solutions designed specifically for small businesses. Our services go beyond numbers, offering you detailed financial insights and clarity, so you can make informed decisions and confidently focus on scaling your business. Let us handle the financial complexities while you dedicate your energy to achieving your growth goals.&lt;/p&gt;
+|accountid=37256690|creationdate=2024-11-08 21:15:29.53|displayname=blah blah blah|downvotes=0|id=1633147|lastaccessdate=2024-11-08 21:15:29.53|location=|reputation=1|upvotes=0|views=0|

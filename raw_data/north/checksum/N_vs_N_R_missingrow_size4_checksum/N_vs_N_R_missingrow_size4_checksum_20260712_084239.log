@@ -1,0 +1,26 @@
+Dataset: N_vs_N_R_missingrow_size4 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 59818.1 ms
+  Heap growth   : 896592 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 54068.8 ms
+  Heap growth   : 14608 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 997 B
+  Per-round breakdown:
+    Round 0: src→ver 997 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

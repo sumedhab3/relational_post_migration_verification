@@ -1,0 +1,313 @@
+Dataset: U_vs_U_R_missingrow_size4 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 14726.1 ms
+  Heap growth   : 1374922272 B
+  RSS growth    : 1314390016 B
+
+=== VERIFIER COST ===
+  CPU time      : 13208.2 ms
+  Heap growth   : 802545312 B
+  RSS growth    : 1690476544 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 505338320 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 6558488 B
+    Round 1: src→ver 482002608 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=
+
+
+
+
+
+
+
+
+let graph = {};   // full graph
+let nodes = new vis.DataSet();
+let edges = new vis.DataSet();
+
+fetch("lineage_graph.json")
+.then(r =&gt; r.json())
+.then(data =&gt; {
+
+    graph.nodes = data.nodes;
+    graph.edges = data.edges;
+
+    // starting node
+    let start = data.nodes[0];
+
+    nodes.add({id:start,label:start});
+});
+
+let container = document.getElementById("network");
+
+let network = new vis.Network(
+    container,
+    {nodes:nodes, edges:edges},
+    {physics:false}
+);
+
+// expand neighbors on click
+network.on("click", function(params){
+
+    if(params.nodes.length===0) return;
+
+    let node = params.nodes[0];
+
+    graph.edges.forEach(e =&gt; {
+
+        if(e[0]===node){
+
+            if(!nodes.get(e[1])){
+                nodes.add({id:e[1],label:e[1]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+        if(e[1]===node){
+
+            if(!nodes.get(e[0])){
+                nodes.add({id:e[0],label:e[0]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+    });
+
+});
+
+
+
+
+|accountid=20408054|creationdate=2025-09-12 06:00:02.633|displayname=Brij Bhushan Maurya|downvotes=0|id=1808808|lastaccessdate=2025-12-12 11:53:13.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+  
+  
+  REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+  
+
+
+  
+    REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+    প্রকৃত সমাজ পরিবর্তনের একটি উদ্যোগ&lt;/p&gt;
+  
+  
+    আমাদের সম্পর্কে
+    &lt;p&gt;RCSO একটি সমাজসেবা সংস্থা, যার লক্ষ্য হলো সমাজের অসহায়, দরিদ্র জনগোষ্ঠীর পাশে দাঁড়ানো। আমরা দরিদ্র ছাত্র-ছাত্রীদের শিক্ষা সহায়তা, ত্রাণ বিতরণ এবং মানবিক কাজে অংশ নিয়ে একটি ন্যায়ভিত্তিক সমাজ গড়ার জন্য কাজ করছি।&lt;/p&gt;
+  
+  
+    কার্যক্রম
+    
+      &lt;li&gt;দরিদ্র ছাত্রছাত্রীদের শিক্ষা উপকরণ ও সহায়তা প্রদান&lt;/li&gt;
+      &lt;li&gt;ত্রাণ বিতরণ কার্যক্রম&lt;/li&gt;
+      &lt;li&gt;খাদ্য ও বস্ত্র বিতরণ&lt;/li&gt;
+      &lt;li&gt;মানবিক সচেতনতামূলক প্রোগ্রাম&lt;/li&gt;
+    
+  
+  
+    যোগাযোগ
+    &lt;p&gt;আমাদের সাথে যোগাযোগ করুন:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;ফোন: ০১XXXXXXXXX&lt;/li&gt;
+      &lt;li&gt;ইমেইল: rcso@example.com&lt;/li&gt;
+      &lt;li&gt;ফেসবুক: facebook.com/rcso&lt;/li&gt;
+    &lt;/ul&gt;
+  
+  
+    &lt;p&gt;&amp;copy; 2025 REAL CHANGE OF SOCIETY ORGANISATION (RCSO). সর্বস্বত্ব সংরক্ষিত।&lt;/p&gt;
+  
+
+
+|accountid=41855883|creationdate=2025-05-08 10:27:37.427|displayname=REAL CHANGE OF SOCIETY ORG|downvotes=0|id=1744946|lastaccessdate=2025-05-08 10:43:03.59|location=Kaliarcira,shantiram,sundorgonj, Gaibandha|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;You have your way. I have my way. As for the right way, the correct way, and the only way, it does not exist.&lt;br&gt;
+  -Nietzsche&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=297929|creationdate=2017-01-23 20:58:46.66|displayname=Dan|downvotes=2|id=349683|lastaccessdate=2025-02-14 13:02:48.317|location=|reputation=99|upvotes=3|views=1|
+    aboutme=
+
+&lt;p&gt;&lt;img src="https://stackexchange.com/users/flair/1245478.png"&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;A subject of Smokey and the many &lt;a href="https://chat.stackexchange.com/transcript/message/37029532#37029532"&gt;Blue Overloads&lt;/a&gt; from Charcoal HQ&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Consequently, I do a lot of spam flagging across SE. Current stats are &lt;strong&gt;5900 helpful&lt;/strong&gt; across the network. &lt;em&gt;November 2018&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Just because I was last seen a few hours ago, it doesn't mean I'm around. There are various bots using my account, and not just Smokey. I may even be a bot. We all might be!&lt;/p&gt;
+
+&lt;p&gt;If you're wondering how I got my badges, that's &lt;a href="https://meta.stackexchange.com/questions/296849"&gt;explained here&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Editing to test for Secret Hats!&lt;/p&gt;
+
+&lt;p&gt;PS: The edit worked ;)&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://i.sstatic.net/i7o1v.png" alt=""&gt;&lt;/p&gt;
+|accountid=1245478|creationdate=2012-12-03 20:27:54.027|displayname=CalvT|downvotes=4|id=203553|lastaccessdate=2026-03-02 18:49:51.21|location=Buenos Aires|reputation=515|upvotes=164|views=70|
+    aboutme=
+
+&lt;p&gt;I work -or have worked- with: &lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Go/Golang (weapon of choice ATM)&lt;/li&gt;
+&lt;li&gt;NoSQL: Couchbase, Cassandra&lt;/li&gt;
+&lt;li&gt;SQL: MySQL, PostgreSQL&lt;/li&gt;
+&lt;li&gt;PHP&lt;/li&gt;
+&lt;li&gt;C (ANSI C99)&lt;/li&gt;
+&lt;li&gt;Perl &amp;amp; Bash&lt;/li&gt;
+&lt;li&gt;current OS's: Linux (Slackware, Fedora)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;I don't like:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Java&lt;/li&gt;
+&lt;li&gt;Solutions that are needlessly complex&lt;/li&gt;
+&lt;li&gt;COBOL&lt;/li&gt;
+&lt;li&gt;Answers with Regular expressions to solve a problem that didn't require Regex's&lt;/li&gt;
+&lt;li&gt;Java&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Stuff I find to be true:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Java is the new COBOL&lt;/li&gt;
+&lt;li&gt;If your solution relies on more than 3 regular expressions at any given time, you're part of the problem. &lt;/li&gt;
+&lt;li&gt;&lt;em&gt;'Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.' — Brian Kernighan&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=1275459|creationdate=2012-06-06 15:36:57.207|displayname=Elias Van Ootegem|downvotes=0|id=187465|lastaccessdate=2025-06-05 14:36:29.62|location=London, United Kingdom|reputation=372|upvotes=6|views=73|
+    aboutme=
+
+&lt;p&gt;I work on Servo and Rust at Mozilla. Former physics student.&lt;/p&gt;
+
+&lt;p&gt;I used to moderate Physics and Chemistry, however I'm no longer very active. You can contact me on &lt;a href="https://twitter.com/ManishEarth" rel="nofollow noreferrer"&gt;Twitter&lt;/a&gt;.&lt;/p&gt;
+|accountid=1212053|creationdate=2012-02-08 09:33:46.627|displayname=Manishearth|downvotes=891|id=178438|lastaccessdate=2025-03-05 18:37:50.15|location=Berkeley, CA, United States|reputation=79666|upvotes=4386|views=7792|
+    aboutme=
+
+&lt;p&gt;I'm Drew, an eCommerce &amp;amp; UX consultant based in Amsterdam. I'm American, but have been living in Europe since 2008. I speak Dutch and French, in addition to English. I like pink unicorns and long walks on the beach.&lt;/p&gt;
+
+&lt;p&gt;One of the above statements might not be entirely true.&lt;/p&gt;
+|accountid=2432532|creationdate=2013-07-03 07:07:29.517|displayname=Andrew Lott|downvotes=0|id=227233|lastaccessdate=2022-12-30 00:10:33.283|location=Amsterdam, Netherlands|reputation=253|upvotes=23|views=20|
+    aboutme=
+
+&lt;p&gt;I'm an electrical engineer working mostly with &lt;a href="http://stackoverflow.com/search?q=user%3A2861669%20%5Bc%2B%2B%5D"&gt;C++&lt;/a&gt; on &lt;a href="http://stackoverflow.com/search?q=user%3A2861669%20%5Breal-time%5D"&gt;real-time&lt;/a&gt; &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[embedded]"&gt;embedded&lt;/a&gt; systems as well as &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[FPGA]"&gt;FPGA&lt;/a&gt;s in &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[VHDL]"&gt;VHDL&lt;/a&gt;, but also proficient in &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[matlab]"&gt;Matlab&lt;/a&gt;/&lt;a href="http://stackoverflow.com/search?q=user:2861669%20[simulink]"&gt;Simulink&lt;/a&gt; and interested in control, signal- and &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[image-processing]"&gt;image-processing&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+|accountid=3411940|creationdate=2014-02-23 20:34:05.683|displayname=mbschenkel|downvotes=0|id=253253|lastaccessdate=2024-09-16 11:49:14.15|location=Zurich, Switzerland|reputation=163|upvotes=13|views=18|
+    aboutme=
+
+&lt;p&gt;Need to remake this. In the meantime, &lt;a href="https://pokefarm.com/" rel="nofollow noreferrer"&gt;check out my game&lt;/a&gt;!&lt;/p&gt;
+|accountid=238644|creationdate=2012-02-04 22:54:47.123|displayname=Niet the Dark Absol|downvotes=0|id=178220|lastaccessdate=2021-10-31 19:56:07.963|location=United Kingdom|reputation=1966|upvotes=9|views=304|
+    aboutme=
+
+&lt;pre&gt;&lt;code&gt;NSString* iOS-development = @"Learning fast";
+puts(["Really","liking","Ruby"].join(' ')) if self.likesRuby
+&amp;lt;?= "Messes around with PHP" ?&amp;gt;
+$('#jquery').fan(function(){return true});
+function javascript-coder() {return true;}
+&amp;lt;html can-write-while-blindfolded="yes"&amp;gt;
+.css3 {user-type:confident}
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Overall: Just another nut asking silly questions, while attempting to ask (and answer) good questions.&lt;/p&gt;
+|accountid=325471|creationdate=2013-04-23 01:37:55.337|displayname=Simon M|downvotes=0|id=220049|lastaccessdate=2013-10-05 04:56:45.983|location=01000001 01010101 01010011|reputation=101|upvotes=5|views=3|
+    aboutme=
+  
+                              My name is Edward, I'm a young software developer.
+                                I'm from Ukraine, the city of Khmelnytsky.
+                        In my free time, I write music, read books, drink tea (black!).
+&lt;/p&gt;
+|accountid=25514816|creationdate=2022-06-09 10:16:16.083|displayname=itRolig|downvotes=0|id=1206687|lastaccessdate=2022-06-09 10:16:16.083|location=Ukraine|reputation=1|upvotes=0|views=0|
+    aboutme=
+        alert("hello world");
+    
+|accountid=1252922|creationdate=2013-06-05 10:15:28.747|displayname=eric_zyh|downvotes=0|id=224472|lastaccessdate=2013-06-05 10:15:28.747|location=cn|reputation=1|upvotes=0|views=0|
+    aboutme=
+    &lt;p&gt;
+        hello, world!&lt;br&gt;
+        python/java/cpp developer&lt;br&gt;
+        coding more than 4 years&lt;br&gt;
+        stydy math and computer science at the university&lt;br&gt;
+        btw i love linux&lt;br&gt;
+        i'm interested in video games, 3d modeling, reading, web3, chess, linguistic, philosophy
+    &lt;/p&gt;
+
+|accountid=16290392|creationdate=2020-03-15 16:17:30.06|displayname=m3r1v3|downvotes=0|id=723552|lastaccessdate=2026-02-26 07:13:10.597|location=/dev/null|reputation=101|upvotes=0|views=1|
+    aboutme=
+  About me
+     &lt;h1&gt;Hi&lt;/h1&gt;
+         
+               I'm Vinuga a developer
+               &lt;b&gt;I'm interested in&lt;/b&gt;&lt;br&gt;
+               1.python
+                   2.java&lt;br&gt;
+                  I'm still learning so help me if u can                
+          
+|accountid=22587312|creationdate=2021-09-20 04:05:27.06|displayname=Vinuga Kisath|downvotes=0|id=1072661|lastaccessdate=2021-09-20 04:05:27.06|location=Sri Lanka|reputation=1|upvotes=0|views=0|
+    aboutme=
+  Newbie of React Native.
+&lt;p&gt;Available Monday to Friday
+&lt;/p&gt;
+|accountid=26343282|creationdate=2022-12-15 02:42:04.963|displayname=kiuQ|downvotes=0|id=1300308|lastaccessdate=2024-11-19 09:44:49.72|location=Hong Kong|reputation=101|upvotes=0|views=0|
+    aboutme=
+&lt;br/&gt;
+&lt;b&gt;Web Developer.&lt;/b&gt;
+
+&lt;br/&gt;
+&lt;br/&gt;
+&lt;a href="http://stackoverflow.com/users/2072267/naveen-programmer"&gt;
+&lt;img src="http://stackoverflow.com/users/flair/2072267.png?theme=dark" width="208" height="58" alt="profile for Naveen Programmer at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="profile for Naveen Programmer at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+
+|accountid=2366708|creationdate=2013-03-05 08:22:47.63|displayname=Naveen Programmer|downvotes=0|id=214285|lastaccessdate=2015-06-27 02:12:33.157|location=Udupi|reputation=101|upvotes=0|views=5|
+    aboutme=
+&lt;hr&gt;
+I'm a professional Network Engineer.
+&lt;br&gt;&lt;br&gt;
+&lt;br&gt;
+&lt;hr&gt;
+|accountid=338430|creationdate=2011-04-16 20:22:29.763|displayname=Mike Pennington|downvotes=142|id=160519|lastaccessdate=2024-07-23 23:44:41.49|location=USA|reputation=4114|upvotes=589|views=348|
+    aboutme=
+&lt;p&gt;Before I introduce myself, I just want to politely ask people to &lt;strong&gt;not&lt;/strong&gt; email me with programming questions.  I have my own work to attend to.  If you want my help, ask a question here, and I might see it :-)&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Anyway. I'm just your typical web developer.  PHP, JavaScript, Vue.js... the works.&lt;/p&gt;
+&lt;p&gt;I usually hang out at &lt;code&gt;/home/nticompass&lt;/code&gt;.  Sometimes I'll &lt;code&gt;cd&lt;/code&gt; to other folders, but I usually just chill at home.  I like to hang with my friends at &lt;code&gt;/usr/share&lt;/code&gt;, or sometimes even &lt;code&gt;/opt&lt;/code&gt;, when I'm feeling adventurous.&lt;/p&gt;
+&lt;p&gt;My shell is zsh and my editor of choice is Geany, when I want a GUI, or Vim, when I don't.  I use Google Chrome, and sometimes Firefox.&lt;/p&gt;
+&lt;p&gt;I use either Arch Linux or Gentoo, though I have been known to use Mac OS X or even Windows at times.&lt;/p&gt;
+&lt;p&gt;I discovered StackOverflow after realizing that Yahoo Answers wasn't taking it seriously and Experts Exchange made you pay for answers.  I love to answer questions and help people out and I am so grateful to those who have answered my questions.  I know that programming is much better when you have people to reach out to and you're not in your office pulling your hair out over a missing semicolon!  I am #SOreadytohelp&lt;/p&gt;
+
+|accountid=71329|creationdate=2010-10-22 18:30:22.71|displayname=gen_Eric|downvotes=88|id=152620|lastaccessdate=2026-03-17 15:29:42.123|location=Rochester, NY, USA|reputation=2800|upvotes=752|views=409|
+    aboutme=
+&lt;p&gt;Blog: &lt;a href="https://kerneldev.com/" rel="nofollow noreferrer"&gt;https://kerneldev.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=5121452|creationdate=2020-01-04 07:55:33.687|displayname=Sapnesh Naik|downvotes=1|id=679513|lastaccessdate=2025-02-19 17:28:25.08|location=India|reputation=101|upvotes=1|views=0|
+    aboutme=
+&lt;p&gt;Developer&lt;/p&gt;
+|accountid=4892362|creationdate=2014-08-14 23:02:45.007|displayname=matthias_h|downvotes=0|id=267669|lastaccessdate=2026-04-03 19:43:06.867|location=|reputation=101|upvotes=2|views=13|
+    aboutme=
+&lt;p&gt;Developing iOS apps with SwiftUI, using Swift. Founder of &lt;a href="https://www.appunwrapped.com" rel="nofollow noreferrer"&gt;AppUnwrapped&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you appreciate my help more than an upvote, feel free to &lt;a href="https://www.buymeacoffee.com/georgeelsham" rel="nofollow noreferrer"&gt;Buy Me a Coffee (beer)&lt;/a&gt;!&lt;/p&gt;
+&lt;p&gt;Building &lt;a href="https://twitter.com/SandboxApp" rel="nofollow noreferrer"&gt;Sandbox&lt;/a&gt; app, a revolutionary new way to create apps from your phone.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://discord.gg/FhmqYY3hdW" rel="nofollow noreferrer"&gt;&lt;img src="https://img.shields.io/discord/742376146141708378?color=brightgreen&amp;amp;label=Sandbox%20Discord&amp;amp;logo=discord" alt="Discord" /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Experienced in SwiftUI, #8 globally in &lt;a href="/questions/tagged/swiftui" class="s-tag post-tag" title="show questions tagged &amp;#39;swiftui&amp;#39;" aria-label="show questions tagged &amp;#39;swiftui&amp;#39;" rel="tag" aria-labelledby="tag-swiftui-tooltip-container" data-tag-menu-origin="Unknown"&gt;swiftui&lt;/a&gt; tag. Gold badge in both &lt;a href="/questions/tagged/swift" class="s-tag post-tag" title="show questions tagged &amp;#39;swift&amp;#39;" aria-label="show questions tagged &amp;#39;swift&amp;#39;" rel="tag" aria-labelledby="tag-swift-tooltip-container" data-tag-menu-origin="Unknown"&gt;swift&lt;/a&gt; &amp;amp; &lt;a href="/questions/tagged/swiftui" class="s-tag post-tag" title="show questions tagged &amp;#39;swiftui&amp;#39;" aria-label="show questions tagged &amp;#39;swiftui&amp;#39;" rel="tag" aria-labelledby="tag-swiftui-tooltip-container" data-tag-menu-origin="Unknown"&gt;swiftui&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;SwiftUI is (almost) the world's best creation :p&lt;/p&gt;
+|accountid=13308928|creationdate=2019-01-10 20:42:14.877|displayname=George_E|downvotes=2|id=453416|lastaccessdate=2022-11-10 18:02:49.553|location=Berkshire, United Kingdom|reputation=101|upvotes=14|views=10|

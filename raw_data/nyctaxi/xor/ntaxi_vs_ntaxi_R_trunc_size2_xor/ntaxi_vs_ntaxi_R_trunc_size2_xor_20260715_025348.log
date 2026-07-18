@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_trunc_size2 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 126590 ms
+  Heap growth   : 8426869472 B
+  RSS growth    : 8341434368 B
+
+=== VERIFIER COST ===
+  CPU time      : 126541 ms
+  Heap growth   : 8428372736 B
+  RSS growth    : 8233463808 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 90045679 B
+  Per-round breakdown:
+    Round 0: src→ver 15681306 B, ver→src 15681306 B
+    Round 1: src→ver 58683067 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

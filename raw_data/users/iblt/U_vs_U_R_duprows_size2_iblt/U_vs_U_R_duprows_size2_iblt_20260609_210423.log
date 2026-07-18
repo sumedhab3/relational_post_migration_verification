@@ -1,0 +1,48 @@
+Dataset: U_vs_U_R_duprows_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17986.2 ms
+  Heap growth   : 42901824 B
+  RSS growth    : 26587136 B
+
+=== VERIFIER COST ===
+  CPU time      : 18302.5 ms
+  Heap growth   : 26190688 B
+  RSS growth    : 89653248 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 20960008 B
+  Per-round breakdown:
+    Round 0: src→ver 20960008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 14878
+  False negatives : 1518
+  False positives : 1518
+  Negative predictive value       : 90.7%
+  Specificity          : 90.7%
+
+  Differing rows (16396)
+    aboutme=|accountid=14642257|creationdate=2018-11-03 03:09:31.713|displayname=冯克勤|downvotes=0|id=410047|lastaccessdate=2024-01-17 02:09:09.13|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23957921|creationdate=2022-10-30 12:55:01.157|displayname=Sagar Rayhan|downvotes=0|id=1277610|lastaccessdate=2022-10-30 12:55:01.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16217223|creationdate=2019-06-27 17:12:30.813|displayname=Guilherme Henrique|downvotes=0|id=560105|lastaccessdate=2019-06-27 20:20:55.26|location=São Paulo, SP, Brasil|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31113691|creationdate=2024-07-29 11:11:04.187|displayname=Mohmdamin Master|downvotes=0|id=1562070|lastaccessdate=2024-07-29 11:11:04.187|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24144426|creationdate=2022-02-03 13:51:54.537|displayname=Spammer|downvotes=0|id=1140958|lastaccessdate=2022-02-03 15:00:00.393|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28367504|creationdate=2023-06-06 06:09:56.58|displayname=Kowsalya|downvotes=0|id=1374695|lastaccessdate=2023-06-06 06:09:56.58|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3587428|creationdate=2021-06-16 10:07:42.007|displayname=Realbunny|downvotes=0|id=1020158|lastaccessdate=2021-06-16 10:07:42.007|location=Oslo, Norge|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20466530|creationdate=2021-01-16 11:28:31.66|displayname=Kristian Hjorth Bach Madsen|downvotes=0|id=923459|lastaccessdate=2021-01-16 11:28:31.66|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15000258|creationdate=2018-12-27 20:07:55.743|displayname=Jamirais Bin Ismail|downvotes=0|id=445790|lastaccessdate=2018-12-28 17:30:49.49|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20861916|creationdate=2021-03-03 17:27:36.233|displayname=xhoj5301|downvotes=0|id=952669|lastaccessdate=2021-07-22 06:56:04.65|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32822848|creationdate=2025-06-15 17:50:27.743|displayname=Chips|downvotes=0|id=1766857|lastaccessdate=2025-06-15 17:50:27.743|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://westwaydental.vn/" rel="nofollow noreferrer"&gt;https://westwaydental.vn/&lt;/a&gt; - Nha khoa Westway chuyên làm bọc phủ dán sứ, chỉnh niềng răng mắc cái kim loại sứ trong suốt, trồng cấy cắm răng implant, cắt nhấn lợi, nhổ răng khôn, tẩy trắng,điều trị răng hô vẩu móm khớp cắn ngược lệch lạc khấp khểnh.&lt;/p&gt;
+|accountid=21079654|creationdate=2021-03-27 13:14:27.76|displayname=nhakhoawestway|downvo
+    aboutme=|accountid=27199761|creationdate=2022-12-13 09:42:40.91|displayname=FIRA FLASH |downvotes=0|id=1299480|lastaccessdate=2022-12-13 09:42:40.91|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33048881|creationdate=2024-06-19 11:04:38.073|displayname=tia|downvotes=0|id=1532105|lastaccessdate=2024-06-19 11:04:38.073|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1010036|creationdate=2018-12-05 00:46:53.03|displayname=AndyMax|downvotes=0|id=431241|lastaccessdate=2018-12-05 00:46:53.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32256847|creationdate=2024-05-14 23:22:12.793|displayname=T shahzad|downvotes=0|id=1512489|lastaccessdate=2024-05-14 23:22:12.793|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37745057|creationdate=2024-11-21 00:29:28.57|displayname=Imah imahmah|downvotes=0|id=1641758|lastaccessdate=2024-11-21 00:29:28.57|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Mr. Rooter of Southeast Georgia is a full-service plumbing company that proudly provides expert repairs and installations around the world. Mr. Rooter of Southeast Georgia is built on principles of respect, and our employees are both considerate and professional to each of our clients. We service Tifton, Waycross, Fitzgerald, and surrounding communities. Call us (912) 384-3526 | 7163 Old Axson Rd, Douglas GA, 31535 | &lt;a href="http://www.mrrooter.com/southeast-georgia" rel="nofollow noref
+    aboutme=|accountid=150905|creationdate=2021-02-06 02:32:20.573|displayname=Daoen Pan|downvotes=0|id=936711|lastaccessdate=2021-02-06 02:32:20.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27955556|creationdate=2023-03-07 10:23:48.697|displayname=Arooha Travels|downvotes=0|id=1337401|lastaccessdate=2023-03-07 10:23:48.697|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26506463|creationdate=2022-10-02 10:27:08.413|displayname=Makua|downvotes=0|id=1263744|lastaccessdate=2022-10-02 10:27:08.413|location=|reputation=1|upvotes=0|views=0|

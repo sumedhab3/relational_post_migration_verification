@@ -1,0 +1,107 @@
+Dataset: U_vs_U_R_duprows_size4 [RIBLT chunkSize=50000 maxSymbols=3000000]
+
+=== SOURCE COST ===
+  CPU time      : 15509.4 ms
+  Heap growth   : 759420688 B
+  RSS growth    : 737005568 B
+
+=== VERIFIER COST ===
+  CPU time      : 17604.4 ms
+  Heap growth   : 810304560 B
+  RSS growth    : 789929984 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 6000029 B
+  Per-round breakdown:
+    Round 0: src→ver 1200005 B, ver→src 1 B
+    Round 1: src→ver 1200005 B, ver→src 1 B
+    Round 2: src→ver 1200005 B, ver→src 1 B
+    Round 3: src→ver 1200005 B, ver→src 1 B
+    Round 4: src→ver 1200005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=|accountid=34577719|creationdate=2024-08-05 12:28:59.737|displayname=Carl Balanlay|downvotes=0|id=1567050|lastaccessdate=2024-09-04 15:02:47.653|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19627716|creationdate=2020-11-12 02:52:44.083|displayname=wensian|downvotes=0|id=884872|lastaccessdate=2020-11-12 02:52:44.083|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31146243|creationdate=2024-04-02 08:18:18.727|displayname=Marco Giuseppe Toma|downvotes=0|id=1490940|lastaccessdate=2026-02-01 11:50:14.367|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=29606590|creationdate=2023-10-05 16:58:39.193|displayname=Debra Pakula Gibbons|downvotes=0|id=1419490|lastaccessdate=2023-10-05 16:58:39.193|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16352644|creationdate=2019-07-30 00:29:01.023|displayname=h4grid|downvotes=0|id=580325|lastaccessdate=2019-08-26 23:30:57.69|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=18994012|creationdate=2020-07-04 03:37:56.143|displayname=Tree Lee Furnifur|downvotes=0|id=806080|lastaccessdate=2020-07-04 04:02:39.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28217613|creationdate=2023-04-04 23:41:02.19|displayname=Google Schools|downvotes=0|id=1349857|lastaccessdate=2023-04-10 04:27:48.907|location=|reputation=1|upvotes=0|views=6|
+    aboutme=&lt;p&gt;Học PTE - Trung tâm luyện thi PTE
+Địa chỉ: 51C Nguyễn Tuyển, Phường Bình Trưng Tây, Quận 2, Hồ Chí Minh
+Số điện thoại: 0915586768
+Email: hocpte.edu.vn@gmail.com
+Website: &lt;a href="https://hocpte.edu.vn/" rel="nofollow noreferrer"&gt;https://hocpte.edu.vn/&lt;/a&gt;
+#EFU, #Học_PTE, #Trung_tâm_luyện_thi_PTE&lt;/p&gt;
+|accountid=27770832|creationdate=2023-02-13 09:39:18.313|displayname=pteuni|downvotes=0|id=1325993|lastaccessdate=2023-02-14 14:04:59.697|location=51C Nguyễn Tuyển, Phường Bình Trưng Tây, Quận 2, Hồ Chí Minh|reputation=1|upvotes=0|views=21|
+    aboutme=&lt;p&gt;新宝马娱乐代理-Q78100501平台总代-注册官网█████████████████████████████████████████████████时是人生至贵馈之遗？
+长、成、智、富…皆致殷勤，不在天上馅饼，吾必以怠力得之。
+华罗庚曰：“时以分秒累成，善以畸零者，始有更大功。”
+人各进于无止，久不成于子，惟卿既不息之力，急每一分一秒，才得人，其大成愈。
+有限之期，行有义之事，不负青春，无年华。
+[60]戊寅，
+健康为人生最贵本钱
+或曰“健康是人生大资，最珍之财，有健康方有人生之福，有健康然后有人生之来，健康为有一切前提。”
+记惜自己，莫待失，乃知输后本，溃败地。
+夫无钱可以敌，若无健康，汝之生活将败亡。
+故为智者，勿饰己以利，唯有此，子之至智，子之所幸福也。
+[60]三万
+平和者，人生之至贵养也。
+秋月轮明镜映四方，佳人喜吟赋，盗贼恶之，恐照其丑。
+春雨贵如油，农夫以其润谷也，而嗜之，行者以春雨泥泞而恶之。
+你人兼好，不是人人乐你。有人羡你，也有恶人恶你；或嫉之，亦有轻汝者。
+对人偏见，何必是怒？未若食适散饭，投语于脑后，立此美事，无为虚费情。
+内观一心，方能鄙视。敛怒，方得从容与之往来。
+以笑而对，以情而书人生。
+赏人者，一体也；善他人者，一志也；人生丧欢，亦有悲哀之事。
+等闲识得一点，你或可挽得回简易的声音。
+[60]四人
+伴当人生最贵许。
+其求婚也，只说三字：信我；
+生下女，对之曰：辛苦矣；
+女嫁日，抱其肩曰：尚有我；
+因得其疾病之日，重视之曰：吾在此；
+将行那一刻，他亲吻其额曰：你待我。
+此生不语其夫曰“吾爱汝”，爱而未尝离也。
+此世之人，有甘言蜜语，不知浪漫，辄常在汝所须时适常在。
+父母逝世，当子长大，名利如烟，大潮散，衰老难免，痛病来袭，默守左右，往往有一个，则吾之伴侣，吾之爱人也。
+伴最老之白，一生不使汝孤最上爱。
+[60]5
+友乃富贵之财
+夫真友，心有灵犀，非关酒肉，无关利，无关贵贱，无障隔，心之德也，情之相接，神之所依，心之所言也。
+我到世上，凡遇皆回百转，幸者遇彼所知。
+当此世之世，金钱乐足当时，而不可使终身有也。
+而友谊与友却能予汝一生之援与劝，使汝终身有乐、温馨与足。
+友者，生笔之至富，亦是恒久。
+[60]6
+知足者人生最贵有；
+知足者，人生安乐只然。知足者，恒乐也。
+杨绛尝言：
+“我尝欲为波澜，其末始觉；人生最曼妙，竟是甘泉定从容；
+等曾望物识可，遍而后知曰：“天下无我也。”
+人只有一生，多逐多欲，只有身心疲。
+福生于心之知足；乐，生于精神之富。
+生是己者，不为他人所观，今日更福昨，此不为枉矣。
+人生最贵者非钱，位也，健康，时伴，朋友……&lt;/p&gt;
+|accountid=25572486|creationdate=2022-06-16 13:52:04.507|displayname=新宝马娱乐代理-Q78100501平台总代-注册官网|downvotes=0|id=1210500|lastaccessdate=2022-06-16 13:52:04.507|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=22679494|creationdate=2021-09-07 09:02:05.68|displayname=Alan Garcia|downvotes=0|id=1066677|lastaccessdate=2021-10-07 18:44:43.36|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16334764|creationdate=2019-07-18 07:30:41.237|displayname=Alf Tupper|downvotes=0|id=573025|lastaccessdate=2019-07-18 07:30:41.237|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.gacor555.info/" rel="nofollow noreferrer"&gt;Gacor555&lt;/a&gt;&lt;/strong&gt; adalah situs slot online terpercaya di Indonesia yang menonjol di pasar karena tingkat profesionalisme dan efisiensinya yang tinggi. Sebagai mitra strategis Pragmatic, Gacor555 menawarkan pengalaman bermain game yang tak tertandingi kepada para pemainnya dengan tingkat kemenangan tertinggi di slot online.&lt;/p&gt;
+|accountid=29560648|creationdate=2023-09-29 05:11:49.42|displayname=gacor555|downvotes=0|id=1417079|lastaccessdate=2023-09-29 05:11:49.42|location=Jakarta|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22778353|creationdate=2021-09-17 07:04:09.88|displayname=Md Najmul Hossain|downvotes=0|id=1071416|lastaccessdate=2021-09-17 12:19:52.59|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23686464|creationdate=2022-01-05 09:35:54.403|displayname=Amirhoseyn Shourideh|downvotes=0|id=1126060|lastaccessdate=2022-01-05 09:35:54.403|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19927093|creationdate=2021-01-06 19:38:13.52|displayname=Ramil|downvotes=0|id=917435|lastaccessdate=2021-01-06 19:38:13.52|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42950321|creationdate=2025-07-09 12:12:49.753|displayname=marc edwards|downvotes=0|id=1778733|lastaccessdate=2025-07-09 12:12:49.753|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36337834|creationdate=2024-10-08 07:02:49.883|displayname=klmno|downvotes=0|id=1611375|lastaccessdate=2024-10-08 07:02:49.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3329437|creationdate=2014-01-19 12:41:16.68|displayname=user2798694|downvotes=0|id=248434|lastaccessdate=2017-03-01 05:37:06.047|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=38668155|creationdate=2024-12-22 10:58:54.32|displayname=Евгений Харитонов|downvotes=0|id=1663076|lastaccessdate=2024-12-22 10:58:54.32|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23031775|creationdate=2024-12-12 10:36:44.017|displayname=oneneedsanswers|downvotes=0|id=1656400|lastaccessdate=2025-08-20 22:57:39.357|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=19454053|creationdate=2020-09-06 11:06:17.107|displayname=Amir Shiloh|downvotes=0|id=845106|lastaccessdate=2020-09-06 11:22:33.627|location=|reputation=1|upvotes=0|views=0|

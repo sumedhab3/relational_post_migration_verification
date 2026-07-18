@@ -1,0 +1,52 @@
+Dataset: U_vs_U_R_pairduprows_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12359.8 ms
+  Heap growth   : 659938464 B
+  RSS growth    : 672550912 B
+
+=== VERIFIER COST ===
+  CPU time      : 14977.9 ms
+  Heap growth   : 758060128 B
+  RSS growth    : 747503616 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 311522
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=|accountid=24803319|creationdate=2022-04-05 16:08:48.067|displayname=wippopo|downvotes=0|id=1175491|lastaccessdate=2022-04-05 16:08:48.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25793083|creationdate=2022-07-13 11:16:59.563|displayname=Abel jorlin|downvotes=0|id=1223927|lastaccessdate=2022-07-13 11:16:59.563|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=19829526|creationdate=2020-10-28 14:32:37.637|displayname=NIKHIL CHAWARE|downvotes=0|id=876439|lastaccessdate=2020-10-28 14:32:37.637|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13199019|creationdate=2018-03-22 06:13:06.643|displayname=juliewinn|downvotes=0|id=386590|lastaccessdate=2018-03-22 06:13:06.643|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=24293091|creationdate=2024-04-29 11:13:11.963|displayname=Roberto Artiaco|downvotes=0|id=1504655|lastaccessdate=2025-02-07 11:47:17.9|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30491739|creationdate=2024-02-08 16:59:48.23|displayname=Gaber A Fouda|downvotes=0|id=1466234|lastaccessdate=2024-02-08 16:59:48.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26462519|creationdate=2022-09-27 19:32:06.613|displayname=ناصر محمد|downvotes=0|id=1261602|lastaccessdate=2022-09-28 06:02:43.333|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34398935|creationdate=2024-07-28 15:19:42.903|displayname=Luisgerardo Metzger|downvotes=0|id=1561562|lastaccessdate=2024-07-28 15:19:42.903|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16703243|creationdate=2019-09-16 04:54:29.143|displayname=vikash singh|downvotes=0|id=610726|lastaccessdate=2019-09-16 04:54:29.143|location=Lucknow|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21113029|creationdate=2021-03-31 08:44:56.197|displayname=Zhainaqova Yenlik|downvotes=0|id=971206|lastaccessdate=2021-03-31 08:44:56.197|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24293552|creationdate=2024-07-22 03:52:01.657|displayname=gxono|downvotes=0|id=1556871|lastaccessdate=2025-11-06 01:49:13.713|location=Santa Fe, Argentina.|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=26706247|creationdate=2023-02-19 18:59:49.99|displayname=Willie Joseph|downvotes=0|id=1329267|lastaccessdate=2023-02-19 18:59:49.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;PhD student in linguistics at ANU, into language diversification in the South Pacific.&lt;/p&gt;
+|accountid=11905196|creationdate=2018-08-29 12:12:06.38|displayname=Laserhedvig|downvotes=0|id=400858|lastaccessdate=2018-08-29 12:12:06.38|location=Canberra Australian Capital Territory, Australien|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=4572298|creationdate=2020-08-20 11:30:50.417|displayname=Kęstutis Kazlauskas|downvotes=0|id=835533|lastaccessdate=2020-08-20 11:30:50.417|location=Vilnius, Lithuania|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm a Web developer mostly work as Aggressive programming.. I can able to work in any platform like php, java, c , c++, opencart, magento, Android, HTML, javascript, css , jquery , vb.net , asp.net etc..&lt;/p&gt;
+&lt;p&gt;I'm believing and strongly supports Open Source Developments&lt;/p&gt;
+|accountid=13129285|creationdate=2019-08-22 14:05:58.347|displayname=Ask Xah|downvotes=0|id=595160|lastaccessdate=2019-08-22 14:05:58.347|location=Chennai,  India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=14597981|creationdate=2018-10-28 23:16:30.027|displayname=WinstonWalrus|downvotes=0|id=406720|lastaccessdate=2021-06-14 10:00:06.593|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=27410265|creationdate=2023-01-03 09:18:39.447|displayname=mr_mm|downvotes=0|id=1307915|lastaccessdate=2023-01-03 09:18:39.447|location=|reputation=1|upvotes=0|views=6|
+    aboutme=&lt;p&gt;They can become hardened and eye provisine loss the lens can become cloudy. Will others with provisine loss be empowered to keep moving forward to achieve more than most believe to be possible for their lives? Poor eyesight is often associated with aging and genetics, but experts suggest that eyesight damage can be prevented with everyday foods. This means not only keeping them under control, but also not allowing them to spike over and over, provisine. By having the lens replaced, it is like having a brand new set of young eyes with clear provisine. Sinusitis plays a huge part in how we make it through the day, even, in some cases, giving us a case of sinusitis provisine. If you are driving, pull over the road side until your provisine returns. But some things get more difficult - like reading the newspaper and seeing street signs, provisine.&lt;/p&gt;
+|accountid=21507290|creationdate=2021-05-06 07:34:45.873|displayname=Leo Turner|downvotes=0|id=993939|lastaccessdate=2021-05-06 07:34:45.873|location=New York, US - 10956|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=20008681|creationdate=2021-11-28 22:31:14.94|displayname=JFerg99|downvotes=0|id=1107624|lastaccessdate=2021-11-28 22:31:14.94|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28806529|creationdate=2023-06-12 17:16:13.493|displayname=theone82|downvotes=0|id=1377237|lastaccessdate=2023-06-12 17:16:13.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12394064|creationdate=2019-01-06 21:02:02.977|displayname=Djordje Vuckovic|downvotes=0|id=450726|lastaccessdate=2022-04-08 17:51:16.83|location=|reputation=101|upvotes=0|views=4|

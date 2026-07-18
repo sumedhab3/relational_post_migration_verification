@@ -1,0 +1,30 @@
+Dataset: C_vs_C_R_missingrow_size5 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 1386.02 ms
+  Heap growth   : 171460640 B
+  RSS growth    : 184881152 B
+
+=== VERIFIER COST ===
+  CPU time      : 1177.24 ms
+  Heap growth   : 228293344 B
+  RSS growth    : 158720000 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 124959212 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 15191 B
+    Round 1: src→ver 15194 B, ver→src 271118 B
+    Round 2: src→ver 256504 B, ver→src 4364378 B
+    Round 3: src→ver 4109978 B, ver→src 69717355 B
+    Round 4: src→ver 46209457 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

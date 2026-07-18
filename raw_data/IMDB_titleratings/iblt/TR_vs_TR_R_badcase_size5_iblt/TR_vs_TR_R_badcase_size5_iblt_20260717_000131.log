@@ -1,0 +1,26 @@
+Dataset: TR_vs_TR_R_badcase_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 8133.94 ms
+  Heap growth   : 2306499824 B
+  RSS growth    : 2310389760 B
+
+=== VERIFIER COST ===
+  CPU time      : 12970.2 ms
+  Heap growth   : 1250968448 B
+  RSS growth    : 1266323456 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1152800008 B
+  Per-round breakdown:
+    Round 0: src→ver 1152800008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

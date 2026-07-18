@@ -1,0 +1,79 @@
+Dataset: U_vs_U_C_missingrow_size2
+
+=== SOURCE COST ===
+  CPU time      : 14084.5 ms
+  Heap growth   : 750873008 B
+  RSS growth    : 740917248 B
+
+=== VERIFIER COST ===
+  CPU time      : 14582.6 ms
+  Heap growth   : 701263488 B
+  RSS growth    : 743571456 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 25875060 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 131172 B
+    Round 1: src→ver 6068420 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=&lt;p&gt;Loitering around the globe and Computer Science is my dear sponsor.&lt;/p&gt;
+|accountid=65427|creationdate=2010-10-10 10:07:10.66|displayname=stim|downvotes=0|id=152173|lastaccessdate=2020-01-20 08:28:32.303|location=Issaquah, WA, USA|reputation=101|upvotes=2|views=73|
+    aboutme=software developer|accountid=47291|creationdate=2009-10-12 05:57:01.7|displayname=CsTamas|downvotes=0|id=137137|lastaccessdate=2011-02-24 10:30:12.29|location=Budapest, Hungary|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=42027|creationdate=2010-03-22 01:54:25.48|displayname=thrillscience|downvotes=4|id=144995|lastaccessdate=2019-11-19 22:26:55.3|location=|reputation=152|upvotes=52|views=127|
+    aboutme=&lt;p&gt;Big Data enthusiast.Exploring the tools and technologies available for solving big data problems.Working as a Software engineer in Bangalore.&lt;/p&gt;
+|accountid=197329|creationdate=2010-09-15 04:57:50.743|displayname=KNsiva|downvotes=0|id=151292|lastaccessdate=2019-01-24 17:58:27.753|location=Bangalore, India|reputation=1|upvotes=0|views=49|
+    aboutme=Lead Game Developper&#x0d;
+&#x0d;
+Languages : Java, C#, C++, LUA, Php|accountid=22674|creationdate=2009-08-24 18:23:59.117|displayname=Axelle Ziegler|downvotes=0|id=134562|lastaccessdate=2012-08-27 13:00:49.177|location=Roubaix, France|reputation=101|upvotes=1|views=3|
+    aboutme=&lt;p&gt;My mini-bio is &lt;a href="http://blog.dixo.net/about/" rel="nofollow"&gt;here&lt;/a&gt;, but I've been  professional software developer since 1992. I live in the UK, and I am currently the CTO of &lt;a href="http://www.liblynx.com" rel="nofollow"&gt;LibLynx LLC&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Some of my popular spare time projects have included &lt;a href="http://www.geograph.org.uk" rel="nofollow"&gt;Geograph British Isles&lt;/a&gt;,  &lt;a href="http://pastebin.com" rel="nofollow"&gt;pastebin.com&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;I am mainly active in &lt;a href="/questions/tagged/php" class="post-tag" title="show questions tagged &amp;#39;php&amp;#39;" rel="tag"&gt;php&lt;/a&gt;, &lt;a href="/questions/tagged/javascript" class="post-tag" title="show questions tagged &amp;#39;javascript&amp;#39;" rel="tag"&gt;javascript&lt;/a&gt;, &lt;a href="/questions/tagged/mysql" class="post-tag" title="show questions tagged &amp;#39;mysql&amp;#39;" rel="tag"&gt;mysql&lt;/a&gt; and &lt;a href="/questions/tagged/c%2b%2b" class="post-tag" title="show questions tagged &amp;#39;c++&amp;#39;" rel="tag"&gt;c++&lt;/a&gt; questions #SOreadytohelp&lt;/p&gt;
+|accountid=4365|creationdate=2009-06-27 00:00:00|displayname=Paul Dixon|downvotes=2|id=6521|lastaccessdate=2024-09-08 15:18:28.603|location=United Kingdom|reputation=239|upvotes=8|views=168|
+    aboutme=|accountid=32932|creationdate=2010-09-15 13:09:29.807|displayname=AWC|downvotes=0|id=151308|lastaccessdate=2025-10-20 15:07:37.213|location=|reputation=491|upvotes=0|views=58|
+    aboutme=&lt;p&gt;Steve is a Software Developer with special interests in Graphics Development, Reverse Engineering, Interactive Media, Digital Arts and Creative Coding. He is also a C/C++ enthusiast and enjoys dipping in JavaScript and Assembly.&lt;/p&gt;
+
+&lt;p&gt;
+Websites Include:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://sobbayi.com" rel="nofollow noreferrer"&gt;Sobbayi Interactive&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://brightwhiz.com" rel="nofollow noreferrer"&gt;Brightwhiz Magazine&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://summitseas.com" rel="nofollow noreferrer"&gt;Summits and Seas Adventures&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=6609|creationdate=2009-08-27 12:12:21.3|displayname=Steve Obbayi|downvotes=0|id=134944|lastaccessdate=2022-10-05 14:47:24.327|location=Orlando, FL|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=66715|creationdate=2009-10-23 23:08:02.98|displayname=Ken Redler|downvotes=0|id=137750|lastaccessdate=2021-03-04 17:21:51.927|location=|reputation=101|upvotes=11|views=2|
+    aboutme=|accountid=44400|creationdate=2009-12-20 19:17:41.687|displayname=TheBrain|downvotes=0|id=140715|lastaccessdate=2013-03-07 13:58:36.243|location=|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=193733|creationdate=2010-09-03 21:46:29.413|displayname=Lu morris|downvotes=0|id=150886|lastaccessdate=2011-02-16 04:44:23.887|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=43911|creationdate=2009-06-25 00:27:44.407|displayname=George Claghorn|downvotes=31|id=128546|lastaccessdate=2020-02-20 16:20:06.003|location=Philadelphia, PA, United States|reputation=232|upvotes=270|views=113|
+    aboutme=Never underestimate the importance of ‘Time-To-Market’ when planning software development. Perfection is a state of being attainable only in ever-increasing approximations, and never in entirety; and so the pursuit of perfection is a road taken incrementally with working releases along the way.|accountid=9454|creationdate=2009-08-19 03:37:27.507|displayname=rwired|downvotes=0|id=134130|lastaccessdate=2022-03-12 18:22:40.227|location=China|reputation=195|upvotes=1|views=75|
+    aboutme=&lt;p&gt;I am &lt;a href="https://nicolasraoul.github.io" rel="nofollow noreferrer"&gt;Nicolas Raoul&lt;/a&gt;, IT consultant in Tokyo.&lt;/p&gt;
+&lt;p&gt;Feel free to copy/paste the source code from my StackExchange answers, I release it to the public domain.&lt;/p&gt;
+|accountid=80211|creationdate=2009-12-24 07:32:13.993|displayname=Nicolas Raoul|downvotes=10|id=140933|lastaccessdate=2026-04-20 02:07:53.497|location=|reputation=2475|upvotes=154|views=269|
+    aboutme=|accountid=29101|creationdate=2010-09-29 18:19:37.753|displayname=mph|downvotes=0|id=151842|lastaccessdate=2019-08-18 09:26:35.423|location=|reputation=163|upvotes=0|views=45|
+    aboutme=Artist, musician, programmer, father, designer, synth builder.&#x0d;
+|accountid=6543|creationdate=2010-01-21 17:48:59.207|displayname=Jonathan Arkell|downvotes=0|id=142189|lastaccessdate=2024-06-14 16:57:36.153|location=Calgary, Canada|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=118775|creationdate=2010-06-29 11:24:02.03|displayname=D.H.|downvotes=0|id=148393|lastaccessdate=2020-09-23 06:34:54.547|location=Sweden|reputation=295|upvotes=4|views=75|
+    aboutme=Agile pragmatic programmer in C#, Java, Web-technologies. &lt;br/&gt; &lt;a href="http://twitter.com/krosenvold" rel="nofollow"&gt;Twitter&lt;/a&gt;&#x0d;
+&lt;br/&gt;&#x0d;
+kristian rosenvold.com (spot the missing character to get a valid email address) |accountid=12111|creationdate=2010-03-22 12:50:22.333|displayname=krosenvold|downvotes=0|id=145039|lastaccessdate=2012-11-26 10:00:59.277|location=Oslo, Norway|reputation=101|upvotes=0|views=22|
+    aboutme=|accountid=253667|creationdate=2010-10-02 12:19:37.63|displayname=user151937|downvotes=0|id=151937|lastaccessdate=2010-10-02 12:19:37.63|location=|reputation=1|upvotes=0|views=26|
+    aboutme=|accountid=231939|creationdate=2010-09-13 18:31:20.73|displayname=unixguy|downvotes=0|id=151228|lastaccessdate=2010-09-15 04:36:37.47|location=Oregon|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;IT guru for my medical company.&lt;br&gt;
+&lt;br&gt;
+I know a little about a lot of different systems and languages. I'm generally language agnostic, but most often find myself using C#, PowerShell, and Perl these days.&lt;br&gt;
+&lt;br&gt;
+I'm also interested in Mathematics, Computer Science Theory, and Gaming.&lt;br&gt;
+&lt;br&gt;
+Occasionally, I also dabble in the kitchen or write a rare blog entry or two.&lt;/p&gt;
+|accountid=18892|creationdate=2009-10-28 16:49:38.02|displayname=rivy|downvotes=0|id=137974|lastaccessdate=2025-06-07 19:33:31.157|location=Richardson, TX|reputation=101|upvotes=21|views=3|

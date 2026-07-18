@@ -1,0 +1,27 @@
+Dataset: U_vs_U_R_duprows_size5 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 10367.4 ms
+  Heap growth   : 766389280 B
+  RSS growth    : 767987712 B
+
+=== VERIFIER COST ===
+  CPU time      : 14948.7 ms
+  Heap growth   : 1041231968 B
+  RSS growth    : 998199296 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 4638601 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2621808 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

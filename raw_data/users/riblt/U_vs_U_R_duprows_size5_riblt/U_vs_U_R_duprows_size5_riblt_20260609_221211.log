@@ -1,0 +1,61 @@
+Dataset: U_vs_U_R_duprows_size5 [RIBLT chunkSize=125000 maxSymbols=7500000]
+
+=== SOURCE COST ===
+  CPU time      : 16050 ms
+  Heap growth   : 785823248 B
+  RSS growth    : 762544128 B
+
+=== VERIFIER COST ===
+  CPU time      : 21369 ms
+  Heap growth   : 1049570944 B
+  RSS growth    : 939466752 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 18000035 B
+  Per-round breakdown:
+    Round 0: src→ver 3000005 B, ver→src 1 B
+    Round 1: src→ver 3000005 B, ver→src 1 B
+    Round 2: src→ver 3000005 B, ver→src 1 B
+    Round 3: src→ver 3000005 B, ver→src 1 B
+    Round 4: src→ver 3000005 B, ver→src 1 B
+    Round 5: src→ver 3000005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=|accountid=5044692|creationdate=2016-04-21 18:44:05.787|displayname=Alegom|downvotes=0|id=324177|lastaccessdate=2024-11-16 13:06:54.09|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2350851|creationdate=2024-07-08 08:43:07.527|displayname=user2059730|downvotes=0|id=1546584|lastaccessdate=2024-07-08 08:43:07.527|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9749673|creationdate=2021-01-16 22:18:56.557|displayname=Dante Pinto|downvotes=0|id=923707|lastaccessdate=2021-01-16 22:18:56.557|location=Chile|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=45658592|creationdate=2026-02-19 00:22:57.213|displayname=Tyrone Biggins|downvotes=0|id=1877384|lastaccessdate=2026-02-19 00:22:57.213|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34963295|creationdate=2024-09-02 02:36:32.997|displayname=Sma Ham|downvotes=0|id=1586100|lastaccessdate=2024-09-02 02:51:51.58|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22300101|creationdate=2021-07-26 03:37:25.23|displayname=duandatcang|downvotes=0|id=1040640|lastaccessdate=2021-07-26 03:37:25.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;(of martini's...)&lt;/p&gt;
+&lt;p&gt;I say, just the one.&lt;/p&gt;
+|accountid=8595|creationdate=2015-02-26 09:41:45.47|displayname=Scott Anderson|downvotes=0|id=284922|lastaccessdate=2018-07-03 12:06:22.703|location=United States|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=17267262|creationdate=2019-12-09 08:09:24.973|displayname=newbieSA|downvotes=0|id=665111|lastaccessdate=2019-12-09 08:09:24.973|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17260377|creationdate=2019-12-08 01:41:09.747|displayname=Melissa Zachariasz|downvotes=0|id=664509|lastaccessdate=2019-12-08 01:56:17.633|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40040522|creationdate=2025-09-17 18:04:25.373|displayname=Tpp Tube|downvotes=0|id=1811119|lastaccessdate=2025-09-17 18:04:25.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31173311|creationdate=2024-04-09 11:57:25.8|displayname=Richter Mégane|downvotes=0|id=1494604|lastaccessdate=2024-04-09 11:57:25.8|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26700449|creationdate=2022-10-22 10:31:33.14|displayname=user149818|downvotes=0|id=1273394|lastaccessdate=2022-10-22 10:31:33.14|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=27807805|creationdate=2023-04-08 01:54:52.547|displayname=Chris Noden|downvotes=0|id=1351241|lastaccessdate=2023-09-16 08:07:08.43|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23824763|creationdate=2022-01-04 12:56:29.497|displayname=Bhanu pratap Singh|downvotes=0|id=1125644|lastaccessdate=2022-01-04 12:56:29.497|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32098542|creationdate=2024-05-06 18:35:09.837|displayname=Louis Robinette WuTang25670|downvotes=0|id=1508185|lastaccessdate=2024-05-06 18:35:09.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17470974|creationdate=2020-01-07 08:28:44.727|displayname=FiAt FaFa|downvotes=0|id=681124|lastaccessdate=2020-01-07 08:28:44.727|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45436911|creationdate=2026-01-28 01:59:28.663|displayname=Jodi McCauley|downvotes=0|id=1868943|lastaccessdate=2026-01-28 01:59:28.663|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Hi i am Pratik pawar passionate Blockchain Developer and Open-source contributer.
+I love collaborating on tough problems and learning new techniques from the community.&lt;/p&gt;
+|accountid=30211956|creationdate=2024-07-02 15:11:55.94|displayname=Pratik Pawar|downvotes=0|id=1542507|lastaccessdate=2024-07-02 15:11:55.94|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27261376|creationdate=2022-12-15 12:27:10.313|displayname=Danil|downvotes=0|id=1300549|lastaccessdate=2022-12-16 08:27:51.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Just a Locical Programmer&lt;/strong&gt; &lt;br&gt;
+I am a Back-end Expert with MERN stack, primarily using &lt;em&gt;Node JS&lt;/em&gt;.&lt;br&gt;
+I mainly work with Web Development languages but I am also good in other languages as well due to need of &lt;em&gt;Projects&lt;/em&gt;.
+Sometimes code doesn't work when you use it practically but it seems well Theoretically and that's where problems rise which make us stuck but I always try to solve the problem however possible and I was able to solve it at last. No matter how difficult it is. &lt;br&gt;
+And whenever I find solutions I come here to post the Answers to help Others.&lt;/p&gt;
+|accountid=25336004|creationdate=2023-05-09 15:29:07.963|displayname=Logic|downvotes=0|id=1363873|lastaccessdate=2023-05-09 15:29:07.963|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1784748|creationdate=2019-03-19 23:32:13.477|displayname=simpsora|downvotes=0|id=497690|lastaccessdate=2020-06-04 12:38:17.867|location=Melbourne, Australia|reputation=101|upvotes=0|views=0|

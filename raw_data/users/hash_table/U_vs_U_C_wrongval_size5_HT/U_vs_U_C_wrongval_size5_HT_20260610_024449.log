@@ -1,0 +1,60 @@
+Dataset: U_vs_U_C_wrongval_size5
+
+=== SOURCE COST ===
+  CPU time      : 14841.5 ms
+  Heap growth   : 1147541200 B
+  RSS growth    : 1121456128 B
+
+=== VERIFIER COST ===
+  CPU time      : 15260 ms
+  Heap growth   : 1039569504 B
+  RSS growth    : 962199552 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 166234541 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 3935092 B
+    Round 1: src→ver 142623981 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=|accountid=240193|creationdate=2011-02-08 20:33:35.577|displayname=blah blah blah|downvotes=0|id=157010|lastaccessdate=2019-07-29 19:41:25.747|location=New York, NY|reputation=167|upvotes=0|views=29|
+    aboutme=|accountid=241195|creationdate=2011-02-08 16:57:57.343|displayname=blah blah blah|downvotes=0|id=157001|lastaccessdate=2011-02-08 16:57:57.343|location=|reputation=1|upvotes=0|views=22|
+    aboutme=|accountid=94477|creationdate=2011-02-08 13:33:53.743|displayname=blah blah blah|downvotes=1|id=156997|lastaccessdate=2021-05-09 00:40:39.71|location=Malaysia|reputation=295|upvotes=9|views=78|
+    aboutme=|accountid=265642|creationdate=2011-02-08 04:25:35.507|displayname=blah blah blah|downvotes=0|id=156973|lastaccessdate=2024-07-25 16:58:06.16|location=|reputation=21|upvotes=0|views=43|
+    aboutme=|accountid=299134|creationdate=2011-02-06 19:06:34.05|displayname=blah blah blah|downvotes=0|id=156920|lastaccessdate=2011-03-03 13:19:07.53|location=India|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=141276|creationdate=2011-02-06 12:21:42.38|displayname=blah blah blah|downvotes=0|id=156913|lastaccessdate=2013-06-14 00:52:08.963|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=290969|creationdate=2011-02-06 10:53:19.937|displayname=blah blah blah|downvotes=0|id=156910|lastaccessdate=2022-03-09 09:38:43.007|location=Earth|reputation=101|upvotes=13|views=0|
+    aboutme=|accountid=83526|creationdate=2011-02-06 10:49:26.683|displayname=blah blah blah|downvotes=0|id=156909|lastaccessdate=2017-03-20 15:44:45.06|location=|reputation=1|upvotes=0|views=24|
+    aboutme=&lt;p&gt;Solving problems for fun ;)&lt;/p&gt;
+|accountid=140317|creationdate=2011-02-06 09:56:57.467|displayname=blah blah blah|downvotes=0|id=156907|lastaccessdate=2011-02-06 09:56:57.467|location=Austria|reputation=101|upvotes=1|views=1|
+    aboutme=|accountid=298790|creationdate=2011-02-06 04:15:53.583|displayname=blah blah blah|downvotes=0|id=156901|lastaccessdate=2011-02-06 04:15:53.583|location=|reputation=1|upvotes=0|views=35|
+    aboutme=|accountid=47093|creationdate=2011-02-06 03:32:17.727|displayname=blah blah blah|downvotes=0|id=156900|lastaccessdate=2018-05-11 12:41:59.207|location=|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Kentico Developer at TrueLime, Netherlands&lt;/p&gt;
+|accountid=236026|creationdate=2011-02-05 21:28:53.357|displayname=blah blah blah|downvotes=0|id=156892|lastaccessdate=2015-09-21 08:34:25.23|location=Netherlands|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Seth Vargo is a Distinguished Software Engineer at Google. Previously he worked at HashiCorp, Chef Software, CustomInk, and some Pittsburgh-based startups. He is the author of Learning Chef and is passionate about reducing inequality in technology. When he is not writing, working on open source, teaching, or speaking at conferences, Seth advises non-profits.&lt;/p&gt;
+|accountid=151696|creationdate=2011-02-05 20:05:33.663|displayname=blah blah blah|downvotes=0|id=156888|lastaccessdate=2025-11-24 16:44:10.963|location=Pittsburgh, PA, United States|reputation=101|upvotes=1|views=60|
+    aboutme=|accountid=505580|creationdate=2011-02-04 20:37:31.693|displayname=blah blah blah|downvotes=0|id=156848|lastaccessdate=2011-02-04 20:55:31.157|location=|reputation=11|upvotes=0|views=78|
+    aboutme=|accountid=74423|creationdate=2011-02-03 17:41:29.343|displayname=blah blah blah|downvotes=0|id=156788|lastaccessdate=2024-09-27 12:35:45.783|location=|reputation=111|upvotes=2|views=23|
+    aboutme=&lt;p&gt;Learning, learning, learning&lt;/p&gt;
+|accountid=21797|creationdate=2011-02-03 16:59:21.483|displayname=blah blah blah|downvotes=0|id=156785|lastaccessdate=2017-09-27 13:12:16.1|location=Bonn, Germany|reputation=101|upvotes=0|views=24|
+    aboutme=&lt;p&gt;In my more than ten years of professional experience I have seen IT projects from many different perspectives: from programmer to development manager, from administrator to IT security specialist, from project engineer to project manager. I especially liked the challanging, international projects with great teams and the opportunity to travel abroad and meet new colleagues.&lt;/p&gt;
+|accountid=260279|creationdate=2011-02-03 16:23:16.85|displayname=blah blah blah|downvotes=0|id=156782|lastaccessdate=2019-08-16 09:14:48.85|location=Gütersloh, Deutschland|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;h1&gt;SOreadytohelp&lt;/h1&gt;
+
+&lt;p&gt;Professional Objective C developer with a passion for iOS.&lt;/p&gt;
+|accountid=107642|creationdate=2011-02-04 04:55:46.927|displayname=blah blah blah|downvotes=0|id=156806|lastaccessdate=2023-12-29 04:37:00.607|location=|reputation=101|upvotes=24|views=6|
+    aboutme=|accountid=296483|creationdate=2011-02-03 12:08:39.93|displayname=blah blah blah|downvotes=0|id=156771|lastaccessdate=2024-01-03 01:41:53.877|location=|reputation=1|upvotes=0|views=17|
+    aboutme=&lt;p&gt;i am a Senior developer. i am working with .Net technology last 5 year and i have experience in C#,ASP.net,Sql server. i like this site for fast response and that is why i joined this forum. &lt;/p&gt;
+
+&lt;p&gt;thanks&lt;/p&gt;
+|accountid=238901|creationdate=2011-02-03 08:44:47.06|displayname=blah blah blah|downvotes=0|id=156764|lastaccessdate=2022-12-09 08:43:16.923|location=India|reputation=109|upvotes=0|views=25|
+    aboutme=&lt;p&gt;I am &lt;a href="http://dictionary.reference.com/browse/geek" rel="nofollow"&gt;geek&lt;/a&gt; who loves writing &lt;a href="http://www.codinghorror.com/blog/2008/02/code-isnt-beautiful.html" rel="nofollow"&gt;"beautiful"&lt;/a&gt; code and I am really passionate about it!&lt;/p&gt;
+|accountid=251655|creationdate=2011-02-03 01:39:58.237|displayname=blah blah blah|downvotes=0|id=156751|lastaccessdate=2018-12-03 23:47:52.48|location=|reputation=101|upvotes=2|views=9|

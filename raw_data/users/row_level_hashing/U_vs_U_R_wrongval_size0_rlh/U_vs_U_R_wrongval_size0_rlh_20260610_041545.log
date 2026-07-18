@@ -1,0 +1,98 @@
+Dataset: U_vs_U_R_wrongval_size0 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12618 ms
+  Heap growth   : 660057072 B
+  RSS growth    : 673247232 B
+
+=== VERIFIER COST ===
+  CPU time      : 12950 ms
+  Heap growth   : 642309712 B
+  RSS growth    : 638976000 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13163134 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1308 B
+    Round 1: src→ver 44846 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=|accountid=22040004|creationdate=2021-06-24 10:11:36.117|displayname=blah blah blah|downvotes=0|id=1024527|lastaccessdate=2021-06-24 10:11:36.117|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=blah blah blah|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=22616704|creationdate=2021-10-10 14:58:02.623|displayname=blah blah blah|downvotes=0|id=1083102|lastaccessdate=2021-10-10 15:39:52.04|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18917672|creationdate=2020-06-24 00:14:04.137|displayname=blah blah blah|downvotes=0|id=799608|lastaccessdate=2020-06-24 00:35:06.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;java script&lt;/p&gt;
+&lt;p&gt;react&lt;/p&gt;
+&lt;p&gt;python&lt;/p&gt;
+&lt;p&gt;node.js&lt;/p&gt;
+|accountid=24945874|creationdate=2022-05-02 18:46:32.797|displayname=blah blah blah|downvotes=0|id=1188650|lastaccessdate=2022-05-18 16:41:04.327|location=iran|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41319216|creationdate=2025-09-07 18:45:41.46|displayname=blah blah blah|downvotes=0|id=1806768|lastaccessdate=2025-09-07 18:45:41.46|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=5187699|creationdate=2022-03-14 21:50:22.58|displayname=blah blah blah|downvotes=0|id=1162343|lastaccessdate=2022-07-11 17:35:10.95|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13416988|creationdate=2019-12-06 06:02:13.327|displayname=blah blah blah|downvotes=0|id=663539|lastaccessdate=2019-12-06 06:02:13.327|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19081488|creationdate=2020-07-30 01:06:52.793|displayname=blah blah blah|downvotes=0|id=822073|lastaccessdate=2020-07-30 04:24:25.257|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1381192|creationdate=2012-04-05 01:16:08.053|displayname=blah blah blah|downvotes=0|id=182820|lastaccessdate=2012-04-05 01:16:08.053|location=|reputation=1|upvotes=0|views=26|
+    aboutme=|accountid=30056588|creationdate=2023-12-09 12:44:11.533|displayname=blah blah blah|downvotes=0|id=1443765|lastaccessdate=2023-12-09 12:44:11.533|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=blah blah blah|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16912164|creationdate=2020-01-13 10:54:54.883|displayname=blah blah blah|downvotes=0|id=684801|lastaccessdate=2020-01-14 09:54:16.037|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am CEO of &lt;a href="https://www.kutamo.com/" rel="nofollow noreferrer"&gt;Kutamo&lt;/a&gt;, an online meeting management platform, and lead dev on &lt;a href="https://www.errlog.io/" rel="nofollow noreferrer"&gt;ErrLog.IO&lt;/a&gt;, a .Net and Javascript Error Logging framework.&lt;/p&gt;
+
+&lt;p&gt;I'm also a Pluralsight Author, publishing courses on the &lt;a href="http://www.pluralsight.com/courses/skype-web-sdk-getting-started" rel="nofollow noreferrer"&gt;Skype Web SDK&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;You can find me on &lt;a href="https://au.linkedin.com/in/matthewrproctor" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt;, or on my &lt;a href="https://www.matthewproctor.com/" rel="nofollow noreferrer"&gt;Blog&lt;/a&gt;.&lt;/p&gt;
+|accountid=2630292|creationdate=2017-08-16 09:04:33.083|displayname=blah blah blah|downvotes=0|id=368167|lastaccessdate=2021-03-31 22:48:12.143|location=Australia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=blah blah blah|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Phone No:
++61 2 9186 3700
+Hour:
+24/7
+Services:
+Electrician,
+Electrical outlet &amp;amp; switch installation,
+Electrical outlet &amp;amp; switch relocation,
+Electrical outlet &amp;amp; switch repair,
+Light fixture installation,
+Outdoor lighting installation,
+Electrical fixture installation,
+Electrical fuse changing,
+Electrical inspections,
+Electrical panel repair,
+Electrical panel replacement or upgrading,
+Electrical parts assembly,
+Electrical power restoration,
+Electrical wiring installation,
+Electrical wiring repair,
+Electric car charger installation,
+Fan installation,
+Fan repair,
+General alarm installation,
+General repairs,
+Ground wire installation,
+Installation,
+Light fixture repair,
+Remodeling,
+24/7 emergency electrician,&lt;/p&gt;
+|accountid=27808461|creationdate=2023-02-17 04:32:24.097|displayname=blah blah blah|downvotes=0|id=1328157|lastaccessdate=2023-02-17 04:32:24.097|location=14 Flood St,  Bondi NSW 2026|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38707898|creationdate=2024-12-23 23:30:01.287|displayname=blah blah blah|downvotes=0|id=1664030|lastaccessdate=2024-12-23 23:30:01.287|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone :&lt;/strong&gt; +1 903-226-7637&lt;/p&gt;
+&lt;p&gt;Kilgore Foundation Repair, local Kilgore, TX, foundation repair contractors. Hire us for your cement slabs, piers and beams, house leveling, and more. While many homeowners can address repair items alone, not everything works as DIY projects. When you need foundation repair, it’s best to leave it to the experts. You might think a hunk of cement would stay in good condition year after year. However, clay soil, severe thunderstorms, uneven settling, and more, can cause many structural issues. It takes a professional team of repair service contractors to keep your home working well. Whether your house has crawlspaces, wood beams, concrete slabs, and more, we can help. See why more residents pick Kilgore Foundation Repair. Call 903-226-7637.&lt;/p&gt;
+|accountid=22175039|creationdate=2021-12-20 14:07:33.85|displayname=blah blah blah|downvotes=0|id=1119359|lastaccessdate=2021-12-20 14:07:33.85|location=505 Danville Rd, Kilgore, TX 75662, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12273085|creationdate=2024-12-23 12:20:55.34|displayname=blah blah blah|downvotes=0|id=1663709|lastaccessdate=2024-12-23 12:20:55.34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29463215|creationdate=2023-09-17 03:03:12.053|displayname=blah blah blah|downvotes=0|id=1412524|lastaccessdate=2023-09-17 03:03:12.053|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23232289|creationdate=2023-09-06 23:36:27.69|displayname=blah blah blah|downvotes=0|id=1408888|lastaccessdate=2023-09-06 23:36:27.69|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,38 @@
+Dataset: LI_vs_LI_R_duprows_size4 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 37910.7 ms
+  Heap growth   : 1024 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 42373.5 ms
+  Heap growth   : 976 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1024 B
+  Per-round breakdown:
+    Round 0: src→ver 1024 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 12
+  False positives : 600127
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (12)
+    ROW_COUNT
+    COL:l_commitdate:SUM
+    COL:l_discount:SUM
+    COL:l_extendedprice:SUM
+    COL:l_linenumber:SUM
+    COL:l_orderkey:SUM
+    COL:l_partkey:SUM
+    COL:l_quantity:SUM
+    COL:l_receiptdate:SUM
+    COL:l_shipdate:SUM
+    COL:l_suppkey:SUM
+    COL:l_tax:SUM

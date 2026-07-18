@@ -1,0 +1,77 @@
+Dataset: U_vs_U_C_wrongval_size2 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 14461.8 ms
+  Heap growth   : 909606720 B
+  RSS growth    : 899735552 B
+
+=== VERIFIER COST ===
+  CPU time      : 14199.9 ms
+  Heap growth   : 787117216 B
+  RSS growth    : 787275776 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 112609425 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 116072 B
+    Round 1: src→ver 110396201 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=&lt;p&gt;DevRel @ Circle&lt;/p&gt;
+&lt;p&gt;I also run a &lt;a href="http://www.placona.co.uk" rel="nofollow noreferrer"&gt;technical blog&lt;/a&gt; where I mainly talk about diverse technologies and these &amp;quot;geekalicious&amp;quot; stuff we all love.&lt;/p&gt;
+&lt;a href="http://stackoverflow.com/users/279395/marcos-placona"&gt;
+&lt;img src="https://stackoverflow.com/users/flair/279395.png" width="208" height="58" alt="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+|accountid=104520|creationdate=2010-03-28 00:08:30.327|displayname=Marcos Placona|downvotes=0|id=145316|lastaccessdate=2024-05-22 12:54:21.907|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Just a regular old-school nerd.&lt;/p&gt;
+|accountid=12711|creationdate=2010-03-07 10:47:03.28|displayname=blah blah blah|downvotes=0|id=144308|lastaccessdate=2023-02-02 22:33:41.23|location=Cheney, WA|reputation=101|upvotes=0|views=5|
+    aboutme=&lt;a href="http://stackexchange.com/users/96cd77c96749488da80d0b30a9587b60"&gt;
+&lt;img src="https://stackexchange.com/users/flair/9163.png"&gt;
+&lt;/a&gt;
+|accountid=9163|creationdate=2010-05-30 18:22:32.113|displayname=blah blah blah|downvotes=114|id=147532|lastaccessdate=2020-04-09 17:43:22.097|location=United Kingdom|reputation=9380|upvotes=1050|views=456|
+    aboutme=|accountid=2161|creationdate=2009-07-14 09:46:17.47|displayname=user130965|downvotes=0|id=130965|lastaccessdate=2013-10-10 02:53:07.427|location=|reputation=151|upvotes=1|views=28|
+    aboutme=&lt;p&gt;A well-seasoned web developer.&lt;/p&gt;
+|accountid=5441|creationdate=2010-05-12 23:22:16.563|displayname=blah blah blah|downvotes=0|id=147025|lastaccessdate=2025-07-09 11:13:47.57|location=Riga, Latvia|reputation=101|upvotes=0|views=3|
+    aboutme=I'm a Web developper using mainly Microsoft technologies (C# / SQL Server)|accountid=863|creationdate=2009-06-27 00:00:00|displayname=Costo|downvotes=0|id=1130|lastaccessdate=2025-02-19 19:35:15.057|location=Montreal, Canada|reputation=101|upvotes=1|views=26|
+    aboutme=&lt;p&gt;Hi! I'm Joseph.&lt;/p&gt;
+&lt;p&gt;I am a computer programmer (my &lt;a href="https://github.com/jweissman" rel="nofollow noreferrer"&gt;Github&lt;/a&gt;) and thinker/writer (my working group's &lt;a href="http://ontology.io/" rel="nofollow noreferrer"&gt;blog&lt;/a&gt;.)&lt;/p&gt;
+&lt;p&gt;I'm one of the friendly neighborhood moderators at &lt;a href="http://philosophy.stackexchange.com/"&gt;Philosophy StackExchange&lt;/a&gt;.&lt;/p&gt;
+|accountid=32433|creationdate=2010-10-16 18:57:12.99|displayname=Joseph Weissman|downvotes=23|id=152412|lastaccessdate=2025-03-14 14:32:10.463|location=Atlanta, GA|reputation=385|upvotes=185|views=112|
+    aboutme=Professional programmer for over 21 years.  Current projects include an iPhone application and a Django/Python application on Google App Engine.|accountid=66896|creationdate=2009-10-26 16:15:10.117|displayname=blah blah blah|downvotes=0|id=137865|lastaccessdate=2019-10-11 13:56:35.34|location=Toronto, Canada|reputation=131|upvotes=4|views=72|
+    aboutme=Father, husband, programmer, Objectivist, tuba player.|accountid=47715|creationdate=2010-09-24 11:09:15.34|displayname=Darren|downvotes=0|id=151663|lastaccessdate=2016-10-06 14:34:47.923|location=Olathe, KS|reputation=101|upvotes=0|views=3|
+    aboutme=I am currently developing a website in VB.Net with CSS/SASS, JQuery and JQuery UI for Heritage Art Papers Ltd for my final year project at university. The website has a full administration frontend for editing what end users see on the customer frontend. My aim over the period I am working on it is for administrators to eventually be able to add and remove attributes for specific types of item (that is: Range, Collection, Design, RangeCollection, CollectionDesign and RangeCollectionDesign [the final product with a product code]). They will then be able to reference these in the item template for the catalogue by using square brackets. Over time the system should become very sophisticated, and should log all actions (big or small) and highlight the important ones to admin - for example hacking attempts.&#x0d;
+&#x0d;
+The project has recently been handed in so I can now pay full attention to the website.&#x0d;
+&#x0d;
+I know CSS/SASS, HTML (obviously), ASP, ASP.Net (VB), PHP, Java and a bit of JQuery/JQuery UI. I would like to learn C++ or C#, but to be honest I just dont have the time at the moment.|accountid=112924|creationdate=2010-08-30 21:41:32.04|displayname=ClarkeyBoy|downvotes=0|id=150552|lastaccessdate=2024-01-23 23:11:44.813|location=United Kingdom|reputation=141|upvotes=0|views=13|
+    aboutme=&lt;p&gt;Reasearcher in applications of mathematics and statistics in the field of renewable energy.&lt;br&gt;
+Also on &lt;a href="http://mathoverflow.net/users/6531/robin-girard" rel="nofollow"&gt;Mathoverflow&lt;/a&gt; &lt;/p&gt;
+|accountid=146757|creationdate=2010-08-11 08:44:30.63|displayname=robin girard|downvotes=0|id=149963|lastaccessdate=2021-09-02 19:59:25.49|location=France|reputation=147|upvotes=3|views=12|
+    aboutme=|accountid=18961|creationdate=2009-11-23 20:30:10.807|displayname=blah blah blah|downvotes=0|id=139391|lastaccessdate=2010-12-11 10:44:58.77|location=|reputation=101|upvotes=0|views=27|
+    aboutme=&lt;p&gt;I am a software and web developer, architect, and tinkerer, with particular strengths on the Microsoft platform.I am not biased for or against any platform or software stack except to follow the trends and to exercise the skills I already have. I generally know how to recognize "religious dogma" and tension when I sense it.&lt;/p&gt;
+
+&lt;p&gt;Outside of all of this, I am also a PC gamer and motorcyclist. In the past I tinkered with music and video production. I am a Christian.&lt;/p&gt;
+|accountid=6705|creationdate=2010-08-06 05:55:13.493|displayname=stimpy77|downvotes=2|id=149734|lastaccessdate=2020-10-08 18:09:36.297|location=United States|reputation=99|upvotes=5|views=17|
+    aboutme=&lt;p&gt;I like tinkering and building stuff...&lt;/p&gt;
+&lt;p&gt;Software is one of my mediums for creative outlet.&lt;/p&gt;
+|accountid=59417|creationdate=2010-04-22 14:01:52.423|displayname=Ashwin Prabhu|downvotes=0|id=146357|lastaccessdate=2025-11-12 16:22:08.59|location=Bangalore, India|reputation=101|upvotes=3|views=0|
+    aboutme=&lt;p&gt;Currently a developer at Clearwater Analytics.&lt;/p&gt;
+
+&lt;p&gt;Mostly working in Java now, but done a lot of Flex, PHP, C, and others as well.&lt;/p&gt;
+|accountid=21485|creationdate=2010-10-25 16:44:19.48|displayname=blah blah blah|downvotes=0|id=152732|lastaccessdate=2019-09-23 22:00:40.26|location=United States|reputation=101|upvotes=1|views=9|
+    aboutme=|accountid=240603|creationdate=2010-11-24 01:00:14.057|displayname=ivo s|downvotes=0|id=153813|lastaccessdate=2011-01-28 17:50:57.603|location=|reputation=123|upvotes=1|views=107|
+    aboutme=&lt;p&gt;Just another hacker, with a passion for FOSS&lt;/p&gt;
+|accountid=67827|creationdate=2009-11-03 02:57:13.143|displayname=jamessan|downvotes=0|id=138251|lastaccessdate=2019-10-06 18:20:12.787|location=Holliston, MA, United States|reputation=101|upvotes=4|views=4|
+    aboutme=&lt;p&gt;I work on desktop Linux stuff. I've previously worked on time-based annotations in interactive film archives, financial data, and other desktop Linux stuff.&lt;/p&gt;
+|accountid=57851|creationdate=2009-11-03 14:08:31.877|displayname=wjt|downvotes=0|id=138291|lastaccessdate=2018-10-19 13:44:52.04|location=London, United Kingdom|reputation=203|upvotes=1|views=39|
+    aboutme=Software Engineer specializing in iPhone and Mac OS X development.|accountid=37560|creationdate=2009-07-16 09:43:46.93|displayname=hatfinch|downvotes=0|id=131402|lastaccessdate=2013-12-05 12:11:42.63|location=Edinburgh, United Kingdom|reputation=101|upvotes=0|views=7|
+    aboutme=|accountid=61587|creationdate=2010-07-22 04:16:19.99|displayname=blah blah blah|downvotes=0|id=149089|lastaccessdate=2020-06-18 05:18:58.317|location=Melbourne, Australia|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=14111|creationdate=2010-07-13 19:32:34.383|displayname=chilltemp|downvotes=1|id=148771|lastaccessdate=2024-12-11 01:52:26.727|location=Baltimore, MD|reputation=181|upvotes=14|views=9|

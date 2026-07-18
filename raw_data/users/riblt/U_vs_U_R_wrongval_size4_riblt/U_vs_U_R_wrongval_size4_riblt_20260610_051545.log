@@ -1,0 +1,65 @@
+Dataset: U_vs_U_R_wrongval_size4 [RIBLT chunkSize=100000 maxSymbols=6000000]
+
+=== SOURCE COST ===
+  CPU time      : 15698.1 ms
+  Heap growth   : 883663968 B
+  RSS growth    : 855830528 B
+
+=== VERIFIER COST ===
+  CPU time      : 16043 ms
+  Heap growth   : 881462384 B
+  RSS growth    : 842493952 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 61986120 B
+  Per-round breakdown:
+    Round 0: src→ver 2400005 B, ver→src 1 B
+    Round 1: src→ver 2400005 B, ver→src 1 B
+    Round 2: src→ver 2400005 B, ver→src 1 B
+    Round 3: src→ver 2400005 B, ver→src 1 B
+    Round 4: src→ver 2400005 B, ver→src 1311701 B
+    Round 5: src→ver 48674390 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=|accountid=6776957|creationdate=2015-08-12 09:27:42.787|displayname=blah blah blah|downvotes=0|id=302291|lastaccessdate=2015-08-12 09:27:42.787|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27286241|creationdate=2022-12-18 05:57:03.353|displayname=blah blah blah|downvotes=0|id=1301659|lastaccessdate=2022-12-18 05:57:03.353|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36948571|creationdate=2024-10-26 16:57:59.95|displayname=blah blah blah|downvotes=0|id=1624332|lastaccessdate=2024-10-26 16:57:59.95|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42857122|creationdate=2025-07-03 14:31:02.76|displayname=blah blah blah|downvotes=0|id=1775847|lastaccessdate=2025-07-03 14:50:49.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16333323|creationdate=2019-07-17 07:39:19.253|displayname=blah blah blah|downvotes=0|id=572281|lastaccessdate=2021-12-22 17:25:41.983|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37131524|creationdate=2024-11-02 10:13:04.49|displayname=blah blah blah|downvotes=0|id=1628748|lastaccessdate=2024-11-02 10:13:04.49|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Somos expertos en carpintería de aluminio y reformas.&lt;/p&gt;
+|accountid=13948259|creationdate=2018-07-12 19:03:59.203|displayname=blah blah blah|downvotes=0|id=395782|lastaccessdate=2018-07-12 19:03:59.203|location=Madrid, España|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14095760|creationdate=2018-08-10 15:17:13.183|displayname=blah blah blah|downvotes=0|id=399314|lastaccessdate=2018-08-14 16:53:26.227|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Coin3388 được thành lập bởi CEO Nguyễn Viết Thu Huyền, ra đời với sứ mệnh mang đến thông tin chân thật về tiền ảo và những kiến thức có lợi cho người chơi Bitcoin&lt;/p&gt;
+&lt;p&gt;Thông tin về chúng tôi:
+Coin3388
+Địa chỉ: Ngõ 47, Tổ 17, Đường Phùng Hưng, Phường Trần phú, Thành Phố Hà Giang, Tỉnh Hà Giang
+Hotline: 0963112008
+Email: &lt;a href="http://hotro.coin3388@gmail.com" rel="nofollow noreferrer"&gt;hotro.coin3388@gmail.com&lt;/a&gt;
+Website: &lt;a href="https://coin3388.com/" rel="nofollow noreferrer"&gt;https://coin3388.com/&lt;/a&gt;
+&lt;a href="https://en.wikipedia.org/wiki/Coin" rel="nofollow noreferrer"&gt;https://en.wikipedia.org/wiki/Coin&lt;/a&gt;
+&lt;a href="https://vi.wikipedia.org/wiki/Ti%E1%BB%81n_m%C3%A3_h%C3%B3a" rel="nofollow noreferrer"&gt;https://vi.wikipedia.org/wiki/Ti%E1%BB%81n_m%C3%A3_h%C3%B3a&lt;/a&gt;
+&lt;a href="https://www.google.com/search?q=Coin3388&amp;amp;kgmid=/m/0242l" rel="nofollow noreferrer"&gt;https://www.google.com/search?q=Coin3388&amp;amp;kgmid=/m/0242l&lt;/a&gt;&lt;/p&gt;
+|accountid=23356232|creationdate=2021-11-16 14:18:58.64|displayname=blah blah blah|downvotes=0|id=1101286|lastaccessdate=2021-11-16 14:18:58.64|location=Ngõ 47, Tổ 17, Đường Phùng Hưng, Phường Trần phú, Thành Phố Hà Giang, Tỉnh Hà Giang|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32583931|creationdate=2024-05-30 00:45:25.933|displayname=blah blah blah|downvotes=0|id=1520186|lastaccessdate=2024-05-30 00:45:25.933|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18868524|creationdate=2020-06-18 20:15:35.433|displayname=blah blah blah|downvotes=0|id=796193|lastaccessdate=2020-06-18 20:15:35.433|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28419897|creationdate=2023-06-21 08:04:38.623|displayname=blah blah blah|downvotes=0|id=1380594|lastaccessdate=2023-06-21 08:04:38.623|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21913434|creationdate=2021-06-12 18:33:19.877|displayname=blah blah blah|downvotes=0|id=1018173|lastaccessdate=2021-06-12 18:33:19.877|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16567911|creationdate=2019-08-26 15:52:45.597|displayname=blah blah blah|downvotes=0|id=597376|lastaccessdate=2019-08-26 15:52:45.597|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28791402|creationdate=2023-06-10 03:28:38.373|displayname=blah blah blah|downvotes=0|id=1376357|lastaccessdate=2023-06-10 03:28:38.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Author of LiquidJS / Web+Vim developer / Software Engineer&lt;/p&gt;
+|accountid=3768671|creationdate=2020-11-08 04:40:45.413|displayname=blah blah blah|downvotes=0|id=882599|lastaccessdate=2020-11-08 04:40:45.413|location=Beijing, China|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Data scientist, bioinformatician, urbanist, cyclist, ice hockey player, sailor.&lt;/p&gt;
+|accountid=5285673|creationdate=2014-11-13 12:53:29.27|displayname=blah blah blah|downvotes=0|id=275222|lastaccessdate=2020-10-21 20:19:38.423|location=Helsinki, Finland|reputation=143|upvotes=4|views=24|
+    aboutme=|accountid=19546161|creationdate=2021-06-15 19:46:03.123|displayname=blah blah blah|downvotes=0|id=1019819|lastaccessdate=2021-06-15 19:46:03.123|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16787318|creationdate=2019-12-01 18:03:19.55|displayname=blah blah blah|downvotes=0|id=660557|lastaccessdate=2019-12-01 18:03:19.55|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=20604722|creationdate=2021-02-01 19:07:46.01|displayname=blah blah blah|downvotes=0|id=933738|lastaccessdate=2021-02-01 19:07:46.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11102325|creationdate=2017-06-12 18:33:00.523|displayname=blah blah blah|downvotes=0|id=360877|lastaccessdate=2017-06-12 18:33:00.523|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,72 @@
+Dataset: U_vs_U_R_duprows_size4 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15355.5 ms
+  Heap growth   : 1312538464 B
+  RSS growth    : 1143382016 B
+
+=== VERIFIER COST ===
+  CPU time      : 16123.4 ms
+  Heap growth   : 908498064 B
+  RSS growth    : 906805248 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 356332706 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 374200 B
+    Round 1: src→ver 353861354 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=|accountid=5813235|creationdate=2020-05-16 23:51:32.98|displayname=Adam|downvotes=0|id=773597|lastaccessdate=2022-02-17 02:07:47.5|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13909412|creationdate=2019-11-18 14:59:49.707|displayname=danc.940|downvotes=0|id=652373|lastaccessdate=2023-03-08 12:55:17.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=19957423|creationdate=2020-11-12 12:21:08.747|displayname=Augusto Cesar |downvotes=0|id=885147|lastaccessdate=2020-11-12 12:21:08.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23810233|creationdate=2024-08-13 12:09:22.12|displayname=Abrar Ahmed|downvotes=0|id=1572617|lastaccessdate=2024-08-13 12:09:22.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30640976|creationdate=2024-02-28 11:48:45.513|displayname=FrOZEn_FurY|downvotes=0|id=1474863|lastaccessdate=2024-08-08 11:47:48.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11615230|creationdate=2020-02-02 05:04:49.603|displayname=Jerald Cogswell|downvotes=0|id=696832|lastaccessdate=2021-11-10 16:13:44.94|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5795700|creationdate=2016-07-24 10:38:59.933|displayname=Josip Rodin|downvotes=0|id=335792|lastaccessdate=2025-12-16 23:43:37.597|location=Zagreb, Croatia|reputation=101|upvotes=7|views=0|
+    aboutme=|accountid=3196375|creationdate=2018-12-10 20:28:41.837|displayname=Andrew Pham|downvotes=0|id=435736|lastaccessdate=2018-12-10 20:28:41.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Blockquote&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=3878539|creationdate=2019-11-04 05:44:16.373|displayname=Nandha|downvotes=0|id=643420|lastaccessdate=2022-10-06 06:28:51.55|location=|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=15857139|creationdate=2019-06-06 18:32:12.533|displayname=Urmil Karani|downvotes=0|id=547339|lastaccessdate=2019-06-06 18:32:12.533|location=Chicago, IL, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15322163|creationdate=2019-02-13 04:23:41.817|displayname=Sige Liang|downvotes=0|id=474809|lastaccessdate=2019-02-13 04:23:41.817|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Plumber Today , 8100 England St, Suite B Charlotte 28273 , Phone – 704-313-0081 , myplumbertoday.com/&lt;/p&gt;
+
+&lt;p&gt;We are professionally licensed and insured. Plumber Today takes pride in our work. We are proud to be locally owned and operated. We have plumbing technicians on call 24/7,which means we offer emergency services when you need them most.
+&lt;a href="https://www.wattpad.com/user/plumbertoday" rel="nofollow noreferrer"&gt;https://www.wattpad.com/user/plumbertoday&lt;/a&gt;
+&lt;a href="http://www.authorstream.com/plumbertoday/" rel="nofollow noreferrer"&gt;http://www.authorstream.com/plumbertoday/&lt;/a&gt;
+&lt;a href="https://www.scoop.it/u/plumber-today" rel="nofollow noreferrer"&gt;https://www.scoop.it/u/plumber-today&lt;/a&gt;
+&lt;a href="https://themeforest.net/user/plumbertoday" rel="nofollow noreferrer"&gt;https://themeforest.net/user/plumbertoday&lt;/a&gt;
+&lt;a href="https://getpocket.com/@078A5g1ad2047TO938p63aMp5eT0dd815bOv45I2fRtx87D53b70xmp4lk2xy6c8" rel="nofollow noreferrer"&gt;https://getpocket.com/@078A5g1ad2047TO938p63aMp5eT0dd815bOv45I2fRtx87D53b70xmp4lk2xy6c8&lt;/a&gt;
+&lt;a href="https://www.reddit.com/user/plumbertoday" rel="nofollow noreferrer"&gt;https://www.reddit.com/user/plumbertoday&lt;/a&gt;&lt;/p&gt;
+|accountid=17064141|creationdate=2019-11-09 08:18:35.72|displayname=Plumber Today|downvotes=0|id=646779|lastaccessdate=2019-11-16 09:15:16.153|location=8100 England St, Suite B Charlotte 28273|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=41641511|creationdate=2025-04-27 08:04:11.717|displayname=林韋廷|downvotes=0|id=1739599|lastaccessdate=2025-04-27 08:04:11.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I enjoy making personal web application projects using JavaScript, HTML/CSS, Node.js/Express, and MongoDB.&lt;/p&gt;
+
+&lt;p&gt;I've also recently gone more in depth down a software engineering route learning languages like C++, C#, and Python.&lt;/p&gt;
+|accountid=15432059|creationdate=2019-02-28 22:12:04.007|displayname=honter|downvotes=0|id=485500|lastaccessdate=2019-02-28 22:12:04.007|location=Wisconsin, USA|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=31437681|creationdate=2025-03-06 03:16:00.453|displayname=Dean Wilson|downvotes=0|id=1712594|lastaccessdate=2025-03-06 03:16:00.453|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32532172|creationdate=2024-06-10 18:14:02.927|displayname=Ali usman|downvotes=0|id=1525660|lastaccessdate=2024-06-10 18:14:02.927|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41875185|creationdate=2025-05-09 10:17:04.877|displayname=123456789|downvotes=0|id=1745426|lastaccessdate=2025-05-10 04:53:34.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a seasoned Full Stack Developer with over 6 years of proven expertise in architecting, building, and deploying scalable web applications. My work emphasizes delivering secure, high-performance, and cross-platform solutions, leveraging modern technologies to ensure reliability, speed, and seamless user experiences. I bring deep experience in designing real-time systems, optimizing database performance, and implementing best practices in software architecture to support long-term scalability.&lt;/p&gt;
+&lt;p&gt;Beyond professional work, I have made significant contributions to the open-source community, with 25+ published projects on GitHub: &lt;a href="https://www.github.com/iSemary" rel="nofollow noreferrer"&gt;https://www.github.com/iSemary&lt;/a&gt;
+. These projects span diverse domains, including eLearning platforms, eCommerce systems, social networks, streaming platforms, election systems, music players, note-taking applications, and developer tools.&lt;/p&gt;
+&lt;p&gt;Core Technologies &amp;amp; Tools
+Backend: Node.js, Nest.js, PHP, Laravel, MySQL, GraphQL, WebSockets, RabbitMQ, Redis
+Frontend: HTML, CSS/SCSS, JavaScript, jQuery, Bootstrap, Material-UI, Tailwind CSS, React, Next.js, Vue, Apollo
+DevOps &amp;amp; Cloud: AWS, GCP, Docker, Git, CI/CD (GitHub Actions, GitLab CI, Jenkins), Azure, Oracle Cloud
+Monitoring: Kibana, Sentry, SonarQube, NewRelic
+Project Management &amp;amp; Collaboration: Agile, Jira, Azure DevOps, Notion&lt;/p&gt;
+|accountid=13494385|creationdate=2019-01-31 17:18:06.38|displayname=Abdelrahman|downvotes=0|id=466995|lastaccessdate=2023-09-13 19:23:26.983|location=Cairo, Egypt|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15967758|creationdate=2019-05-19 06:44:56.26|displayname=Cody|downvotes=0|id=535641|lastaccessdate=2019-05-19 06:44:56.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=I'm a Web developper using mainly Microsoft technologies (C# / SQL Server)|accountid=863|creationdate=2009-06-27 00:00:00|displayname=Costo|downvotes=0|id=1130|lastaccessdate=2025-02-19 19:35:15.057|location=Montreal, Canada|reputation=101|upvotes=1|views=26|
+    aboutme=|accountid=15016854|creationdate=2018-12-27 15:02:55.093|displayname=Saw Augusting Zaw|downvotes=0|id=445655|lastaccessdate=2018-12-27 15:02:55.093|location=|reputation=1|upvotes=0|views=0|

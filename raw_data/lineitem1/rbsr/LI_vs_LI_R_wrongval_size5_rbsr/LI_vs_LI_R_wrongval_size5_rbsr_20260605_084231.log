@@ -1,0 +1,52 @@
+Dataset: LI_vs_LI_R_wrongval_size5 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 62905.9 ms
+  Heap growth   : 7816374848 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 60336.1 ms
+  Heap growth   : 5920864144 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 3332905105 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 10509 B
+    Round 1: src→ver 10512 B, ver→src 189362 B
+    Round 2: src→ver 179430 B, ver→src 3051280 B
+    Round 3: src→ver 2881070 B, ver→src 48847604 B
+    Round 4: src→ver 46113994 B, ver→src 781623240 B
+    Round 5: src→ver 2449998067 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 3600768
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (3600768)
+    l_comment= Tiresias about the en|l_commitdate=1995-04-04|l_discount=0.04|l_extendedprice=59217.94|l_linenumber=4|l_linestatus=F|l_orderkey=3702215|l_partkey=199345|l_quantity=41.00|l_receiptdate=1995-04-11|l_returnflag=R|l_shipdate=1995-03-12|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=4384|l_tax=0.04|
+    l_comment= Tiresias about the en|l_commitdate=1995-04-04|l_discount=0.04|l_extendedprice=59217.94|l_linenumber=4|l_linestatus=F|l_orderkey=3702215|l_partkey=199345|l_quantity=41.00|l_receiptdate=1995-04-11|l_returnflag=R|l_shipdate=1995-03-12|l_shipinstruct=ERROR!                   |l_shipmode=SHIP      |l_suppkey=4384|l_tax=0.04|
+    l_comment= Tiresias about the slyly ironic dinos ca|l_commitdate=1997-09-09|l_discount=0.01|l_extendedprice=24401.52|l_linenumber=2|l_linestatus=O|l_orderkey=2442214|l_partkey=43166|l_quantity=22.00|l_receiptdate=1997-08-01|l_returnflag=N|l_shipdate=1997-07-30|l_shipinstruct=COLLECT COD              |l_shipmode=FOB       |l_suppkey=8175|l_tax=0.00|
+    l_comment= Tiresias about the slyly ironic dinos ca|l_commitdate=1997-09-09|l_discount=0.01|l_extendedprice=24401.52|l_linenumber=2|l_linestatus=O|l_orderkey=2442214|l_partkey=43166|l_quantity=22.00|l_receiptdate=1997-08-01|l_returnflag=N|l_shipdate=1997-07-30|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=8175|l_tax=0.00|
+    l_comment= Tiresias above the fox|l_commitdate=1995-08-13|l_discount=0.05|l_extendedprice=7582.15|l_linenumber=2|l_linestatus=O|l_orderkey=4868870|l_partkey=182434|l_quantity=5.00|l_receiptdate=1995-09-19|l_returnflag=N|l_shipdate=1995-08-28|l_shipinstruct=COLLECT COD              |l_shipmode=MAIL      |l_suppkey=2435|l_tax=0.06|
+    l_comment= Tiresias above the fox|l_commitdate=1995-08-13|l_discount=0.05|l_extendedprice=7582.15|l_linenumber=2|l_linestatus=O|l_orderkey=4868870|l_partkey=182434|l_quantity=5.00|l_receiptdate=1995-09-19|l_returnflag=N|l_shipdate=1995-08-28|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=2435|l_tax=0.06|
+    l_comment= Tiresias above the furiously final th|l_commitdate=1995-05-26|l_discount=0.06|l_extendedprice=29027.88|l_linenumber=1|l_linestatus=F|l_orderkey=5783844|l_partkey=48664|l_quantity=18.00|l_receiptdate=1995-06-10|l_returnflag=A|l_shipdate=1995-05-16|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=1169|l_tax=0.03|
+    l_comment= Tiresias above the furiously final th|l_commitdate=1995-05-26|l_discount=0.06|l_extendedprice=29027.88|l_linenumber=1|l_linestatus=F|l_orderkey=5783844|l_partkey=48664|l_quantity=18.00|l_receiptdate=1995-06-10|l_returnflag=A|l_shipdate=1995-05-16|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=1169|l_tax=0.03|
+    l_comment= Tiresias accordin|l_commitdate=1994-05-16|l_discount=0.10|l_extendedprice=1890.86|l_linenumber=3|l_linestatus=F|l_orderkey=4654306|l_partkey=122868|l_quantity=1.00|l_receiptdate=1994-06-03|l_returnflag=R|l_shipdate=1994-06-01|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=2869|l_tax=0.07|
+    l_comment= Tiresias accordin|l_commitdate=1994-05-16|l_discount=0.10|l_extendedprice=1890.86|l_linenumber=3|l_linestatus=F|l_orderkey=4654306|l_partkey=122868|l_quantity=1.00|l_receiptdate=1994-06-03|l_returnflag=R|l_shipdate=1994-06-01|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=2869|l_tax=0.07|
+    l_comment= Tiresias across the packages wake even exc|l_commitdate=1994-10-24|l_discount=0.07|l_extendedprice=40682.46|l_linenumber=1|l_linestatus=F|l_orderkey=605699|l_partkey=1142|l_quantity=39.00|l_receiptdate=1994-11-29|l_returnflag=A|l_shipdate=1994-11-12|l_shipinstruct=ERROR!                   |l_shipmode=SHIP      |l_suppkey=8643|l_tax=0.05|
+    l_comment= Tiresias across the packages wake even exc|l_commitdate=1994-10-24|l_discount=0.07|l_extendedprice=40682.46|l_linenumber=1|l_linestatus=F|l_orderkey=605699|l_partkey=1142|l_quantity=39.00|l_receiptdate=1994-11-29|l_returnflag=A|l_shipdate=1994-11-12|l_shipinstruct=NONE                     |l_shipmode=SHIP      |l_suppkey=8643|l_tax=0.05|
+    l_comment= Tiresias after the never regular depo|l_commitdate=1993-05-08|l_discount=0.03|l_extendedprice=5225.16|l_linenumber=1|l_linestatus=F|l_orderkey=2637285|l_partkey=115291|l_quantity=4.00|l_receiptdate=1993-07-28|l_returnflag=R|l_shipdate=1993-07-20|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=314|l_tax=0.01|
+    l_comment= Tiresias after the never regular depo|l_commitdate=1993-05-08|l_discount=0.03|l_extendedprice=5225.16|l_linenumber=1|l_linestatus=F|l_orderkey=2637285|l_partkey=115291|l_quantity=4.00|l_receiptdate=1993-07-28|l_returnflag=R|l_shipdate=1993-07-20|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=314|l_tax=0.01|
+    l_comment= Tiresias against the |l_commitdate=1994-12-30|l_discount=0.06|l_extendedprice=82615.05|l_linenumber=7|l_linestatus=F|l_orderkey=1641986|l_partkey=41894|l_quantity=45.00|l_receiptdate=1995-03-08|l_returnflag=A|l_shipdate=1995-02-09|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=4399|l_tax=0.04|
+    l_comment= Tiresias against the |l_commitdate=1994-12-30|l_discount=0.06|l_extendedprice=82615.05|l_linenumber=7|l_linestatus=F|l_orderkey=1641986|l_partkey=41894|l_quantity=45.00|l_receiptdate=1995-03-08|l_returnflag=A|l_shipdate=1995-02-09|l_shipinstruct=NONE                     |l_shipmode=FOB       |l_suppkey=4399|l_tax=0.04|
+    l_comment= Tiresias along the caref|l_commitdate=1994-10-13|l_discount=0.02|l_extendedprice=26276.67|l_linenumber=3|l_linestatus=F|l_orderkey=4668391|l_partkey=75276|l_quantity=21.00|l_receiptdate=1995-01-04|l_returnflag=A|l_shipdate=1994-12-20|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=7784|l_tax=0.03|
+    l_comment= Tiresias along the caref|l_commitdate=1994-10-13|l_discount=0.02|l_extendedprice=26276.67|l_linenumber=3|l_linestatus=F|l_orderkey=4668391|l_partkey=75276|l_quantity=21.00|l_receiptdate=1995-01-04|l_returnflag=A|l_shipdate=1994-12-20|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=7784|l_tax=0.03|
+    l_comment= Tiresias along the final packages ki|l_commitdate=1994-03-19|l_discount=0.04|l_extendedprice=24095.99|l_linenumber=1|l_linestatus=F|l_orderkey=2466341|l_partkey=151217|l_quantity=19.00|l_receiptdate=1994-02-24|l_returnflag=A|l_shipdate=1994-02-01|l_shipinstruct=COLLECT COD              |l_shipmode=FOB       |l_suppkey=8763|l_tax=0.04|
+    l_comment= Tiresias along the final packages ki|l_commitdate=1994-03-19|l_discount=0.04|l_extendedprice=24095.99|l_linenumber=1|l_linestatus=F|l_orderkey=2466341|l_partkey=151217|l_quantity=19.00|l_receiptdate=1994-02-24|l_returnflag=A|l_shipdate=1994-02-01|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=8763|l_tax=0.04|
+    l_comment= Tiresias along the never regu|l_commitdate=1993-06-09|l_discount=0.08|l_extendedprice=30066.29|l_linenumber=1|l_linestatus=F|l_orderkey=2670341|l_partkey=168239|l_quantity=23.00|l_receiptdate=1993-06-28|l_returnflag=A|l_shipdate=1993-06-16|l_shipinstruct=COLLECT COD              |l_shipmode=FOB       |l_suppkey=3272|l_tax=0.05|

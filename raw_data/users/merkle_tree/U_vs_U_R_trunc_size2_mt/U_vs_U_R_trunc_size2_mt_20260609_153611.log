@@ -1,0 +1,215 @@
+Dataset: U_vs_U_R_trunc_size2 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 13003.8 ms
+  Heap growth   : 839950320 B
+  RSS growth    : 822448128 B
+
+=== VERIFIER COST ===
+  CPU time      : 12910.3 ms
+  Heap growth   : 807932832 B
+  RSS growth    : 792920064 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 21571803 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 63864 B
+    Round 1: src→ver 4730715 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31930
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31930)
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;Each working data pipeline is designed like a log; each broken data pipeline is broken in its own way.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=32277|creationdate=2009-11-25 23:21:42.487|displayname=miku|downvotes=1|id=139491|lastaccessdate=2026-03-05 08:18:59.657|location=Germany|reputation=226|upvotes=76|views=87|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;Each working data pipeline is designed like a log; each broken data pipeline is broken in its own way.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=32277|creationdate=2009-11-25 23:21:42.487|displayname=mik|downvotes=1|id=139491|lastaccessdate=2026-03-05 08:18:59.657|location=Germany|reputation=226|upvotes=76|views=87|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;I have a degree in computer science and I'm a web developer.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Some languages that are familiar to me:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;JavaScript / jQuery / Java&lt;/li&gt;
+&lt;li&gt;CSS2 / CSS3&lt;/li&gt;
+&lt;li&gt;HTML / HTML5&lt;/li&gt;
+&lt;li&gt;PHP + MySql&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;I am currently entering the world of Android applications.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;I joined this community because many times it is helpful to me.&lt;br&gt;I hope
+  I can be of help to someone!&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=1514537|creationdate=2020-12-18 22:55:59.267|displayname=Yeti82|downvotes=0|id=907178|lastaccessdate=2020-12-18 22:55:59.267|location=Napoli, NA, Italy|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;I have a degree in computer science and I'm a web developer.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Some languages that are familiar to me:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;JavaScript / jQuery / Java&lt;/li&gt;
+&lt;li&gt;CSS2 / CSS3&lt;/li&gt;
+&lt;li&gt;HTML / HTML5&lt;/li&gt;
+&lt;li&gt;PHP + MySql&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;I am currently entering the world of Android applications.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;I joined this community because many times it is helpful to me.&lt;br&gt;I hope
+  I can be of help to someone!&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=1514537|creationdate=2020-12-18 22:55:59.267|displayname=Yet|downvotes=0|id=907178|lastaccessdate=2020-12-18 22:55:59.267|location=Napoli, NA, Italy|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;I have a friend who's an artist and has sometimes taken a view which I don't agree with very well. He'll hold up a flower and say "look how beautiful it is," and I'll agree. Then he says "I as an artist can see how beautiful this is but you as a scientist take this all apart and it becomes a dull thing," and I think that he's kind of nutty. First of all, the beauty that he sees is available to other people and to me too, I believe. Although I may not be quite as refined aesthetically as he is ... I can appreciate the beauty of a flower. At the same time, I see much more about the flower than he sees. I could imagine the cells in there, the complicated actions inside, which also have a beauty. I mean it's not just beauty at this dimension, at one centimeter; there's also beauty at smaller dimensions, the inner structure, also the processes. The fact that the colors in the flower evolved in order to attract insects to pollinate it is interesting; it means that insects can see the color. It adds a question: does this aesthetic sense also exist in the lower forms? Why is it aesthetic? All kinds of interesting questions which the science knowledge only adds to the excitement, the mystery and the awe of a flower. It only adds. I don't understand how it subtracts.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;~ Richard P. Feynman&lt;/p&gt;
+|accountid=3244989|creationdate=2014-08-07 14:48:31.06|displayname=Beta Decay|downvotes=1|id=267184|lastaccessdate=2022-02-03 22:29:42.403|location=Orion Arm, Milky Way|reputation=528|upvotes=21|views=108|
+    aboutme=&lt;blockquote&gt;
+  &lt;p&gt;I have a friend who's an artist and has sometimes taken a view which I don't agree with very well. He'll hold up a flower and say "look how beautiful it is," and I'll agree. Then he says "I as an artist can see how beautiful this is but you as a scientist take this all apart and it becomes a dull thing," and I think that he's kind of nutty. First of all, the beauty that he sees is available to other people and to me too, I believe. Although I may not be quite as refined aesthetically as he is ... I can appreciate the beauty of a flower. At the same time, I see much more about the flower than he sees. I could imagine the cells in there, the complicated actions inside, which also have a beauty. I mean it's not just beauty at this dimension, at one centimeter; there's also beauty at smaller dimensions, the inner structure, also the processes. The fact that the colors in the flower evolved in order to attract insects to pollinate it is interesting; it means that insects can see the color. It adds a question: does this aesthetic sense also exist in the lower forms? Why is it aesthetic? All kinds of interesting questions which the science knowledge only adds to the excitement, the mystery and the awe of a flower. It only adds. I don't understand how it subtracts.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;~ Richard P. Feynman&lt;/p&gt;
+|accountid=3244989|creationdate=2014-08-07 14:48:31.06|displayname=Bet|downvotes=1|id=267184|lastaccessdate=2022-02-03 22:29:42.403|location=Orion Arm, Milky Way|reputation=528|upvotes=21|views=108|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;&lt;a href="https://github.com/jkdevarg" rel="nofollow noreferrer"&gt;Mi Repositorio en GitHub&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code&gt;Dev PHP/JScript/Java/Python
+&lt;/code&gt;&lt;/pre&gt;
+&lt;hr /&gt;
+&lt;pre&gt;&lt;code&gt;&amp;lt;p id=&amp;quot;iamjkdev&amp;quot; style=&amp;quot;display: none;&amp;quot;&amp;gt;JkDev&amp;lt;/p&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;strong&gt;·JK DEV·&lt;/strong&gt;&lt;/p&gt;
+|accountid=14479175|creationdate=2019-05-24 16:53:15.333|displayname=Joaqho C|downvotes=0|id=539497|lastaccessdate=2021-12-24 22:25:40.99|location=Entre Rios, Argentina|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;&lt;a href="https://github.com/jkdevarg" rel="nofollow noreferrer"&gt;Mi Repositorio en GitHub&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code&gt;Dev PHP/JScript/Java/Python
+&lt;/code&gt;&lt;/pre&gt;
+&lt;hr /&gt;
+&lt;pre&gt;&lt;code&gt;&amp;lt;p id=&amp;quot;iamjkdev&amp;quot; style=&amp;quot;display: none;&amp;quot;&amp;gt;JkDev&amp;lt;/p&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;strong&gt;·JK DEV·&lt;/strong&gt;&lt;/p&gt;
+|accountid=14479175|creationdate=2019-05-24 16:53:15.333|displayname=Joa|downvotes=0|id=539497|lastaccessdate=2021-12-24 22:25:40.99|location=Entre Rios, Argentina|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;&amp;quot;The pessimist sees difficulty in every opportunity. The optimist sees
+the opportunity in every difficulty.&amp;quot;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;-Winston Churchill&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=18046175|creationdate=2020-07-07 14:25:35.703|displayname=HardBeard|downvotes=0|id=808129|lastaccessdate=2020-07-26 12:23:53.85|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;&amp;quot;The pessimist sees difficulty in every opportunity. The optimist sees
+the opportunity in every difficulty.&amp;quot;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;-Winston Churchill&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=18046175|creationdate=2020-07-07 14:25:35.703|displayname=Har|downvotes=0|id=808129|lastaccessdate=2020-07-26 12:23:53.85|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;A learner&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=9337172|creationdate=2020-07-02 17:17:24.157|displayname=gladiator|downvotes=0|id=805244|lastaccessdate=2020-07-04 08:38:46.477|location=India|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;A learner&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=9337172|creationdate=2020-07-02 17:17:24.157|displayname=gla|downvotes=0|id=805244|lastaccessdate=2020-07-04 08:38:46.477|location=India|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Do not &lt;strong&gt;write&lt;/strong&gt; the code, &lt;strong&gt;Design&lt;/strong&gt; the Code.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=10665465|creationdate=2019-02-27 10:00:50.127|displayname=Devang Padhiyar|downvotes=0|id=484394|lastaccessdate=2024-02-06 08:45:13.487|location=Ahmedabad, Gujarat, India|reputation=101|upvotes=5|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Do not &lt;strong&gt;write&lt;/strong&gt; the code, &lt;strong&gt;Design&lt;/strong&gt; the Code.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=10665465|creationdate=2019-02-27 10:00:50.127|displayname=Dev|downvotes=0|id=484394|lastaccessdate=2024-02-06 08:45:13.487|location=Ahmedabad, Gujarat, India|reputation=101|upvotes=5|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;I love to learn from mistakes. I appreciate those who help to open source community.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=2756760|creationdate=2016-06-01 03:55:38.033|displayname=Md. Minhajur Rahman|downvotes=0|id=330238|lastaccessdate=2016-06-01 03:55:38.033|location=Dhaka, Bangladesh|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;I love to learn from mistakes. I appreciate those who help to open source community.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=2756760|creationdate=2016-06-01 03:55:38.033|displayname=Md.|downvotes=0|id=330238|lastaccessdate=2016-06-01 03:55:38.033|location=Dhaka, Bangladesh|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;I would like to ask you in advance sorry for my English ... try for the best ...&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I studied physics at the University of Crete and there I did my Master.
+&lt;a href="https://docs.google.com/open?id=0BxaG1GVbo3S5UVFhNjRURXJ1eHc" rel="nofollow noreferrer"&gt;https://docs.google.com/open?id=0BxaG1GVbo3S5UVFhNjRURXJ1eHc&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The LaTeX then seemed too hard and so did not bother to put at my priorities until I tried to write my first notes for my courses...
+I realized then that the word and openoffice doesn't help my to write quality documents.&lt;/p&gt;
+&lt;p&gt;With Latex deal from 2010 in my attempt to write notes for my students and has since stuck&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;The OS that I use is Ubuntu 20.04&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;Meta:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://meta.tex.stackexchange.com/q/1436/5764" rel="nofollow noreferrer"&gt;Welcome to TeX.sx!&lt;/a&gt; Please add a &lt;a href="http://meta.tex.stackexchange.com/q/228/5764" rel="nofollow noreferrer"&gt;minimal working example (MWE)&lt;/a&gt; that illustrates your problem. It will be much easier for us to reproduce your situation and find out what the issue is when we see compilable code, starting with &lt;code&gt;\documentclass{...}&lt;/code&gt; and ending with &lt;code&gt;\end{document}&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://meta.tex.stackexchange.com/questions/863/how-do-i-mark-inline-code"&gt;http://meta.tex.stackexchange.com/questions/863/how-do-i-mark-inline-code&lt;/a&gt;&lt;/p&gt;
+|accountid=939549|creationdate=2013-04-01 07:03:11.86|displayname=karathan|downvotes=0|id=217516|lastaccessdate=2022-06-19 14:44:04.15|location=Greece|reputation=101|upvotes=1|views=5|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;I would like to ask you in advance sorry for my English ... try for the best ...&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I studied physics at the University of Crete and there I did my Master.
+&lt;a href="https://docs.google.com/open?id=0BxaG1GVbo3S5UVFhNjRURXJ1eHc" rel="nofollow noreferrer"&gt;https://docs.google.com/open?id=0BxaG1GVbo3S5UVFhNjRURXJ1eHc&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The LaTeX then seemed too hard and so did not bother to put at my priorities until I tried to write my first notes for my courses...
+I realized then that the word and openoffice doesn't help my to write quality documents.&lt;/p&gt;
+&lt;p&gt;With Latex deal from 2010 in my attempt to write notes for my students and has since stuck&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;The OS that I use is Ubuntu 20.04&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;Meta:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://meta.tex.stackexchange.com/q/1436/5764" rel="nofollow noreferrer"&gt;Welcome to TeX.sx!&lt;/a&gt; Please add a &lt;a href="http://meta.tex.stackexchange.com/q/228/5764" rel="nofollow noreferrer"&gt;minimal working example (MWE)&lt;/a&gt; that illustrates your problem. It will be much easier for us to reproduce your situation and find out what the issue is when we see compilable code, starting with &lt;code&gt;\documentclass{...}&lt;/code&gt; and ending with &lt;code&gt;\end{document}&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://meta.tex.stackexchange.com/questions/863/how-do-i-mark-inline-code"&gt;http://meta.tex.stackexchange.com/questions/863/how-do-i-mark-inline-code&lt;/a&gt;&lt;/p&gt;
+|accountid=939549|creationdate=2013-04-01 07:03:11.86|displayname=kar|downvotes=0|id=217516|lastaccessdate=2022-06-19 14:44:04.15|location=Greece|reputation=101|upvotes=1|views=5|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Iam 23 years old php Ninja with expert skills in HTML, CSS, and
+JavaScript, delighted about the constantly evolving world of front-end
+web who finds ways to express complicated ideas through intuitive
+design. Trying always to come up with new and simplified ideas, which
+usually results in more with less. My passions for efficiency is
+reflected in my daily life and I love working with multidisciplinary
+and smart teams. I shine in a quick-turnaround environment, writing
+quick loading, efficient code, and thrilled by the challenge of
+pushing the limits of front-end development, delivering disruptive,
+and innovative solutions to the world that will fascinate my
+customers. Besides being a front-end developer, I am also the ultimate
+power web user, who is always up-to-date with the latest trends and
+discoveries in web development technology and working experience
+ranging from small websites to multi-million dollar applications
+.emphasized text&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=9216373|creationdate=2020-08-20 05:30:35.747|displayname=Abubakr Elghazawy|downvotes=0|id=835328|lastaccessdate=2020-08-20 05:30:35.747|location=Cairo Governorate, Egypt|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;Iam 23 years old php Ninja with expert skills in HTML, CSS, and
+JavaScript, delighted about the constantly evolving world of front-end
+web who finds ways to express complicated ideas through intuitive
+design. Trying always to come up with new and simplified ideas, which
+usually results in more with less. My passions for efficiency is
+reflected in my daily life and I love working with multidisciplinary
+and smart teams. I shine in a quick-turnaround environment, writing
+quick loading, efficient code, and thrilled by the challenge of
+pushing the limits of front-end development, delivering disruptive,
+and innovative solutions to the world that will fascinate my
+customers. Besides being a front-end developer, I am also the ultimate
+power web user, who is always up-to-date with the latest trends and
+discoveries in web development technology and working experience
+ranging from small websites to multi-million dollar applications
+.emphasized text&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=9216373|creationdate=2020-08-20 05:30:35.747|displayname=Abu|downvotes=0|id=835328|lastaccessdate=2020-08-20 05:30:35.747|location=Cairo Governorate, Egypt|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;blockquote&gt;
+&lt;p&gt;That which can be asserted without evidence, can be dismissed without evidence.&lt;/p&gt;
+&lt;p&gt;- &lt;em&gt;Christopher Hitchens (1949-2011)&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The avatar is called &lt;strong&gt;The Town of Thoughts&lt;/strong&gt; by the magnificent  &lt;a href="https://marijatiurina.com" rel="nofollow noreferrer"&gt;Marija Tiurina&lt;/a&gt;.&lt;/p&gt;
+|accountid=1871804|creationdate=2012-11-13 18:20:01.223|displayname=Sam R.|downvotes=0|id=202006|lastaccessdate=2024-04-29 04:52:31.333|location=In the puɐlǝʇsɐM|reputation=479|upvotes=33|views=55|

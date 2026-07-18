@@ -1,0 +1,56 @@
+Dataset: U_vs_U_C_duprows_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 21662.2 ms
+  Heap growth   : 1048981024 B
+  RSS growth    : 1052962816 B
+
+=== VERIFIER COST ===
+  CPU time      : 30922.3 ms
+  Heap growth   : 669845760 B
+  RSS growth    : 668803072 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 524000008 B
+  Per-round breakdown:
+    Round 0: src→ver 524000008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 449205
+  False negatives : 42513
+  False positives : 42681
+  Negative predictive value       : 91.4%
+  Specificity          : 91.3%
+
+  Differing rows (491718)
+    aboutme=|accountid=15364052|creationdate=2019-02-24 13:05:42.92|displayname=Bangun|downvotes=0|id=482406|lastaccessdate=2019-02-24 13:49:28.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8610940|creationdate=2016-06-10 09:51:02.833|displayname=user332228|downvotes=0|id=332228|lastaccessdate=2016-06-10 09:51:02.833|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9769371|creationdate=2019-11-06 09:43:33.927|displayname=chiara|downvotes=0|id=644931|lastaccessdate=2019-11-06 09:43:33.927|location=Belgio|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Varutha Padadha Valibar Sangam.&lt;/p&gt;
+|accountid=5105840|creationdate=2016-10-12 07:20:31.807|displayname=Power Star|downvotes=0|id=341935|lastaccessdate=2019-04-23 08:54:39.543|location=|reputation=101|upvotes=0|views=9|
+    aboutme=|accountid=16421027|creationdate=2019-07-31 07:35:05.367|displayname=Narendra|downvotes=0|id=581257|lastaccessdate=2019-07-31 07:35:05.367|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Interested in set theory and category theory.&lt;/p&gt;
+|accountid=7956893|creationdate=2017-10-03 03:27:26.54|displayname=user6005857|downvotes=1|id=371705|lastaccessdate=2018-10-10 15:48:46.147|location=Cambridge, MA, United States|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=14861803|creationdate=2018-12-03 16:21:23.607|displayname=Begginer|downvotes=0|id=430066|lastaccessdate=2019-01-19 03:20:10.243|location=Bangalore, Karnataka, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2315559|creationdate=2013-02-01 13:43:56.053|displayname=Arwa Abulwafa|downvotes=0|id=209917|lastaccessdate=2013-02-01 20:29:29.257|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=979092|creationdate=2018-10-18 13:38:37.213|displayname=Perlover|downvotes=0|id=404774|lastaccessdate=2018-10-18 13:38:37.213|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;&lt;a href="https://www.furnishmyplace.com/football-rugs-online" rel="nofollow noreferrer"&gt;https://www.furnishmyplace.com/football-rugs-online&lt;/a&gt;
+We provide all kind of best rugs in USA.
+We deals in the Nourison Rugs, Karastan Rugs, Momeni Rugs, Kas Rugs, Transocean Rugs, Chandra Rugs, Dalyn Rugs, Rugs America, Rizzy Home, Kaleen Rugs, Colonial Mills, Soccer Rugs, Kids Sport Rugs, Basket Ball Rugs, Football Rugs Online, Outdoor Rugs&lt;/p&gt;
+|accountid=12513946|creationdate=2017-
+    aboutme=|accountid=6371392|creationdate=2015-05-27 08:13:59.68|displayname=Rory Hunter Evans|downvotes=0|id=294541|lastaccessdate=2015-05-27 08:13:59.68|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=13877351|creationdate=2019-05-07 10:11:02.737|displayname=Zeta Reactor|downvotes=0|id=528016|lastaccessdate=2019-05-07 10:11:02.737|location=Romania|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Long time IT guy with most of my career spent administering or developing solutions on multiple platforms.  Most of my experience is on IBM Z (z/OS and z/VM) as well as Linux (multiple hardware architectures) and Mac OS X (been a fanboy since 2005 before Mac was cool).&lt;/p&gt;
+&lt;p&gt;I enjoy making things work well and intuitively.&lt;/p&gt;
+&lt;p&gt;Outside of work I like to make things and dabble in CNC machining (I own a Tormach PCNC1100, design, build and repair electronics and I lo
+    aboutme=&lt;p&gt;Full stack software dev and Spurs fan. node_modules is bigger than my student debt.&lt;/p&gt;
+|accountid=12022712|creationdate=2019-01-31 21:31:09.48|displayname=Charlie Hermans|downvotes=0|id=467124|lastaccessdate=2020-01-15 14:52:21.563|location=London, UK|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15736379|creationdate=2019-04-13 09:25:38.81|displayname=WilliamYang|downvotes=0|id=513869|lastaccessdate=2019-04-13 09:25:38.81|location=Shanghai, 上海市中国|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=10851573|creationdate=2017-05-08 07:23:18.49|displayname=jerryVenkat|downvotes=0|id=358507|lastaccessdate=2017-05-08 07:23:18.49|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3466100|creationdate=2019-09-04 03:20:44.943|displayname=sophistcxf|downvotes=0|id=602606|lastaccessdate=2024-01-09 11:48:30.163|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;I am a person who utilizes technology as a way to solve problems. My purpose, IS to understand your business. I achieve this understanding by immersing myself in your world. This allows me to develop a deep understanding of the issues you face, and equally important, our close collaboration enables you to develop trust in me. This I feel is the key to successful projects.&lt;/p&gt;
+&lt;p&gt;Ok, now that you are done reading the marketing paragraph, the truth is you need someone who can own 
+    aboutme=|accountid=10963690|creationdate=2019-02-28 13:26:34.247|displayname=Ferkin San|downvotes=0|id=485201|lastaccessdate=2021-12-04 20:11:14.123|location=Spain|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=65919|creationdate=2009-10-27 11:12:49.533|displayname=ty812|downvotes=0|id=137904|lastaccessdate=2017-03-07 11:41:24.757|location=Baden-Wurttemberg, Germany|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=8057049|creationdate=2016-09-13 15:05:03.503|displayname=PesaThe|downvotes=0|id=340070|lastaccessdate=2022-05-06 07:16:03.57|location=|reputation=100|upvotes=0|views=0|

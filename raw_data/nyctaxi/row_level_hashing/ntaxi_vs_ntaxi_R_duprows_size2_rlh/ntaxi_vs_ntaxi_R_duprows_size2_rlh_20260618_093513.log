@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_duprows_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 157459 ms
+  Heap growth   : 7414458256 B
+  RSS growth    : 7386476544 B
+
+=== VERIFIER COST ===
+  CPU time      : 170898 ms
+  Heap growth   : 7344851712 B
+  RSS growth    : 7279890432 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 101991900 B
+  Per-round breakdown:
+    Round 0: src→ver 101991892 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

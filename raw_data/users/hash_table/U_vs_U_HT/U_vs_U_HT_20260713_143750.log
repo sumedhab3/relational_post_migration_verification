@@ -1,0 +1,27 @@
+Dataset: U_vs_U
+
+=== SOURCE COST ===
+  CPU time      : 12119.1 ms
+  Heap growth   : 736252128 B
+  RSS growth    : 738959360 B
+
+=== VERIFIER COST ===
+  CPU time      : 12819.5 ms
+  Heap growth   : 701764864 B
+  RSS growth    : 751042560 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

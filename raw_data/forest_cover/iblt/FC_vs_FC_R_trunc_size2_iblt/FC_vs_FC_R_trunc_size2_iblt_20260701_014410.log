@@ -1,0 +1,26 @@
+Dataset: FC_vs_FC_R_trunc_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 10633.3 ms
+  Heap growth   : 26051808 B
+  RSS growth    : 17993728 B
+
+=== VERIFIER COST ===
+  CPU time      : 10836.3 ms
+  Heap growth   : 17751296 B
+  RSS growth    : 55836672 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 12576008 B
+  Per-round breakdown:
+    Round 0: src→ver 12576008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

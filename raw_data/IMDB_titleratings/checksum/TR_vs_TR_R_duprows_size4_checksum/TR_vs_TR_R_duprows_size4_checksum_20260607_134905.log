@@ -1,0 +1,29 @@
+Dataset: TR_vs_TR_R_duprows_size4 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 1700.41 ms
+  Heap growth   : 0 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 1790.28 ms
+  Heap growth   : 96 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 69 B
+  Per-round breakdown:
+    Round 0: src→ver 69 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 3
+  False positives : 167717
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (3)
+    __CHECKSUM_MISMATCH__:average_rating
+    __CHECKSUM_MISMATCH__:num_votes
+    __CHECKSUM_MISMATCH__:tconst

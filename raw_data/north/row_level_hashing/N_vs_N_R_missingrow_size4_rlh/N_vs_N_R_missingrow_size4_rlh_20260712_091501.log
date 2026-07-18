@@ -1,0 +1,27 @@
+Dataset: N_vs_N_R_missingrow_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 117081 ms
+  Heap growth   : 10191671248 B
+  RSS growth    : 9763090432 B
+
+=== VERIFIER COST ===
+  CPU time      : 107483 ms
+  Heap growth   : 8167786688 B
+  RSS growth    : 8196530176 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 809873077 B
+  Per-round breakdown:
+    Round 0: src→ver 67138564 B, ver→src 6713860 B
+    Round 1: src→ver 736020653 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

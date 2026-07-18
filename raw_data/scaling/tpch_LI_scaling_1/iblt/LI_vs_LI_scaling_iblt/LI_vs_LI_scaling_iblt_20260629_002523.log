@@ -1,0 +1,26 @@
+Dataset: LI_vs_LI_scaling [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 49298.8 ms
+  Heap growth   : 5096848 B
+  RSS growth    : 7454720 B
+
+=== VERIFIER COST ===
+  CPU time      : 49244.3 ms
+  Heap growth   : 2875264 B
+  RSS growth    : 9043968 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 2096008 B
+  Per-round breakdown:
+    Round 0: src→ver 2096008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

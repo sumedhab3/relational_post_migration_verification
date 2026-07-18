@@ -1,0 +1,61 @@
+Dataset: U_vs_U_C_wrongval_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 18985.4 ms
+  Heap growth   : 84823936 B
+  RSS growth    : 88940544 B
+
+=== VERIFIER COST ===
+  CPU time      : 18885.2 ms
+  Heap growth   : 51323760 B
+  RSS growth    : 51273728 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 41920008 B
+  Per-round breakdown:
+    Round 0: src→ver 41920008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 27603
+  False negatives : 1667
+  False positives : 5189
+  Negative predictive value       : 94.3%
+  Specificity          : 84.2%
+
+  Differing rows (29270)
+    aboutme=LOL|accountid=44695|creationdate=2010-10-01 20:08:50.77|displayname=Billy Hamlin|downvotes=0|id=151920|lastaccessdate=2019-01-30 19:50:37.78|location=South Carolina|reputation=1|upvotes=0|views=29|
+    aboutme=|accountid=59707|creationdate=2009-11-03 15:32:14.22|displayname=enguerran|downvotes=0|id=138301|lastaccessdate=2018-04-14 20:01:38.543|location=|reputation=101|upvotes=1|views=4|
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=25503|creationdate=2010-11-04 18:15:48.71|displayname=Bruno Martinez|downvotes=0|id=153138|lastaccessdate=2024-11-18 17:57:26.17|location=Uruguay|reputation=101|upvotes=1|views=1|
+    aboutme=Ruby Soho|accountid=1051|creationdate=2009-07-24 20:47:20.127|displayname=go minimal|downvotes=0|id=132252|lastaccessdate=2020-10-20 21:27:04.507|location=New York, NY|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;p&gt;Software developer for 13+ years primarily on full-stack web projects. Self-published 2 mobile games using Unity3d. Well-versed in a variety of technologies and languages but working primarily in C# and TypeScript. BA in Comp Sci from Harding University.&lt;/p&gt;
+|accountid=35700|creationdate=2010-01-08 09:04:59.517|displayname=McAden|downvotes=0|id=141527|lastaccessdate=2024-04-22 17:26:57.227|location=Sherwood, AR, USA|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://www.widescreenhdwallpapers.com/wp-content/uploads/2012/09/abstract-3d-vector-hd-wallpaper-1024x576.jpg" rel="nofollow noreferrer"&gt;http://www.widescreenhdwallpapers.com/wp-content/uploads/2012/09/abstract-3d-vector-hd-wallpaper-1024x576.jpg&lt;/a&gt;&lt;/p&gt;
+|accountid=153306|creationdate=2010-06-16 17:00:33.83|displayname=Pratik|downvotes=0|id=147978|lastaccessdate=2015-10-07 05:03:52.413|location=Mumbai, Maharashtra, India|reputation=101|upvotes=2|views=3|
+    aboutme=Internet Evangelist and Critic|accountid=18527|creationdate=2009-06-27 00:00:00|displayname=Maciej Łebkowski|downvotes=0|id=42522|lastaccessdate=2025-02-07 12:50:10.057|location=Warsaw, Poland|reputation=101|upvotes=2|views=9|
+    aboutme=&lt;p&gt;Developer of &lt;a href="https://tortoisesvn.net" rel="nofollow noreferrer"&gt;TortoiseSVN&lt;/a&gt; and some other &lt;a href="https://tools.stefankueng.com" rel="nofollow noreferrer"&gt;tools&lt;/a&gt;:&lt;/p&gt;
+
+&lt;p&gt;Me on &lt;a href="https://www.ohloh.net/accounts/Stefan" rel="nofollow noreferrer"&gt;Ohloh&lt;/a&gt;&lt;/p&gt;
+|accountid=20186|creationdate=2009-09-14 11:29:29.98|displayname=Stefan|downvotes=0|id=135839|lastaccessdate=2025-05-11 05:28:48.76|location=Altstätten, Swit
+    aboutme=|accountid=30477|creationdate=2010-03-31 20:01:49.25|displayname=Adam|downvotes=0|id=145534|lastaccessdate=2020-11-04 23:13:46.747|location=Wales, United Kingdom|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://github.com/asdal" rel="nofollow noreferrer"&gt;Adventures on github&lt;/a&gt; and &lt;a href="https://hoplings.com/" rel="nofollow noreferrer"&gt;Hoplings&lt;/a&gt;&lt;/p&gt;
+|accountid=58535|creationdate=2009-09-19 20:49:24.537|displayname=Asad|downvotes=0|id=136156|lastaccessdate=2019-10-18 04:25:09.727|location=England, United Kingdom|reputation=215|upvotes=7|views=79|
+    aboutme=|accountid=12652|creationdate=2009-06-27 00:00:00|displayname=Duncan|downvotes=0|id=25035|lastaccessdate=2015-09-10 16:10:13.157|location=Midlands, UK|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=26300|creationdate=2010-09-13 11:11:31.247|displayname=Rich|downvotes=0|id=151213|lastaccessdate=2013-04-01 20:30:17.923|location=|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;This was previously empty, better write a few words.&lt;/p&gt;
+|accountid=33973|creationdate=2010-01-16 13:11:50.85|displayname=zz1433|downvotes=0|id=141957|lastaccessdate=2016-10-11 14:26:08.02|location=|reputation=101|upvotes=0|views=13|
+    aboutme=|accountid=30118|creationdate=2009-08-20 08:56:26.243|displayname=Per Noalt|downvotes=0|id=134229|lastaccessdate=2019-08-02 14:25:05.133|location=Sweden|reputation=101|upvotes=1|views=3|
+    aboutme=|accountid=175600|creationdate=2010-11-25 20:53:49.983|displayname=Martin|downvotes=0|id=153888|lastaccessdate=2018-09-24 09:55:43.577|location=|reputation=151|upvotes=2|views=52|
+    aboutme=&lt;p&gt;Full-stack Developer at Cigent Technology, Inc.&lt;/p&gt;
+|accountid=31148|creationdate=2009-08-01 02:39:48.053|displayname=David Glass|downvotes=0|id=147295|lastaccessdate=2025-02-12 20:15:28.703|location=Cape Coral, FL|reputation=101|upvotes=2|views=14|
+    aboutme=&lt;p&gt;Worked at some game companies and social game startups, working on a new web startup currently.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://ddaniels.net/portfolio" rel="nofollow"&gt;Personal Website&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=34674|creationdate=2009-06-29 19:30:05.653|displayname=Dougnukem|downvotes=0|id=130152|lastaccessdate=2020-10-15 17:50:44.693|location=Austin, TX|reputation=141|upvotes=4|views=8|
+    aboutme=|accountid=147392|creationdate=2010-06-30 09:24:18.407|displayname=user148421|downvotes=0|id=148421|lastaccessdate=2010-06-30 09:39:23.597|location=|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;&lt;b&gt;DISCLAIMER&lt;/b&gt;: I have no idea what I am talking about.&lt;/p&gt;
+|accountid=8983|creationdate=2009-06-27 00:00:00|displayname=Paolo Bergantino|downvotes=99|id=16417|lastaccessdate=2021-09-07 22:24:08.563|location=Kennewick, WA|reputation=6490|upvotes=118|views=611|
+    aboutme=|accountid=86716|creationdate=2010-05-23 13:31:01.55|displayname=Jerry Liu|downvotes=0|id=147371|lastaccessdate=2015-04-20 21:16:33.467|location=|reputation=131|upvotes=0|views=4|

@@ -1,0 +1,49 @@
+Dataset: U_vs_U_R_pairduprows_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 20616.1 ms
+  Heap growth   : 839380528 B
+  RSS growth    : 844177408 B
+
+=== VERIFIER COST ===
+  CPU time      : 27074.7 ms
+  Heap growth   : 511336560 B
+  RSS growth    : 503996416 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419200008 B
+  Per-round breakdown:
+    Round 0: src→ver 419200008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 268447
+  False negatives : 26477
+  False positives : 43075
+  Negative predictive value       : 91.0%
+  Specificity          : 86.2%
+
+  Differing rows (294924)
+    aboutme=|accountid=28533110|creationdate=2023-05-16 04:11:28.06|displayname=Mohsin Raza Rza|downvotes=0|id=1366302|lastaccessdate=2023-05-16 04:11:28.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34230324|creationdate=2024-10-21 20:27:04.65|displayname=Janis Vavere|downvotes=0|id=1620763|lastaccessdate=2024-10-21 20:27:04.65|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9769371|creationdate=2019-11-06 09:43:33.927|displayname=chiara|downvotes=0|id=644931|lastaccessdate=2019-11-06 09:43:33.927|location=Belgio|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=305314|creationdate=2021-07-26 21:35:52.187|displayname=DevinClark|downvotes=0|id=1041067|lastaccessdate=2021-07-26 21:35:52.187|location=Norman, OK, United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19316972|creationdate=2020-10-04 16:29:42.74|displayname=confusedallthetime|downvotes=0|id=861252|lastaccessdate=2020-10-19 16:51:03.93|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29118873|creationdate=2023-07-29 18:55:46.057|displayname=Waznov079|downvotes=0|id=1394892|lastaccessdate=2024-09-27 15:53:47.67|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;python developer from Hamburg.&lt;/p&gt;
+&lt;p&gt;Using mostly python to do stuff.&lt;/p&gt;
+|accountid=3802946|creationdate=2019-02-08 10:17:46.763|displayname=muthan|downvotes=0|id=471857|lastaccessdate=2021-02-01 14:00:25.463|location=Hamburg, Germany|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=43861502|creationdate=2025-09-10 05:45:40.64|displayname=Deepthi|downvotes=0|id=1807870|lastaccessdate=2025-09-10 07:20:19.72|location=|reputation=1|upvotes=0|views=66|
+    aboutme=|accountid=42050371|creationdate=2025-05-18 13:32:50.067|displayname=red pcs|downvotes=0|id=1749802|lastaccessdate=2025-05-18 13:32:50.067|location=|reputation=1|upvotes=0|views=7|
+    aboutme=|accountid=12360298|creationdate=2019-12-17 20:00:21.013|displayname=Upendra Sahu|downvotes=0|id=670524|lastaccessdate=2020-01-16 17:45:01.85|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45689612|creationdate=2026-02-22 13:21:26.653|displayname=Sheha Dana|downvotes=0|id=1878604|lastaccessdate=2026-02-23 03:01:54.41|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23112844|creationdate=2024-06-10 10:51:32.957|displayname=Martyn Double|downvotes=0|id=1525465|lastaccessdate=2024-06-10 10:51:32.957|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1463975|creationdate=2025-01-07 18:33:22.7|displayname=justjulian|downvotes=0|id=1673392|lastaccessdate=2025-01-07 18:33:22.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39543079|creationdate=2025-01-23 10:46:47.493|displayname=Ben114|downvotes=0|id=1684315|lastaccessdate=2025-01-23 10:46:47.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20818380|creationdate=2021-02-26 14:09:23.307|displayname=yidaoqi|downvotes=0|id=949621|lastaccessdate=2021-02-26 14:24:42.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27180499|creationdate=2022-12-07 16:44:39.91|displayname=JuveGeek|downvotes=0|id=1296956|lastaccessdate=2022-12-07 16:44:39.91|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24222727|creationdate=2022-02-11 05:45:20.95|displayname=user1145041|downvotes=0|id=1145041|lastaccessdate=2022-02-12 06:14:36.51|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15880817|creationdate=2019-09-23 04:31:22.627|displayname=Heena Lanjewar|downvotes=0|id=614992|lastaccessdate=2019-09-23 04:31:22.627|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=41521418|creationdate=2025-04-21 07:33:44.273|displayname=سعید شیخ حسینی|downvotes=0|id=1736721|lastaccessdate=2025-04-21 07:49:13.927|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18539788|creationdate=2020-06-04 04:47:17.413|displayname=Ma- Latif|downvotes=0|id=786088|lastaccessdate=2020-06-04 04:47:17.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23370264|creationdate=2021-11-17 18:46:33.12|displayname=Haziq Ismail|downvotes=0|id=1101988|lastaccessdate=2021-11-17 18:46:33.12|location=|reputation=1|upvotes=0|views=0|

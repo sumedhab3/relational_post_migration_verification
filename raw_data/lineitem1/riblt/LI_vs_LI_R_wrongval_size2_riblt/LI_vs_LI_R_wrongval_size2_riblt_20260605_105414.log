@@ -1,0 +1,56 @@
+Dataset: LI_vs_LI_R_wrongval_size2 [RIBLT chunkSize=17500 maxSymbols=700000]
+
+=== SOURCE COST ===
+  CPU time      : 101618 ms
+  Heap growth   : 3005398848 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 101928 ms
+  Heap growth   : 3030682208 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 10
+  Total bytes   : 65922532 B
+  Per-round breakdown:
+    Round 0: src→ver 6598407 B, ver→src 1 B
+    Round 1: src→ver 6597344 B, ver→src 1 B
+    Round 2: src→ver 6596111 B, ver→src 1 B
+    Round 3: src→ver 6594597 B, ver→src 1 B
+    Round 4: src→ver 6592912 B, ver→src 1 B
+    Round 5: src→ver 6591411 B, ver→src 1 B
+    Round 6: src→ver 6590046 B, ver→src 1 B
+    Round 7: src→ver 6588569 B, ver→src 1 B
+    Round 8: src→ver 6587212 B, ver→src 1 B
+    Round 9: src→ver 6585914 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 120026
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (120026)
+    l_comment=blithely ironic, ironic ideas: even, sp|l_commitdate=1995-05-26|l_discount=0.03|l_extendedprice=26874.55|l_linenumber=1|l_linestatus=F|l_orderkey=1134241|l_partkey=59455|l_quantity=19.00|l_receiptdate=1995-03-29|l_returnflag=R|l_shipdate=1995-03-28|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=6971|l_tax=0.03|
+    l_comment=ronic pinto beans boost caref|l_commitdate=1997-06-11|l_discount=0.08|l_extendedprice=28286.64|l_linenumber=1|l_linestatus=O|l_orderkey=1786692|l_partkey=190481|l_quantity=18.00|l_receiptdate=1997-05-22|l_returnflag=N|l_shipdate=1997-04-26|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=482|l_tax=0.01|
+    l_comment=dolites are slyly regular requests. stealth|l_commitdate=1993-02-06|l_discount=0.10|l_extendedprice=30002.40|l_linenumber=2|l_linestatus=F|l_orderkey=2567813|l_partkey=7204|l_quantity=27.00|l_receiptdate=1992-12-23|l_returnflag=A|l_shipdate=1992-12-13|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=2205|l_tax=0.08|
+    l_comment=s. careful|l_commitdate=1996-10-16|l_discount=0.02|l_extendedprice=5577.68|l_linenumber=1|l_linestatus=O|l_orderkey=2465859|l_partkey=69425|l_quantity=4.00|l_receiptdate=1996-08-14|l_returnflag=N|l_shipdate=1996-08-10|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=4438|l_tax=0.03|
+    l_comment=uctions above the b|l_commitdate=1995-02-27|l_discount=0.03|l_extendedprice=83465.80|l_linenumber=2|l_linestatus=F|l_orderkey=5251940|l_partkey=43953|l_quantity=44.00|l_receiptdate=1995-03-30|l_returnflag=R|l_shipdate=1995-03-26|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=3954|l_tax=0.03|
+    l_comment=counts use.|l_commitdate=1998-08-08|l_discount=0.06|l_extendedprice=35315.56|l_linenumber=5|l_linestatus=O|l_orderkey=5098597|l_partkey=87274|l_quantity=28.00|l_receiptdate=1998-09-14|l_returnflag=N|l_shipdate=1998-09-07|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=2291|l_tax=0.06|
+    l_comment=le furious pinto beans. bold, regular theod|l_commitdate=1995-06-14|l_discount=0.03|l_extendedprice=67472.00|l_linenumber=1|l_linestatus=F|l_orderkey=5671588|l_partkey=8441|l_quantity=50.00|l_receiptdate=1995-05-11|l_returnflag=R|l_shipdate=1995-05-02|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=3442|l_tax=0.08|
+    l_comment=ly final foxes. |l_commitdate=1998-09-16|l_discount=0.09|l_extendedprice=1674.60|l_linenumber=3|l_linestatus=O|l_orderkey=1035941|l_partkey=174600|l_quantity=1.00|l_receiptdate=1998-11-24|l_returnflag=N|l_shipdate=1998-10-26|l_shipinstruct=NONE                     |l_shipmode=RAIL      |l_suppkey=9635|l_tax=0.01|
+    l_comment=are quickly across the blithely |l_commitdate=1997-03-30|l_discount=0.03|l_extendedprice=47751.98|l_linenumber=2|l_linestatus=O|l_orderkey=3862308|l_partkey=124622|l_quantity=29.00|l_receiptdate=1997-03-18|l_returnflag=N|l_shipdate=1997-03-01|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=2159|l_tax=0.03|
+    l_comment=slyly. slyly express ideas wake |l_commitdate=1994-07-10|l_discount=0.08|l_extendedprice=44815.14|l_linenumber=7|l_linestatus=F|l_orderkey=5987715|l_partkey=84227|l_quantity=37.00|l_receiptdate=1994-06-10|l_returnflag=R|l_shipdate=1994-05-22|l_shipinstruct=COLLECT COD              |l_shipmode=MAIL      |l_suppkey=4228|l_tax=0.06|
+    l_comment=its do cajole. carefully |l_commitdate=1994-11-09|l_discount=0.10|l_extendedprice=26788.56|l_linenumber=2|l_linestatus=F|l_orderkey=3359364|l_partkey=20196|l_quantity=24.00|l_receiptdate=1994-10-16|l_returnflag=R|l_shipdate=1994-09-30|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=2699|l_tax=0.02|
+    l_comment=ress requests. furiously special packages|l_commitdate=1992-05-17|l_discount=0.06|l_extendedprice=5225.32|l_linenumber=7|l_linestatus=F|l_orderkey=1719942|l_partkey=67339|l_quantity=4.00|l_receiptdate=1992-06-05|l_returnflag=A|l_shipdate=1992-05-26|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=2352|l_tax=0.01|
+    l_comment= furiously above |l_commitdate=1994-03-22|l_discount=0.05|l_extendedprice=66664.08|l_linenumber=1|l_linestatus=F|l_orderkey=5416099|l_partkey=166785|l_quantity=36.00|l_receiptdate=1994-04-22|l_returnflag=A|l_shipdate=1994-04-01|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=MAIL      |l_suppkey=9302|l_tax=0.07|
+    l_comment=t the slyly unusual foxes. foxe|l_commitdate=1995-08-21|l_discount=0.02|l_extendedprice=72181.45|l_linenumber=3|l_linestatus=O|l_orderkey=2643906|l_partkey=194856|l_quantity=37.00|l_receiptdate=1995-08-18|l_returnflag=N|l_shipdate=1995-08-05|l_shipinstruct=COLLECT COD              |l_shipmode=MAIL      |l_suppkey=4857|l_tax=0.06|
+    l_comment=e fluffily unusual deposits|l_commitdate=1997-01-24|l_discount=0.10|l_extendedprice=45435.56|l_linenumber=5|l_linestatus=O|l_orderkey=1511494|l_partkey=92344|l_quantity=34.00|l_receiptdate=1997-03-01|l_returnflag=N|l_shipdate=1997-02-26|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=7363|l_tax=0.05|
+    l_comment=lent foxes|l_commitdate=1992-06-27|l_discount=0.10|l_extendedprice=66261.62|l_linenumber=4|l_linestatus=F|l_orderkey=4931201|l_partkey=68472|l_quantity=46.00|l_receiptdate=1992-04-25|l_returnflag=R|l_shipdate=1992-04-12|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=5991|l_tax=0.07|
+    l_comment=e special, final accounts.|l_commitdate=1997-01-13|l_discount=0.03|l_extendedprice=46741.53|l_linenumber=4|l_linestatus=O|l_orderkey=3278916|l_partkey=104412|l_quantity=33.00|l_receiptdate=1997-03-15|l_returnflag=N|l_shipdate=1997-03-11|l_shipinstruct=NONE                     |l_shipmode=AIR       |l_suppkey=1943|l_tax=0.03|
+    l_comment=ily regular instructions |l_commitdate=1994-01-05|l_discount=0.09|l_extendedprice=4231.29|l_linenumber=7|l_linestatus=F|l_orderkey=1900036|l_partkey=72438|l_quantity=3.00|l_receiptdate=1994-01-23|l_returnflag=R|l_shipdate=1994-01-09|l_shipinstruct=COLLECT COD              |l_shipmode=MAIL      |l_suppkey=2439|l_tax=0.01|
+    l_comment=ly express accounts. express asymptot|l_commitdate=1994-12-20|l_discount=0.10|l_extendedprice=59998.72|l_linenumber=1|l_linestatus=F|l_orderkey=102018|l_partkey=76328|l_quantity=46.00|l_receiptdate=1995-02-16|l_returnflag=R|l_shipdate=1995-01-24|l_shipinstruct=ERROR!                   |l_shipmode=REG AIR   |l_suppkey=6329|l_tax=0.08|
+    l_comment=s-- even dependencies doze caref|l_commitdate=1994-05-06|l_discount=0.00|l_extendedprice=75106.38|l_linenumber=2|l_linestatus=F|l_orderkey=5683972|l_partkey=185661|l_quantity=43.00|l_receiptdate=1994-06-09|l_returnflag=R|l_shipdate=1994-06-02|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=698|l_tax=0.06|
+    l_comment=carefully after|l_commitdate=1994-07-24|l_discount=0.06|l_extendedprice=76149.72|l_linenumber=2|l_linestatus=F|l_orderkey=5624870|l_partkey=155948|l_quantity=38.00|l_receiptdate=1994-07-27|l_returnflag=A|l_shipdate=1994-06-29|l_shipinstruct=NONE                     |l_shipmode=AIR       |l_suppkey=979|l_tax=0.02|

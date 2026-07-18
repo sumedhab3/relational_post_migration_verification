@@ -270,7 +270,7 @@ int main(int argc, char* argv[]) {
     // ── Bloom filter runs ─────────────────────────────────────────────────────
     // Two-round protocol: source sends BF, verifier finds verifier-only diffs
     // and replies with its own BF; source sends source-only keys in round 2.
-    // bitsPerEntry=10 / numHashes=7 → ~0.32% false-positive rate per lookup.
+    // bitsPerEntry=12 / numHashes=8 → ~0.31% false-positive rate per lookup.
     // False positives suppress true diffs, so expect some FN at high d.
 
     if (run("bloom")) for (const auto& ds : datasets) {
@@ -282,7 +282,7 @@ int main(int argc, char* argv[]) {
         BenchmarkResult r = harness.run(bloomSrc, bloomVer, ds);
 
         Logger bloomLogger(ds.name + "_bloom", "bloom");
-        bloomLogger.log("Dataset: " + ds.name + " [Bloom bitsPerEntry=10 numHashes=7]");
+        bloomLogger.log("Dataset: " + ds.name + " [Bloom bitsPerEntry=12 numHashes=8]");
         bloomLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives

@@ -1,0 +1,27 @@
+Dataset: U_vs_U_R_pairduprows_size4 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 13123.2 ms
+  Heap growth   : 768574304 B
+  RSS growth    : 764014592 B
+
+=== VERIFIER COST ===
+  CPU time      : 15606.1 ms
+  Heap growth   : 906486000 B
+  RSS growth    : 906403840 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 5410780 B
+  Per-round breakdown:
+    Round 0: src→ver 2459445 B, ver→src 2951331 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 311522
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

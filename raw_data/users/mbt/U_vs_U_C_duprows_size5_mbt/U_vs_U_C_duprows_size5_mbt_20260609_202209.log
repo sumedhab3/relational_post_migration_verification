@@ -1,0 +1,60 @@
+Dataset: U_vs_U_C_duprows_size5 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15950 ms
+  Heap growth   : 1312676992 B
+  RSS growth    : 1257512960 B
+
+=== VERIFIER COST ===
+  CPU time      : 19171.5 ms
+  Heap growth   : 1172086208 B
+  RSS growth    : 1176551424 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 471381434 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 512144 B
+    Round 1: src→ver 468772138 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=&lt;p&gt;Life is rarely pure and never trivial.&lt;/p&gt;
+|accountid=15767203|creationdate=2019-10-20 03:03:57.37|displayname=itabline|downvotes=0|id=634110|lastaccessdate=2021-12-25 13:31:21.997|location=Paris|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=13909412|creationdate=2019-11-18 14:59:49.707|displayname=danc.940|downvotes=0|id=652373|lastaccessdate=2023-03-08 12:55:17.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=14371268|creationdate=2019-10-06 10:22:29.593|displayname=Oriol|downvotes=0|id=623985|lastaccessdate=2020-12-20 08:41:00.3|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16059232|creationdate=2019-06-02 17:42:28.527|displayname=Gaming Official|downvotes=0|id=544642|lastaccessdate=2019-06-02 17:42:28.527|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7721379|creationdate=2019-04-19 08:30:57.85|displayname=Alex F.|downvotes=0|id=517604|lastaccessdate=2019-11-19 10:53:25.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Are you looking for &lt;a href="https://www.punnamada.com/" rel="nofollow noreferrer"&gt;kerala resorts&lt;/a&gt;a houseboat service? We are the most famous houseboat services in Kerala. Houseboats are the best way to explore the beauty of the Kerala backwaters. We are conducting the houseboat rides through the lake &amp;lt; a href="https://www.punnamada.com/house-boats-kerala.html"&gt;Kerala backwater houseboatsand canals. We have different types of houseboats with single bedroom to five bedrooms.&lt;/p&gt;
+|accountid=15613378|creationdate=2019-03-27 05:57:24.527|displayname=Anu Priya|downvotes=0|id=502012|lastaccessdate=2019-03-27 05:57:24.527|location=Kerala, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;DevRel @ Circle&lt;/p&gt;
+&lt;p&gt;I also run a &lt;a href="http://www.placona.co.uk" rel="nofollow noreferrer"&gt;technical blog&lt;/a&gt; where I mainly talk about diverse technologies and these &amp;quot;geekalicious&amp;quot; stuff we all love.&lt;/p&gt;
+&lt;a href="http://stackoverflow.com/users/279395/marcos-placona"&gt;
+&lt;img src="https://stackoverflow.com/users/flair/279395.png" width="208" height="58" alt="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+|accountid=104520|creationdate=2010-03-28 00:08:30.327|displayname=Marcos Placona|downvotes=0|id=145316|lastaccessdate=2024-05-22 12:54:21.907|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Work experience in Java, GWT, C and Cordys.&lt;/p&gt;
+|accountid=11186549|creationdate=2019-03-22 08:15:11.657|displayname=srijita kushwaha|downvotes=0|id=499182|lastaccessdate=2019-03-22 08:15:11.657|location=India|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15216522|creationdate=2019-04-07 12:39:20.247|displayname=RavenZIP|downvotes=0|id=509952|lastaccessdate=2019-04-07 12:39:20.247|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=219684|creationdate=2011-01-12 22:19:52.557|displayname=OrangeDog|downvotes=60|id=155659|lastaccessdate=2026-03-07 19:49:53.25|location=Cambridge, UK|reputation=4553|upvotes=896|views=638|
+    aboutme=|accountid=4555640|creationdate=2014-06-07 11:01:25.87|displayname=Zamis Gurrela|downvotes=0|id=261720|lastaccessdate=2014-06-07 11:01:25.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Currently working on: &lt;a href="https://github.com/mozilla-tw/Rocket" rel="nofollow noreferrer"&gt;https://github.com/mozilla-tw/Rocket&lt;/a&gt;&lt;/p&gt;
+|accountid=4407551|creationdate=2018-02-27 07:14:17.257|displayname=Teng-pao Yu|downvotes=0|id=383540|lastaccessdate=2022-03-30 03:29:08.69|location=Taipei, Taiwan|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;Masajes Eroticos Barcelona.pro es un centro de masajes tántricos y orientales donde se ofrecen servicios relax sin sexo. Contamos con expertas masajistas con amplios conocimiento en el mundo del &lt;a href="http://masajeseroticosbarcelona.pro" rel="nofollow"&gt;Tantra Barcelona&lt;/a&gt; para la empresa &lt;a href="http://www.emasajesbarcelona.com" rel="nofollow" title="masajes eroticos barcelona"&gt;eMasajesBarcelona&lt;/a&gt;. Todos nuestros servicios son de alta calidad y están enfocados a la relajación y disfrute de los clientes. No encontrarás mejor centro de masajes que toda la ciudad contal que eMasajes&lt;/p&gt;
+|accountid=4703290|creationdate=2014-07-04 18:17:23.97|displayname=masajeseroticos|downvotes=0|id=263245|lastaccessdate=2014-07-04 18:17:23.97|location=Barcelona, Spain|reputation=1|upvotes=0|views=39|
+    aboutme=|accountid=133443|creationdate=2015-09-14 11:40:09.7|displayname=Renato K. Araujo|downvotes=0|id=305396|lastaccessdate=2015-09-14 11:40:09.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16489430|creationdate=2019-08-11 11:23:12.493|displayname=Arthur|downvotes=0|id=588198|lastaccessdate=2019-08-13 04:17:56.703|location=Porto Alegre, RS, Brazil|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2382951|creationdate=2013-04-02 07:04:47.73|displayname=RbG|downvotes=0|id=217721|lastaccessdate=2019-06-17 11:10:10.413|location=Kolkata, India|reputation=101|upvotes=0|views=13|
+    aboutme=|accountid=3598762|creationdate=2013-12-04 21:34:10.89|displayname=user3002625|downvotes=0|id=243691|lastaccessdate=2013-12-04 22:09:33.63|location=|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;A worker with a hobby of coding&lt;/p&gt;
+|accountid=15413432|creationdate=2019-02-26 13:26:26.407|displayname=Lyu JH|downvotes=0|id=483772|lastaccessdate=2019-05-06 05:34:09.08|location=Taiwan|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am running my own taxi and cabs business at Detroit. Detroit Metro Taxi Service is a big name at Detroit airport.&lt;/p&gt;
+|accountid=7377671|creationdate=2015-11-28 16:36:02.713|displayname=Sofia Alissa|downvotes=0|id=310332|lastaccessdate=2015-11-28 16:53:07.7|location=Detroit, MI|reputation=1|upvotes=0|views=8|
+    aboutme=|accountid=15818430|creationdate=2019-04-26 01:03:02.773|displayname=Serika|downvotes=0|id=521589|lastaccessdate=2019-04-26 01:03:02.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2834354|creationdate=2013-05-31 01:06:24.253|displayname=cuish|downvotes=0|id=223953|lastaccessdate=2013-05-31 01:06:24.253|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_badcase_size5 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 3609.68 ms
+  Heap growth   : 266751088 B
+  RSS growth    : 255139840 B
+
+=== VERIFIER COST ===
+  CPU time      : 3514.84 ms
+  Heap growth   : 303246288 B
+  RSS growth    : 306544640 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 31845916 B
+  Per-round breakdown:
+    Round 0: src→ver 2515778 B, ver→src 2515778 B
+    Round 1: src→ver 26814360 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

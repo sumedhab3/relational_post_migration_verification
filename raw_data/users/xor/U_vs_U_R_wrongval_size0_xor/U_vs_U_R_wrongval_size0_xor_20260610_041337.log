@@ -1,0 +1,70 @@
+Dataset: U_vs_U_R_wrongval_size0 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12365.1 ms
+  Heap growth   : 766506048 B
+  RSS growth    : 768274432 B
+
+=== VERIFIER COST ===
+  CPU time      : 12253 ms
+  Heap growth   : 765555200 B
+  RSS growth    : 753045504 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 4077462 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 43884 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 322
+  False negatives : 0
+  False positives : 4
+  Negative predictive value       : 100.0%
+  Specificity          : 98.8%
+
+  Differing rows (322)
+    aboutme=&lt;p&gt;Android Programmer @ Amex&lt;/p&gt;
+|accountid=1059|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=1406|lastaccessdate=2024-08-15 17:25:13.303|location=Montreal, Canada|reputation=123|upvotes=3|views=40|
+    aboutme=&lt;p&gt;It all started with programmable calculators and a seat at the back of the classroom.&lt;/p&gt;
+&lt;p&gt;I have worked as a computer software engineer several years in my native France, several years in Spain and again several years in UK where I now live, in an eclectic array of businesses where I have seen the good and the bad mixing up with the ugly without tampering my love for the international language of logic...&lt;/p&gt;
+|accountid=225603|creationdate=2011-07-29 10:45:19.457|displayname=blah blah blah|downvotes=0|id=166710|lastaccessdate=2025-07-21 08:48:20.393|location=London, United Kingdom|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Self appointed Internationalization Specialist, author of &lt;a href="http://www.apptranslator.com" rel="nofollow noreferrer"&gt;appTranslator&lt;/a&gt;, which was once a great tool to translate the UI of your programs. No longer since I never took the necessary time to keep it up with recent frameworks...&lt;/p&gt;
+
+&lt;p&gt;Currently managing a great team that develops and operates &lt;a href="http://www.talk2m.com" rel="nofollow noreferrer"&gt;Talk2M&lt;/a&gt;: One of the largest OpenVPN setup worldwide (Yes sir!)&lt;/p&gt;
+|accountid=7193|creationdate=2009-11-11 09:17:41.733|displayname=blah blah blah|downvotes=0|id=138782|lastaccessdate=2021-01-08 08:44:39.923|location=Belgium|reputation=101|upvotes=9|views=11|
+    aboutme=Long-time developer, from assembly language and C to Pascal and Java, to Ruby, databases, internet work, and so on. Worked for many startups over the years.|accountid=49903|creationdate=2012-02-28 06:48:08.157|displayname=blah blah blah|downvotes=0|id=179771|lastaccessdate=2012-02-28 06:48:08.157|location=San Francisco, CA|reputation=141|upvotes=0|views=51|
+    aboutme=|accountid=1315174|creationdate=2012-03-11 12:17:34.99|displayname=blah blah blah|downvotes=0|id=181006|lastaccessdate=2012-03-11 16:10:57.16|location=|reputation=1|upvotes=0|views=25|
+    aboutme=|accountid=1381192|creationdate=2012-04-05 01:16:08.053|displayname=blah blah blah|downvotes=0|id=182820|lastaccessdate=2012-04-05 01:16:08.053|location=|reputation=1|upvotes=0|views=26|
+    aboutme=&lt;p&gt;&lt;a href="http://www.linkedin.com/in/mmihaljevic" rel="nofollow"&gt;http://www.linkedin.com/in/mmihaljevic&lt;/a&gt;&lt;/p&gt;
+|accountid=210238|creationdate=2012-07-20 10:27:00.353|displayname=blah blah blah|downvotes=0|id=191177|lastaccessdate=2012-09-09 09:16:09.707|location=Zagreb, Croatia|reputation=229|upvotes=0|views=32|
+    aboutme=|accountid=2534715|creationdate=2013-03-25 17:27:07.663|displayname=blah blah blah|downvotes=0|id=216788|lastaccessdate=2013-04-09 21:23:39.637|location=|reputation=1|upvotes=0|views=95|
+    aboutme=&lt;p&gt;Prior open source work:&lt;br /&gt;
+&lt;a href="http://www.gpxcreator.com" rel="nofollow"&gt;www.gpxcreator.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Click &lt;a href="http://stackoverflow.com/users/912935/the111?tab=profile"&gt;here&lt;/a&gt; to learn about recursion!&lt;/p&gt;
+|accountid=543740|creationdate=2012-11-28 20:23:48.027|displayname=blah blah blah|downvotes=0|id=203218|lastaccessdate=2021-04-13 15:48:19.22|location=Bay Area, CA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=965308|creationdate=2013-07-16 02:17:54.307|displayname=blah blah blah|downvotes=1|id=228322|lastaccessdate=2021-01-07 10:26:12.12|location=Bangkok, Thailand|reputation=100|upvotes=35|views=2|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=blah blah blah|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=3145563|creationdate=2013-08-07 09:32:44.763|displayname=blah blah blah|downvotes=0|id=230681|lastaccessdate=2023-09-08 06:23:39.54|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5647551|creationdate=2015-04-25 14:33:58.3|displayname=blah blah blah|downvotes=0|id=289615|lastaccessdate=2015-08-23 15:12:10.757|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=391160|creationdate=2014-01-12 15:49:34.6|displayname=blah blah blah|downvotes=1|id=247733|lastaccessdate=2025-03-18 10:39:51.32|location=|reputation=121|upvotes=0|views=54|
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=blah blah blah|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=7623237|creationdate=2016-04-27 11:26:37.97|displayname=blah blah blah|downvotes=0|id=325631|lastaccessdate=2016-04-27 11:26:37.97|location=|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=blah blah blah|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=5390917|creationdate=2015-01-01 22:28:02.953|displayname=blah blah blah|downvotes=0|id=279044|lastaccessdate=2015-01-02 18:42:30.277|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=9777650|creationdate=2016-12-04 03:55:43.597|displayname=blah blah blah|downvotes=0|id=345456|lastaccessdate=2019-12-03 03:27:32.983|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1355118|creationdate=2014-02-27 15:16:44.183|displayname=blah blah blah|downvotes=0|id=253820|lastaccessdate=2014-02-27 15:16:44.183|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7229118|creationdate=2017-05-18 09:27:11.703|displayname=blah blah blah|downvotes=0|id=359217|lastaccessdate=2017-05-18 09:27:11.703|location=|reputation=1|upvotes=0|views=0|

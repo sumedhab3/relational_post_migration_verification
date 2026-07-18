@@ -1,0 +1,68 @@
+Dataset: U_vs_U_C_wrongval_size0
+
+=== SOURCE COST ===
+  CPU time      : 14285.5 ms
+  Heap growth   : 736482720 B
+  RSS growth    : 741150720 B
+
+=== VERIFIER COST ===
+  CPU time      : 14793.4 ms
+  Heap growth   : 701863616 B
+  RSS growth    : 749469696 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19744408 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1308 B
+    Round 1: src→ver 67632 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;Developer for a leading eCommerce platform software company. Tools/frameworks of interest include Adobe AEM, Spring Framework, JPA, REST, JMS, Lucene/SOLR, Maven, and Git.&lt;/p&gt;
+|accountid=611|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=799|lastaccessdate=2020-08-19 15:10:20.11|location=Vancouver, Canada|reputation=101|upvotes=0|views=9|
+    aboutme=PHP developer|accountid=609|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=796|lastaccessdate=2017-09-06 13:29:28.463|location=Des Moines, IA|reputation=101|upvotes=1|views=2|
+    aboutme=&lt;p&gt;ruby makes me happy&lt;/p&gt;
+|accountid=600|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=781|lastaccessdate=2019-07-13 18:26:08.433|location=United States|reputation=539|upvotes=5|views=41|
+    aboutme=&lt;p&gt;Senior developer at &lt;a href="http://www.pwc.com/" rel="nofollow noreferrer"&gt;PwC&lt;/a&gt; using .NET, C#, SQL Server, Angular, React, Typescript.&lt;/p&gt;
+|accountid=597|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=775|lastaccessdate=2016-05-12 03:22:24.823|location=Orlando, FL|reputation=101|upvotes=3|views=11|
+    aboutme=&lt;p&gt;I'm a software developer at charity: water. I love Python, Django, and jQuery.&lt;/p&gt;
+|accountid=590|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=763|lastaccessdate=2019-10-30 15:08:55.893|location=United States|reputation=151|upvotes=24|views=43|
+    aboutme=|accountid=584|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=752|lastaccessdate=2019-10-30 13:13:01.88|location=Detroit, MI, United States|reputation=101|upvotes=0|views=16|
+    aboutme=&lt;p&gt;Coding for fun and profit...mostly fun.&lt;/p&gt;
+|accountid=575|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=2|id=741|lastaccessdate=2026-04-10 18:31:13.687|location=Seattle, WA|reputation=100|upvotes=31|views=49|
+    aboutme=|accountid=573|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=739|lastaccessdate=2018-07-09 19:01:12.313|location=United States|reputation=101|upvotes=2|views=4|
+    aboutme=&lt;p&gt;Former Software Developer / Current Teacher&lt;/p&gt;
+|accountid=572|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=738|lastaccessdate=2010-10-07 15:08:30.32|location=Madison, WI|reputation=101|upvotes=0|views=24|
+    aboutme=I write code for a living and also as a hobby, when I get the chance.  At work I write Java almost exclusively, with a little perl and a smidgin of python thrown in.  Away from work I maintain a couple of small open source projects, written in C for UNIX-like platforms.|accountid=571|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=737|lastaccessdate=2020-08-12 00:34:12.41|location=Atlanta, GA|reputation=101|upvotes=1|views=35|
+    aboutme=&lt;p&gt;I am a web application developer (currently using ASP.NET Core, SQL Server, and PostgreSQL).&lt;/p&gt;
+|accountid=565|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=731|lastaccessdate=2024-09-17 15:54:31.883|location=Roseville, CA|reputation=101|upvotes=28|views=59|
+    aboutme=&lt;p&gt;MBA Duke University, 2011&lt;br /&gt;
+Strategy and Finance (Investment)&lt;br /&gt;
+&lt;br /&gt;
+MS Johns Hopkins University, 2007&lt;br /&gt;
+Computer Science&lt;br /&gt;
+&lt;br /&gt;
+BS Rose-Hulman Institute of Technology, 2003&lt;br /&gt;
+Computer Science and Mathematics&lt;br /&gt;&lt;/p&gt;
+|accountid=559|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=725|lastaccessdate=2021-01-03 15:42:20.343|location=Philadelphia, PA|reputation=111|upvotes=1|views=73|
+    aboutme=|accountid=554|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=719|lastaccessdate=2022-12-12 13:34:07.967|location=Tallinn, Estonia|reputation=101|upvotes=0|views=43|
+    aboutme=i suck&#x0d;
+&#x0d;
+|accountid=553|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=718|lastaccessdate=2019-11-13 10:56:03.99|location=Philippines|reputation=101|upvotes=1|views=68|
+    aboutme=Not much to say...|accountid=545|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=708|lastaccessdate=2017-09-14 04:16:30.853|location=Newcastle, Australia|reputation=177|upvotes=14|views=69|
+    aboutme=I am a programmer|accountid=534|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=692|lastaccessdate=2020-02-27 16:00:30.487|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=.NET Developer, mainly WPF and ASP.NET MVC.|accountid=533|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=691|lastaccessdate=2021-11-12 06:21:00.397|location=Adelaide, South Australia, Australia|reputation=101|upvotes=0|views=34|
+    aboutme=Oh gawd, I never fill these out|accountid=528|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=1|id=685|lastaccessdate=2021-01-15 22:08:41.88|location=Earth, TX|reputation=239|upvotes=10|views=34|
+    aboutme=&lt;p&gt;I started out as a professional developer using Delphi and Oracle in a Win32 client-server environment for a manufacturing company.  I worked for five years in consulting, implementing solutions for dozens of clients and using many disparate technologies.  Since then, I've worked for and with the non-profit industry, building applications that help them move their missions forward.  My bread-and-butter is VB.NET and C# against a SQL Server back-end using a SOA architecture.  But I can and will use whatever tool gets the job done, and I've had fun doing so with Angular, jQuery, ASP.NET, PHP, and even my own homemade frameworks to deliver solutions against that platform.&lt;/p&gt;
+|accountid=518|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=672|lastaccessdate=2025-04-02 15:01:35.017|location=South Carolina|reputation=417|upvotes=8|views=109|
+    aboutme=&lt;p&gt;&lt;img src="http://media.podcast.askdifferent.net/tracking/profile.gif" alt=""&gt;&lt;/p&gt;
+|accountid=508|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=56|id=658|lastaccessdate=2020-02-04 07:07:54.47|location=|reputation=38015|upvotes=971|views=3796|
+    aboutme=&lt;p&gt;Technology and software development leader, focused on SaaS software and web development.&lt;/p&gt;
+|accountid=506|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=655|lastaccessdate=2010-11-09 13:21:40.77|location=Bowmanville, ON, Canada|reputation=101|upvotes=1|views=15|

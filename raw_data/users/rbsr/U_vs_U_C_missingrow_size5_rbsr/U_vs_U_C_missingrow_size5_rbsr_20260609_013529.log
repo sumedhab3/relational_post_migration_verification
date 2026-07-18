@@ -1,0 +1,289 @@
+Dataset: U_vs_U_C_missingrow_size5 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 16160.1 ms
+  Heap growth   : 1401366160 B
+  RSS growth    : 1301016576 B
+
+=== VERIFIER COST ===
+  CPU time      : 12786.3 ms
+  Heap growth   : 2018575952 B
+  RSS growth    : 1297260544 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 1090629552 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 6977 B
+    Round 1: src→ver 6980 B, ver→src 149688 B
+    Round 2: src→ver 143288 B, ver→src 2564046 B
+    Round 3: src→ver 2419503 B, ver→src 41525596 B
+    Round 4: src→ver 31737170 B, ver→src 540691757 B
+    Round 5: src→ver 334955317 B, ver→src 127275279 B
+    Round 6: src→ver 9153914 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=
+
+
+
+
+
+
+
+
+
+
+
+&lt;p&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;/p&gt;
+|accountid=436435|creationdate=2013-11-25 06:04:23.757|displayname=Casper|downvotes=0|id=242756|lastaccessdate=2024-12-17 08:40:29.447|location=Finland|reputation=101|upvotes=8|views=0|
+    aboutme=
+
+
+&lt;i&gt;&lt;b&gt;Hello&lt;/b&gt;&lt;/i&gt;
+ 
+
+
+|accountid=1373820|creationdate=2012-04-29 17:24:27.893|displayname=Dev M|downvotes=0|id=206419|lastaccessdate=2025-12-11 14:43:06.587|location=|reputation=101|upvotes=0|views=4|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;a href="https://stackexchange.com/users/flair/1224532.png?theme=dark" title="hjpotter92&amp;#39;s profile link"&gt;&lt;img src="https://stackexchange.com/users/flair/1224532.png?theme=dark" alt="Profile link" title="hjpotter92&amp;#39;s profile link"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;teh twitters be horrific!!! #SOreadytohelp&lt;/p&gt;
+|accountid=1224532|creationdate=2013-02-18 04:32:08.633|displayname=hjpotter92|downvotes=482|id=212576|lastaccessdate=2026-04-20 17:33:24.903|location=India|reputation=5585|upvotes=1399|views=686|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;I like to keep an air of mystery about me.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;.  &lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Copy &amp;amp; Paste for bad questions&lt;/em&gt;&lt;/p&gt;
+
+&lt;pre&gt;&lt;code&gt;Welcome to Stack Overflow! Please see [How to Ask](http://stackoverflow.com/help/how-to-ask) and [Minimal, Complete, and Verifiable example](http://stackoverflow.com/help/mcve).
+&lt;/code&gt;&lt;/pre&gt;
+|accountid=2300313|creationdate=2016-02-08 18:09:26.07|displayname=radoh|downvotes=0|id=315923|lastaccessdate=2024-05-06 13:17:38.27|location=|reputation=101|upvotes=10|views=0|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;You have your way. I have my way. As for the right way, the correct way, and the only way, it does not exist.&lt;br&gt;
+  -Nietzsche&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=297929|creationdate=2017-01-23 20:58:46.66|displayname=Dan|downvotes=2|id=349683|lastaccessdate=2025-02-14 13:02:48.317|location=|reputation=99|upvotes=3|views=1|
+    aboutme=
+
+&lt;h1&gt;Pronouns: She/Her/Hers (but I don't mind they/them -- don't stress out!)&lt;/h1&gt;
+
+&lt;p&gt;&lt;strong&gt;I approve of using indicated pronouns; I disapprove of SE (1) firing a Jewish Moderator right before high holidays with no notice and (2) slandering her as a bigot in newspapers.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;I just am trying to make it easier to document our organization-specific applications for JAWS users (a screen-reader), MAGic users (a screen magnifier), and Dragon Command Users (often mobility impaired users).   Most of our end-users are keyboard-only. &lt;/p&gt;
+
+&lt;p&gt;We're normally stuck in Microsoft Office, but we are expanding to some DAISY Digital Audio Book format (See &lt;a href="http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html" rel="nofollow noreferrer"&gt;http://www.daisy.org/z3986/structure/SG-DAISY3/part2-major.html&lt;/a&gt;)&lt;/p&gt;
+
+&lt;p&gt;My goal is to simplify the documentation process by improving our templates, creating macros,  and automating anything possible!&lt;/p&gt;
+
+&lt;p&gt;Thank you.&lt;/p&gt;
+
+&lt;p&gt;(Oh, and I'm a HUGE fan of &lt;strong&gt;Wildbow's &lt;a href="https://parahumans.wordpress.com/" rel="nofollow noreferrer"&gt;Worm&lt;/a&gt;/&lt;a href="https://www.parahumans.net/about/" rel="nofollow noreferrer"&gt;Ward&lt;/a&gt;&lt;/strong&gt; webserials , but none of my friends in real life are into it.   The "&lt;a href="http://www.doofmedia.com/weve-got-ward/" rel="nofollow noreferrer"&gt;We've Got Ward&lt;/a&gt;" podcast helps, though.  )&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;I'm working on my "podcast empire" -- as of today (May 7, 2019), things are still being migrated &amp;amp; set up, but 2 major portions coming into being are 1) &lt;strong&gt;Alphabetical April&lt;/strong&gt; (5 minute writing snippets) and 2) &lt;strong&gt;Pact&lt;/strong&gt; (by wildbow) &lt;em&gt;Liveread&lt;/em&gt; and &lt;em&gt;Audiobook&lt;/em&gt;.   The Liveread is Tuesdays/Thursdays, 8PM EDST on &lt;strong&gt;&lt;a href="http://mixlr.com/write-o-rama" rel="nofollow noreferrer"&gt;http://mixlr.com/write-o-rama&lt;/a&gt;&lt;/strong&gt; (archived on the showreel on Mixlr, but also distributed (soon) as a regular podcast.  The Edited Audiobook will be a few weeks delayed behind that, but also a podcast.  &lt;/p&gt;
+
+&lt;p&gt;Update as of Oct 1 -- Depression strikes again -- no updates, only one episode of ABC April is out. Sorry.&lt;br&gt;
+&lt;em&gt;Update Oct 24: And apparently I lost my URL -- depression = missing renewal deadlines. sigh.&lt;/em&gt;&lt;/p&gt;
+|accountid=15319645|creationdate=2019-02-21 18:38:21.55|displayname=April  Salutes Monica C.|downvotes=33|id=480776|lastaccessdate=2020-06-19 13:02:31.983|location=Baltimore, MD, USA|reputation=3062|upvotes=813|views=566|
+    aboutme=
+
+&lt;h2&gt;// me in 10 seconds&lt;/h2&gt;
+
+&lt;p&gt;Hello. I'm Alec. I'm a Swiss IT student living in Switzerland with a passion for technology and Internet companies. I currently work at the School of Engineering and Architecture of Fribourg.&lt;/p&gt;
+
+&lt;h2&gt;// my favourite quote&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;A clever person solves a problem. A wise person avoids it.&lt;/p&gt;
+  
+  &lt;p&gt;-- Albert Einstein&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2&gt;// my preferences&lt;/h2&gt;
+
+&lt;pre&gt;&lt;code&gt;{
+    "ide": "IntelliJ",
+    "os": "OSX",
+    "text_editor": "vim",
+    "versionning": "git",
+    "what_i_am_currently_learning": "Meteor",
+    "phone": "Pixel 2 XL",
+    "favorite_language": "Javascript"
+}
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Don't do &lt;a href="http://www.theverge.com/tldr/2016/5/4/11593084/dont-get-busted-copying-code-from-stack-overflow" rel="nofollow noreferrer"&gt;that&lt;/a&gt;.&lt;/p&gt;
+|accountid=5690861|creationdate=2016-10-07 12:51:16.93|displayname=Alec von Barnekow|downvotes=0|id=341632|lastaccessdate=2018-10-29 14:20:31.903|location=Switzerland|reputation=101|upvotes=1|views=0|
+    aboutme=
+
+&lt;h2&gt;Other Links&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Stack Exchange is now openly publishing the &lt;a href="http://meta.stackexchange.com/questions/177269/please-upload-dmca-takedowns-to-the-chilling-effects-clearinghouse"&gt;DMCA Notices&lt;/a&gt; they receive on &lt;a href="https://www.chillingeffects.org" rel="nofollow noreferrer"&gt;Chilling Effects&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://blog.stackoverflow.com/2010/01/stack-overflow-where-we-hate-fun/"&gt;We Hate Fun&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://www.w3fools.com/" rel="nofollow noreferrer"&gt;W3Fools - A W3Schools Intervention&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;XKCD&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="http://xkcd.com/1244/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/six_words.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1316/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/inexplicable.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1319/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/automation.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=1953742|creationdate=2013-07-08 15:40:58.437|displayname=DanteTheEgregore|downvotes=15|id=227680|lastaccessdate=2023-06-02 14:33:41.787|location=Missouri, United States|reputation=1727|upvotes=227|views=198|
+    aboutme=
+
+&lt;h3&gt;Hello there, I'm Harry.&lt;/h3&gt;
+
+&lt;p&gt;I'm interested in software development of the coding kind (particularly for Unix/Linux systems), and I (try to) write code/scripts in C++, Swift3, Bash and occasionally Java in my spare time.&lt;/p&gt;
+
+&lt;p&gt;Presently, I'm trying to find time to learn the languages I know in greater detail.&lt;/p&gt;
+
+&lt;p&gt;I'm active on &lt;a href="http://apple.stackexchange.com"&gt;Ask Different&lt;/a&gt;, &lt;a href="http://unix.stackexchange.com"&gt;Unix &amp;amp; Linux&lt;/a&gt;, &lt;a href="http://lifehacks.stackexchange.com"&gt;Lifehacks&lt;/a&gt; and occasionally &lt;a href="http://stackoverflow.com"&gt;Stack Overflow&lt;/a&gt; where I try to render my insight on their relevant topics.&lt;/p&gt;
+
+&lt;p&gt;I love tinkering around with code, my computer (so far it's been through twelve full disk wipes and so many OS resets I've lost count) and photography.&lt;/p&gt;
+
+&lt;p&gt;Social recluse much I am.&lt;/p&gt;
+
+&lt;p&gt;If you need to contact me for various reasons, feel free to approach me in chat.&lt;/p&gt;
+
+&lt;p&gt;Thanks for stopping by!&lt;br&gt;&lt;/p&gt;
+
+&lt;p&gt;Here's my Flair&lt;sup&gt;TM&lt;/sup&gt;:&lt;br&gt;
+&lt;img src="http://stackexchange.com/users/flair/5474758.png" alt="6"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;sub&gt;(If anyone wonders, my avatar is from /System/Library/CoreServices/CoreTypes.bundle/Contents/Resources/ConnectToIcon.icns)&lt;/sub&gt;&lt;/p&gt;
+|accountid=5474758|creationdate=2015-12-27 08:08:35.857|displayname=perhapsmaybeharry|downvotes=1|id=312482|lastaccessdate=2025-11-06 10:55:43.987|location=Singapore|reputation=319|upvotes=6|views=64|
+    aboutme=
+
+&lt;hr&gt;
+|accountid=8318177|creationdate=2017-04-20 14:47:31.923|displayname=stevefestl|downvotes=0|id=357348|lastaccessdate=2019-06-02 08:43:09.84|location=Null Island|reputation=173|upvotes=11|views=38|
+    aboutme=
+        alert("hello world");
+    
+|accountid=1252922|creationdate=2013-06-05 10:15:28.747|displayname=eric_zyh|downvotes=0|id=224472|lastaccessdate=2013-06-05 10:15:28.747|location=cn|reputation=1|upvotes=0|views=0|
+    aboutme=
+  &lt;a href="http://stackoverflow.com/users/1538553/ved-prakash"&gt;
+    profile of Saurabh Jain at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers http://stackoverflow.com/users/flair/1538553.png
+  &lt;/a&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Sr. Software Engineer (Information Technology)&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Technologies&lt;/b&gt; - Spring, Spring Boot, Hibernate, Angular, Ruby ON Rails, Android&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Certifications&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;SnowPro Core Certification in Snowflake&lt;/li&gt;
+  &lt;li&gt;Sun Certified Java Programmer (SCJP)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;Experience&lt;/b&gt; - 17 years&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;"Far better is it to dare mighty things, to win glorious triumphs, even though checkered by failure... than to rank with those poor spirits who neither enjoy nor suffer much, because they live in a gray twilight that knows not victory nor defeat."&lt;/i&gt;&lt;/p&gt;
+|accountid=1672317|creationdate=2012-12-01 12:38:33.363|displayname=Saurabh Jain|downvotes=0|id=203419|lastaccessdate=2021-12-29 09:04:06.883|location=|reputation=101|upvotes=1|views=17|
+    aboutme=
+  &lt;a href="https://twitter.com/ruanchaves93" rel="nofollow noreferrer"&gt;&lt;img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Twitter.png" width="50" /&gt;&lt;/a&gt;
+  &lt;a href="https://www.linkedin.com/in/ruanchaves" rel="nofollow noreferrer"&gt;&lt;img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/LinkedIN.png" width="50" /&gt;&lt;/a&gt;
+  &lt;a href="https://github.com/ruanchaves" rel="nofollow noreferrer"&gt;&lt;img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Black/Github_black.png" width="50" /&gt;&lt;/a&gt;
+  &lt;a href="https://ruanchaves.medium.com/" rel="nofollow noreferrer"&gt;&lt;img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Medium.png" width="50" /&gt;&lt;/a&gt;
+  &lt;a href="https://www.youtube.com/@ruanchaves393" rel="nofollow noreferrer"&gt;&lt;img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Youtube.png" width="50" /&gt;&lt;/a&gt;
+&lt;/p&gt;
+|accountid=6281429|creationdate=2018-04-21 10:41:45.967|displayname=Ruan|downvotes=0|id=388932|lastaccessdate=2025-03-28 05:08:00.093|location=Europe|reputation=101|upvotes=0|views=0|
+    aboutme=
+  &lt;a href="https://www.paypal.me/joelpurrade" rel="nofollow noreferrer"&gt;&lt;kbd&gt; Donate with Paypal&lt;/kbd&gt;&lt;/a&gt;
+  &lt;a href="https://joelpurra.com/donate/" rel="nofollow noreferrer"&gt;&lt;kbd&gt; Custom support&lt;/kbd&gt;&lt;/a&gt;
+&lt;/p&gt;
+&lt;h1&gt;The ace up your sleeve&lt;/h1&gt;
+&lt;p&gt;I do &lt;a href="https://joelpurra.com/" rel="nofollow noreferrer"&gt;remote freelance software development consulting&lt;/a&gt;. Adding new features, refactoring old systems, building entire greenfield projects/MVPs from scratch. Primarily short-term contracts (up to 3 months with option to extend), part-time (up to 32 hours per week), only working remotely. Subcontracting accepted.&lt;/p&gt;
+|accountid=539810|creationdate=2012-02-12 07:57:05.13|displayname=Joel Purra|downvotes=1|id=178714|lastaccessdate=2025-04-15 17:19:30.133|location=Remote (worldwide)|reputation=100|upvotes=17|views=7|
+    aboutme=
+  I am Bozh
+
+|accountid=2679301|creationdate=2013-05-17 15:05:59.363|displayname=user2320677|downvotes=0|id=222629|lastaccessdate=2016-03-29 10:03:02.223|location=|reputation=9|upvotes=0|views=68|
+    aboutme=
+&lt;a href="http://stackexchange.com/users/2458537/kishan-kp"&gt;&lt;img src="http://stackexchange.com/users/flair/2458537.png" width="208" height="58" alt="profile for Kishan_KP on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for Kishan_KP on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" /&gt;&lt;/a&gt;
+
+
+&lt;br/&gt;
+
+
+|accountid=2458537|creationdate=2013-04-03 14:30:53.143|displayname=Kishan_KP|downvotes=0|id=217940|lastaccessdate=2014-04-15 10:24:53.243|location=|reputation=101|upvotes=0|views=2|
+    aboutme=
+&lt;a href="https://uk.linkedin.com/in/mstnorris" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt;&amp;nbsp;|
+&lt;a href="https://twitter.com/mstnorris" rel="nofollow noreferrer"&gt;Twitter&lt;/a&gt;&amp;nbsp;|
+&lt;a href="https://github.com/mstnorris" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;
+|accountid=534753|creationdate=2013-12-16 23:31:06.637|displayname=Michael|downvotes=0|id=245025|lastaccessdate=2023-07-07 20:30:21.233|location=Haywards Heath, United Kingdom|reputation=101|upvotes=1|views=1|
+    aboutme=
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Top 1%&lt;/strong&gt; &lt;img src="https://cdn.sstatic.net/Sites/stackoverflow/img/favicon.ico?v=4f32ecc8f43d" alt="StackOverflow" /&gt; for &lt;code&gt;html&lt;/code&gt; &lt;code&gt;css&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;
+11/ 5/2021 | 15,000 Reputation
+10/20/2021 | 100th Bronze Badge
+ 3/10/2021 | 10th Gold Badge
+ 3/16/2019 | 50th Silver Badge
+ 6/10/2016 | 10,000 Reputation
+12/13/2014 | Silver Badge for CSS
+11/23/2014 | Bronze Badge for d3.js
+ 8/20/2014 | Silver Badge for HTML
+ 8/14/2014 | Electorate
+ 4/12/2014 | First "Guru" badge awarded
+11/21/2013 | Bronze Badge for JavaScript 
+ 3/ 1/2013 | Fanatic
+12/24/2011 | Bronze Badge for HTML and CSS
+&lt;/pre&gt;
+|accountid=247863|creationdate=2011-10-03 15:21:36.277|displayname=Wex|downvotes=0|id=170222|lastaccessdate=2022-02-18 16:24:32.613|location=Los Angeles, CA|reputation=227|upvotes=13|views=74|
+    aboutme=
+&lt;blockquote&gt;
+&lt;p&gt;“When a measure becomes a target, it ceases to be a good measure.”&lt;br /&gt;
+&lt;sub&gt;— Charles Goodhart&lt;/sub&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+
+
+
+
+
+
+
+
+|accountid=1528364|creationdate=2014-12-16 10:15:29.153|displayname=cassiomolin|downvotes=35|id=278120|lastaccessdate=2026-03-04 16:43:44.283|location=Dublin, Ireland|reputation=100|upvotes=140|views=31|
+    aboutme=
+&lt;br /&gt;
+Full Stack Developer and Architect with over 20 years of experience in designing, building and testing distributed enterprise applications.
+&lt;p&gt;&lt;strong&gt;Achievements &amp;amp; Groups:&lt;/strong&gt; Microsoft p&amp;amp;p champion, Member of Enterprise Library &amp;amp; Unity Advisory Boards, Microsoft Certified Professional.&lt;/p&gt;
+|accountid=39719|creationdate=2009-08-06 12:25:38.693|displayname=Randy Levy|downvotes=10|id=133156|lastaccessdate=2024-09-04 17:18:22.203|location=Toronto, Canada|reputation=140|upvotes=200|views=51|
+    aboutme=
+&lt;br/&gt;
+&lt;b&gt;Web Developer.&lt;/b&gt;
+
+&lt;br/&gt;
+&lt;br/&gt;
+&lt;a href="http://stackoverflow.com/users/2072267/naveen-programmer"&gt;
+&lt;img src="http://stackoverflow.com/users/flair/2072267.png?theme=dark" width="208" height="58" alt="profile for Naveen Programmer at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="profile for Naveen Programmer at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+
+|accountid=2366708|creationdate=2013-03-05 08:22:47.63|displayname=Naveen Programmer|downvotes=0|id=214285|lastaccessdate=2015-06-27 02:12:33.157|location=Udupi|reputation=101|upvotes=0|views=5|

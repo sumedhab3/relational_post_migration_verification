@@ -1,0 +1,76 @@
+Dataset: U_vs_U_C_wrongval_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22535.1 ms
+  Heap growth   : 8652393184 B
+  RSS growth    : 8103378944 B
+
+=== VERIFIER COST ===
+  CPU time      : 31542.5 ms
+  Heap growth   : 6430438528 B
+  RSS growth    : 6406770688 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1880164102 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 3935093 B
+    Round 2: src→ver 142623982 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=&lt;p&gt;Software Engineer works on JavaScript mostly&lt;/p&gt;
+|accountid=5100044|creationdate=2015-05-26 04:23:42.59|displayname=blah blah blah|downvotes=0|id=294296|lastaccessdate=2016-04-04 11:40:20.43|location=Kochi, Kerala, India|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Junior Ruby Developer&lt;/p&gt;
+|accountid=8278220|creationdate=2018-12-13 19:32:58.903|displayname=blah blah blah|downvotes=0|id=437705|lastaccessdate=2018-12-13 19:32:58.903|location=Ulyanovsk, Ульяновская область, Россия|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a Computer Science student. My main interests are &lt;strong&gt;Algorithms&lt;/strong&gt;, &lt;strong&gt;Language Design&lt;/strong&gt;, &lt;strong&gt;Artificial Intelligence&lt;/strong&gt;. I am very keen on &lt;strong&gt;Functional Programming&lt;/strong&gt; also.&lt;/p&gt;
+|accountid=16281295|creationdate=2019-07-09 01:39:34.567|displayname=blah blah blah|downvotes=0|id=566842|lastaccessdate=2025-12-21 20:05:59.977|location=|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;pre&gt;
+Software Developer with expertise in following skills.
+Technical skills: 
+- Java, Scala, Groovy, Kotlin, Python
+- Spring Boot, JPA, Hibernate 
+- React, Angular, Typescript, Nodejs, HTML, CSS, Java Script, Bootstrap
+- Oracle, MySQL, MSSQL, PostgreSQL, MongoDB, Cassandra, H2, DynamoDB
+- Apache Kafka, ActiveMQ, RabbitMQ
+- Docker, Kubernetes, Istio, Helm
+- AWS, OpenShift, GCP, Azure
+- Gradle, Maven, Jenkins, TeamCity
+- Windows, Ubuntu
+&lt;/pre&gt;
+|accountid=6112194|creationdate=2018-11-05 15:38:26.86|displayname=blah blah blah|downvotes=0|id=411344|lastaccessdate=2024-06-07 12:19:17.473|location=Bengaluru, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=17025750|creationdate=2019-11-03 19:19:29.783|displayname=blah blah blah|downvotes=0|id=643192|lastaccessdate=2019-11-03 19:19:29.783|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I love computer programming, music and animals.&lt;/p&gt;
+|accountid=167704|creationdate=2011-05-22 04:56:18.787|displayname=blah blah blah|downvotes=0|id=162443|lastaccessdate=2020-03-26 07:22:51.69|location=|reputation=111|upvotes=4|views=56|
+    aboutme=|accountid=15440956|creationdate=2019-03-04 14:56:00.09|displayname=blah blah blah|downvotes=0|id=487550|lastaccessdate=2019-03-04 14:56:00.09|location=Bangalore, Karnataka, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1248139|creationdate=2013-07-31 02:28:56.657|displayname=blah blah blah|downvotes=0|id=229883|lastaccessdate=2019-08-16 12:01:07.597|location=India|reputation=101|upvotes=1|views=2|
+    aboutme=|accountid=16209199|creationdate=2019-06-26 14:23:16.353|displayname=blah blah blah|downvotes=0|id=559251|lastaccessdate=2019-06-26 14:23:16.353|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17312328|creationdate=2019-12-15 08:45:41.117|displayname=blah blah blah|downvotes=0|id=668953|lastaccessdate=2019-12-15 08:45:41.117|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Currently programming  : Java, Python, NodeJS, HTML, and JS.&lt;/p&gt;
+&lt;p&gt;Currently learning : Rust.&lt;/p&gt;
+|accountid=11808716|creationdate=2018-07-18 08:26:46.32|displayname=blah blah blah|downvotes=0|id=397214|lastaccessdate=2018-07-18 08:26:46.32|location=United Kingdom|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a &lt;code&gt;Web developer&lt;/code&gt; who loves to &lt;code&gt;design&lt;/code&gt; and craft beautiful digital products.
+I recently launched a time-lapse screen recording app called &lt;code&gt;lapse&lt;/code&gt;. I am also actively exploring solutions that are present in the apps that we use on daily basis.&lt;/p&gt;
+&lt;p&gt;If you think i am the right person for your job who always try to find an optimal solution to the problems in the digital products. Let's talk.&lt;/p&gt;
+|accountid=5355016|creationdate=2016-03-30 06:39:11.25|displayname=blah blah blah|downvotes=0|id=320370|lastaccessdate=2021-11-20 13:36:31.563|location=hyderabad|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Terrarium TV for PC Windows 7,8,8.1,10 is used to stream online Movies and TV shows with HD quality.
+You can enjoy the movies and TV shows on interesting apps like Terrarium TV for PC and Laptop.
+Download Terrarium TV for PC/Laptop on Windows OS 10/8.1/7/8/XP. Watch free movies &amp;amp; TV shows of Terrarium Television on Desktop Computers using this post.
+&lt;a href="https://iterrariumtvapk.com/" rel="nofollow noreferrer"&gt;https://iterrariumtvapk.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=12546878|creationdate=2017-12-22 06:13:58.21|displayname=blah blah blah|downvotes=0|id=378171|lastaccessdate=2017-12-22 06:13:58.21|location=New York, NY, United States|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=14373769|creationdate=2018-12-18 23:26:10.117|displayname=blah blah blah|downvotes=0|id=441415|lastaccessdate=2019-03-26 09:18:15.263|location=Torremolinos, Torremolinos, España|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15536150|creationdate=2019-03-15 11:40:18.023|displayname=blah blah blah|downvotes=0|id=495008|lastaccessdate=2022-01-12 14:02:50.86|location=Portugal|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15950597|creationdate=2019-05-16 12:58:47.28|displayname=blah blah blah|downvotes=0|id=533991|lastaccessdate=2019-05-20 12:37:09.257|location=|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;&lt;strong&gt;Colour Jazz @ &lt;a href="http://colour-science.org/" rel="nofollow"&gt;http://colour-science.org/&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+|accountid=893910|creationdate=2015-07-26 04:49:18.75|displayname=blah blah blah|downvotes=0|id=300088|lastaccessdate=2021-05-07 09:19:06.327|location=New Zealand|reputation=101|upvotes=9|views=0|
+    aboutme=|accountid=11718742|creationdate=2019-05-04 05:27:03.787|displayname=blah blah blah|downvotes=0|id=526284|lastaccessdate=2019-05-04 05:27:03.787|location=Indore, Madhya Pradesh, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15881494|creationdate=2019-05-08 15:06:41.523|displayname=blah blah blah|downvotes=0|id=528880|lastaccessdate=2019-05-08 15:06:41.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4471264|creationdate=2019-02-11 14:35:21.23|displayname=blah blah blah|downvotes=0|id=473621|lastaccessdate=2019-02-14 16:39:05.207|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=493629|creationdate=2014-08-25 12:24:35.37|displayname=blah blah blah|downvotes=0|id=269303|lastaccessdate=2023-02-27 15:49:40.907|location=Jyvaskyla, Finland|reputation=101|upvotes=0|views=0|

@@ -1,0 +1,52 @@
+Dataset: TR_vs_TR_R_missingrow_size4 [RIBLT chunkSize=50000 maxSymbols=2000000]
+
+=== SOURCE COST ===
+  CPU time      : 5724.07 ms
+  Heap growth   : 380778896 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 5192.54 ms
+  Heap growth   : 346345728 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 15649336 B
+  Per-round breakdown:
+    Round 0: src→ver 800005 B, ver→src 1 B
+    Round 1: src→ver 800005 B, ver→src 1 B
+    Round 2: src→ver 800005 B, ver→src 1 B
+    Round 3: src→ver 800005 B, ver→src 1 B
+    Round 4: src→ver 800005 B, ver→src 1341741 B
+    Round 5: src→ver 10307566 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 167717
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (167717)
+    average_rating=8.9|num_votes=95|tconst=tt36494944|
+    average_rating=7.2|num_votes=8|tconst=tt0843566|
+    average_rating=7.0|num_votes=30|tconst=tt1256221|
+    average_rating=8.2|num_votes=73|tconst=tt0071656|
+    average_rating=8.1|num_votes=135|tconst=tt3160254|
+    average_rating=4.6|num_votes=7|tconst=tt6835376|
+    average_rating=6.7|num_votes=20|tconst=tt0924454|
+    average_rating=7.5|num_votes=19|tconst=tt14356370|
+    average_rating=8.6|num_votes=5|tconst=tt39848809|
+    average_rating=6.6|num_votes=77|tconst=tt0056492|
+    average_rating=5.4|num_votes=131|tconst=tt15416070|
+    average_rating=7.2|num_votes=28|tconst=tt1858303|
+    average_rating=7.2|num_votes=16|tconst=tt12095776|
+    average_rating=3.0|num_votes=5|tconst=tt36357478|
+    average_rating=6.0|num_votes=33|tconst=tt1643274|
+    average_rating=5.7|num_votes=1642|tconst=tt1156067|
+    average_rating=6.9|num_votes=9|tconst=tt5174976|
+    average_rating=7.3|num_votes=51|tconst=tt36951892|
+    average_rating=7.8|num_votes=17|tconst=tt30876148|
+    average_rating=8.5|num_votes=78|tconst=tt3543414|
+    average_rating=8.8|num_votes=12|tconst=tt11553456|

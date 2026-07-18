@@ -1,0 +1,109 @@
+Dataset: U_vs_U_C_trunc_size0 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 13202.2 ms
+  Heap growth   : 791533856 B
+  RSS growth    : 779902976 B
+
+=== VERIFIER COST ===
+  CPU time      : 13038.1 ms
+  Heap growth   : 797333088 B
+  RSS growth    : 784379904 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 5694686 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 8305 B
+    Round 1: src→ver 6252 B, ver→src 115667 B
+    Round 2: src→ver 49705 B, ver→src 943816 B
+    Round 3: src→ver 106653 B, ver→src 1824461 B
+    Round 4: src→ver 128542 B, ver→src 2148159 B
+    Round 5: src→ver 363089 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 304
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (304)
+    aboutme=&lt;p&gt;
+Personal &lt;em&gt;Achievables&lt;/em&gt;:&lt;br/&gt;
+&lt;img src="https://lh5.ggpht.com/_PYC7cIbOc4Y/SZCc3f7vjGI/AAAAAAAAAdA/JFY6kxnF4tU/s800/Macro%2520Monger%5B1%5D.png" alt="Gold:Macro Monger"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh3.ggpht.com/_PYC7cIbOc4Y/SZCc3UBlX7I/AAAAAAAAAdI/GiQdpCXsmCM/s800/Paper%2520Jockey%5B1%5D.gif" alt="Silver:Paper Jockey"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCc3TxShhI/AAAAAAAAAc4/e4eDNtfC2ts/s800/Clbutic%2520Error%5B1%5D.gif" alt="Bronze:Clbutic Error"&gt;
+&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCcq9EYMfI/AAAAAAAAAcI/65G-aBySf6A/s800/Tape%2520Monkey%5B1%5D.gif" alt="Bronze:Tape Monkey"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Medical Note: I now have irreversible damage to my kidneys and liver after having used this site. &lt;/em&gt;&lt;/p&gt;
+|accountid=564|creationdate=2009-06-27 00:00:00|displayname=Keng|downvotes=10|id=730|lastaccessdate=2020-08-14 13:34:45.26|location=Parts Unknown|reputation=557|upvotes=29|views=104|
+    aboutme=&lt;p&gt;
+Personal &lt;em&gt;Achievables&lt;/em&gt;:&lt;br/&gt;
+&lt;img src="https://lh5.ggpht.com/_PYC7cIbOc4Y/SZCc3f7vjGI/AAAAAAAAAdA/JFY6kxnF4tU/s800/Macro%2520Monger%5B1%5D.png" alt="Gold:Macro Monger"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh3.ggpht.com/_PYC7cIbOc4Y/SZCc3UBlX7I/AAAAAAAAAdI/GiQdpCXsmCM/s800/Paper%2520Jockey%5B1%5D.gif" alt="Silver:Paper Jockey"&gt;&lt;hr/&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCc3TxShhI/AAAAAAAAAc4/e4eDNtfC2ts/s800/Clbutic%2520Error%5B1%5D.gif" alt="Bronze:Clbutic Error"&gt;
+&lt;img src="https://lh4.ggpht.com/_PYC7cIbOc4Y/SZCcq9EYMfI/AAAAAAAAAcI/65G-aBySf6A/s800/Tape%2520Monkey%5B1%5D.gif" alt="Bronze:Tape Monkey"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Medical Note: I now have irreversible damage to my kidneys and liver after having used this site. &lt;/em&gt;&lt;/p&gt;
+|accountid=564|creationdate=2009-06-27 00:00:00|displayname=Ken|downvotes=10|id=730|lastaccessdate=2020-08-14 13:34:45.26|location=Parts Unknown|reputation=557|upvotes=29|views=104|
+    aboutme=&lt;p&gt;"Part of the challenge of programming is looking at the building blocks provided to you and deciding how to assemble them to build something new. After all, if everything you wanted a program to do already existed ready-made, it wouldn't be called programming any more. It would be called shopping."&lt;br /&gt;-&lt;a href="http://blogs.msdn.com/oldnewthing/archive/2009/08/04/9856634.aspx" rel="nofollow noreferrer"&gt;Raymond Chen&lt;/a&gt;&lt;/p&gt;
+|accountid=246|creationdate=2009-06-27 00:00:00|displayname=McDowell|downvotes=41|id=304|lastaccessdate=2017-06-24 18:13:25.84|location=United Kingdom|reputation=1246|upvotes=303|views=241|
+    aboutme=&lt;p&gt;"Part of the challenge of programming is looking at the building blocks provided to you and deciding how to assemble them to build something new. After all, if everything you wanted a program to do already existed ready-made, it wouldn't be called programming any more. It would be called shopping."&lt;br /&gt;-&lt;a href="http://blogs.msdn.com/oldnewthing/archive/2009/08/04/9856634.aspx" rel="nofollow noreferrer"&gt;Raymond Chen&lt;/a&gt;&lt;/p&gt;
+|accountid=246|creationdate=2009-06-27 00:00:00|displayname=McD|downvotes=41|id=304|lastaccessdate=2017-06-24 18:13:25.84|location=United Kingdom|reputation=1246|upvotes=303|views=241|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=297|creationdate=2009-06-27 00:00:00|displayname=Dave Anderson|downvotes=0|id=371|lastaccessdate=2025-02-17 22:25:05.39|location=Sydney, Australia|reputation=101|upvotes=12|views=22|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=297|creationdate=2009-06-27 00:00:00|displayname=Dav|downvotes=0|id=371|lastaccessdate=2025-02-17 22:25:05.39|location=Sydney, Australia|reputation=101|upvotes=12|views=22|
+    aboutme=&lt;p&gt;&lt;em&gt;Bonum, Veritas, Pulcher, Techne.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Living. Loving. Forgiving. Never giving up...&lt;/em&gt;&lt;/p&gt;
+|accountid=58|creationdate=2009-06-27 00:00:00|displayname=Dillie-O|downvotes=1|id=71|lastaccessdate=2020-01-20 23:20:52.53|location=Fife Heights, WA|reputation=1647|upvotes=80|views=199|
+    aboutme=&lt;p&gt;&lt;em&gt;Bonum, Veritas, Pulcher, Techne.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Living. Loving. Forgiving. Never giving up...&lt;/em&gt;&lt;/p&gt;
+|accountid=58|creationdate=2009-06-27 00:00:00|displayname=Dil|downvotes=1|id=71|lastaccessdate=2020-01-20 23:20:52.53|location=Fife Heights, WA|reputation=1647|upvotes=80|views=199|
+    aboutme=&lt;p&gt;&lt;img src="http://media.podcast.askdifferent.net/tracking/profile.gif" alt=""&gt;&lt;/p&gt;
+|accountid=508|creationdate=2009-06-27 00:00:00|displayname=Kyle Cronin|downvotes=56|id=658|lastaccessdate=2020-02-04 07:07:54.47|location=|reputation=38015|upvotes=971|views=3796|
+    aboutme=&lt;p&gt;&lt;img src="http://media.podcast.askdifferent.net/tracking/profile.gif" alt=""&gt;&lt;/p&gt;
+|accountid=508|creationdate=2009-06-27 00:00:00|displayname=Kyl|downvotes=56|id=658|lastaccessdate=2020-02-04 07:07:54.47|location=|reputation=38015|upvotes=971|views=3796|
+    aboutme=&lt;p&gt;&lt;li&gt;Co-Founder, CTO of &lt;a href="https://mediocre.com" rel="nofollow noreferrer"&gt;mediocre.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Former Development Manager at &lt;a href="http://www.woot.com/" rel="nofollow noreferrer"&gt;woot.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Twitter &lt;a href="http://twitter.com/smiller/" rel="nofollow noreferrer"&gt;@smiller&lt;/a&gt;&lt;/li&gt;&lt;/p&gt;
+|accountid=200|creationdate=2009-06-27 00:00:00|displayname=Shawn Miller|downvotes=0|id=247|lastaccessdate=2018-11-28 06:25:13.72|location=Lake St. Louis, MO, United States|reputation=101|upvotes=1|views=39|
+    aboutme=&lt;p&gt;&lt;li&gt;Co-Founder, CTO of &lt;a href="https://mediocre.com" rel="nofollow noreferrer"&gt;mediocre.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Former Development Manager at &lt;a href="http://www.woot.com/" rel="nofollow noreferrer"&gt;woot.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Twitter &lt;a href="http://twitter.com/smiller/" rel="nofollow noreferrer"&gt;@smiller&lt;/a&gt;&lt;/li&gt;&lt;/p&gt;
+|accountid=200|creationdate=2009-06-27 00:00:00|displayname=Sha|downvotes=0|id=247|lastaccessdate=2018-11-28 06:25:13.72|location=Lake St. Louis, MO, United States|reputation=101|upvotes=1|views=39|
+    aboutme=&lt;p&gt;.NET developer enjoys technology and keeping up with software development&lt;/p&gt;
+|accountid=401|creationdate=2009-06-27 00:00:00|displayname=SitWalkStand|downvotes=0|id=509|lastaccessdate=2017-11-01 18:24:25.053|location=United States|reputation=101|upvotes=2|views=42|
+    aboutme=&lt;p&gt;.NET developer enjoys technology and keeping up with software development&lt;/p&gt;
+|accountid=401|creationdate=2009-06-27 00:00:00|displayname=Sit|downvotes=0|id=509|lastaccessdate=2017-11-01 18:24:25.053|location=United States|reputation=101|upvotes=2|views=42|
+    aboutme=&lt;p&gt;71-model developer / software architect working for &lt;a href="https://www.larvik.kommune.no/" rel="nofollow noreferrer"&gt;Larvik Kommune&lt;/a&gt;, living in &lt;a href="https://www.google.com/maps/place/Porsgrunn/@59.1149808,9.5965837,12z/data=!3m1!4b1!4m5!3m4!1s0x46472076f3199f79:0xe38f0629596769e1!8m2!3d59.1385567!4d9.6555147" rel="nofollow noreferrer"&gt;Porsgrunn, Telemark, Norway&lt;/a&gt;.&lt;/p&gt;
+|accountid=213|creationdate=2009-06-27 00:00:00|displayname=Lasse V. Karlsen|downvotes=4|id=267|lastaccessdate=2025-09-16 10:12:59.34|location=Porsgrunn, Norge|reputation=3963|upvotes=49|views=621|
+    aboutme=&lt;p&gt;71-model developer / software architect working for &lt;a href="https://www.larvik.kommune.no/" rel="nofollow noreferrer"&gt;Larvik Kommune&lt;/a&gt;, living in &lt;a href="https://www.google.com/maps/place/Porsgrunn/@59.1149808,9.5965837,12z/data=!3m1!4b1!4m5!3m4!1s0x46472076f3199f79:0xe38f0629596769e1!8m2!3d59.1385567!4d9.6555147" rel="nofollow noreferrer"&gt;Porsgrunn, Telemark, Norway&lt;/a&gt;.&lt;/p&gt;
+|accountid=213|creationdate=2009-06-27 00:00:00|displayname=Las|downvotes=4|id=267|lastaccessdate=2025-09-16 10:12:59.34|location=Porsgrunn, Norge|reputation=3963|upvotes=49|views=621|
+    aboutme=&lt;p&gt;A strange creature that enjoys web and desktop development, not to mention unhealthy amounts of Halo. One of those rare entities that enjoys both code and UI design.&lt;/p&gt;
+|accountid=384|creationdate=2009-06-27 00:00:00|displayname=Nidonocu|downvotes=0|id=483|lastaccessdate=2021-06-26 18:52:17.51|location=Stafford, United Kingdom|reputation=221|upvotes=9|views=85|
+    aboutme=&lt;p&gt;A strange creature that enjoys web and desktop development, not to mention unhealthy amounts of Halo. One of those rare entities that enjoys both code and UI design.&lt;/p&gt;
+|accountid=384|creationdate=2009-06-27 00:00:00|displayname=Nid|downvotes=0|id=483|lastaccessdate=2021-06-26 18:52:17.51|location=Stafford, United Kingdom|reputation=221|upvotes=9|views=85|
+    aboutme=&lt;p&gt;Advanced Software Engineer at Kroger Technology.&lt;/p&gt;
+&lt;p&gt;Co-Author of HTML, XHTML and CSS All-in-one Desk Reference for Dummies.&lt;/p&gt;
+&lt;p&gt;Graduated from IU with a Bachelors of Media Arts and Science and a Certificate in Applied Computer Science.&lt;/p&gt;
+&lt;p&gt;Tech Editor for Building Facebook Applications for Dummies and Building Websites All-in-one for Dummies 2nd Edition.&lt;/p&gt;
+&lt;p&gt;Creator and maintainer of the (long-since defunct) Status-bar Calculator Firefox and Chrome extensions.&lt;/p&gt;
+&lt;p&gt;Well over a decade of professional JS experience, three years professional Java E-Commerce experience, and four years professional experience with PHP.&lt;/p&gt;
+&lt;p&gt;Taught Server Side Programming with PHP and Mobile Applications Development at IUPUI.&lt;/p&gt;
+|accountid=47|creationdate=2009-06-27 00:00:00|displayname=cmcculloh|downvotes=0|id=58|lastaccessdate=2023-10-06 19:34:47.737|location=Indianapolis, IN|reputation=1388|upvotes=12|views=71|
+    aboutme=&lt;p&gt;Advanced Software Engineer at Kroger Technology.&lt;/p&gt;
+&lt;p&gt;Co-Author of HTML, XHTML and CSS All-in-one Desk Reference for Dummies.&lt;/p&gt;
+&lt;p&gt;Graduated from IU with a Bachelors of Media Arts and Science and a Certificate in Applied Computer Science.&lt;/p&gt;
+&lt;p&gt;Tech Editor for Building Facebook Applications for Dummies and Building Websites All-in-one for Dummies 2nd Edition.&lt;/p&gt;
+&lt;p&gt;Creator and maintainer of the (long-since defunct) Status-bar Calculator Firefox and Chrome extensions.&lt;/p&gt;
+&lt;p&gt;Well over a decade of professional JS experience, three years professional Java E-Commerce experience, and four years professional experience with PHP.&lt;/p&gt;
+&lt;p&gt;Taught Server Side Programming with PHP and Mobile Applications Development at IUPUI.&lt;/p&gt;
+|accountid=47|creationdate=2009-06-27 00:00:00|displayname=cmc|downvotes=0|id=58|lastaccessdate=2023-10-06 19:34:47.737|location=Indianapolis, IN|reputation=1388|upvotes=12|views=71|
+    aboutme=&lt;p&gt;Co-Founder of KeyPay - Simple, intuitive, cloud-based payroll system for small to medium Australian businesses&lt;/p&gt;
+|accountid=392|creationdate=2009-06-27 00:00:00|displayname=lomaxx|downvotes=0|id=493|lastaccessdate=2017-06-19 02:12:15.363|location=Australia|reputation=149|upvotes=4|views=16|

@@ -1,0 +1,64 @@
+Dataset: U_vs_U_C_trunc_size5 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15901.7 ms
+  Heap growth   : 1312688688 B
+  RSS growth    : 1263349760 B
+
+=== VERIFIER COST ===
+  CPU time      : 14328.5 ms
+  Heap growth   : 1089792752 B
+  RSS growth    : 1092632576 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 478878947 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 523928 B
+    Round 1: src→ver 476257867 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 950914
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (950914)
+    aboutme=&lt;p&gt;Life is rarely pure and never trivial.&lt;/p&gt;
+|accountid=15767203|creationdate=2019-10-20 03:03:57.37|displayname=itabline|downvotes=0|id=634110|lastaccessdate=2021-12-25 13:31:21.997|location=Paris|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16244192|creationdate=2019-07-02 14:19:43.093|displayname=SON|downvotes=0|id=562921|lastaccessdate=2019-09-08 20:46:19.263|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16550338|creationdate=2019-08-21 19:22:17.213|displayname=Jel|downvotes=0|id=594618|lastaccessdate=2019-08-21 19:22:17.213|location=Germany|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2196154|creationdate=2019-10-03 18:23:24.863|displayname=Sir|downvotes=0|id=622324|lastaccessdate=2019-10-03 18:59:05.85|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I love writing code and building systems.&lt;/p&gt;
+|accountid=2110612|creationdate=2019-11-07 18:06:34.233|displayname=jid|downvotes=0|id=645887|lastaccessdate=2020-07-03 13:19:24.397|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=11545446|creationdate=2017-08-13 23:48:37.283|displayname=Chu|downvotes=0|id=367995|lastaccessdate=2017-08-13 23:48:37.283|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11736712|creationdate=2019-04-11 05:56:08.487|displayname=har|downvotes=0|id=512417|lastaccessdate=2019-04-11 05:56:08.487|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13909412|creationdate=2019-11-18 14:59:49.707|displayname=danc.940|downvotes=0|id=652373|lastaccessdate=2023-03-08 12:55:17.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=14371268|creationdate=2019-10-06 10:22:29.593|displayname=Oriol|downvotes=0|id=623985|lastaccessdate=2020-12-20 08:41:00.3|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1467738|creationdate=2012-10-08 13:34:47.993|displayname=e.p|downvotes=0|id=197851|lastaccessdate=2016-06-28 09:21:19.607|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15504826|creationdate=2019-03-11 13:39:45.953|displayname=Mat|downvotes=0|id=491863|lastaccessdate=2019-11-05 12:40:25.62|location=Poznań, Polska|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16059232|creationdate=2019-06-02 17:42:28.527|displayname=Gaming Official|downvotes=0|id=544642|lastaccessdate=2019-06-02 17:42:28.527|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=470176|creationdate=2014-03-19 17:03:50.25|displayname=Mad|downvotes=0|id=255829|lastaccessdate=2019-07-26 21:09:30.087|location=|reputation=41|upvotes=1|views=55|
+    aboutme=|accountid=6387682|creationdate=2019-04-01 11:24:34.06|displayname=bza|downvotes=0|id=505592|lastaccessdate=2021-09-06 08:02:16.783|location=Leiden, Netherlands|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://meta.stackexchange.com/questions/333965/firing-mods-and-forced-relicensing-is-stack-exchange-still-interested-in-cooper?noredirect=1&amp;amp;lq=1"&gt;Firing mods and forced relicensing: is Stack Exchange still interested in cooperating with the community?&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://meta.stackexchange.com/questions/336024/how-can-we-put-pressure-on-stack-exchange-inc-without-damaging-the-community#comment1110223_336024"&gt;How can we put pressure on Stack Exchange Inc. without damaging the community?&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://meta.stackexchange.com/questions/336526/stack-overflow-is-doing-me-ongoing-harm-its-time-to-fix-it"&gt;Stack Overflow is doing me ongoing harm; it&amp;#39;s time to fix it!&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://bit.ly/2YD6Gb7" rel="nofollow noreferrer"&gt;Please help in saving StackOverflow!&lt;/a&gt;&lt;/p&gt;
+|accountid=1370050|creationdate=2013-06-06 20:05:49.793|displayname=Dav|downvotes=93|id=224667|lastaccessdate=2023-05-19 05:16:11.017|location=|reputation=6904|upvotes=454|views=718|
+    aboutme=&lt;p&gt;Interested in Text analysis.&lt;/p&gt;
+|accountid=14192317|creationdate=2020-01-12 20:41:31.09|displayname=hki|downvotes=0|id=684489|lastaccessdate=2021-11-14 09:01:31.15|location=NY, USA|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=14758410|creationdate=2018-11-15 15:33:01.837|displayname=fuz|downvotes=0|id=417504|lastaccessdate=2018-12-26 04:21:49.68|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15222677|creationdate=2019-01-29 14:43:46.793|displayname=Kin|downvotes=0|id=465340|lastaccessdate=2019-03-29 12:51:59.057|location=Guwahati, Assam, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7721379|creationdate=2019-04-19 08:30:57.85|displayname=Alex F.|downvotes=0|id=517604|lastaccessdate=2019-11-19 10:53:25.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Are you looking for &lt;a href="https://www.punnamada.com/" rel="nofollow noreferrer"&gt;kerala resorts&lt;/a&gt;a houseboat service? We are the most famous houseboat services in Kerala. Houseboats are the best way to explore the beauty of the Kerala backwaters. We are conducting the houseboat rides through the lake &amp;lt; a href="https://www.punnamada.com/house-boats-kerala.html"&gt;Kerala backwater houseboatsand canals. We have different types of houseboats with single bedroom to five bedrooms.&lt;/p&gt;
+|accountid=15613378|creationdate=2019-03-27 05:57:24.527|displayname=Anu Priya|downvotes=0|id=502012|lastaccessdate=2019-03-27 05:57:24.527|location=Kerala, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;DevRel @ Circle&lt;/p&gt;
+&lt;p&gt;I also run a &lt;a href="http://www.placona.co.uk" rel="nofollow noreferrer"&gt;technical blog&lt;/a&gt; where I mainly talk about diverse technologies and these &amp;quot;geekalicious&amp;quot; stuff we all love.&lt;/p&gt;
+&lt;a href="http://stackoverflow.com/users/279395/marcos-placona"&gt;
+&lt;img src="https://stackoverflow.com/users/flair/279395.png" width="208" height="58" alt="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+|accountid=104520|creationdate=2010-03-28 00:08:30.327|displayname=Marcos Placona|downvotes=0|id=145316|lastaccessdate=2024-05-22 12:54:21.907|location=London, United Kingdom|reputation=101|upvotes=0|views=1|

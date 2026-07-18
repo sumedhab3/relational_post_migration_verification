@@ -1,0 +1,98 @@
+Dataset: U_vs_U_R_pairduprows_size0 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 14048.1 ms
+  Heap growth   : 1374898400 B
+  RSS growth    : 1305919488 B
+
+=== VERIFIER COST ===
+  CPU time      : 14042.5 ms
+  Heap growth   : 814200544 B
+  RSS growth    : 1744326656 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 496950613 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 6526344 B
+    Round 1: src→ver 473647045 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=jimiayler|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://www.linkedin.com/in/mmihaljevic" rel="nofollow"&gt;http://www.linkedin.com/in/mmihaljevic&lt;/a&gt;&lt;/p&gt;
+|accountid=210238|creationdate=2012-07-20 10:27:00.353|displayname=gizmo|downvotes=0|id=191177|lastaccessdate=2012-09-09 09:16:09.707|location=Zagreb, Croatia|reputation=229|upvotes=0|views=32|
+    aboutme=&lt;p&gt;&lt;a href="https://actuallyhc.com/" rel="nofollow noreferrer"&gt;Actually, Health Chat&lt;/a&gt; developed a free online platform for patients, caregivers, and health care staff  where they can discuss health-related stories and information based on personal experiences. All information is remain strictly confidential between members. We do not share the information with any other groups.&lt;/p&gt;
+|accountid=23148666|creationdate=2021-10-26 12:03:44.96|displayname=Christina William|downvotes=0|id=1090911|lastaccessdate=2021-11-02 12:27:27.853|location=United States|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;&lt;a href="https://bossluxurywatch.vn/" rel="nofollow noreferrer"&gt;Boss Luxury&lt;/a&gt; - Khẳng Định Đẳng Cấp Thượng Lưu đem lại sự Tự Tin, Quyến Rũ cho khách hàng bằng những sản phẩm thời thượng có thương hiệu đẳng cấp nhất thế giới&lt;/p&gt;
+|accountid=18269037|creationdate=2020-04-13 09:24:55.59|displayname=Boss Luxury|downvotes=0|id=746437|lastaccessdate=2020-04-21 09:53:25.82|location=Hà Nội, Hoàn Kiếm, Hà Nội, Việt Nam|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://www.linkedin.com/in/singhakashplay/" rel="nofollow noreferrer"&gt;Connect with me&lt;/a&gt;&lt;/p&gt;
+|accountid=4751994|creationdate=2015-04-14 05:21:34.053|displayname=singhakash|downvotes=0|id=288683|lastaccessdate=2022-05-26 20:36:50.053|location=|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;&lt;em&gt;[[Españolo]]&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Estoy aquí para aprender de los expertos, resolver dudas y compartir conocimientos cuando sea posible. Estoy trabajando en mejorar mis habilidades en programación y resolución de problemas computacionales.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;[[Engleesh]]&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I'm here to learn from experts, solve doubts, and share knowledge whenever possible. I'm working on improving my programming skills and problem-solving abilities.&lt;/p&gt;
+|accountid=38973857|creationdate=2025-01-03 22:39:21.323|displayname=TorLeon|downvotes=0|id=1670868|lastaccessdate=2025-01-03 22:58:56.263|location=Argentina - Córdoba|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Phone :&lt;/strong&gt; +1 903-226-7637&lt;/p&gt;
+&lt;p&gt;Kilgore Foundation Repair, local Kilgore, TX, foundation repair contractors. Hire us for your cement slabs, piers and beams, house leveling, and more. While many homeowners can address repair items alone, not everything works as DIY projects. When you need foundation repair, it’s best to leave it to the experts. You might think a hunk of cement would stay in good condition year after year. However, clay soil, severe thunderstorms, uneven settling, and more, can cause many structural issues. It takes a professional team of repair service contractors to keep your home working well. Whether your house has crawlspaces, wood beams, concrete slabs, and more, we can help. See why more residents pick Kilgore Foundation Repair. Call 903-226-7637.&lt;/p&gt;
+|accountid=22175039|creationdate=2021-12-20 14:07:33.85|displayname=kilgorefoundationrepair|downvotes=0|id=1119359|lastaccessdate=2021-12-20 14:07:33.85|location=505 Danville Rd, Kilgore, TX 75662, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;WEB Developement in My Heart&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Frontend with &lt;em&gt;HTML, CSS, Javscript, ReactJS, NextJS&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Backend with &lt;em&gt;Express&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Database with &lt;strong&gt;MongoDb&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I am a &lt;em&gt;full Stack Developer&lt;/em&gt; with &lt;em&gt;Sufficient knowledge of Python&lt;/em&gt;.&lt;/strong&gt;&lt;/p&gt;
+|accountid=24070493|creationdate=2022-11-02 13:44:35.947|displayname=Shreyansh Gupta|downvotes=0|id=1279233|lastaccessdate=2022-11-19 04:31:25.99|location=Ghazipur, Uttar Pradesh, India|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;.NET Lover. Eager learner. I've completed a BSc in Computer Systems from Heriot Watt University. I have a passion for technology and I thoroughly enjoy programming and learning. In my free time I enjoy playing video games with my friends, and exploring my passion in photography.&lt;/p&gt;
+|accountid=1614893|creationdate=2015-03-03 12:34:15.63|displayname=ldam|downvotes=0|id=285559|lastaccessdate=2026-03-11 13:15:23.527|location=Noord-Holland, Netherlands|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;17, UK; Maths, Computer Science &amp;amp; Physics&lt;/p&gt;
+
+&lt;p&gt;Self-taught in Python, moderate in VB, basic C skills and an enjoyment of pseudo-assembly languages;&lt;/p&gt;
+
+&lt;p&gt;I enjoy machine learning and what it can do despite having very little in-depth knowledge about it :)&lt;/p&gt;
+
+&lt;p&gt;"Keep Moving Forward"&lt;/p&gt;
+
+&lt;p&gt;- Monty Oum&lt;/p&gt;
+|accountid=9535352|creationdate=2016-10-29 19:39:17.78|displayname=Matthew Stephenson|downvotes=0|id=343132|lastaccessdate=2017-02-19 16:32:32.603|location=United Kingdom|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;A) I love programming computers.&lt;/p&gt;
+
+&lt;p&gt;B) I've packed a lot of living into my life and love to meet interesting people and do interesting things.&lt;/p&gt;
+
+&lt;p&gt;C) I generally do not like Stack Exchange (too many copy-pasters, weenies, and rep whores).&lt;/p&gt;
+|accountid=16110811|creationdate=2019-08-20 00:21:48.367|displayname=w3Develops|downvotes=0|id=593229|lastaccessdate=2021-02-02 15:50:57.1|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Acquista scarpe Cocokick di alta qualità a prezzo scontato Ottieni uno sconto del 30 su cocokick online shop in Italy Consegna rapida&lt;/p&gt;
+|accountid=34001534|creationdate=2024-07-11 11:29:43.313|displayname=Coco Kick|downvotes=0|id=1549174|lastaccessdate=2024-07-11 11:29:43.313|location=Italy|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Android Programmer @ Amex&lt;/p&gt;
+|accountid=1059|creationdate=2009-06-27 00:00:00|displayname=Thierry Roy|downvotes=0|id=1406|lastaccessdate=2024-08-15 17:25:13.303|location=Montreal, Canada|reputation=123|upvotes=3|views=40|
+    aboutme=&lt;p&gt;As a Developer Advocate at Pulumi, Laura Santamaria loves to learn and explain how things work, bridging the gaps in engineering disciplines. She is the curator for &lt;a href="https://aminuteonthemic.com" rel="nofollow noreferrer"&gt;A Minute on the Mic&lt;/a&gt; and a cohost for &lt;a href="https://drunkandretired.com/" rel="nofollow noreferrer"&gt;The Hallway Track&lt;/a&gt; podcast. Apart from work, she co-hosts Austin DevOps and Cloud Austin, taught Python for Women Who Code Austin for many years, is an organizer for DevOpsDays Texas and DevOpsDays Austin, and has been a returning program committee member for Open Source Summit. Outside of tech, Laura runs, plays with her dogs, throws discs, and watches clouds—the real kind.&lt;/p&gt;
+|accountid=4648525|creationdate=2018-01-10 18:13:30.927|displayname=nimbinatus|downvotes=0|id=379609|lastaccessdate=2022-04-15 21:08:41.73|location=Austin, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=DFW Property Remedies|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Best pest control in bangalore, Green Life Pest Control Services specializes in services like Pest Control, Home Cleaning, Bird Netting.pest control, pest control services near me, home cleaning services, Book Now or Call on 9900524482&lt;/p&gt;
+|accountid=20406929|creationdate=2021-01-09 09:36:15.703|displayname=pestcontrol21|downvotes=0|id=919057|lastaccessdate=2021-01-22 02:44:00.003|location=|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;CTO at &lt;a href="https://ramzinex.com/" rel="nofollow noreferrer"&gt;Ramzinex&lt;/a&gt;&lt;/p&gt;
+|accountid=2249888|creationdate=2020-09-27 15:26:06.13|displayname=jahande|downvotes=0|id=857256|lastaccessdate=2020-09-27 15:26:06.13|location=Tehran, Iran|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Certainly! Here's a profile submission description using your requested keyword:&lt;/p&gt;
+&lt;p&gt;Rayne Plumbing &amp;amp; Sewer Services Inc. is a trusted and experienced plumbing company proudly serving the Bay Area. Specializing in residential and commercial plumbing solutions, we are known for our prompt response and quality workmanship. If you're facing urgent plumbing issues, our team is here 24/7 to help as your go-to emergency plumber in Mountain View. From burst pipes to sewer backups, we handle it all with professionalism and care. Licensed, insured, and customer-focused—Rayne Plumbing is the name you can rely on.&lt;/p&gt;
+&lt;p&gt;Let me know if you'd like a shorter version or one tailored for a specific directory or platform!&lt;/p&gt;
+&lt;p&gt;You said:&lt;/p&gt;
+|accountid=42018620|creationdate=2025-06-09 11:15:47.133|displayname=Rayne Plumbing San Jose|downvotes=0|id=1764134|lastaccessdate=2025-06-09 11:15:47.133|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Current having my PhD in physics&lt;/p&gt;
+|accountid=1307445|creationdate=2020-04-27 13:51:22.157|displayname=Eduardo|downvotes=0|id=758805|lastaccessdate=2022-02-21 18:44:32.947|location=Brazil|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Data Science MSc 
+Physics BSc&lt;/p&gt;
+|accountid=15790665|creationdate=2019-05-08 15:28:06.577|displayname=Hercules Koutalidis|downvotes=0|id=528888|lastaccessdate=2019-05-08 15:28:06.577|location=Edinburgh, UK|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=DragonDealz123|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|

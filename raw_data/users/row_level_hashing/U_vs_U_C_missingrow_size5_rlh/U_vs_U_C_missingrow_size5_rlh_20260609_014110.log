@@ -1,0 +1,54 @@
+Dataset: U_vs_U_C_missingrow_size5 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13654 ms
+  Heap growth   : 1071166544 B
+  RSS growth    : 980348928 B
+
+=== VERIFIER COST ===
+  CPU time      : 9202.09 ms
+  Heap growth   : 619478416 B
+  RSS growth    : 601227264 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 159676053 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 3935092 B
+    Round 1: src→ver 142623981 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=&lt;p&gt;I work with Google Cloud Platform every day.&lt;/p&gt;
+|accountid=16260011|creationdate=2019-07-05 05:09:57.303|displayname=Judith Guzman|downvotes=0|id=564646|lastaccessdate=2022-03-02 06:44:55.087|location=Mexico|reputation=101|upvotes=1|views=24|
+    aboutme=|accountid=11048848|creationdate=2018-11-04 14:35:24.817|displayname=Dantes Dantonovich|downvotes=0|id=410728|lastaccessdate=2018-12-02 01:54:48.223|location=Kuala Lumpur Federal Territory of Kuala Lumpur Malaysia|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;It enhances tissues and profoundly evacuates dead particles of skin cells from the skin of an individual.  &lt;a href="http://healthsuppfacts.com/jubile-anti-wrinkle-serum-reviews-shark-tank-australia/" rel="nofollow noreferrer"&gt;Jubile Serum&lt;/a&gt; Australia diminishes flaws and boring spots. Its characteristic fixings likewise add to the advantage that it's no damage or reaction on any person's skin. Jubile Serum shark tank keeps the skin hydrated constantly and balances out the dampness substance to stay up appropriate wellbeing of the &lt;a href="http://healthsuppfacts.com/jubile-anti-wrinkle-serum-reviews-shark-tank-australia/" rel="nofollow noreferrer"&gt;Jubile Serum skin Cream&lt;/a&gt; is uniquely meant for girls giving the preliminary offer. Somebody can visit the producer's site and request it whenever. It accompanies appealing rebates which will be benefited from producer's web site. By not as well as any outsider it's guaranteed that the genuinely of the item isn't harmed.&lt;/p&gt;
+|accountid=14003154|creationdate=2018-07-21 07:38:51.43|displayname=user397552|downvotes=0|id=397552|lastaccessdate=2018-07-21 08:39:30.593|location=Victoria|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=14629541|creationdate=2018-10-27 03:23:47.537|displayname=user10565814|downvotes=0|id=405858|lastaccessdate=2018-10-27 13:29:11.863|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Researcher in health economics.&lt;br /&gt;
+Interest in: Stated preferences; Choices modelling; Contingent valuation; Discrete choice experiments; Best-worst scaling; Eye-tracking; Bayesian analysis.&lt;/p&gt;
+|accountid=10918930|creationdate=2017-06-20 21:40:04.21|displayname=Nicolas K|downvotes=0|id=361447|lastaccessdate=2021-06-18 07:16:03.347|location=France|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=16164159|creationdate=2019-06-19 09:55:32.66|displayname=Moinak|downvotes=0|id=554735|lastaccessdate=2025-01-31 02:12:18.83|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15334493|creationdate=2019-02-14 16:52:46.56|displayname=Ulises HybridReactor|downvotes=0|id=476021|lastaccessdate=2023-05-12 16:48:50.073|location=Mexico|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=13199019|creationdate=2018-03-22 06:13:06.643|displayname=juliewinn|downvotes=0|id=386590|lastaccessdate=2018-03-22 06:13:06.643|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=13950137|creationdate=2018-11-15 11:52:50.38|displayname=inamedrecson|downvotes=0|id=417373|lastaccessdate=2018-11-15 11:52:50.38|location=Davao City, Davao del Sur, Philippines|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=152198|creationdate=2016-12-01 16:12:08.78|displayname=Peteris|downvotes=5|id=345315|lastaccessdate=2023-06-09 15:32:08.683|location=Riga, Latvia|reputation=99|upvotes=110|views=1|
+    aboutme=|accountid=16044716|creationdate=2019-05-30 20:50:38.707|displayname=Negative predictive value X|downvotes=0|id=543144|lastaccessdate=2019-05-30 20:50:38.707|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;PhD @ Washington State University&lt;/p&gt;
+|accountid=413100|creationdate=2018-05-30 15:09:36.307|displayname=Tung|downvotes=0|id=392332|lastaccessdate=2022-04-29 04:00:06.96|location=Palouse|reputation=101|upvotes=20|views=0|
+    aboutme=|accountid=16415338|creationdate=2019-07-30 12:31:48.433|displayname=孟步凡Gabriel|downvotes=0|id=580742|lastaccessdate=2020-03-04 09:56:21.3|location=Grenoble, France|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;BY DAY: MIPT student. BY NIGHT: Julia coder. FOR FUN: making questions on Stack Overflow.&lt;/p&gt;
+|accountid=11945816|creationdate=2019-03-05 14:02:17.84|displayname=Alex D|downvotes=0|id=488288|lastaccessdate=2019-03-05 14:02:17.84|location=Russia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16703243|creationdate=2019-09-16 04:54:29.143|displayname=vikash singh|downvotes=0|id=610726|lastaccessdate=2019-09-16 04:54:29.143|location=Lucknow|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16938592|creationdate=2019-10-21 10:52:36.407|displayname=Safwan Rahhalh|downvotes=0|id=634834|lastaccessdate=2019-10-21 10:52:36.407|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1380097|creationdate=2012-10-30 20:31:42.16|displayname=Laian Alsabbagh|downvotes=0|id=200786|lastaccessdate=2012-10-31 16:35:15.227|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=2575453|creationdate=2019-10-08 18:42:09.997|displayname=user2233260|downvotes=0|id=625762|lastaccessdate=2019-10-08 18:42:09.997|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14982124|creationdate=2020-01-13 12:15:12.27|displayname=Farhan Ali|downvotes=0|id=684846|lastaccessdate=2021-12-05 16:19:03.38|location=Karachi, Pakistan|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=14603075|creationdate=2018-11-07 15:30:36.65|displayname=Skandan Vecham|downvotes=0|id=412682|lastaccessdate=2018-12-18 05:15:12.163|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=13416205|creationdate=2018-04-23 20:35:19.397|displayname=siva sankar|downvotes=0|id=389096|lastaccessdate=2018-04-23 20:35:19.397|location=|reputation=1|upvotes=0|views=0|

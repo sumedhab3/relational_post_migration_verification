@@ -1,0 +1,53 @@
+Dataset: TR_vs_TR_C_trunc_size4 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 4001.81 ms
+  Heap growth   : 261591248 B
+  RSS growth    : 220839936 B
+
+=== VERIFIER COST ===
+  CPU time      : 3940.17 ms
+  Heap growth   : 350873184 B
+  RSS growth    : 308830208 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 65405005 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 1999 B
+    Round 1: src→ver 2002 B, ver→src 35028 B
+    Round 2: src→ver 33226 B, ver→src 524177 B
+    Round 3: src→ver 374303 B, ver→src 6092495 B
+    Round 4: src→ver 2084873 B, ver→src 34637629 B
+    Round 5: src→ver 12890145 B, ver→src 4252818 B
+    Round 6: src→ver 4476273 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 335434
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (335434)
+    average_rating=4|num_votes=19|tconst=tt0026173|
+    average_rating=4|num_votes=19|tconst=tt0026786|
+    average_rating=4|num_votes=19|tconst=tt0027373|
+    average_rating=4|num_votes=19|tconst=tt0027745|
+    average_rating=4|num_votes=19|tconst=tt0028879|
+    average_rating=4|num_votes=19|tconst=tt0029351|
+    average_rating=4|num_votes=19|tconst=tt0029506|
+    average_rating=4|num_votes=19|tconst=tt0030237|
+    average_rating=4|num_votes=19|tconst=tt0034228|
+    average_rating=4|num_votes=19|tconst=tt0034483|
+    average_rating=4|num_votes=19|tconst=tt0035588|
+    average_rating=4|num_votes=19|tconst=tt0037356|
+    average_rating=4|num_votes=19|tconst=tt0037962|
+    average_rating=4|num_votes=19|tconst=tt0041001|
+    average_rating=4|num_votes=19|tconst=tt0041009|
+    average_rating=4|num_votes=19|tconst=tt0041226|
+    average_rating=4|num_votes=19|tconst=tt0043113|
+    average_rating=4|num_votes=19|tconst=tt0044201|
+    average_rating=4|num_votes=19|tconst=tt0044763|
+    average_rating=4|num_votes=19|tconst=tt0045036|
+    average_rating=4|num_votes=19|tconst=tt0045399|

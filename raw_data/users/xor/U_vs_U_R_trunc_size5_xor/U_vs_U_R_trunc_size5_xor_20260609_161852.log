@@ -1,0 +1,48 @@
+Dataset: U_vs_U_R_trunc_size5 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12387.7 ms
+  Heap growth   : 1173706240 B
+  RSS growth    : 1040736256 B
+
+=== VERIFIER COST ===
+  CPU time      : 12286.5 ms
+  Heap growth   : 1082940240 B
+  RSS growth    : 1086287872 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 142670145 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 138636567 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 953401
+  False negatives : 0
+  False positives : 3739
+  Negative predictive value       : 100.0%
+  Specificity          : 99.6%
+
+  Differing rows (953401)
+    aboutme=...|accountid=495|creationdate=2009-06-27 00:00:00|displayname=tbr|downvotes=0|id=637|lastaccessdate=2018-03-29 13:38:36.22|location=|reputation=605|upvotes=0|views=40|
+    aboutme=|accountid=17607|creationdate=2009-06-27 00:00:00|displayname=lua|downvotes=1|id=39578|lastaccessdate=2026-04-19 00:44:06.64|location=|reputation=101|upvotes=46|views=8|
+    aboutme=|accountid=249241|creationdate=2011-07-26 11:15:22|displayname=use|downvotes=0|id=166466|lastaccessdate=2011-08-17 08:25:00.427|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=475063|creationdate=2013-03-04 04:31:43|displayname=Dav|downvotes=0|id=214132|lastaccessdate=2023-12-31 00:44:14.643|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2933489|creationdate=2013-06-23 06:12:18.57|displayname=Aru|downvotes=0|id=226278|lastaccessdate=2016-04-06 13:37:51.913|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=2841154|creationdate=2013-06-24 10:53:05.03|displayname=tyl|downvotes=0|id=226376|lastaccessdate=2020-11-27 21:10:10.25|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1193354|creationdate=2013-09-05 21:21:11.25|displayname=pet|downvotes=0|id=233423|lastaccessdate=2024-08-21 06:28:22.84|location=|reputation=181|upvotes=2|views=37|
+    aboutme=|accountid=2969311|creationdate=2013-06-25 21:10:00.707|displayname=use|downvotes=0|id=226534|lastaccessdate=2013-06-25 21:10:00.707|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=49546|creationdate=2013-07-25 22:56:18.44|displayname=Pat|downvotes=0|id=229333|lastaccessdate=2017-04-10 21:04:57.153|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2936138|creationdate=2013-06-26 04:49:18.643|displayname=use|downvotes=0|id=226557|lastaccessdate=2013-06-26 05:10:47.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=124587|creationdate=2013-01-29 21:02:33.663|displayname=rgi|downvotes=0|id=209620|lastaccessdate=2017-09-26 13:04:39.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=103956|creationdate=2013-01-29 22:03:51.713|displayname=pow|downvotes=0|id=209625|lastaccessdate=2018-03-22 22:06:16.54|location=|reputation=101|upvotes=0|views=8|
+    aboutme=|accountid=23056|creationdate=2013-12-04 20:42:59.233|displayname=Tal|downvotes=0|id=243683|lastaccessdate=2024-05-17 20:23:39.357|location=|reputation=101|upvotes=6|views=0|
+    aboutme=|accountid=2098059|creationdate=2013-07-29 10:28:15.347|displayname=pke|downvotes=0|id=229670|lastaccessdate=2024-02-06 15:47:30.133|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=4366938|creationdate=2014-04-22 23:04:37.053|displayname=Noc|downvotes=0|id=259387|lastaccessdate=2014-04-22 23:04:37.053|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=2711174|creationdate=2013-05-01 14:36:07.74|displayname=Lex|downvotes=0|id=220968|lastaccessdate=2021-02-11 16:32:47.313|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3116115|creationdate=2013-07-31 06:28:56.16|displayname=use|downvotes=0|id=229901|lastaccessdate=2013-07-31 06:28:56.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=169480|creationdate=2013-09-09 07:35:18.48|displayname=nom|downvotes=0|id=233667|lastaccessdate=2023-02-17 06:37:34.38|location=Jurmala, Latvia|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=16201412|creationdate=2019-06-25 12:46:04.493|displayname=gro|downvotes=0|id=558480|lastaccessdate=2019-06-25 12:46:04.493|location=|reputation=1|upvotes=0|views=17|
+    aboutme=|accountid=3416955|creationdate=2013-10-14 02:05:27.757|displayname=chi|downvotes=0|id=236733|lastaccessdate=2013-10-15 22:59:07.663|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=418171|creationdate=2013-12-05 18:57:50.973|displayname=Cla|downvotes=0|id=243846|lastaccessdate=2013-12-05 18:57:50.973|location=|reputation=101|upvotes=0|views=4|

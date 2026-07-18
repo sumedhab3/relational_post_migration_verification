@@ -1,0 +1,26 @@
+Dataset: FC_vs_FC [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 12123.7 ms
+  Heap growth   : 598049712 B
+  RSS growth    : 603869184 B
+
+=== VERIFIER COST ===
+  CPU time      : 13463.7 ms
+  Heap growth   : 595068384 B
+  RSS growth    : 594018304 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 2097152 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

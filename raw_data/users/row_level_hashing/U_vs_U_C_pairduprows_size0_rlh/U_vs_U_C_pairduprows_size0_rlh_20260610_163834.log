@@ -1,0 +1,145 @@
+Dataset: U_vs_U_C_pairduprows_size0 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12662.4 ms
+  Heap growth   : 659938464 B
+  RSS growth    : 672804864 B
+
+=== VERIFIER COST ===
+  CPU time      : 12307.3 ms
+  Heap growth   : 642359216 B
+  RSS growth    : 640155648 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;SQL Server → .NET → SharePoint → Informatica PowerCenter → Hadoop → Python / Data analytics&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.linkedin.com/in/marekgrzenkowicz" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; | &lt;a href="http://www.last.fm/user/chopeen" rel="nofollow noreferrer"&gt;Last.fm&lt;/a&gt; | &lt;a href="https://github.com/chopeen" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;&lt;/p&gt;
+|accountid=79|creationdate=2009-06-27 00:00:00|displayname=Marek Grzenkowicz|downvotes=4|id=95|lastaccessdate=2026-03-08 16:13:37.873|location=Poland|reputation=989|upvotes=228|views=208|
+    aboutme=&lt;p&gt;SQL Server → .NET → SharePoint → Informatica PowerCenter → Hadoop → Python / Data analytics&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.linkedin.com/in/marekgrzenkowicz" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; | &lt;a href="http://www.last.fm/user/chopeen" rel="nofollow noreferrer"&gt;Last.fm&lt;/a&gt; | &lt;a href="https://github.com/chopeen" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;&lt;/p&gt;
+|accountid=79|creationdate=2009-06-27 00:00:00|displayname=Marek Grzenkowicz|downvotes=4|id=95|lastaccessdate=2026-03-08 16:13:37.873|location=Poland|reputation=989|upvotes=228|views=208|
+    aboutme=i suck&#x0d;
+&#x0d;
+|accountid=553|creationdate=2009-06-27 00:00:00|displayname=John|downvotes=0|id=718|lastaccessdate=2019-11-13 10:56:03.99|location=Philippines|reputation=101|upvotes=1|views=68|
+    aboutme=i suck&#x0d;
+&#x0d;
+|accountid=553|creationdate=2009-06-27 00:00:00|displayname=John|downvotes=0|id=718|lastaccessdate=2019-11-13 10:56:03.99|location=Philippines|reputation=101|upvotes=1|views=68|
+    aboutme=&lt;p&gt;Educator. Community Organizer. Consultant.&lt;/p&gt;
+
+&lt;p&gt;I teach Mid- and Senior-level Developers how to be more effective.&lt;/p&gt;
+
+&lt;p&gt;I teach development teams how to be more efficient and focus on the right things.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.jeremyprivett.com" rel="nofollow"&gt;http://www.jeremyprivett.com&lt;/a&gt;&lt;/p&gt;
+|accountid=437|creationdate=2009-06-27 00:00:00|displayname=Jeremy Privett|downvotes=0|id=560|lastaccessdate=2014-10-27 13:39:30.723|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=&lt;p&gt;Educator. Community Organizer. Consultant.&lt;/p&gt;
+
+&lt;p&gt;I teach Mid- and Senior-level Developers how to be more effective.&lt;/p&gt;
+
+&lt;p&gt;I teach development teams how to be more efficient and focus on the right things.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.jeremyprivett.com" rel="nofollow"&gt;http://www.jeremyprivett.com&lt;/a&gt;&lt;/p&gt;
+|accountid=437|creationdate=2009-06-27 00:00:00|displayname=Jeremy Privett|downvotes=0|id=560|lastaccessdate=2014-10-27 13:39:30.723|location=United States|reputation=101|upvotes=0|views=6|
+    aboutme=Tim has been using computers since he was 4, which is now more than 30 years. When he thinks about this it makes him feel old. He loves rollercoasters, big band jazz and movies.&#x0d;
+&#x0d;
+He misses his cat, Molly Millions.&#x0d;
+&#x0d;
+He writes about moving from Delphi to Ruby on Rails in his blog, http://delphitorails.com|accountid=557|creationdate=2009-06-27 00:00:00|displayname=Tim Sullivan|downvotes=0|id=722|lastaccessdate=2018-08-29 14:32:47.37|location=Toronto, Canada|reputation=101|upvotes=2|views=7|
+    aboutme=Tim has been using computers since he was 4, which is now more than 30 years. When he thinks about this it makes him feel old. He loves rollercoasters, big band jazz and movies.&#x0d;
+&#x0d;
+He misses his cat, Molly Millions.&#x0d;
+&#x0d;
+He writes about moving from Delphi to Ruby on Rails in his blog, http://delphitorails.com|accountid=557|creationdate=2009-06-27 00:00:00|displayname=Tim Sullivan|downvotes=0|id=722|lastaccessdate=2018-08-29 14:32:47.37|location=Toronto, Canada|reputation=101|upvotes=2|views=7|
+    aboutme=&lt;p&gt;Engineer at Mozilla&lt;/p&gt;
+|accountid=504|creationdate=2009-06-27 00:00:00|displayname=Ricky|downvotes=0|id=653|lastaccessdate=2011-08-09 17:55:12.623|location=South Florida, Florida United States|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Engineer at Mozilla&lt;/p&gt;
+|accountid=504|creationdate=2009-06-27 00:00:00|displayname=Ricky|downvotes=0|id=653|lastaccessdate=2011-08-09 17:55:12.623|location=South Florida, Florida United States|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Security/Compliance/DevOps focused&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href="http://www.linkedin.com/in/slolife" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/slolife&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=538|creationdate=2009-06-27 00:00:00|displayname=slolife|downvotes=0|id=698|lastaccessdate=2019-10-24 18:56:18.027|location=Templeton, CA, United States|reputation=101|upvotes=7|views=46|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Security/Compliance/DevOps focused&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href="http://www.linkedin.com/in/slolife" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/slolife&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=538|creationdate=2009-06-27 00:00:00|displayname=slolife|downvotes=0|id=698|lastaccessdate=2019-10-24 18:56:18.027|location=Templeton, CA, United States|reputation=101|upvotes=7|views=46|
+    aboutme=&lt;p&gt;Work as Systems Analyst for a company in Portsmouth, United Kingdom. Program mostly using LabVIEW with some Visual Studio and use MS SQL for database. Seem to be doing lots of serial communication code to barcode readers, balances, Andon devices, MFCs (Mass Flow Controllers) and Environmental chambers lately.&lt;/p&gt;
+&lt;p&gt;Playing with Raspberry Pi and Arduino in my spare(?) time.&lt;/p&gt;
+&lt;p&gt;Say hi on twitter &lt;a href="http://twitter.com/swinders" rel="nofollow noreferrer"&gt;@swinders&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Find out more on &lt;a href="http://about.me/swinders" rel="nofollow noreferrer"&gt;about.me&lt;/a&gt; or view my &lt;a href="http://www.linkedin.com/in/stephenswindley" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; Profile&lt;/p&gt;
+&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=150|creationdate=2009-06-27 00:00:00|displayname=Swinders|downvotes=0|id=186|lastaccessdate=2024-09-25 13:47:27.017|location=United Kingdom|reputation=101|upvotes=13|views=42|
+    aboutme=&lt;p&gt;Work as Systems Analyst for a company in Portsmouth, United Kingdom. Program mostly using LabVIEW with some Visual Studio and use MS SQL for database. Seem to be doing lots of serial communication code to barcode readers, balances, Andon devices, MFCs (Mass Flow Controllers) and Environmental chambers lately.&lt;/p&gt;
+&lt;p&gt;Playing with Raspberry Pi and Arduino in my spare(?) time.&lt;/p&gt;
+&lt;p&gt;Say hi on twitter &lt;a href="http://twitter.com/swinders" rel="nofollow noreferrer"&gt;@swinders&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Find out more on &lt;a href="http://about.me/swinders" rel="nofollow noreferrer"&gt;about.me&lt;/a&gt; or view my &lt;a href="http://www.linkedin.com/in/stephenswindley" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; Profile&lt;/p&gt;
+&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=150|creationdate=2009-06-27 00:00:00|displayname=Swinders|downvotes=0|id=186|lastaccessdate=2024-09-25 13:47:27.017|location=United Kingdom|reputation=101|upvotes=13|views=42|
+    aboutme=&lt;p&gt;I live over at brianwillis.com&lt;/p&gt;
+
+&lt;p&gt;Come say hi.&lt;/p&gt;
+|accountid=99|creationdate=2009-06-27 00:00:00|displayname=Brian Willis|downvotes=0|id=118|lastaccessdate=2016-01-19 04:05:27.323|location=Wellington, New Zealand|reputation=213|upvotes=17|views=33|
+    aboutme=&lt;p&gt;I live over at brianwillis.com&lt;/p&gt;
+
+&lt;p&gt;Come say hi.&lt;/p&gt;
+|accountid=99|creationdate=2009-06-27 00:00:00|displayname=Brian Willis|downvotes=0|id=118|lastaccessdate=2016-01-19 04:05:27.323|location=Wellington, New Zealand|reputation=213|upvotes=17|views=33|
+    aboutme=&lt;p&gt;I'm a co-founder at AppScale, located in Santa Barbara, California. I love programming and learning new programming languages.&lt;/p&gt;
+
+&lt;p&gt;Some open source projects I've been involved in:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://github.com/AppScale/appscale" rel="nofollow"&gt;AppScale&lt;/a&gt; - an open source implementation of the Google App Engine APIs. Runs App Engine apps written in Python, Java, Go, or PHP over Amazon EC2, Google Compute Engine, Eucalyptus, Xen, or KVM.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://active-cloud-db.appspot.com/" rel="nofollow"&gt;Active Cloud DB&lt;/a&gt; - a software-as-a-service that exposes a REST API to any of the databases that AppScale supports (e.g., HBase, Cassandra, MongoDB) or the Datastore that App Engine supports.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.neptune-lang.org/" rel="nofollow"&gt;Neptune&lt;/a&gt; - a domain specific language that automatically configures and deploys high performance computing apps over AppScale. Run your MPI, MapReduce, X10, and other codes automatically over EC2 without needing to know how to start them and configure them!&lt;/p&gt;
+|accountid=337|creationdate=2009-06-27 00:00:00|displayname=Chris Bunch|downvotes=0|id=422|lastaccessdate=2011-10-28 21:28:40.243|location=Santa Barbara, CA|reputation=101|upvotes=3|views=15|
+    aboutme=&lt;p&gt;I'm a co-founder at AppScale, located in Santa Barbara, California. I love programming and learning new programming languages.&lt;/p&gt;
+
+&lt;p&gt;Some open source projects I've been involved in:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://github.com/AppScale/appscale" rel="nofollow"&gt;AppScale&lt;/a&gt; - an open source implementation of the Google App Engine APIs. Runs App Engine apps written in Python, Java, Go, or PHP over Amazon EC2, Google Compute Engine, Eucalyptus, Xen, or KVM.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://active-cloud-db.appspot.com/" rel="nofollow"&gt;Active Cloud DB&lt;/a&gt; - a software-as-a-service that exposes a REST API to any of the databases that AppScale supports (e.g., HBase, Cassandra, MongoDB) or the Datastore that App Engine supports.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.neptune-lang.org/" rel="nofollow"&gt;Neptune&lt;/a&gt; - a domain specific language that automatically configures and deploys high performance computing apps over AppScale. Run your MPI, MapReduce, X10, and other codes automatically over EC2 without needing to know how to start them and configure them!&lt;/p&gt;
+|accountid=337|creationdate=2009-06-27 00:00:00|displayname=Chris Bunch|downvotes=0|id=422|lastaccessdate=2011-10-28 21:28:40.243|location=Santa Barbara, CA|reputation=101|upvotes=3|views=15|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Missoula .NET Users Group Founder&lt;/li&gt;
+&lt;li&gt;Father&lt;/li&gt;
+&lt;li&gt;Husband&lt;/li&gt;
+&lt;li&gt;Ultra runner
+&lt;li&gt;Believer&lt;/li&gt;
+&lt;li&gt;Snowboarder&lt;/li&gt;
+&lt;li&gt;Math Geek&lt;/li&gt;
+&lt;li&gt;Learning Russian&lt;/li&gt;
+&lt;li&gt;Learning Spanish&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=444|creationdate=2009-06-27 00:00:00|displayname=Lance Fisher|downvotes=0|id=571|lastaccessdate=2021-06-27 19:26:36.893|location=Missoula, MT|reputation=481|upvotes=15|views=165|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Missoula .NET Users Group Founder&lt;/li&gt;
+&lt;li&gt;Father&lt;/li&gt;
+&lt;li&gt;Husband&lt;/li&gt;
+&lt;li&gt;Ultra runner
+&lt;li&gt;Believer&lt;/li&gt;
+&lt;li&gt;Snowboarder&lt;/li&gt;
+&lt;li&gt;Math Geek&lt;/li&gt;
+&lt;li&gt;Learning Russian&lt;/li&gt;
+&lt;li&gt;Learning Spanish&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=444|creationdate=2009-06-27 00:00:00|displayname=Lance Fisher|downvotes=0|id=571|lastaccessdate=2021-06-27 19:26:36.893|location=Missoula, MT|reputation=481|upvotes=15|views=165|
+    aboutme=&lt;p&gt;ruby makes me happy&lt;/p&gt;
+|accountid=600|creationdate=2009-06-27 00:00:00|displayname=Esteban Araya|downvotes=0|id=781|lastaccessdate=2019-07-13 18:26:08.433|location=United States|reputation=539|upvotes=5|views=41|

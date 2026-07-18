@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_missingrow_size5 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 158076 ms
+  Heap growth   : 17463205120 B
+  RSS growth    : 14549389312 B
+
+=== VERIFIER COST ===
+  CPU time      : 113800 ms
+  Heap growth   : 8331595120 B
+  RSS growth    : 18431410176 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 6127469509 B
+  Per-round breakdown:
+    Round 0: src→ver 134217736 B, ver→src 50995936 B
+    Round 1: src→ver 5942255837 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

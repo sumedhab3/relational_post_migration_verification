@@ -1,0 +1,52 @@
+Dataset: U_vs_U_R_pairduprows_size4 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 14948.8 ms
+  Heap growth   : 1312626240 B
+  RSS growth    : 1224749056 B
+
+=== VERIFIER COST ===
+  CPU time      : 16584 ms
+  Heap growth   : 1043536736 B
+  RSS growth    : 1040482304 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 438129645 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 469372 B
+    Round 1: src→ver 435563121 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 309855
+  False negatives : 0
+  False positives : 1667
+  Negative predictive value       : 100.0%
+  Specificity          : 99.5%
+
+  Differing rows (324590)
+    aboutme=|accountid=5813235|creationdate=2020-05-16 23:51:32.98|displayname=Adam|downvotes=0|id=773597|lastaccessdate=2022-02-17 02:07:47.5|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Full Time Freelancer enjoying a flexible schedule and awesome pay. I look forward to great conversations within the community.&lt;/p&gt;
+|accountid=18635721|creationdate=2020-05-20 14:21:22.26|displayname=FullTimefreelancer|downvotes=0|id=776254|lastaccessdate=2020-05-20 14:21:22.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13909412|creationdate=2019-11-18 14:59:49.707|displayname=danc.940|downvotes=0|id=652373|lastaccessdate=2023-03-08 12:55:17.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=31571542|creationdate=2024-04-16 11:05:28.717|displayname=Sensory spam|downvotes=0|id=1498078|lastaccessdate=2024-04-16 11:05:28.717|location=Australia|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Self-taught IT Generalist. 20+ years in the field.&lt;/p&gt;
+|accountid=1254107|creationdate=2022-08-02 19:39:27.423|displayname=Alex|downvotes=0|id=1235635|lastaccessdate=2022-08-02 19:39:27.423|location=SW VA, United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26696871|creationdate=2024-08-23 16:17:59.747|displayname=Brice Roberts|downvotes=0|id=1579742|lastaccessdate=2024-08-23 16:17:59.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=267713|creationdate=2024-06-19 00:11:25.18|displayname=xunxun|downvotes=0|id=1531704|lastaccessdate=2024-09-03 06:12:24.743|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36852617|creationdate=2024-10-23 15:03:11.873|displayname=Famil Suleymanov|downvotes=0|id=1622076|lastaccessdate=2024-10-23 15:03:11.873|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Are you looking for &lt;a href="https://www.punnamada.com/" rel="nofollow noreferrer"&gt;kerala resorts&lt;/a&gt;a houseboat service? We are the most famous houseboat services in Kerala. Houseboats are the best way to explore the beauty of the Kerala backwaters. We are conducting the houseboat rides through the lake &amp;lt; a href="https://www.punnamada.com/house-boats-kerala.html"&gt;Kerala backwater houseboatsand canals. We have different types of houseboats with single bedroom to five bedrooms.&lt;/p&gt;
+|accountid=15613378|creationdate=2019-03-27 05:57:24.527|displayname=Anu Priya|downvotes=0|id=502012|lastaccessdate=2019-03-27 05:57:24.527|location=Kerala, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19957423|creationdate=2020-11-12 12:21:08.747|displayname=Augusto Cesar |downvotes=0|id=885147|lastaccessdate=2020-11-12 12:21:08.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20537562|creationdate=2024-01-04 20:48:59.957|displayname=soggycornflakes|downvotes=0|id=1453624|lastaccessdate=2024-10-02 19:14:21.87|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=2834354|creationdate=2013-05-31 01:06:24.253|displayname=cuish|downvotes=0|id=223953|lastaccessdate=2013-05-31 01:06:24.253|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8597853|creationdate=2019-06-15 23:07:13.023|displayname=Stanislav Hosek|downvotes=0|id=552691|lastaccessdate=2022-01-01 21:38:55.177|location=Ostrava, Czechia|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=23810233|creationdate=2024-08-13 12:09:22.12|displayname=Abrar Ahmed|downvotes=0|id=1572617|lastaccessdate=2024-08-13 12:09:22.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Anshika is the best institute for graphic design, digital marketing, web Designing and video editing courses in Saket, Delhi. Join us for expert training.&lt;/p&gt;
+|accountid=32194858|creationdate=2024-05-11 14:53:50.987|displayname=Anshika Digital Media|downvotes=0|id=1510819|lastaccessdate=2024-05-11 14:53:50.987|location=F-76, 1st and 4th Floor Main Road, Near Saket Metro Station, Gate No. 2 Side, New Delhi|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24296367|creationdate=2022-02-18 05:35:31.977|displayname=Polymath|downvotes=0|id=1148928|lastaccessdate=2022-05-05 22:26:43.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30640976|creationdate=2024-02-28 11:48:45.513|displayname=FrOZEn_FurY|downvotes=0|id=1474863|lastaccessdate=2024-08-08 11:47:48.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11615230|creationdate=2020-02-02 05:04:49.603|displayname=Jerald Cogswell|downvotes=0|id=696832|lastaccessdate=2021-11-10 16:13:44.94|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5795700|creationdate=2016-07-24 10:38:59.933|displayname=Josip Rodin|downvotes=0|id=335792|lastaccessdate=2025-12-16 23:43:37.597|location=Zagreb, Croatia|reputation=101|upvotes=7|views=0|
+    aboutme=|accountid=1126273|creationdate=2012-10-31 19:29:17.5|displayname=beam022|downvotes=0|id=200895|lastaccessdate=2022-04-01 23:49:14.663|location=|reputation=153|upvotes=3|views=20|
+    aboutme=|accountid=27289915|creationdate=2023-01-04 05:41:52.99|displayname=O'Neil Morgan|downvotes=0|id=1308293|lastaccessdate=2023-01-24 08:20:47.517|location=|reputation=1|upvotes=0|views=1|

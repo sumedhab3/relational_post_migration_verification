@@ -1,0 +1,49 @@
+Dataset: U_vs_U_R_pairduprows_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 21594.8 ms
+  Heap growth   : 2096983600 B
+  RSS growth    : 2101215232 B
+
+=== VERIFIER COST ===
+  CPU time      : 39841.6 ms
+  Heap growth   : 1254461552 B
+  RSS growth    : 1242267648 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1048000008 B
+  Per-round breakdown:
+    Round 0: src→ver 1048000008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 616473
+  False negatives : 60305
+  False positives : 219397
+  Negative predictive value       : 91.1%
+  Specificity          : 73.8%
+
+  Differing rows (676778)
+    aboutme=|accountid=15364052|creationdate=2019-02-24 13:05:42.92|displayname=Bangun|downvotes=0|id=482406|lastaccessdate=2019-02-24 13:49:28.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26128982|creationdate=2022-08-22 11:49:37.063|displayname=john moore|downvotes=0|id=1244683|lastaccessdate=2022-08-28 17:25:13.41|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=32452813|creationdate=2024-09-28 21:34:07.827|displayname=Sophie Jane-B|downvotes=0|id=1605091|lastaccessdate=2025-01-21 15:05:24.243|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15730844|creationdate=2019-04-12 12:27:57.84|displayname=Boris Hayrapetyan|downvotes=0|id=513391|lastaccessdate=2019-04-12 12:27:57.84|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26972318|creationdate=2023-04-06 04:34:04.773|displayname=Tofu_|downvotes=0|id=1350397|lastaccessdate=2023-09-18 08:23:09.777|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=27038911|creationdate=2023-09-26 16:43:25.617|displayname=Kirill|downvotes=0|id=1416081|lastaccessdate=2023-10-01 16:55:31.547|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43861502|creationdate=2025-09-10 05:45:40.64|displayname=Deepthi|downvotes=0|id=1807870|lastaccessdate=2025-09-10 07:20:19.72|location=|reputation=1|upvotes=0|views=66|
+    aboutme=|accountid=34446481|creationdate=2024-08-01 13:30:07.267|displayname=CoreSpace|downvotes=0|id=1564442|lastaccessdate=2024-08-01 13:30:07.267|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45689612|creationdate=2026-02-22 13:21:26.653|displayname=Sheha Dana|downvotes=0|id=1878604|lastaccessdate=2026-02-23 03:01:54.41|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33977869|creationdate=2024-07-10 13:37:34.667|displayname=Savni Apte|downvotes=0|id=1548462|lastaccessdate=2024-07-10 13:37:34.667|location=|reputation=1|upvotes=0|views=7|
+    aboutme=|accountid=6654111|creationdate=2018-12-09 17:33:48.403|displayname=John Line|downvotes=0|id=435053|lastaccessdate=2018-12-09 17:33:48.403|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=15767700|creationdate=2020-07-03 06:30:50.93|displayname=Ranvijay Singh|downvotes=0|id=805561|lastaccessdate=2020-07-03 06:30:50.93|location=New Delhi, Delhi, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=885519|creationdate=2009-08-28 08:18:10.847|displayname=Shore|downvotes=2|id=135011|lastaccessdate=2010-03-10 12:04:53.407|location=|reputation=414|upvotes=0|views=137|
+    aboutme=&lt;p&gt;Your Home Sold at a Price Acceptable to You, or We Will Pay You the Difference! Schedule Your Strategy Call Today! Call (425) 236-6777&lt;/p&gt;
+|accountid=24082402|creationdate=2022-08-31 11:27:21.057|displayname=East Side Real Estate|downvotes=0|id=1248776|lastaccessdate=2022-09-09 17:03:04.923|location=14205-36th St SE, Ste. 100 Bellevue, WA 98006|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=18872700|creationdate=2020-06-24 10:52:25.423|displayname=Meruyert Mustafa|downvotes=0|id=799933|lastaccessdate=2020-06-25 06:12:30.17|location=Almaty, Казахстан|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=10851573|creationdate=2017-05-08 07:23:18.49|displayname=jerryVenkat|downvotes=0|id=358507|lastaccessdate=2017-05-08 07:23:18.49|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31735104|creationdate=2024-04-21 23:31:04.617|displayname=korean guy|downvotes=0|id=1500806|lastaccessdate=2024-04-21 23:31:04.617|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Generasi modern, terutama milenial dan Gen Z, menginginkan hiburan yang praktis, cepat, dan sesuai dengan tren terkini. &lt;a href="https://malaka555.com/" rel="nofollow noreferrer"&gt;Malaka555&lt;/a&gt; hadir sebagai jawaban atas kebutuhan tersebut. Platform ini tidak hanya menawarkan hiburan, tetapi juga menjadi bagian dari identitas digital penggunanya.&lt;/p&gt;
+|accountid=43651479|creationdate=2025-08-25 09:05:11.34|displayname=Malaka555|downvotes=0|id=1800881|lastaccessdate=2025-08-2
+    aboutme=|accountid=36188302|creationdate=2024-10-03 14:05:36.827|displayname=gorski|downvotes=0|id=1608254|lastaccessdate=2024-10-06 16:23:11.96|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23358063|creationdate=2021-11-16 17:02:07.61|displayname=Javed Bagwan|downvotes=0|id=1101384|lastaccessdate=2021-11-16 17:02:07.61|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41155695|creationdate=2025-04-02 23:20:23.97|displayname=Ariyan Amit|downvotes=0|id=1727714|lastaccessdate=2025-04-02 23:20:23.97|location=|reputation=1|upvotes=0|views=0|

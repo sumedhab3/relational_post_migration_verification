@@ -1,0 +1,64 @@
+Dataset: U_vs_U_C_missingrow_size4 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22327.6 ms
+  Heap growth   : 8361201728 B
+  RSS growth    : 7925166080 B
+
+=== VERIFIER COST ===
+  CPU time      : 29004.1 ms
+  Heap growth   : 6069341264 B
+  RSS growth    : 6074118144 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1787691124 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1311701 B
+    Round 2: src→ver 52774396 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=&lt;p&gt;I am Coder...&lt;/p&gt;
+|accountid=2774052|creationdate=2014-03-28 17:02:52.323|displayname=Rupesh|downvotes=0|id=256796|lastaccessdate=2020-08-16 07:22:29.393|location=India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=8260662|creationdate=2016-04-20 04:12:37.62|displayname=Divakar Upadhyay|downvotes=0|id=322400|lastaccessdate=2025-02-11 03:14:25.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=465939|creationdate=2011-12-22 19:30:45.033|displayname=Novice User|downvotes=0|id=175231|lastaccessdate=2017-04-27 18:09:01.313|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=1062392|creationdate=2011-11-24 10:35:24.803|displayname=Tomi Savolainen|downvotes=0|id=173326|lastaccessdate=2016-04-19 14:20:32.423|location=Helsinki, Finland|reputation=1|upvotes=0|views=20|
+    aboutme=|accountid=1952690|creationdate=2012-11-15 08:18:36.457|displayname=user1756447|downvotes=0|id=202131|lastaccessdate=2019-01-16 07:53:17.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2601087|creationdate=2013-10-27 08:11:50.093|displayname=Patrik Martinsson|downvotes=0|id=237982|lastaccessdate=2025-07-07 20:20:43.41|location=Sweden|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=1706730|creationdate=2014-02-07 10:33:27.297|displayname=namefieldcleared|downvotes=0|id=251187|lastaccessdate=2014-02-07 10:33:27.297|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=281161|creationdate=2011-06-13 03:43:34.987|displayname=Francois Deschenes|downvotes=0|id=163645|lastaccessdate=2011-07-18 22:09:56.033|location=London, United Kingdom|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=2112874|creationdate=2015-01-30 20:59:01|displayname=ernest_bruce|downvotes=0|id=281758|lastaccessdate=2015-02-11 02:56:39.503|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1110494|creationdate=2012-05-09 21:22:45.197|displayname=stphndemos|downvotes=0|id=185447|lastaccessdate=2012-05-09 21:22:45.197|location=Rochester, NY|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;a href="http://br.linkedin.com/in/joaoandreanunciacao" rel="nofollow noreferrer"&gt;http://br.linkedin.com/in/joaoandreanunciacao&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://stackexchange.com/users/233034/johnny"&gt;&lt;img src="https://stackexchange.com/users/flair/233034.png" width="208" height="58" alt="profile for Johnny on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for Johnny on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" /&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=233034|creationdate=2011-01-20 11:13:18.543|displayname=Johnny|downvotes=0|id=155977|lastaccessdate=2020-05-11 11:22:26.317|location=Brazil|reputation=113|upvotes=4|views=7|
+    aboutme=&lt;p&gt;Everything will go as planned.&lt;/p&gt;
+|accountid=1399573|creationdate=2013-12-06 09:18:35.957|displayname=lantonis|downvotes=0|id=243921|lastaccessdate=2014-04-15 11:20:56.67|location=Larnaca|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;He graduated from ITU Physics Engineering Department.
+With more than 15 years of experience in the software industry, he has worked in many boutique and corporate projects on a multi-layered, monolithic and micro service software design.&lt;/p&gt;
+&lt;p&gt;Has experience / knowledge in technologies used in enterprise scale software; MQ, Cache, SOA (SOAP, REST), ESB, CEP, BPM ...&lt;/p&gt;
+&lt;p&gt;In addition, Java EE and Spring have developed many applications at all levels, especially on Spring.&lt;/p&gt;
+&lt;p&gt;Big data is interested in data science and continues to work.&lt;/p&gt;
+&lt;p&gt;he had been worked with the following technologies and tools; Data Science, Big Data, Python, Ruby, Java, Java EE, Sping (Core, REST, MVC, Data, Integration, spring-boot, security, batch, amqp), Redis, Memcache, Hazelcast, ActiveMQ, RabbitMQ, Kafka, Elastic, Logstash, Cassandra, Spark, Esper CEP, Activi BPM, Camel (ESB), Kafka Stream ...&lt;/p&gt;
+|accountid=294473|creationdate=2011-12-14 11:44:54.487|displayname=yildizib|downvotes=0|id=174767|lastaccessdate=2011-12-14 11:44:54.487|location=Aydin, Turkey|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1943368|creationdate=2012-10-16 05:31:34.347|displayname=kenan erarslan|downvotes=0|id=199494|lastaccessdate=2012-10-16 05:31:34.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1501034|creationdate=2012-10-08 21:10:40.553|displayname=belltown|downvotes=0|id=197884|lastaccessdate=2016-04-14 03:10:58.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3111844|creationdate=2013-07-30 09:15:37.647|displayname=Kian Wee Tan|downvotes=0|id=229798|lastaccessdate=2013-07-30 10:01:26.83|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=292011|creationdate=2013-02-21 03:42:24.13|displayname=Fixee|downvotes=0|id=212928|lastaccessdate=2015-07-14 02:28:12.673|location=|reputation=101|upvotes=3|views=0|
+    aboutme=|accountid=5843296|creationdate=2015-09-25 20:45:34.6|displayname=Christopher William Draper|downvotes=0|id=306197|lastaccessdate=2018-11-25 16:06:25.27|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Unity 3D - 2D mobile games&lt;/li&gt;
+&lt;li&gt;Xamarin ios, android&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=8277845|creationdate=2016-06-04 10:51:26.4|displayname=Artyom Karaman|downvotes=0|id=330620|lastaccessdate=2016-06-04 10:51:26.4|location=Minsk, Belarus|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=84805|creationdate=2015-05-19 15:10:48.273|displayname=EleventhDoctor|downvotes=0|id=293314|lastaccessdate=2025-09-17 11:17:53.593|location=UK|reputation=101|upvotes=18|views=0|
+    aboutme=|accountid=2400459|creationdate=2013-06-26 19:05:29.38|displayname=luke657|downvotes=0|id=226647|lastaccessdate=2023-02-24 19:24:16.513|location=Poland|reputation=101|upvotes=8|views=6|

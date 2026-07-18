@@ -1,0 +1,78 @@
+Dataset: U_vs_U_R_trunc_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12935.4 ms
+  Heap growth   : 773636224 B
+  RSS growth    : 820023296 B
+
+=== VERIFIER COST ===
+  CPU time      : 12538 ms
+  Heap growth   : 754588448 B
+  RSS growth    : 696385536 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 60750346 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1276236 B
+    Round 1: src→ver 46357130 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 319058
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (319058)
+    aboutme=|accountid=16394761|creationdate=2019-08-04 20:27:17.53|displayname=mg |downvotes=0|id=584042|lastaccessdate=2019-08-23 20:39:28.343|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;iQ Cleaning's premium cleaning services are the best in Washington, Maryland, and Virginia. Schedule your appointment today to get a clean home! Visit Now : &lt;a href="https://iqcleaning.us/" rel="nofollow noreferrer"&gt;https://iqcleaning.us/&lt;/a&gt;&lt;/p&gt;
+|accountid=30430815|creationdate=2024-03-30 18:40:50.27|displayname=iq |downvotes=0|id=1489774|lastaccessdate=2024-07-03 09:33:46.917|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3004566|creationdate=2019-10-27 18:53:55.243|displayname=Noa|downvotes=0|id=639030|lastaccessdate=2022-06-12 15:23:19.54|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=18672862|creationdate=2020-05-25 05:29:42.817|displayname=Cha|downvotes=0|id=779229|lastaccessdate=2020-05-25 05:29:42.817|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm maintainer of SRS, a media server developer, working on live streaming and WebRTC, using REACT to build the media platform frontend, nodejs/Go as backend, and C/C++ for media server.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/ossrs/srs" rel="nofollow noreferrer"&gt;SRS(Simple Realtime Server)&lt;/a&gt; is a simple, high efficiency and realtime video server, supports RTMP, WebRTC, HLS, HTTP-FLV, SRT and GB28181.&lt;/p&gt;
+|accountid=23650639|creationdate=2021-12-15 08:28:45.79|displayname=Win|downvotes=0|id=1116024|lastaccessdate=2023-12-25 08:50:04.88|location=Beijing, China|reputation=101|upvotes=1|views=7|
+    aboutme=|accountid=28220353|creationdate=2024-04-23 05:34:10.917|displayname=Sha|downvotes=0|id=1501447|lastaccessdate=2024-05-24 20:09:04.307|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22559329|creationdate=2021-10-31 12:34:38.563|displayname=Don|downvotes=0|id=1093418|lastaccessdate=2021-11-10 04:25:14.607|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=451802|creationdate=2011-11-29 17:24:15.16|displayname=Pan|downvotes=0|id=173666|lastaccessdate=2016-12-20 21:31:15.567|location=Greece|reputation=101|upvotes=0|views=43|
+    aboutme=|accountid=45212785|creationdate=2026-01-06 18:12:24.483|displayname=San|downvotes=0|id=1859689|lastaccessdate=2026-01-06 18:12:24.483|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Estudiante de Economía de la UQ&lt;/p&gt;
+&lt;p&gt;contacto: jcortesg_1@uqvirtual.edu.co&lt;/p&gt;
+|accountid=19707565|creationdate=2020-10-20 02:41:45.373|displayname=Jef|downvotes=0|id=871212|lastaccessdate=2020-10-20 02:41:45.373|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;strong&gt;&lt;a href="https://bathworksco.com.au/" rel="nofollow noreferrer"&gt;Bathworks Co.&lt;/a&gt;&lt;/strong&gt; is a Sydney-based bathroom renovation specialist delivering beautifully designed and expertly built bathrooms — from compact ensuites to premium family spaces. Our team manages everything from planning and layout design to construction and final finishes. With transparent pricing, clear communication, and strict quality control, we ensure a smooth renovation process and create stylish, functional bathrooms tailored to your lifestyle.&lt;/p&gt;
+|accountid=44953804|creationdate=2025-12-09 05:15:37.85|displayname=Bat|downvotes=0|id=1847376|lastaccessdate=2025-12-09 05:15:37.85|location=Mona Vale, Northern Beaches Sydney NSW Contractors Licence #272066C|reputation=1|upvotes=0|views=8|
+    aboutme=|accountid=3483725|creationdate=2013-10-24 14:08:52.023|displayname=moh|downvotes=0|id=237767|lastaccessdate=2013-10-24 14:57:01.017|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24529376|creationdate=2022-03-11 18:05:41.863|displayname=tec|downvotes=0|id=1160635|lastaccessdate=2022-03-11 18:05:41.863|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32879364|creationdate=2024-06-13 13:08:06.967|displayname=EUz|downvotes=0|id=1527814|lastaccessdate=2024-06-13 13:08:06.967|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I have around 8 years of experience. I Post graduated from Jawaharlal Nehru University in the year 2011 and since that I have been developing my coding and testing skills in a few professional environments and have created and implemented efficient applications and programs in various industries, including the eCommerce, analytics and financial industries. I am proficient in Java and have worked extensively with other technology also such as Spring , Hibernate , Apache Solr, Salesforce , SQL ,Web services, Python, AWS S3, Ruby, JSP, JavaScript, HTML. I consider myself an expert at resolving application defects, and at testing, debugging, and refining software to produce the required product.&lt;/p&gt;
+|accountid=16139493|creationdate=2019-12-19 07:55:55.997|displayname=Rit|downvotes=0|id=671465|lastaccessdate=2021-02-08 13:52:06.447|location=Lucknow, Uttar Pradesh, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Back-end developer PHP&lt;/p&gt;
+|accountid=16475961|creationdate=2019-08-10 09:14:07.68|displayname=Van|downvotes=0|id=587715|lastaccessdate=2019-09-13 15:54:21.593|location=Donetsk, Донецкая область, Украина|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=15553667|creationdate=2019-03-19 20:24:42.26|displayname=Daw|downvotes=0|id=497612|lastaccessdate=2019-03-19 20:24:42.26|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=19306414|creationdate=2020-09-16 07:08:46.667|displayname=Tha|downvotes=0|id=850882|lastaccessdate=2020-09-16 07:08:46.667|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17140290|creationdate=2022-06-23 14:39:43.23|displayname=Bra|downvotes=0|id=1214226|lastaccessdate=2022-06-23 14:39:43.23|location=Omaha, NE, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Application Development&lt;/li&gt;
+&lt;li&gt;Systems Integration&lt;/li&gt;
+&lt;li&gt;Linux, Unix, IBM Midrange Systems specialist&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=23229|creationdate=2010-05-15 16:10:24.963|displayname=jam|downvotes=0|id=147109|lastaccessdate=2019-09-30 12:57:21.457|location=United States|reputation=111|upvotes=2|views=63|
+    aboutme=&lt;p&gt;My name is Mees van Wel&lt;/p&gt;
+
+&lt;p&gt;I program for my work, school and fun.&lt;/p&gt;
+
+&lt;p&gt;Couldn't do it without coffee.&lt;/p&gt;
+
+&lt;pre&gt;&lt;code&gt;if ($life['coffee'] &amp;lt;= 0) {
+   $function = "go to store";
+} else {
+   $function = "CODE";
+}
+
+shell_exec($function, $respons);
+echo $respons;
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;&lt;i&gt;KERNEL PANIC&lt;/i&gt;&lt;/p&gt;
+|accountid=13933882|creationdate=2018-07-10 22:20:42.077|displayname=Mee|downvotes=0|id=395590|lastaccessdate=2018-07-10 22:20:42.077|location=Netherlands|reputation=1|upvotes=0|views=0|

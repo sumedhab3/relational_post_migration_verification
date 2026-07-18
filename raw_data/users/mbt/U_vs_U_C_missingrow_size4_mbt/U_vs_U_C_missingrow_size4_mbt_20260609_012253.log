@@ -1,0 +1,62 @@
+Dataset: U_vs_U_C_missingrow_size4 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15496.2 ms
+  Heap growth   : 1312528128 B
+  RSS growth    : 1145843712 B
+
+=== VERIFIER COST ===
+  CPU time      : 12997.5 ms
+  Heap growth   : 750334208 B
+  RSS growth    : 746954752 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 357507814 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 374048 B
+    Round 1: src→ver 355036614 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=&lt;p&gt;DevRel @ Circle&lt;/p&gt;
+&lt;p&gt;I also run a &lt;a href="http://www.placona.co.uk" rel="nofollow noreferrer"&gt;technical blog&lt;/a&gt; where I mainly talk about diverse technologies and these &amp;quot;geekalicious&amp;quot; stuff we all love.&lt;/p&gt;
+&lt;a href="http://stackoverflow.com/users/279395/marcos-placona"&gt;
+&lt;img src="https://stackoverflow.com/users/flair/279395.png" width="208" height="58" alt="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+|accountid=104520|creationdate=2010-03-28 00:08:30.327|displayname=Marcos Placona|downvotes=0|id=145316|lastaccessdate=2024-05-22 12:54:21.907|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=219684|creationdate=2011-01-12 22:19:52.557|displayname=OrangeDog|downvotes=60|id=155659|lastaccessdate=2026-03-07 19:49:53.25|location=Cambridge, UK|reputation=4553|upvotes=896|views=638|
+    aboutme=|accountid=4555640|creationdate=2014-06-07 11:01:25.87|displayname=Zamis Gurrela|downvotes=0|id=261720|lastaccessdate=2014-06-07 11:01:25.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Masajes Eroticos Barcelona.pro es un centro de masajes tántricos y orientales donde se ofrecen servicios relax sin sexo. Contamos con expertas masajistas con amplios conocimiento en el mundo del &lt;a href="http://masajeseroticosbarcelona.pro" rel="nofollow"&gt;Tantra Barcelona&lt;/a&gt; para la empresa &lt;a href="http://www.emasajesbarcelona.com" rel="nofollow" title="masajes eroticos barcelona"&gt;eMasajesBarcelona&lt;/a&gt;. Todos nuestros servicios son de alta calidad y están enfocados a la relajación y disfrute de los clientes. No encontrarás mejor centro de masajes que toda la ciudad contal que eMasajes&lt;/p&gt;
+|accountid=4703290|creationdate=2014-07-04 18:17:23.97|displayname=masajeseroticos|downvotes=0|id=263245|lastaccessdate=2014-07-04 18:17:23.97|location=Barcelona, Spain|reputation=1|upvotes=0|views=39|
+    aboutme=|accountid=133443|creationdate=2015-09-14 11:40:09.7|displayname=Renato K. Araujo|downvotes=0|id=305396|lastaccessdate=2015-09-14 11:40:09.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2382951|creationdate=2013-04-02 07:04:47.73|displayname=RbG|downvotes=0|id=217721|lastaccessdate=2019-06-17 11:10:10.413|location=Kolkata, India|reputation=101|upvotes=0|views=13|
+    aboutme=|accountid=3598762|creationdate=2013-12-04 21:34:10.89|displayname=user3002625|downvotes=0|id=243691|lastaccessdate=2013-12-04 22:09:33.63|location=|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;I am running my own taxi and cabs business at Detroit. Detroit Metro Taxi Service is a big name at Detroit airport.&lt;/p&gt;
+|accountid=7377671|creationdate=2015-11-28 16:36:02.713|displayname=Sofia Alissa|downvotes=0|id=310332|lastaccessdate=2015-11-28 16:53:07.7|location=Detroit, MI|reputation=1|upvotes=0|views=8|
+    aboutme=|accountid=2834354|creationdate=2013-05-31 01:06:24.253|displayname=cuish|downvotes=0|id=223953|lastaccessdate=2013-05-31 01:06:24.253|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Kunal's (definitely) not Unix&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://twitter.com/kunalkrishna85" rel="nofollow noreferrer"&gt;@kunalkrishna85&lt;/a&gt;&lt;/p&gt;
+|accountid=2078676|creationdate=2013-08-01 19:57:49.27|displayname=Kunal Krishna|downvotes=0|id=230106|lastaccessdate=2023-09-17 07:01:52.887|location=India|reputation=109|upvotes=0|views=20|
+    aboutme=|accountid=6993422|creationdate=2016-04-22 17:31:59.367|displayname=Mark Romano|downvotes=0|id=324594|lastaccessdate=2016-04-22 17:31:59.367|location=BasedGod|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;The postings on this site are my own and do not necessarily represent my employer's positions, strategies or opinions.&lt;/p&gt;
+|accountid=513905|creationdate=2015-07-24 08:47:10.223|displayname=Alexander Pozdneev|downvotes=0|id=299948|lastaccessdate=2023-03-05 16:07:25.3|location=|reputation=101|upvotes=14|views=0|
+    aboutme=|accountid=5795700|creationdate=2016-07-24 10:38:59.933|displayname=Josip Rodin|downvotes=0|id=335792|lastaccessdate=2025-12-16 23:43:37.597|location=Zagreb, Croatia|reputation=101|upvotes=7|views=0|
+    aboutme=|accountid=1126273|creationdate=2012-10-31 19:29:17.5|displayname=beam022|downvotes=0|id=200895|lastaccessdate=2022-04-01 23:49:14.663|location=|reputation=153|upvotes=3|views=20|
+    aboutme=|accountid=2161|creationdate=2009-07-14 09:46:17.47|displayname=user130965|downvotes=0|id=130965|lastaccessdate=2013-10-10 02:53:07.427|location=|reputation=151|upvotes=1|views=28|
+    aboutme=|accountid=6763201|creationdate=2015-10-13 01:34:06.507|displayname=datadan|downvotes=0|id=307297|lastaccessdate=2022-06-05 23:24:48.237|location=Oakland, CA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Android Developer, Software Engineer&lt;/p&gt;
+|accountid=1603454|creationdate=2013-05-29 14:35:54.493|displayname=Frame91|downvotes=0|id=223761|lastaccessdate=2020-06-20 23:42:41.047|location=San Francisco, Kalifornien, USA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a Mixed Signal Simulation, Verification and Design Architect. My area of focus is developing Mixed Signal software and creating mixed signal designs..&lt;/p&gt;
+|accountid=2566451|creationdate=2013-09-12 03:32:19.627|displayname=Rajat Mitra|downvotes=0|id=233937|lastaccessdate=2021-12-30 05:20:02.03|location=Bedford, MA, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Platform agnostic developer. By day, a C# developer/analyst/architect/tea maker and by night (and weekends) Wordpress, PHP, Phython and Raspberry Pi dabbler.&lt;/p&gt;
+|accountid=6833|creationdate=2012-03-01 21:38:42.627|displayname=Garry|downvotes=0|id=179953|lastaccessdate=2024-03-27 13:41:10.397|location=Herne Bay, United Kingdom|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=1300543|creationdate=2013-02-28 23:51:08.943|displayname=Alexander Gardner|downvotes=0|id=213849|lastaccessdate=2013-03-01 00:06:44.61|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=269808|creationdate=2011-01-05 12:16:38.093|displayname=Malcolm McRoberts|downvotes=0|id=155322|lastaccessdate=2020-01-24 21:29:44.737|location=Melbourne, FL|reputation=1|upvotes=0|views=75|

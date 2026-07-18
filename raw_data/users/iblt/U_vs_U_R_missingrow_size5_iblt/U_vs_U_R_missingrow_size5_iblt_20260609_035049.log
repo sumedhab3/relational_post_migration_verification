@@ -1,0 +1,49 @@
+Dataset: U_vs_U_R_missingrow_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 20541.5 ms
+  Heap growth   : 786984640 B
+  RSS growth    : 791699456 B
+
+=== VERIFIER COST ===
+  CPU time      : 19042.2 ms
+  Heap growth   : 535287024 B
+  RSS growth    : 534425600 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 393000008 B
+  Per-round breakdown:
+    Round 0: src→ver 393000008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 447816
+  False negatives : 43784
+  False positives : 44070
+  Negative predictive value       : 91.1%
+  Specificity          : 91.0%
+
+  Differing rows (491600)
+    aboutme=|accountid=16476148|creationdate=2019-08-08 19:23:59.947|displayname=Kambodjo 007|downvotes=0|id=586771|lastaccessdate=2019-08-08 19:23:59.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24780066|creationdate=2024-05-28 13:38:15.827|displayname=Laura Marušić|downvotes=0|id=1519495|lastaccessdate=2024-05-28 13:38:15.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29379266|creationdate=2023-10-11 09:12:53.963|displayname=TheKamek|downvotes=0|id=1421429|lastaccessdate=2023-10-11 09:12:53.963|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5439861|creationdate=2014-12-05 10:40:26.19|displayname=Rijesh Peroth|downvotes=0|id=276512|lastaccessdate=2016-06-21 06:06:53.027|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24547089|creationdate=2022-03-14 18:42:35.347|displayname=Lawrence  Gore|downvotes=0|id=1162257|lastaccessdate=2022-03-14 18:42:35.347|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=22098792|creationdate=2021-10-13 16:11:27.847|displayname=Dan21|downvotes=0|id=1084553|lastaccessdate=2021-10-13 16:11:27.847|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=11648592|creationdate=2020-12-01 05:48:57.643|displayname=Vicente González|downvotes=0|id=895880|lastaccessdate=2020-12-01 05:48:57.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32201242|creationdate=2024-06-28 06:13:09.14|displayname=Evelia|downvotes=0|id=1539129|lastaccessdate=2024-06-28 06:13:09.14|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15223699|creationdate=2019-01-30 19:29:05.433|displayname=Leon Jakobs|downvotes=0|id=466315|lastaccessdate=2019-02-03 13:38:26.92|location=Switzerland|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25250598|creationdate=2022-05-10 08:24:32.587|displayname=No_Tables|downvotes=0|id=1192248|lastaccessdate=2023-02-01 13:33:31.847|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;System Engineer&lt;/p&gt;
+|accountid=15983422|creationdate=2019-05-21 14:56:56.917|displayname=Mando|downvotes=0|id=537271|lastaccessdate=2019-05-21 14:56:56.917|location=Qro., México|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36846270|creationdate=2024-10-23 11:36:01.703|displayname=Лидия Фролова|downvotes=0|id=1621955|lastaccessdate=2024-10-28 12:35:23.57|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5754494|creationdate=2019-12-13 05:23:10.123|displayname=hrakup|downvotes=0|id=667879|lastaccessdate=2019-12-13 06:21:02.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17037178|creationdate=2019-12-16 14:01:32.52|displayname=Brando|downvotes=0|id=669654|lastaccessdate=2019-12-16 14:01:32.52|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14639970|creationdate=2024-08-29 10:09:48.37|displayname=Darko Mitic|downvotes=0|id=1583775|lastaccessdate=2024-08-29 10:09:48.37|location=|reputation=1|upvotes=0|views=14|
+    aboutme=|accountid=16411220|creationdate=2019-09-24 02:12:58.283|displayname=Vikas|downvotes=0|id=615607|lastaccessdate=2019-09-24 02:12:58.283|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32055249|creationdate=2024-05-03 21:03:14.903|displayname=Shaa Dyess|downvotes=0|id=1506903|lastaccessdate=2024-05-03 21:03:14.903|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44965221|creationdate=2025-12-10 04:37:25.793|displayname=Missy Smith|downvotes=0|id=1847887|lastaccessdate=2025-12-10 04:37:25.793|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Hi&lt;/strong&gt;, I am your Mac buddy &lt;strong&gt;GH05T&lt;/strong&gt; and I can help with many &lt;em&gt;troubleshooting for Macs&lt;/em&gt; and PCs. I will mainly help with Mac OSes since this is a Mac Forum :D. P.M. if you need help I guess.&lt;/p&gt;
+|accountid=9351237|creationdate=2016-12-04 14:55:39.337|displayname=GH05T|downvotes=0|id=345484|lastaccessdate=2016-12-06 15:23:28.22|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=22655472|creationdate=2021-09-04 12:09:20.863|displayname=Kian|downvotes=0|id=1065389|lastaccessdate=2021-09-04 20:54:45.503|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20777420|creationdate=2021-02-22 09:45:02.03|displayname=nikolam_RS|downvotes=0|id=946650|lastaccessdate=2021-02-22 09:45:02.03|location=|reputation=1|upvotes=0|views=0|

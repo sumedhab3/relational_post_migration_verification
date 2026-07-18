@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC_R_wrongval_size4 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 10457 ms
+  Heap growth   : 702422176 B
+  RSS growth    : 691040256 B
+
+=== VERIFIER COST ===
+  CPU time      : 10811.8 ms
+  Heap growth   : 726260928 B
+  RSS growth    : 783585280 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 60007005 B
+  Per-round breakdown:
+    Round 0: src→ver 8388616 B, ver→src 232420 B
+    Round 1: src→ver 51385969 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

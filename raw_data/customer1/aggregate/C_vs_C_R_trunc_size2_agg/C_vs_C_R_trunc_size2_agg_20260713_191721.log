@@ -1,0 +1,26 @@
+Dataset: C_vs_C_R_trunc_size2 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 693.807 ms
+  Heap growth   : 898240 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 674.965 ms
+  Heap growth   : 13072 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1599 B
+  Per-round breakdown:
+    Round 0: src→ver 1599 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

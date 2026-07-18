@@ -1,0 +1,37 @@
+Dataset: U_vs_U_C_missingrow_size4 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 8055.43 ms
+  Heap growth   : 916544 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 7177.78 ms
+  Heap growth   : 13408 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 230 B
+  Per-round breakdown:
+    Round 0: src→ver 230 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 11
+  False positives : 163962
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (11)
+    __CHECKSUM_MISMATCH__:aboutme
+    __CHECKSUM_MISMATCH__:accountid
+    __CHECKSUM_MISMATCH__:creationdate
+    __CHECKSUM_MISMATCH__:displayname
+    __CHECKSUM_MISMATCH__:downvotes
+    __CHECKSUM_MISMATCH__:id
+    __CHECKSUM_MISMATCH__:lastaccessdate
+    __CHECKSUM_MISMATCH__:location
+    __CHECKSUM_MISMATCH__:reputation
+    __CHECKSUM_MISMATCH__:upvotes
+    __CHECKSUM_MISMATCH__:views

@@ -1,0 +1,26 @@
+Dataset: N_vs_N [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 112559 ms
+  Heap growth   : 13036885616 B
+  RSS growth    : 12592779264 B
+
+=== VERIFIER COST ===
+  CPU time      : 114952 ms
+  Heap growth   : 11962254352 B
+  RSS growth    : 11692937216 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 866802513 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

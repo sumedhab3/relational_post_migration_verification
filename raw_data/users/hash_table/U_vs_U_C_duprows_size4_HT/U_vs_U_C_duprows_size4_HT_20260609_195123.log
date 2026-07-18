@@ -1,0 +1,62 @@
+Dataset: U_vs_U_C_duprows_size4
+
+=== SOURCE COST ===
+  CPU time      : 14797.7 ms
+  Heap growth   : 736247744 B
+  RSS growth    : 740573184 B
+
+=== VERIFIER COST ===
+  CPU time      : 16002.1 ms
+  Heap growth   : 765023488 B
+  RSS growth    : 810418176 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=&lt;p&gt;CTO @ Looka&lt;/p&gt;
+|accountid=1642546|creationdate=2013-04-09 19:25:17.913|displayname=ABM|downvotes=0|id=218645|lastaccessdate=2020-11-12 21:16:34.177|location=Toronto, Canada|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;GNU/Linux programmer/performance engineer and command line junkie.  He/him.&lt;/p&gt;
+&lt;p&gt;Primary maintainer of the Stack Overflow &lt;a href="/questions/tagged/x86" class="s-tag post-tag" title="show questions tagged &amp;#39;x86&amp;#39;" aria-label="show questions tagged &amp;#39;x86&amp;#39;" rel="tag" aria-labelledby="tag-x86-tooltip-container" data-tag-menu-origin="Unknown"&gt;x86&lt;/a&gt; &lt;a href="http://stackoverflow.com/tags/x86/info"&gt;tag wiki&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I like efficient code, and knowing how things &lt;em&gt;really&lt;/em&gt; work.&lt;/p&gt;
+&lt;p&gt;I mostly use C/C++ (and perl/bash) on Linux, but I mostly look at assembly-language stuff on SO because it's more interesting to me, and there are fewer people posting good asm answers.&lt;/p&gt;
+&lt;p&gt;(profile pic is from &lt;a href="https://xkcd.com/386/" rel="nofollow noreferrer"&gt;https://xkcd.com/386/&lt;/a&gt;, and describes me perfectly.  Incomplete answers/explanations make me crazy.)&lt;/p&gt;
+|accountid=78868|creationdate=2015-01-17 14:42:18.7|displayname=Peter Cordes|downvotes=28|id=280924|lastaccessdate=2026-04-14 19:50:32.633|location=Halifax, Canada|reputation=328|upvotes=697|views=128|
+    aboutme=&lt;p&gt;I am a Web Developer and is willing to learn more and more about it.&lt;/p&gt;
+|accountid=2235232|creationdate=2013-11-12 06:42:59.307|displayname=Shathish|downvotes=0|id=241394|lastaccessdate=2016-03-21 06:11:52.227|location=Chennai, India|reputation=143|upvotes=1|views=17|
+    aboutme=|accountid=190955|creationdate=2010-08-25 21:22:36.823|displayname=Corsae|downvotes=0|id=150416|lastaccessdate=2014-04-01 14:55:45.147|location=Ohio|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Java developer&lt;/p&gt;
+|accountid=231645|creationdate=2016-04-21 01:39:48.783|displayname=Mike|downvotes=0|id=323124|lastaccessdate=2020-02-20 12:48:14.693|location=Montreal, Canada|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=1002516|creationdate=2014-01-30 17:11:19.12|displayname=Rich Kosiba|downvotes=0|id=249513|lastaccessdate=2018-05-18 13:47:05.57|location=Broadalbin, NY|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Proactive software development expert with 8+ years' experience in object-oriented programming, backend API/content management, and mobile app solutions for Android and iOS&lt;/p&gt;
+|accountid=550510|creationdate=2011-09-08 04:32:02.647|displayname=umar|downvotes=0|id=168861|lastaccessdate=2022-04-15 15:51:15.423|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=108682|creationdate=2010-11-14 18:43:06.723|displayname=miceiken|downvotes=0|id=153431|lastaccessdate=2013-09-19 23:12:21.037|location=|reputation=1|upvotes=0|views=27|
+    aboutme=&lt;p&gt;I like to learn.&lt;/p&gt;
+|accountid=1328885|creationdate=2012-08-11 02:17:21.15|displayname=JamesSwift|downvotes=0|id=192973|lastaccessdate=2018-06-08 13:10:18.213|location=Rockledge, FL|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Here to help.&lt;/p&gt;
+|accountid=6115978|creationdate=2015-05-22 15:00:24.697|displayname=CubeJockey|downvotes=0|id=293859|lastaccessdate=2021-05-17 20:48:50.673|location=NC|reputation=101|upvotes=51|views=59|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+&lt;p&gt;General coding enthusiast. Design perfectionist. Find me in &lt;a href="http://chat.stackoverflow.com/rooms/15/android"&gt;chat&lt;/a&gt;.&lt;/p&gt;
+|accountid=3957961|creationdate=2014-11-18 23:02:28.527|displayname=jyoonPro|downvotes=0|id=275537|lastaccessdate=2019-11-15 16:55:09.847|location=South Korea|reputation=227|upvotes=2|views=100|
+    aboutme=|accountid=1658765|creationdate=2012-08-14 20:39:19.947|displayname=Andrew Luhring|downvotes=0|id=193308|lastaccessdate=2021-06-12 23:47:26.81|location=Chicago, IL|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=3584526|creationdate=2016-05-10 07:50:17.44|displayname=nshastri|downvotes=0|id=327546|lastaccessdate=2016-05-10 07:50:17.44|location=Mysore|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2319427|creationdate=2013-02-02 17:11:44.637|displayname=Flandora|downvotes=0|id=210006|lastaccessdate=2013-02-02 17:11:44.637|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=169519|creationdate=2011-11-17 13:53:07.43|displayname=Najeeb|downvotes=0|id=172861|lastaccessdate=2025-11-18 07:55:57.833|location=|reputation=101|upvotes=2|views=2|
+    aboutme=|accountid=7321637|creationdate=2015-11-30 04:42:21.737|displayname=S. Ada|downvotes=0|id=310396|lastaccessdate=2022-06-21 09:13:01.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4733180|creationdate=2014-07-11 06:24:52.083|displayname=lamaienj|downvotes=0|id=265595|lastaccessdate=2014-07-11 06:24:52.083|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Pete Soheil is the Creator and Owner of DigiOz Multimedia Inc., a Chicago-IL based company that specializes in the creation of Windows, Web and Mobile Application Development in a variety of Programming Languages, including C#, VB.NET, ASP.NET, ASP, VC++, GCC, PHP and Perl as well as Cloud based Platforms.&lt;/p&gt;
+|accountid=301224|creationdate=2012-01-02 23:04:34.537|displayname=DigiOz Multimedia|downvotes=0|id=176098|lastaccessdate=2016-04-21 11:55:16.173|location=Chicago, IL|reputation=101|upvotes=0|views=15|
+    aboutme=|accountid=1347686|creationdate=2012-04-16 10:53:07.887|displayname=banana|downvotes=1|id=183584|lastaccessdate=2023-06-05 14:39:13.73|location=Australia|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=8190997|creationdate=2016-04-22 08:50:17.84|displayname=27titanik|downvotes=0|id=324418|lastaccessdate=2016-04-22 08:50:17.84|location=Italy|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1037239|creationdate=2012-01-11 14:11:29.037|displayname=Sören Titze|downvotes=0|id=176671|lastaccessdate=2019-01-14 11:44:42.323|location=Berlin, Germany|reputation=101|upvotes=0|views=0|

@@ -1,0 +1,71 @@
+Dataset: U_vs_U_R_wrongval_size2 [RIBLT chunkSize=10000 maxSymbols=600000]
+
+=== SOURCE COST ===
+  CPU time      : 15436.1 ms
+  Heap growth   : 758115872 B
+  RSS growth    : 734900224 B
+
+=== VERIFIER COST ===
+  CPU time      : 15238.9 ms
+  Heap growth   : 757251984 B
+  RSS growth    : 731586560 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 6226147 B
+  Per-round breakdown:
+    Round 0: src→ver 240005 B, ver→src 1 B
+    Round 1: src→ver 240005 B, ver→src 1 B
+    Round 2: src→ver 240005 B, ver→src 1 B
+    Round 3: src→ver 240005 B, ver→src 1 B
+    Round 4: src→ver 240005 B, ver→src 131173 B
+    Round 5: src→ver 4894945 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=&lt;p&gt;I like programming as it is fun. There is always a challenge to cross to finish your code.&lt;/p&gt;
+&lt;p&gt;I am a self-learned programmer, spent quite some time with python, and always am open to new languages.&lt;/p&gt;
+|accountid=20849823|creationdate=2024-07-22 17:28:06.877|displayname=blah blah blah|downvotes=0|id=1557397|lastaccessdate=2024-07-22 17:28:06.877|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25775035|creationdate=2022-07-22 04:58:40.177|displayname=blah blah blah|downvotes=0|id=1228802|lastaccessdate=2022-07-22 04:58:40.177|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39313674|creationdate=2025-02-10 10:36:06.8|displayname=blah blah blah|downvotes=0|id=1696547|lastaccessdate=2025-02-10 10:36:06.8|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24510531|creationdate=2022-03-10 15:52:06.207|displayname=blah blah blah|downvotes=0|id=1160024|lastaccessdate=2022-03-10 17:18:47.147|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19531066|creationdate=2020-09-18 03:08:46.503|displayname=blah blah blah|downvotes=0|id=852055|lastaccessdate=2020-09-18 03:08:46.503|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15893128|creationdate=2022-12-26 15:21:07.77|displayname=blah blah blah|downvotes=0|id=1304955|lastaccessdate=2022-12-26 15:21:07.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5506384|creationdate=2020-03-05 14:20:08.56|displayname=blah blah blah|downvotes=0|id=717493|lastaccessdate=2020-03-05 18:15:25.3|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7271072|creationdate=2020-04-05 02:55:17.757|displayname=blah blah blah|downvotes=0|id=739483|lastaccessdate=2020-04-29 18:36:28.57|location=|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=1273991|creationdate=2012-03-27 21:09:24.73|displayname=blah blah blah|downvotes=0|id=182225|lastaccessdate=2013-03-25 13:09:25.37|location=|reputation=1|upvotes=0|views=24|
+    aboutme=|accountid=10138354|creationdate=2018-12-02 12:38:35.72|displayname=blah blah blah|downvotes=0|id=429150|lastaccessdate=2018-12-03 18:42:13.647|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;nashvilletnhomesonline - Blog kiến thức hay mỗi ngày: Ở đây chúng tôi chia sẻ tất cả những kiến thức hay đến với quý bạn đọc ở các lĩnh vực: Tâm linh, bóng đá,... Hơn thế nữa là những kiến thức thú vị liên quan đến lịch sử - địa lý, sổ mơ,... để bạn thỏa sức khám phá.
+Liên hệ với chúng tôi qua:
+Website: &lt;a href="https://nashvilletnhomesonline.com" rel="nofollow noreferrer"&gt;https://nashvilletnhomesonline.com&lt;/a&gt;
+Social: &lt;a href="https://twitter.com/nashvilletnho" rel="nofollow noreferrer"&gt;https://twitter.com/nashvilletnho&lt;/a&gt;
+Email: vanesayang3244@gmail.com
+Hastag: #nashvilletnhomesonline #kienthuchay #chiasekienthuc&lt;/p&gt;
+|accountid=24923056|creationdate=2022-04-14 08:29:22.627|displayname=blah blah blah|downvotes=0|id=1179933|lastaccessdate=2022-04-14 08:29:22.627|location=Hanoi, Vietnam|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://fairplaywin.vip/" rel="nofollow noreferrer"&gt;&lt;strong&gt;Fairplay Cricket ID&lt;/strong&gt;&lt;/a&gt; Provider – Get Your Instant ID From India’s Trusted Providers.
+Enjoy Fast Signup, 24*7 Support, 99.9% Reliable, Fairplay ID, Extra Bonuses In 2026&lt;/p&gt;
+|accountid=45945483|creationdate=2026-03-23 06:29:11.28|displayname=blah blah blah|downvotes=0|id=1888323|lastaccessdate=2026-03-23 06:29:11.28|location=Delhi,India|reputation=1|upvotes=0|views=6|
+    aboutme=&lt;p&gt;Denville Music Academy is a music school that offers understudies a balanced music training which remembers classes for hypothesis, musicianship, execution openings, one-on-one music exercises just as playing in gatherings and groups. Denville Music Academy is a music school that offers understudies a balanced music instruction which remembers classes for hypothesis, musicianship, execution openings, one-on-one exercises just as playing in gatherings and groups. At the Academy, we encourage a climate where our understudies feel eager to make music with others!&lt;/p&gt;
+&lt;p&gt;Our understudies foster an affection for music that turns out to be intrinsically their own. Understudies and guardians are invited into our family-like local area with school wide occasions that happen consistently. With excellent schooling and a committed staff, our understudies figure out how to prevail in music just as throughout everyday life. At Denville Music Academy, our statement of purpose is straightforward: to motivate and improve the musicality that lives inside every single one of our understudies—one instrument, one exercise, and each exhibition in turn.&lt;/p&gt;
+&lt;p&gt;Contact us:&lt;/p&gt;
+&lt;p&gt;Denville Music Academy&lt;/p&gt;
+&lt;p&gt;Address: 100 46 East Building B, 2nd floor, Suite B-05, Mountain Lakes, NJ 07046&lt;/p&gt;
+&lt;p&gt;Phone: (973) 453-6775&lt;/p&gt;
+&lt;p&gt;Email: info@denvillemusicacademy.com&lt;/p&gt;
+|accountid=22679330|creationdate=2021-09-07 12:03:17.037|displayname=blah blah blah|downvotes=0|id=1066759|lastaccessdate=2021-09-07 12:03:17.037|location=100 46 East Building B, 2nd floor, Suite B-05, Mountain Lakes, NJ 07046|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;BY DAY: interrupted with enormous ***** on daily job
+BY NIGHT: reading yellow pages&lt;/p&gt;
+|accountid=240886|creationdate=2012-01-12 09:39:32.417|displayname=blah blah blah|downvotes=0|id=176737|lastaccessdate=2020-01-20 09:42:26.347|location=Prague, Czechia|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=29827057|creationdate=2023-11-04 19:01:28.64|displayname=blah blah blah|downvotes=0|id=1430392|lastaccessdate=2023-11-04 19:01:28.64|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21550252|creationdate=2021-05-10 12:10:30.58|displayname=blah blah blah|downvotes=0|id=996416|lastaccessdate=2021-05-10 12:10:30.58|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16000051|creationdate=2019-05-23 20:22:14.7|displayname=blah blah blah|downvotes=0|id=538947|lastaccessdate=2019-05-23 20:22:14.7|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=6506238|creationdate=2020-10-19 16:51:52.95|displayname=blah blah blah|downvotes=0|id=870992|lastaccessdate=2020-10-19 16:51:52.95|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9848602|creationdate=2024-10-30 11:09:53.563|displayname=blah blah blah|downvotes=0|id=1626833|lastaccessdate=2024-10-30 11:09:53.563|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18831569|creationdate=2020-06-12 15:43:07.707|displayname=blah blah blah|downvotes=0|id=792046|lastaccessdate=2020-06-12 15:43:07.707|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23074374|creationdate=2021-10-22 04:23:55.097|displayname=blah blah blah|downvotes=0|id=1088913|lastaccessdate=2021-10-22 04:23:55.097|location=Moçambique|reputation=1|upvotes=0|views=0|

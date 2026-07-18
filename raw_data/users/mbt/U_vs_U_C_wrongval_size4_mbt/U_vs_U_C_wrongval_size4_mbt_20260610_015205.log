@@ -1,0 +1,69 @@
+Dataset: U_vs_U_C_wrongval_size4 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15614 ms
+  Heap growth   : 1312625792 B
+  RSS growth    : 1230454784 B
+
+=== VERIFIER COST ===
+  CPU time      : 14737.1 ms
+  Heap growth   : 900345792 B
+  RSS growth    : 896196608 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 444523486 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 481472 B
+    Round 1: src→ver 441944862 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=&lt;p&gt;I like math, engineering, computing and art.&lt;/p&gt;
+|accountid=4800382|creationdate=2016-01-28 14:40:58.02|displayname=blah blah blah|downvotes=0|id=315253|lastaccessdate=2019-05-21 18:39:03.947|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3439855|creationdate=2013-11-06 06:47:34.693|displayname=blah blah blah|downvotes=0|id=238842|lastaccessdate=2013-12-24 03:26:06.597|location=Sri Lanka|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;DevRel @ Circle&lt;/p&gt;
+&lt;p&gt;I also run a &lt;a href="http://www.placona.co.uk" rel="nofollow noreferrer"&gt;technical blog&lt;/a&gt; where I mainly talk about diverse technologies and these &amp;quot;geekalicious&amp;quot; stuff we all love.&lt;/p&gt;
+&lt;a href="http://stackoverflow.com/users/279395/marcos-placona"&gt;
+&lt;img src="https://stackoverflow.com/users/flair/279395.png" width="208" height="58" alt="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+|accountid=104520|creationdate=2010-03-28 00:08:30.327|displayname=Marcos Placona|downvotes=0|id=145316|lastaccessdate=2024-05-22 12:54:21.907|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=1972712|creationdate=2013-06-11 16:25:55.653|displayname=blah blah blah|downvotes=0|id=225106|lastaccessdate=2019-06-12 05:59:21.233|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=219684|creationdate=2011-01-12 22:19:52.557|displayname=OrangeDog|downvotes=60|id=155659|lastaccessdate=2026-03-07 19:49:53.25|location=Cambridge, UK|reputation=4553|upvotes=896|views=638|
+    aboutme=|accountid=4555640|creationdate=2014-06-07 11:01:25.87|displayname=Zamis Gurrela|downvotes=0|id=261720|lastaccessdate=2014-06-07 11:01:25.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Masajes Eroticos Barcelona.pro es un centro de masajes tántricos y orientales donde se ofrecen servicios relax sin sexo. Contamos con expertas masajistas con amplios conocimiento en el mundo del &lt;a href="http://masajeseroticosbarcelona.pro" rel="nofollow"&gt;Tantra Barcelona&lt;/a&gt; para la empresa &lt;a href="http://www.emasajesbarcelona.com" rel="nofollow" title="masajes eroticos barcelona"&gt;eMasajesBarcelona&lt;/a&gt;. Todos nuestros servicios son de alta calidad y están enfocados a la relajación y disfrute de los clientes. No encontrarás mejor centro de masajes que toda la ciudad contal que eMasajes&lt;/p&gt;
+|accountid=4703290|creationdate=2014-07-04 18:17:23.97|displayname=masajeseroticos|downvotes=0|id=263245|lastaccessdate=2014-07-04 18:17:23.97|location=Barcelona, Spain|reputation=1|upvotes=0|views=39|
+    aboutme=|accountid=1180613|creationdate=2012-01-24 10:31:06.717|displayname=blah blah blah|downvotes=0|id=177477|lastaccessdate=2012-05-14 12:55:54.747|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=133443|creationdate=2015-09-14 11:40:09.7|displayname=Renato K. Araujo|downvotes=0|id=305396|lastaccessdate=2015-09-14 11:40:09.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2382951|creationdate=2013-04-02 07:04:47.73|displayname=RbG|downvotes=0|id=217721|lastaccessdate=2019-06-17 11:10:10.413|location=Kolkata, India|reputation=101|upvotes=0|views=13|
+    aboutme=|accountid=3598762|creationdate=2013-12-04 21:34:10.89|displayname=user3002625|downvotes=0|id=243691|lastaccessdate=2013-12-04 22:09:33.63|location=|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;I am running my own taxi and cabs business at Detroit. Detroit Metro Taxi Service is a big name at Detroit airport.&lt;/p&gt;
+|accountid=7377671|creationdate=2015-11-28 16:36:02.713|displayname=Sofia Alissa|downvotes=0|id=310332|lastaccessdate=2015-11-28 16:53:07.7|location=Detroit, MI|reputation=1|upvotes=0|views=8|
+    aboutme=&lt;p&gt;Just a regular old-school nerd.&lt;/p&gt;
+|accountid=12711|creationdate=2010-03-07 10:47:03.28|displayname=blah blah blah|downvotes=0|id=144308|lastaccessdate=2023-02-02 22:33:41.23|location=Cheney, WA|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=2834354|creationdate=2013-05-31 01:06:24.253|displayname=cuish|downvotes=0|id=223953|lastaccessdate=2013-05-31 01:06:24.253|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;a href="http://stackexchange.com/users/96cd77c96749488da80d0b30a9587b60"&gt;
+&lt;img src="https://stackexchange.com/users/flair/9163.png"&gt;
+&lt;/a&gt;
+|accountid=9163|creationdate=2010-05-30 18:22:32.113|displayname=blah blah blah|downvotes=114|id=147532|lastaccessdate=2020-04-09 17:43:22.097|location=United Kingdom|reputation=9380|upvotes=1050|views=456|
+    aboutme=&lt;p&gt;Kunal's (definitely) not Unix&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://twitter.com/kunalkrishna85" rel="nofollow noreferrer"&gt;@kunalkrishna85&lt;/a&gt;&lt;/p&gt;
+|accountid=2078676|creationdate=2013-08-01 19:57:49.27|displayname=Kunal Krishna|downvotes=0|id=230106|lastaccessdate=2023-09-17 07:01:52.887|location=India|reputation=109|upvotes=0|views=20|
+    aboutme=|accountid=2823411|creationdate=2014-08-18 12:51:33.8|displayname=blah blah blah|downvotes=0|id=268852|lastaccessdate=2018-12-15 11:49:52.85|location=|reputation=109|upvotes=0|views=30|
+    aboutme=|accountid=6993422|creationdate=2016-04-22 17:31:59.367|displayname=Mark Romano|downvotes=0|id=324594|lastaccessdate=2016-04-22 17:31:59.367|location=BasedGod|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;The postings on this site are my own and do not necessarily represent my employer's positions, strategies or opinions.&lt;/p&gt;
+|accountid=513905|creationdate=2015-07-24 08:47:10.223|displayname=Alexander Pozdneev|downvotes=0|id=299948|lastaccessdate=2023-03-05 16:07:25.3|location=|reputation=101|upvotes=14|views=0|
+    aboutme=|accountid=5795700|creationdate=2016-07-24 10:38:59.933|displayname=Josip Rodin|downvotes=0|id=335792|lastaccessdate=2025-12-16 23:43:37.597|location=Zagreb, Croatia|reputation=101|upvotes=7|views=0|
+    aboutme=&lt;p&gt;I am a Software Engineer, skills include C#, Java, Android, and Apparel Designing is my passion. I love preparing sweets and deserts from my early teenage i  enjoy learning cooking new cuisines(vegetarian) and experimenting with sweets by infusing new ingredients for new taste.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://stackexchange.com/users/2165725"&gt;
+&lt;img src="http://stackexchange.com/users/flair/2165725.png" width="208" height="58" alt="profile for Sunishtha Singh on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for Sunishtha Singh on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+|accountid=2165725|creationdate=2013-03-03 15:27:04.25|displayname=blah blah blah|downvotes=0|id=214087|lastaccessdate=2013-05-21 07:23:59.837|location=Delhi/ghaziabad/NCR|reputation=101|upvotes=4|views=24|

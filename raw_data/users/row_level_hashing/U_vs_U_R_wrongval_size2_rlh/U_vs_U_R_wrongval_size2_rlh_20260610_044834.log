@@ -1,0 +1,61 @@
+Dataset: U_vs_U_R_wrongval_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13156.2 ms
+  Heap growth   : 673312832 B
+  RSS growth    : 681332736 B
+
+=== VERIFIER COST ===
+  CPU time      : 12591.5 ms
+  Heap growth   : 654273472 B
+  RSS growth    : 642121728 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 18011928 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 131172 B
+    Round 1: src→ver 4763776 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=|accountid=42723478|creationdate=2025-06-25 15:49:59.01|displayname=blah blah blah|downvotes=0|id=1771615|lastaccessdate=2025-06-25 15:49:59.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Transform your space with reliable Signage Brendale services from signagemates.com.au, including custom signs, LED displays, vehicle wraps, and outdoor signage with fast installation and professional results.&lt;/p&gt;
+|accountid=45494742|creationdate=2026-03-23 16:04:23.897|displayname=blah blah blah|downvotes=0|id=1888487|lastaccessdate=2026-03-23 16:04:23.897|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=25389136|creationdate=2022-05-29 17:01:46.627|displayname=blah blah blah|downvotes=0|id=1201493|lastaccessdate=2022-05-29 17:01:46.627|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Bhushan Dandawate is the Financial and Operational Director at Cape Romain Solutions Inc., a seasoned entrepreneur and C-Level professional with over thirty years of experience in Technology, Information, Communications, and Automotive industry sectors. His expertise spans across various C-level roles such as CEO, CTO, and CFO, where he has accelerated clients' top and bottom-line growth by leveraging his skills in strategy, marketing, business development, and operations improvement.&lt;/p&gt;
+|accountid=29181786|creationdate=2023-08-08 04:46:10.25|displayname=blah blah blah|downvotes=0|id=1398178|lastaccessdate=2023-08-08 04:46:10.25|location=Fairfax County, Virginia, United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=276055|creationdate=2011-01-10 01:51:16.283|displayname=blah blah blah|downvotes=0|id=155520|lastaccessdate=2011-01-10 02:06:41.013|location=|reputation=1|upvotes=0|views=18|
+    aboutme=|accountid=13367485|creationdate=2024-11-19 10:55:48.22|displayname=blah blah blah|downvotes=0|id=1640528|lastaccessdate=2025-08-10 00:16:39.373|location=Tirana, Albania|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=18212518|creationdate=2021-04-03 23:23:41.347|displayname=blah blah blah|downvotes=0|id=973414|lastaccessdate=2021-04-03 23:23:41.347|location=Auckland, New Zealand|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45411517|creationdate=2026-01-25 16:07:10.013|displayname=blah blah blah|downvotes=0|id=1867902|lastaccessdate=2026-01-25 16:07:10.013|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;h2&gt;色男人晚上看的视频，你懂的，网址：se456.cc&lt;/h2&gt;
+&lt;h2&gt;色男人晚上看的视频，你懂的，网址：se456.cc&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;▓复制上面地址到地址栏打开观看▓&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;%0我叫小雨点番外2当人们思念自己的故乡时，只需上网搜索电子地图，用卫星来看自己的故乡。在电子地图中，可以看见故乡的风土人情，可以看见故乡的大好河山，甚至可以看到身在异处的亲人此刻正在做的事。十分便利，不必再对月空想。——这将是我永不变更的心愿。我叫小雨点番外2一叶知秋_山村落难记续写小雨点不求甚解如果你是蔓藤就不要希望成为参天大树，因为你有你独特的美。我叫小雨点番外2一叶知秋_山村落难记续写小雨点不求甚解&lt;/p&gt;
+|accountid=25767034|creationdate=2022-07-22 01:25:55.97|displayname=blah blah blah|downvotes=0|id=1228241|lastaccessdate=2022-07-22 01:25:55.97|location=我叫小雨点番外2一叶知秋_山村落难记续写小雨点不求甚解|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;California Limo provides premier luxury transportation services across Northern California, offering a fleet of modern vehicles for various occasions, including corporate travel, wine tours, airport transfers, and special events. With over 25 years of industry experience, the company prides itself on delivering exceptional customer service, safety, and professionalism. Serving areas like San Francisco, Napa Valley, and Sacramento, California Limo ensures a comfortable and stylish travel experience, with highly trained chauffeurs who focus on customer satisfaction.&lt;br /&gt;
+Email: info@californialimo.com&lt;br /&gt;
+Phone No: 707-453-1200&lt;/p&gt;
+|accountid=35692865|creationdate=2024-09-17 02:16:05.187|displayname=blah blah blah|downvotes=0|id=1596588|lastaccessdate=2024-09-17 02:16:05.187|location=1266 Callen St, Vacaville, CA 95688, United States|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=23599152|creationdate=2024-10-03 12:46:56.573|displayname=blah blah blah|downvotes=0|id=1608194|lastaccessdate=2024-10-03 12:46:56.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32732|creationdate=2012-06-22 11:57:17.203|displayname=blah blah blah|downvotes=0|id=188968|lastaccessdate=2016-04-20 08:49:33.387|location=|reputation=101|upvotes=1|views=6|
+    aboutme=|accountid=31101208|creationdate=2024-04-10 22:05:04.647|displayname=blah blah blah|downvotes=0|id=1495364|lastaccessdate=2024-04-10 22:05:04.647|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Hobby Android developer&lt;/p&gt;
+|accountid=7499140|creationdate=2023-03-07 11:12:55.207|displayname=blah blah blah|downvotes=0|id=1337421|lastaccessdate=2023-03-07 11:12:55.207|location=Austria|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15970907|creationdate=2019-05-19 20:10:33.95|displayname=blah blah blah|downvotes=0|id=535969|lastaccessdate=2019-05-19 20:10:33.95|location=Calgary, AB, Canada|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;modeling and simulation is my whole story&lt;/p&gt;
+|accountid=2899354|creationdate=2015-08-05 13:20:20.413|displayname=blah blah blah|downvotes=0|id=300924|lastaccessdate=2023-11-10 20:07:55.883|location=Atlanta, GA|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I like to write simple webpages and have recently been learning graphics programming.&lt;/p&gt;
+|accountid=29136450|creationdate=2025-05-01 20:28:41.57|displayname=blah blah blah|downvotes=0|id=1741820|lastaccessdate=2025-12-13 19:00:02.82|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1817525|creationdate=2021-07-15 20:45:36.897|displayname=blah blah blah|downvotes=0|id=1035831|lastaccessdate=2021-07-15 20:45:36.897|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;PhD Student, NLP&lt;/p&gt;
+|accountid=14549040|creationdate=2019-02-12 05:46:17.303|displayname=blah blah blah|downvotes=0|id=474101|lastaccessdate=2021-04-24 05:11:41.277|location=Tucson, AZ, USA|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=20442570|creationdate=2022-01-16 23:07:43.993|displayname=blah blah blah|downvotes=0|id=1131871|lastaccessdate=2022-01-17 22:59:19.63|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=165623|creationdate=2010-07-13 22:28:24.143|displayname=blah blah blah|downvotes=0|id=148776|lastaccessdate=2018-05-12 09:12:20.267|location=United Kingdom|reputation=163|upvotes=6|views=65|

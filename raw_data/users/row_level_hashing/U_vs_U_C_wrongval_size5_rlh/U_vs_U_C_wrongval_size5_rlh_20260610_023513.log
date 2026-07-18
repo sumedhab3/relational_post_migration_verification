@@ -1,0 +1,51 @@
+Dataset: U_vs_U_C_wrongval_size5 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13738.6 ms
+  Heap growth   : 1071226960 B
+  RSS growth    : 1106960384 B
+
+=== VERIFIER COST ===
+  CPU time      : 13214.1 ms
+  Heap growth   : 980035648 B
+  RSS growth    : 831016960 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 159676053 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 3935092 B
+    Round 1: src→ver 142623981 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=|accountid=16662656|creationdate=2019-09-09 14:41:35.24|displayname=blah blah blah|downvotes=0|id=605866|lastaccessdate=2019-09-09 15:03:34.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5556481|creationdate=2019-08-07 10:42:42.12|displayname=blah blah blah|downvotes=0|id=585774|lastaccessdate=2019-08-07 10:42:42.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A Friendly &amp;amp; Trusted Service For Car Repair &amp;amp; Maintenance, Car Testing, Car Parts, Car Body Repair in Dubai. Call 4258 0855&lt;/p&gt;
+|accountid=17275444|creationdate=2019-12-10 08:12:01.58|displayname=blah blah blah|downvotes=0|id=665844|lastaccessdate=2019-12-12 08:59:16.317|location=Sunshine Auto Repair Workshop Al Qusais Ind. Area1 Near To Zulekha Hospital,uae|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=184908|creationdate=2010-09-16 16:44:00.55|displayname=blah blah blah|downvotes=0|id=151362|lastaccessdate=2025-01-24 06:59:09.76|location=Seattle, WA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=1271153|creationdate=2012-05-09 18:38:38.387|displayname=blah blah blah|downvotes=0|id=185438|lastaccessdate=2012-05-09 18:38:38.387|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1113703|creationdate=2014-01-04 17:23:34.13|displayname=blah blah blah|downvotes=0|id=246840|lastaccessdate=2021-12-30 16:44:20.96|location=United States|reputation=1|upvotes=0|views=2|
+    aboutme=I'm a Java developer during the day and a python charmer at night.|accountid=71185|creationdate=2011-06-02 21:01:54.21|displayname=blah blah blah|downvotes=3|id=163070|lastaccessdate=2025-01-31 14:28:43.34|location=Montreal, Canada|reputation=100|upvotes=7|views=4|
+    aboutme=|accountid=1896627|creationdate=2012-10-05 06:05:08.117|displayname=blah blah blah|downvotes=0|id=197619|lastaccessdate=2012-10-15 19:54:11.6|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15435345|creationdate=2019-03-15 06:18:50.71|displayname=blah blah blah|downvotes=0|id=494829|lastaccessdate=2019-03-15 06:57:26.84|location=Bengaluru, Karnataka, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17248385|creationdate=2019-12-06 02:57:54.483|displayname=blah blah blah|downvotes=0|id=663478|lastaccessdate=2019-12-06 02:57:54.483|location=Malaysia|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://www.alexanderdunkel.com/" rel="nofollow noreferrer"&gt;alexanderdunkel.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://du.nkel.dev/" rel="nofollow noreferrer"&gt;du.nkel.dev&lt;/a&gt;&lt;/p&gt;
+|accountid=2488399|creationdate=2018-03-21 12:48:15.737|displayname=blah blah blah|downvotes=0|id=386523|lastaccessdate=2025-03-11 14:51:50.127|location=|reputation=101|upvotes=3|views=1|
+    aboutme=|accountid=1046447|creationdate=2011-11-18 10:09:41.437|displayname=blah blah blah|downvotes=0|id=172928|lastaccessdate=2021-01-29 09:22:51.847|location=|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=17378353|creationdate=2019-12-24 12:30:02.75|displayname=blah blah blah|downvotes=0|id=674115|lastaccessdate=2019-12-24 12:30:02.75|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6689185|creationdate=2016-06-21 08:22:58.617|displayname=blah blah blah|downvotes=0|id=333290|lastaccessdate=2022-01-12 09:47:02.967|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1291727|creationdate=2016-05-07 04:05:21.303|displayname=blah blah blah|downvotes=0|id=327169|lastaccessdate=2016-05-07 07:44:00.657|location=Chennai, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=15248020|creationdate=2019-02-01 18:31:08.29|displayname=blah blah blah|downvotes=0|id=467738|lastaccessdate=2019-02-01 18:31:08.29|location=privada 24 de febrero 145, Laguna de Santa Rita, San Luis Potosi, México|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8663309|creationdate=2019-01-31 22:25:05.417|displayname=blah blah blah|downvotes=0|id=467154|lastaccessdate=2023-10-09 05:36:14.347|location=Kurunegala, Sri Lanka|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3408463|creationdate=2015-02-06 16:32:40.107|displayname=blah blah blah|downvotes=0|id=282232|lastaccessdate=2015-03-10 21:00:00.85|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=63727|creationdate=2014-10-06 19:53:26.417|displayname=blah blah blah|downvotes=0|id=271974|lastaccessdate=2014-10-07 06:26:55.417|location=Earth, TX|reputation=101|upvotes=0|views=9|
+    aboutme=|accountid=17171159|creationdate=2019-11-25 09:02:19.023|displayname=blah blah blah|downvotes=0|id=656631|lastaccessdate=2019-11-25 09:02:19.023|location=Ernakulam, Kerala, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15632948|creationdate=2019-03-29 17:20:45.103|displayname=blah blah blah|downvotes=0|id=503818|lastaccessdate=2019-03-29 17:20:45.103|location=|reputation=1|upvotes=0|views=0|

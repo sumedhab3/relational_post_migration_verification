@@ -1,0 +1,64 @@
+Dataset: U_vs_U_R_wrongval_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22113.8 ms
+  Heap growth   : 8254479248 B
+  RSS growth    : 7825694720 B
+
+=== VERIFIER COST ===
+  CPU time      : 29821.3 ms
+  Heap growth   : 6105150480 B
+  RSS growth    : 6091038720 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1738499977 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 131173 B
+    Round 2: src→ver 4763777 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 32792
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=|accountid=31688751|creationdate=2024-04-19 18:02:00.11|displayname=blah blah blah|downvotes=0|id=1499872|lastaccessdate=2024-04-19 18:02:00.11|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18255355|creationdate=2020-04-11 19:43:32.6|displayname=blah blah blah|downvotes=0|id=745325|lastaccessdate=2020-04-11 19:58:55.807|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15108411|creationdate=2019-01-12 10:08:12.187|displayname=blah blah blah|downvotes=0|id=454266|lastaccessdate=2019-01-12 10:08:12.187|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Chuyên mục việc làm Mua Bán là nơi bạn có thể đăng tin rao vặt tuyển dụng, tìm việc làm uy tín với đa dạng lĩnh vực, ngành nghề như  việc làm lao động phổ thông, lái xe, phụ xe, giúp việc nhà,  bảo vệ, kế toán,...
+Website: &lt;a href="https://muaban.net/viec-lam/viec-tim-nguoi" rel="nofollow noreferrer"&gt;https://muaban.net/viec-lam/viec-tim-nguoi&lt;/a&gt;
+Phone: 19006868
+Email: trogiup@muaban.net
+Địa chỉ: Số 28-30 Đường số 2, khu phố Hưng Gia 5, phường Tân Phong, Quận 7, TP. Hồ Chí Minh&lt;/p&gt;
+|accountid=25570835|creationdate=2022-06-16 10:25:59.42|displayname=blah blah blah|downvotes=0|id=1210370|lastaccessdate=2022-06-16 10:25:59.42|location=Số 28-30 Đường số 2, khu phố Hưng Gia 5, phường Tân Phong, Quận 7, TP. Hồ Chí Minh|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Started my development road with Adobe Flash (and Adobe Air)&lt;/p&gt;
+&lt;p&gt;Moved on to C# .NET and Swift&lt;/p&gt;
+&lt;p&gt;And now Node.JS and React&lt;/p&gt;
+|accountid=3371583|creationdate=2015-04-14 03:50:11.647|displayname=blah blah blah|downvotes=0|id=288678|lastaccessdate=2022-11-05 18:46:04.973|location=|reputation=101|upvotes=0|views=20|
+    aboutme=&lt;p&gt;I am who I am.&lt;/p&gt;
+|accountid=9812626|creationdate=2022-02-17 23:33:36.24|displayname=blah blah blah|downvotes=0|id=1148812|lastaccessdate=2022-02-17 23:33:36.24|location=|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=32924908|creationdate=2024-06-14 05:03:10.11|displayname=blah blah blah|downvotes=0|id=1528281|lastaccessdate=2024-06-14 05:03:10.11|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44011894|creationdate=2025-09-20 06:59:14.987|displayname=blah blah blah|downvotes=0|id=1812208|lastaccessdate=2025-09-20 06:59:14.987|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://vpnmasterapk.com/" rel="nofollow noreferrer"&gt;VPN Master APK&lt;/a&gt; is developed for Android supplies you do every little thing you want online without wasting your information plan. It's quick that calls for no username, password, as well as enrollment bandwidth constraint. It is the most effective VPN passage that is complimentary and also unrestricted to unclog websites.&lt;/p&gt;
+|accountid=16310582|creationdate=2019-07-13 10:08:16.537|displayname=blah blah blah|downvotes=0|id=569910|lastaccessdate=2019-07-13 10:08:16.537|location=USA|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Convincing the world that creating good software is more than just "programming" and hacking.&lt;/p&gt;
+|accountid=6386407|creationdate=2025-02-04 22:42:42.793|displayname=blah blah blah|downvotes=0|id=1692793|lastaccessdate=2025-02-04 22:42:42.793|location=Campbell, CA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=10299157|creationdate=2017-02-21 11:28:36.177|displayname=blah blah blah|downvotes=0|id=351813|lastaccessdate=2019-08-27 12:32:00.72|location=Kopar Khairane, Navi Mumbai, Maharashtra, India|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Just check my page&lt;/p&gt;
+|accountid=13802418|creationdate=2019-04-02 13:13:57.217|displayname=blah blah blah|downvotes=0|id=506807|lastaccessdate=2019-06-20 09:43:20.087|location=Valencia, Spain|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=7980447|creationdate=2022-01-24 11:59:05.663|displayname=blah blah blah|downvotes=0|id=1135573|lastaccessdate=2025-11-22 20:22:48.143|location=|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=41349720|creationdate=2025-04-11 22:01:54.157|displayname=blah blah blah|downvotes=0|id=1732391|lastaccessdate=2025-04-11 22:01:54.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;❤ JavaScript&lt;/p&gt;
+&lt;p&gt;❤ TypeScript&lt;/p&gt;
+&lt;p&gt;❤ React&lt;/p&gt;
+|accountid=2720483|creationdate=2016-05-02 10:37:48.567|displayname=blah blah blah|downvotes=0|id=326422|lastaccessdate=2023-05-13 20:33:03.467|location=Turkey|reputation=101|upvotes=2|views=1|
+    aboutme=|accountid=23761543|creationdate=2022-05-26 06:42:01.2|displayname=blah blah blah|downvotes=0|id=1199960|lastaccessdate=2022-12-30 20:47:24.223|location=Belgrade, Serbia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19915193|creationdate=2020-12-06 18:12:20.973|displayname=blah blah blah|downvotes=0|id=899210|lastaccessdate=2020-12-07 13:25:59.12|location=Alger Centre, Algeria|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2492731|creationdate=2013-11-27 17:51:43.187|displayname=blah blah blah|downvotes=0|id=243027|lastaccessdate=2013-11-27 17:51:43.187|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=29999561|creationdate=2023-11-26 23:17:36.377|displayname=blah blah blah|downvotes=0|id=1438919|lastaccessdate=2023-11-26 23:47:52.553|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=283386|creationdate=2013-03-27 15:56:09.457|displayname=blah blah blah|downvotes=0|id=217021|lastaccessdate=2013-10-29 05:23:40.91|location=|reputation=101|upvotes=4|views=1|
+    aboutme=|accountid=17787591|creationdate=2020-02-18 07:39:55.757|displayname=blah blah blah|downvotes=0|id=707037|lastaccessdate=2020-02-18 07:39:55.757|location=|reputation=1|upvotes=0|views=0|

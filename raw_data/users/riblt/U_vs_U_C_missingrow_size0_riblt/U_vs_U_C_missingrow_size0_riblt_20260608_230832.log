@@ -1,0 +1,85 @@
+Dataset: U_vs_U_C_missingrow_size0 [RIBLT chunkSize=50 maxSymbols=3000]
+
+=== SOURCE COST ===
+  CPU time      : 14146.1 ms
+  Heap growth   : 727177984 B
+  RSS growth    : 708984832 B
+
+=== VERIFIER COST ===
+  CPU time      : 13872.4 ms
+  Heap growth   : 726134048 B
+  RSS growth    : 704274432 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 74275 B
+  Per-round breakdown:
+    Round 0: src→ver 805 B, ver→src 1 B
+    Round 1: src→ver 805 B, ver→src 1 B
+    Round 2: src→ver 805 B, ver→src 1 B
+    Round 3: src→ver 805 B, ver→src 1 B
+    Round 4: src→ver 805 B, ver→src 1309 B
+    Round 5: src→ver 68937 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;Technology and software development leader, focused on SaaS software and web development.&lt;/p&gt;
+|accountid=506|creationdate=2009-06-27 00:00:00|displayname=mabwi|downvotes=0|id=655|lastaccessdate=2010-11-09 13:21:40.77|location=Bowmanville, ON, Canada|reputation=101|upvotes=1|views=15|
+    aboutme=&lt;p&gt;I'm both a Mac and Windows user. I like programming web applications. My languages of choice are Python, Javascript and C#.&lt;/p&gt;
+|accountid=45|creationdate=2009-06-27 00:00:00|displayname=doekman|downvotes=0|id=56|lastaccessdate=2025-01-06 07:30:32.937|location=Groningen, Netherlands|reputation=209|upvotes=8|views=64|
+    aboutme=&lt;p&gt;Senior Engineer at eMoney Advisor.&lt;/p&gt;
+
+&lt;p&gt;Work stuff I know how to do: agile development, C#, ASP.NET MVC, Domain Driven Design, NServiceBus, CQRS, The JavaScripts, continuous integration, automated deployment&lt;/p&gt;
+
+&lt;p&gt;Work stuff I want to know how to do better: functional programming, more JavaScripts, better devops, event sourcing&lt;/p&gt;
+
+&lt;p&gt;Outside-of-work interests include: making music (bass and guitar), cooking noms, general lulz&lt;/p&gt;
+|accountid=429|creationdate=2009-06-27 00:00:00|displayname=Josh Kodroff|downvotes=0|id=549|lastaccessdate=2020-01-15 14:23:23.04|location=United States|reputation=191|upvotes=8|views=76|
+    aboutme=I am a software engineer whose job includes coding in about every language that's ever been involved in the web.  C, C++, PHP, Java, Javascript, Python, and Perl.|accountid=61|creationdate=2009-06-27 00:00:00|displayname=Ryan Ahearn|downvotes=0|id=75|lastaccessdate=2020-09-14 15:07:08.533|location=Baltimore, MD|reputation=101|upvotes=0|views=8|
+    aboutme=I am a Web Developer working in the UK, developing web applications in ASP.NET C#.&#x0d;
+&#x0d;
+Click me|accountid=308|creationdate=2009-06-27 00:00:00|displayname=GateKiller|downvotes=0|id=383|lastaccessdate=2019-10-09 14:53:10.57|location=United Kingdom|reputation=111|upvotes=4|views=27|
+    aboutme=&lt;p&gt;I prefer to keep an air of mystery about me.&lt;/p&gt;
+|accountid=184|creationdate=2009-06-27 00:00:00|displayname=Ishmaeel|downvotes=0|id=227|lastaccessdate=2024-03-11 14:19:07.42|location=Istanbul, Turkey|reputation=101|upvotes=2|views=6|
+    aboutme=&lt;p&gt;Im mint&lt;/p&gt;
+|accountid=186|creationdate=2009-06-27 00:00:00|displayname=Dan|downvotes=2|id=230|lastaccessdate=2023-10-04 18:23:49.297|location= United Kingdom|reputation=101|upvotes=8|views=18|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Security/Compliance/DevOps focused&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href="http://www.linkedin.com/in/slolife" rel="nofollow noreferrer"&gt;http://www.linkedin.com/in/slolife&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=538|creationdate=2009-06-27 00:00:00|displayname=slolife|downvotes=0|id=698|lastaccessdate=2019-10-24 18:56:18.027|location=Templeton, CA, United States|reputation=101|upvotes=7|views=46|
+    aboutme=&lt;p&gt;The desire to attempt the impossible is a key trait of most great programmers.&lt;/p&gt;
+|accountid=96|creationdate=2009-06-27 00:00:00|displayname=Unkwntech|downvotes=3|id=115|lastaccessdate=2025-09-17 20:47:56.81|location=Madison, Wisconsin, United States|reputation=190|upvotes=78|views=131|
+    aboutme=|accountid=349|creationdate=2009-06-27 00:00:00|displayname=Patrick McElhaney|downvotes=8|id=437|lastaccessdate=2025-06-20 11:06:45.19|location=Waxhaw, NC|reputation=5021|upvotes=294|views=353|
+    aboutme=&lt;p&gt;The same thing we do every night, Pinky. Try to take over the world!&lt;/p&gt;
+&lt;p&gt;6502 Assembly is art.&lt;/p&gt;
+|accountid=75|creationdate=2009-06-27 00:00:00|displayname=Michael Stum|downvotes=4|id=91|lastaccessdate=2026-04-15 04:02:37.1|location=|reputation=12541|upvotes=419|views=1146|
+    aboutme=.NET Developer, mainly WPF and ASP.NET MVC.|accountid=533|creationdate=2009-06-27 00:00:00|displayname=Darren Oster|downvotes=0|id=691|lastaccessdate=2021-11-12 06:21:00.397|location=Adelaide, South Australia, Australia|reputation=101|upvotes=0|views=34|
+    aboutme=Windows programmer for a medical device company|accountid=266|creationdate=2009-06-27 00:00:00|displayname=Luke|downvotes=0|id=327|lastaccessdate=2016-02-23 10:12:38.177|location=Santa Ana, CA|reputation=101|upvotes=2|views=30|
+    aboutme=&lt;p&gt;President Fog Creek Software Inc.
+CEO Trello Inc.&lt;/p&gt;
+|accountid=198|creationdate=2009-06-27 00:00:00|displayname=Michael Pryor|downvotes=68|id=245|lastaccessdate=2017-11-02 21:56:12.437|location=New York, NY|reputation=12157|upvotes=305|views=1980|
+    aboutme=Windows Mobile Code Monkey|accountid=157|creationdate=2009-06-27 00:00:00|displayname=Adam Haile|downvotes=0|id=194|lastaccessdate=2018-07-14 11:24:55.81|location=United States|reputation=191|upvotes=0|views=29|
+    aboutme=&lt;p&gt;Excuse any English mistakes :-)&lt;/p&gt;
+
+&lt;p&gt;I am on &lt;a href="http://twitter.com/genezys" rel="nofollow noreferrer"&gt;Twitter&lt;/a&gt;&lt;/p&gt;
+|accountid=214|creationdate=2009-06-27 00:00:00|displayname=Vincent Robert|downvotes=1|id=268|lastaccessdate=2021-05-20 10:19:41.987|location=Paris, France|reputation=235|upvotes=28|views=57|
+    aboutme=&lt;p&gt;I'm the Lead Programmer for &lt;a href="http://www.jocolibrary.org/" rel="nofollow"&gt;Johnson County Library&lt;/a&gt;, and do a little freelance writing on the side.&lt;/p&gt;
+|accountid=251|creationdate=2009-06-27 00:00:00|displayname=Bruce Alderman|downvotes=0|id=311|lastaccessdate=2025-11-11 21:32:21.71|location=Kansas|reputation=147|upvotes=41|views=27|
+    aboutme=&lt;p&gt;iOS Engineer. Software Engineer.  Embedded C Software.&lt;/p&gt;
+|accountid=324|creationdate=2009-06-27 00:00:00|displayname=Mark Norgren|downvotes=1|id=406|lastaccessdate=2019-01-21 03:26:00.13|location=United States|reputation=100|upvotes=15|views=40|
+    aboutme=C# Developer in Auckland|accountid=189|creationdate=2009-06-27 00:00:00|displayname=Ray|downvotes=0|id=233|lastaccessdate=2019-08-07 01:48:41.947|location=Auckland, New Zealand|reputation=101|upvotes=24|views=46|
+    aboutme=&lt;p&gt;Fool stack developer, living in NC.&lt;/p&gt;
+&lt;p&gt;.NET Core on the back&lt;br /&gt;
+Angular on the front&lt;/p&gt;
+&lt;p&gt;Profile image is from the 1987 movie Predator, between Dillon and Dutch.&lt;br /&gt;
+To me, it emphasizes teamwork.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.patrickhyatt.com" rel="nofollow noreferrer"&gt;Personal blog&lt;/a&gt;&lt;/p&gt;
+|accountid=27|creationdate=2009-06-27 00:00:00|displayname=Pat|downvotes=0|id=36|lastaccessdate=2020-01-15 15:36:55.893|location=NC, United States|reputation=101|upvotes=0|views=40|
+    aboutme=|accountid=269|creationdate=2009-06-27 00:00:00|displayname=Wedge|downvotes=3|id=332|lastaccessdate=2024-05-09 01:18:11.35|location=Seattle, WA|reputation=373|upvotes=21|views=121|

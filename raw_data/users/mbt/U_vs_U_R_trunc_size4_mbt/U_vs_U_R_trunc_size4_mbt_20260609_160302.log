@@ -1,0 +1,51 @@
+Dataset: U_vs_U_R_trunc_size4 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15848 ms
+  Heap growth   : 1312642000 B
+  RSS growth    : 1226399744 B
+
+=== VERIFIER COST ===
+  CPU time      : 14891.6 ms
+  Heap growth   : 884679424 B
+  RSS growth    : 880521216 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 441130683 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 477820 B
+    Round 1: src→ver 438555711 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 319058
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (319058)
+    aboutme=|accountid=30025079|creationdate=2023-11-30 18:55:59.717|displayname=Alk|downvotes=0|id=1440513|lastaccessdate=2023-11-30 18:55:59.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44726836|creationdate=2025-11-18 23:37:37.717|displayname=eul|downvotes=0|id=1838178|lastaccessdate=2025-11-18 23:37:37.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5813235|creationdate=2020-05-16 23:51:32.98|displayname=Adam|downvotes=0|id=773597|lastaccessdate=2022-02-17 02:07:47.5|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Your one-stop shop for all of your wedding needs. Browse 1000+ party halls &amp;amp; wedding banquets. Get budget-friendly photographers, mehndi artists, makeup artists, &amp;amp; more...
+Main Description Of home page
+visit now-&lt;a href="https://weddingbanquets.in/" rel="nofollow noreferrer"&gt;https://weddingbanquets.in/&lt;/a&gt;&lt;/p&gt;
+|accountid=29438569|creationdate=2023-09-30 06:41:14.747|displayname=Wed|downvotes=0|id=1417443|lastaccessdate=2023-10-20 12:42:10.093|location=Shop No. 1, Shivaji Marg, Meenakshi Garden, Subhash Nagar, New Delhi, Delhi 110018|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=11736712|creationdate=2019-04-11 05:56:08.487|displayname=har|downvotes=0|id=512417|lastaccessdate=2019-04-11 05:56:08.487|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13909412|creationdate=2019-11-18 14:59:49.707|displayname=danc.940|downvotes=0|id=652373|lastaccessdate=2023-03-08 12:55:17.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=25772579|creationdate=2022-07-22 17:10:27.47|displayname=Spa|downvotes=0|id=1230521|lastaccessdate=2022-07-22 17:10:27.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16565411|creationdate=2020-02-18 18:45:41.24|displayname=Mar|downvotes=0|id=707454|lastaccessdate=2020-02-19 03:06:38.997|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19957423|creationdate=2020-11-12 12:21:08.747|displayname=Augusto Cesar |downvotes=0|id=885147|lastaccessdate=2020-11-12 12:21:08.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21254892|creationdate=2021-04-14 15:06:01.683|displayname=Ele|downvotes=0|id=980415|lastaccessdate=2024-03-20 17:35:30.937|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28959826|creationdate=2023-07-06 03:45:56.717|displayname=zil|downvotes=0|id=1385979|lastaccessdate=2023-07-06 03:45:56.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=348988|creationdate=2019-03-12 03:16:50.103|displayname=irr|downvotes=0|id=492289|lastaccessdate=2024-04-06 08:50:05.457|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=19488199|creationdate=2021-01-04 12:18:27.483|displayname=Der|downvotes=0|id=915847|lastaccessdate=2021-01-04 12:18:27.483|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23810233|creationdate=2024-08-13 12:09:22.12|displayname=Abrar Ahmed|downvotes=0|id=1572617|lastaccessdate=2024-08-13 12:09:22.12|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18734224|creationdate=2020-06-01 14:15:02.283|displayname=jha|downvotes=0|id=784150|lastaccessdate=2020-06-01 14:15:02.283|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21654648|creationdate=2021-05-19 18:46:43.55|displayname=Let|downvotes=0|id=1002207|lastaccessdate=2021-05-19 18:46:43.55|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30640976|creationdate=2024-02-28 11:48:45.513|displayname=FrOZEn_FurY|downvotes=0|id=1474863|lastaccessdate=2024-08-08 11:47:48.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11615230|creationdate=2020-02-02 05:04:49.603|displayname=Jerald Cogswell|downvotes=0|id=696832|lastaccessdate=2021-11-10 16:13:44.94|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14363257|creationdate=2018-09-17 12:29:56.32|displayname=emm|downvotes=0|id=402204|lastaccessdate=2018-09-17 12:29:56.32|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24268147|creationdate=2022-02-15 19:04:05.353|displayname=art|downvotes=0|id=1147431|lastaccessdate=2022-02-15 19:04:05.353|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5795700|creationdate=2016-07-24 10:38:59.933|displayname=Josip Rodin|downvotes=0|id=335792|lastaccessdate=2025-12-16 23:43:37.597|location=Zagreb, Croatia|reputation=101|upvotes=7|views=0|

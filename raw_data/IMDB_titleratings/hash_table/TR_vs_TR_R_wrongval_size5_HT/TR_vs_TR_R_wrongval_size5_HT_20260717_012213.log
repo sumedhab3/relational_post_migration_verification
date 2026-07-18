@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_wrongval_size5
+
+=== SOURCE COST ===
+  CPU time      : 3973.79 ms
+  Heap growth   : 410282688 B
+  RSS growth    : 398848000 B
+
+=== VERIFIER COST ===
+  CPU time      : 4762.99 ms
+  Heap growth   : 439339840 B
+  RSS growth    : 481689600 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 51049424 B
+  Per-round breakdown:
+    Round 0: src→ver 20126128 B, ver→src 4025228 B
+    Round 1: src→ver 26898068 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

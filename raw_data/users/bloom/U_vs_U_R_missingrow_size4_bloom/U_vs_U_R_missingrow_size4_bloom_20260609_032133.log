@@ -1,0 +1,53 @@
+Dataset: U_vs_U_R_missingrow_size4 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 14036.3 ms
+  Heap growth   : 883065040 B
+  RSS growth    : 901922816 B
+
+=== VERIFIER COST ===
+  CPU time      : 12324.2 ms
+  Heap growth   : 755855728 B
+  RSS growth    : 691437568 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 51879599 B
+  Per-round breakdown:
+    Round 0: src→ver 2459445 B, ver→src 2213502 B
+    Round 1: src→ver 47206652 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163404
+  False negatives : 0
+  False positives : 558
+  Negative predictive value       : 100.0%
+  Specificity          : 99.7%
+
+  Differing rows (163404)
+    aboutme=|accountid=18055953|creationdate=2020-03-25 18:50:10.257|displayname=Blazhenov Ignatiy|downvotes=0|id=729873|lastaccessdate=2020-03-25 19:05:34.14|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18056011|creationdate=2020-03-25 18:59:07.2|displayname=TL1|downvotes=0|id=729876|lastaccessdate=2020-03-25 22:12:33.123|location=United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16114930|creationdate=2020-01-18 07:35:19.657|displayname=Williams|downvotes=0|id=688050|lastaccessdate=2020-01-18 07:35:19.657|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=17521166|creationdate=2020-01-18 07:38:15.203|displayname=guillaume|downvotes=0|id=688051|lastaccessdate=2020-02-29 17:19:24.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556874|creationdate=2020-01-18 07:41:33.157|displayname=Michelle Epperson|downvotes=0|id=688052|lastaccessdate=2020-01-18 07:41:33.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Postdoc researcher&lt;/p&gt;
+|accountid=10276191|creationdate=2020-01-18 07:43:37.153|displayname=SonerAlbayrak|downvotes=0|id=688053|lastaccessdate=2025-04-04 16:07:37.157|location=Amsterdam, Netherlands|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=17556945|creationdate=2020-01-18 07:56:45.187|displayname=Anuni|downvotes=0|id=688057|lastaccessdate=2020-01-19 13:16:55.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13581447|creationdate=2019-10-01 13:17:51.227|displayname=user9797291|downvotes=0|id=620601|lastaccessdate=2020-04-27 05:04:02.607|location=Rydalmere NSW, Australia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16803925|creationdate=2019-10-01 13:20:26.833|displayname=William  Micheal|downvotes=0|id=620605|lastaccessdate=2019-10-01 13:20:26.833|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=418552|creationdate=2019-10-01 13:32:36.603|displayname=Alex Gonzalez|downvotes=0|id=620610|lastaccessdate=2025-03-10 09:29:34.203|location=|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;“I can explain it, therefore it’s not a bug” is a fallacy.&lt;/p&gt;
+|accountid=4749863|creationdate=2019-10-01 13:41:28.287|displayname=user3840170|downvotes=468|id=620615|lastaccessdate=2026-04-20 19:01:25.687|location=Europe|reputation=5751|upvotes=587|views=1793|
+    aboutme=|accountid=8255828|creationdate=2019-10-01 13:42:46.433|displayname=Mary|downvotes=0|id=620616|lastaccessdate=2019-10-21 16:11:32.697|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A young Developer living in Germany&lt;/p&gt;
+|accountid=16078422|creationdate=2019-10-01 13:44:41.033|displayname=Matix|downvotes=0|id=620619|lastaccessdate=2026-01-28 14:58:44.897|location=Hamburg, Deutschland|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=8523804|creationdate=2019-10-01 14:09:54.83|displayname=Thijs|downvotes=0|id=620636|lastaccessdate=2024-11-23 15:53:53.757|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=17264313|creationdate=2019-12-08 19:26:58.64|displayname=Sébastien ESSOH-LATHE|downvotes=0|id=664848|lastaccessdate=2019-12-08 19:42:12.09|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5025963|creationdate=2019-12-08 19:37:33.817|displayname=Mustafa Omar|downvotes=0|id=664853|lastaccessdate=2019-12-08 19:37:33.817|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17264455|creationdate=2019-12-08 19:58:34.567|displayname=Sinyangwe Hendrix|downvotes=0|id=664862|lastaccessdate=2019-12-08 19:58:34.567|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17264646|creationdate=2019-12-08 20:43:46.533|displayname=Boris Valter|downvotes=0|id=664874|lastaccessdate=2019-12-09 08:28:34.17|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3889128|creationdate=2020-01-18 08:20:28.223|displayname=Nived Pv|downvotes=0|id=688064|lastaccessdate=2020-01-18 08:20:28.223|location=Bangalore, Karnataka, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17557153|creationdate=2020-01-18 09:06:30.99|displayname=Noobcoder|downvotes=0|id=688078|lastaccessdate=2020-01-18 09:06:30.99|location=Rajkot, Gujarat, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I build scalable platforms and user-centric products.&lt;/p&gt;
+&lt;p&gt;10+ years leading cross-functional teams to ship enterprise apps, APIs, and digital experiences for Fortune 500s and startups.&lt;/p&gt;
+|accountid=4066456|creationdate=2020-06-23 00:27:42.71|displayname=Chet Carter|downvotes=0|id=798887|lastaccessdate=2020-06-23 00:27:42.71|location=Las Vegas, NV, USA|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,56 @@
+Dataset: U_vs_U_R_missingrow_size0 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 11849.3 ms
+  Heap growth   : 766504656 B
+  RSS growth    : 770822144 B
+
+=== VERIFIER COST ===
+  CPU time      : 12271.4 ms
+  Heap growth   : 765442960 B
+  RSS growth    : 751902720 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 4077841 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016588 B
+    Round 1: src→ver 44464 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 161
+  False negatives : 0
+  False positives : 2
+  Negative predictive value       : 100.0%
+  Specificity          : 98.8%
+
+  Differing rows (161)
+    aboutme=|accountid=18917672|creationdate=2020-06-24 00:14:04.137|displayname=kiek|downvotes=0|id=799608|lastaccessdate=2020-06-24 00:35:06.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18677581|creationdate=2020-06-24 00:59:36.013|displayname=bannas12|downvotes=0|id=799619|lastaccessdate=2020-06-24 00:59:36.013|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;bsb&lt;strong&gt;strong text&lt;/strong&gt;&lt;/p&gt;
+|accountid=19367493|creationdate=2020-08-25 05:01:38.023|displayname=Eric John Cortez|downvotes=0|id=838182|lastaccessdate=2020-08-25 06:12:42.75|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=16881782|creationdate=2019-10-13 00:16:49.483|displayname=Rhencel Bediones|downvotes=0|id=628938|lastaccessdate=2019-10-13 01:24:16.81|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18561609|creationdate=2020-05-13 17:30:32.067|displayname=Manticore|downvotes=0|id=771170|lastaccessdate=2020-05-13 17:30:32.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11217315|creationdate=2019-10-28 14:33:16.227|displayname=russsell phillips|downvotes=0|id=639488|lastaccessdate=2019-10-28 14:33:16.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;CTO at &lt;a href="https://ramzinex.com/" rel="nofollow noreferrer"&gt;Ramzinex&lt;/a&gt;&lt;/p&gt;
+|accountid=2249888|creationdate=2020-09-27 15:26:06.13|displayname=jahande|downvotes=0|id=857256|lastaccessdate=2020-09-27 15:26:06.13|location=Tehran, Iran|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20029249|creationdate=2020-11-21 18:02:26.087|displayname=Shane Jones|downvotes=0|id=890564|lastaccessdate=2020-12-11 18:56:54.62|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19081488|creationdate=2020-07-30 01:06:52.793|displayname=Sam Cho|downvotes=0|id=822073|lastaccessdate=2020-07-30 04:24:25.257|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7657139|creationdate=2020-11-25 12:41:59.393|displayname=Trang Le|downvotes=0|id=892781|lastaccessdate=2020-11-27 00:28:46.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19266588|creationdate=2020-08-10 14:48:57.553|displayname=Ponch|downvotes=0|id=829587|lastaccessdate=2020-08-10 14:48:57.553|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20772117|creationdate=2021-02-21 16:23:24.093|displayname=Rick Phill Zambia|downvotes=0|id=946217|lastaccessdate=2021-02-21 16:23:24.093|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18777820|creationdate=2020-10-14 08:27:56.71|displayname=Codi Siegel|downvotes=0|id=867910|lastaccessdate=2020-10-14 08:27:56.71|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=18789144|creationdate=2020-06-07 20:36:32.17|displayname=Abbas Khan|downvotes=0|id=788572|lastaccessdate=2020-06-07 20:36:32.17|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14225458|creationdate=2021-02-24 22:19:39.433|displayname=Ahmed Hisham إبن هشام|downvotes=0|id=948547|lastaccessdate=2021-02-24 22:19:39.433|location=Egypt|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better direct exposure please download our Leading 7 Tips to Sell Your Home Independently&lt;/p&gt;
+&lt;p&gt;Address : 9500 Ray White Blvd, Suite 289, Keller, TX 76244&lt;/p&gt;
+&lt;p&gt;Ph : 817-542-7767&lt;/p&gt;
+&lt;p&gt;Google+ : &lt;a href="https://www.google.com/maps?cid=3350138949087762460" rel="nofollow noreferrer"&gt;https://www.google.com/maps?cid=3350138949087762460&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Website : &lt;a href="https://dfwpropertyremedies.com/" rel="nofollow noreferrer"&gt;https://dfwpropertyremedies.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=19319776|creationdate=2020-08-18 09:04:23.133|displayname=DFW Property Remedies|downvotes=0|id=834123|lastaccessdate=2020-08-18 09:04:23.133|location=Keller, TX, USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2920850|creationdate=2021-01-09 08:51:02.437|displayname=ZixMatrix|downvotes=0|id=919038|lastaccessdate=2021-01-09 08:51:02.437|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15251441|creationdate=2020-06-14 06:18:51.53|displayname=Aaron P|downvotes=0|id=792867|lastaccessdate=2020-06-14 06:18:51.53|location=Philippines|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Vietnamtravellog cổng thông tin về lễ hội, sự kiện, ẩm thực khi du lịch trên 63 tỉnh thành Việt nam, du lịch hà nội, đà nẵng, phú quốc, long an, bắc ninh...&lt;/p&gt;
+|accountid=20917102|creationdate=2021-03-10 07:59:12.033|displayname=phvietnamtravellog|downvotes=0|id=956766|lastaccessdate=2021-03-10 07:59:12.033|location=Hanoi, Hoàn Kiếm, Hanoi, Vietnam|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21783926|creationdate=2021-05-31 12:03:57.177|displayname=rrrares|downvotes=0|id=1008876|lastaccessdate=2021-08-13 12:17:24.173|location=|reputation=1|upvotes=0|views=16|
+    aboutme=|accountid=23038776|creationdate=2021-10-29 19:40:22.777|displayname=monika-115|downvotes=0|id=1092852|lastaccessdate=2021-10-29 19:40:22.777|location=Poland|reputation=1|upvotes=0|views=0|

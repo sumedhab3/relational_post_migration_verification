@@ -1,0 +1,52 @@
+Dataset: TR_vs_TR_R_missingrow_size5 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 4680.3 ms
+  Heap growth   : 417978352 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 3499.55 ms
+  Heap growth   : 515123472 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 249980950 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2013 B
+    Round 1: src→ver 2016 B, ver→src 35122 B
+    Round 2: src→ver 33686 B, ver→src 564604 B
+    Round 3: src→ver 540138 B, ver→src 9037546 B
+    Round 4: src→ver 8631161 B, ver→src 144377794 B
+    Round 5: src→ver 86756833 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 503153
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (503153)
+    average_rating=1.0|num_votes=101|tconst=tt2144407|
+    average_rating=1.0|num_votes=108|tconst=tt15196958|
+    average_rating=1.0|num_votes=108|tconst=tt1794292|
+    average_rating=1.0|num_votes=109|tconst=tt7193356|
+    average_rating=1.0|num_votes=10|tconst=tt0488709|
+    average_rating=1.0|num_votes=10|tconst=tt0489004|
+    average_rating=1.0|num_votes=10|tconst=tt0489044|
+    average_rating=1.0|num_votes=10|tconst=tt0489053|
+    average_rating=1.0|num_votes=10|tconst=tt0489123|
+    average_rating=1.0|num_votes=10|tconst=tt0489211|
+    average_rating=1.0|num_votes=10|tconst=tt0489218|
+    average_rating=1.0|num_votes=10|tconst=tt0489248|
+    average_rating=1.0|num_votes=10|tconst=tt0489289|
+    average_rating=1.0|num_votes=10|tconst=tt0489312|
+    average_rating=1.0|num_votes=10|tconst=tt0489346|
+    average_rating=1.0|num_votes=10|tconst=tt0835429|
+    average_rating=1.0|num_votes=10|tconst=tt1205814|
+    average_rating=1.0|num_votes=10|tconst=tt1226506|
+    average_rating=1.0|num_votes=10|tconst=tt1309502|
+    average_rating=1.0|num_votes=10|tconst=tt1383874|
+    average_rating=1.0|num_votes=10|tconst=tt1432298|

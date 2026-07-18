@@ -1,0 +1,32 @@
+Dataset: ntaxi_vs_ntaxi_R_missingrow_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 141265 ms
+  Heap growth   : 9644179312 B
+  RSS growth    : 9330483200 B
+
+=== VERIFIER COST ===
+  CPU time      : 139882 ms
+  Heap growth   : 9753880544 B
+  RSS growth    : 9391263744 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 1973399196 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 14265 B
+    Round 1: src→ver 14268 B, ver→src 255760 B
+    Round 2: src→ver 242072 B, ver→src 4119678 B
+    Round 3: src→ver 3886826 B, ver→src 65944192 B
+    Round 4: src→ver 53117975 B, ver→src 901017669 B
+    Round 5: src→ver 834266959 B, ver→src 110493113 B
+    Round 6: src→ver 26382 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

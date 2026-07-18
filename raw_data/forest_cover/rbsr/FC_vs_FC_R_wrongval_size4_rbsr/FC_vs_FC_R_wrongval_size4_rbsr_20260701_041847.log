@@ -1,0 +1,30 @@
+Dataset: FC_vs_FC_R_wrongval_size4 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 12156.5 ms
+  Heap growth   : 1161364496 B
+  RSS growth    : 1063403520 B
+
+=== VERIFIER COST ===
+  CPU time      : 11468.1 ms
+  Heap growth   : 861418816 B
+  RSS growth    : 761290752 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 538645415 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 26821 B
+    Round 1: src→ver 26824 B, ver→src 481544 B
+    Round 2: src→ver 455300 B, ver→src 7757876 B
+    Round 3: src→ver 7311796 B, ver→src 124184360 B
+    Round 4: src→ver 398400857 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

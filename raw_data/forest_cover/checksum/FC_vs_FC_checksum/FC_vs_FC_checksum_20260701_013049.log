@@ -1,0 +1,26 @@
+Dataset: FC_vs_FC [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 5806.7 ms
+  Heap growth   : 898240 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 5719.49 ms
+  Heap growth   : 13776 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1356 B
+  Per-round breakdown:
+    Round 0: src→ver 1356 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

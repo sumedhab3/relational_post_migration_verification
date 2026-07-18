@@ -1,0 +1,27 @@
+Dataset: N_vs_N_R_duprows_size2 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 133740 ms
+  Heap growth   : 8745451840 B
+  RSS growth    : 8499433472 B
+
+=== VERIFIER COST ===
+  CPU time      : 135614 ms
+  Heap growth   : 8826474528 B
+  RSS growth    : 8570814464 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 25302873 B
+  Per-round breakdown:
+    Round 0: src→ver 12588492 B, ver→src 12714377 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

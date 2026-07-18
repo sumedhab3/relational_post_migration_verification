@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_missingrow_size2 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 146685 ms
+  Heap growth   : 8444809760 B
+  RSS growth    : 8328204288 B
+
+=== VERIFIER COST ===
+  CPU time      : 144719 ms
+  Heap growth   : 8305750208 B
+  RSS growth    : 8128831488 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 96801211 B
+  Per-round breakdown:
+    Round 0: src→ver 19123491 B, ver→src 18932258 B
+    Round 1: src→ver 58745462 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

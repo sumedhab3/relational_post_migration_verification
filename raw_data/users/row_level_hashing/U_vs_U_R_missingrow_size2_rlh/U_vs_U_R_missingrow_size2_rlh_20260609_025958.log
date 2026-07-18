@@ -1,0 +1,49 @@
+Dataset: U_vs_U_R_missingrow_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12990.5 ms
+  Heap growth   : 673257888 B
+  RSS growth    : 679288832 B
+
+=== VERIFIER COST ===
+  CPU time      : 12440.1 ms
+  Heap growth   : 642256464 B
+  RSS growth    : 633470976 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 18011928 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 131172 B
+    Round 1: src→ver 4763776 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=14597981|creationdate=2018-10-28 23:16:30.027|displayname=WinstonWalrus|downvotes=0|id=406720|lastaccessdate=2021-06-14 10:00:06.593|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=43801354|creationdate=2025-09-05 02:31:10.4|displayname=zinkonaing FoxyGod|downvotes=0|id=1805758|lastaccessdate=2025-09-05 02:31:10.4|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Whimsical Exhibits is a leading &lt;strong&gt;&lt;a href="https://whimsicalexhibitsuae.com/" rel="nofollow noreferrer"&gt;Exhibition stand builders company in Dubai&lt;/a&gt;&lt;/strong&gt;. Our services include design, fabrication, installation, dismantling, and storage. We also have a presence in Dubai, Abu Dhabi, Sharjah, Qatar, Kuwait, Oman, Saudi Arabia, and Bahrain. Our focus is on details, creativity, and timely delivery. Choose us to build your exhibition stand in the UAE!&lt;/p&gt;
+|accountid=41587608|creationdate=2025-04-24 08:27:33.31|displayname=Whimsical Exhibits|downvotes=0|id=1738230|lastaccessdate=2025-09-19 08:31:19.143|location=Dubai, UAE|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=25456328|creationdate=2022-06-02 13:35:07.153|displayname=عبدالله حمدي|downvotes=0|id=1203447|lastaccessdate=2022-06-02 13:35:07.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27314157|creationdate=2024-06-27 13:03:40.187|displayname=Senathipathi Vinayagam|downvotes=0|id=1538636|lastaccessdate=2024-07-02 07:33:55.337|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17104733|creationdate=2019-11-15 07:08:13.483|displayname=CaiHangHao|downvotes=0|id=650514|lastaccessdate=2019-11-19 03:40:40.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19387625|creationdate=2021-11-19 18:45:33.873|displayname=Arthur|downvotes=0|id=1103075|lastaccessdate=2021-11-19 18:45:33.873|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=28381281|creationdate=2023-04-24 09:44:06.88|displayname=fermesk abbasi|downvotes=0|id=1357829|lastaccessdate=2023-04-24 09:44:06.88|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15819000|creationdate=2020-04-23 11:58:51.063|displayname=zisen|downvotes=0|id=755648|lastaccessdate=2020-04-27 09:01:20.32|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14315257|creationdate=2018-09-10 04:53:20.087|displayname=Amy Crowe|downvotes=0|id=401675|lastaccessdate=2018-09-10 04:53:20.087|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15748729|creationdate=2019-04-15 15:37:16.403|displayname=3h1d1n x15|downvotes=0|id=515077|lastaccessdate=2019-04-15 15:37:16.403|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15376419|creationdate=2019-03-15 23:54:34.143|displayname=yahyalogde|downvotes=0|id=495339|lastaccessdate=2019-03-15 23:54:34.143|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=21138431|creationdate=2021-04-03 18:47:02.917|displayname=Jace Sperry|downvotes=0|id=973326|lastaccessdate=2021-04-03 18:47:02.917|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9119|creationdate=2010-06-08 10:24:35.987|displayname=yanjost|downvotes=0|id=147755|lastaccessdate=2020-01-22 11:20:37.773|location=Strasbourg, France|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=19267875|creationdate=2020-08-22 17:50:09.89|displayname=Jonathan Reyes|downvotes=0|id=836889|lastaccessdate=2020-08-22 17:50:09.89|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22651377|creationdate=2021-09-03 20:45:27.153|displayname=Daniel Boyanovsky|downvotes=0|id=1065168|lastaccessdate=2021-09-03 20:45:27.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19448825|creationdate=2020-09-05 11:26:25.937|displayname=Naman_Joshi|downvotes=0|id=844711|lastaccessdate=2020-09-05 11:26:25.937|location=Gurgaon, Haryana, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16049783|creationdate=2019-05-31 16:12:45.427|displayname=Freq_Ener_Vibr|downvotes=0|id=543684|lastaccessdate=2020-12-11 02:18:51.943|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42973499|creationdate=2025-07-10 18:46:49.263|displayname=Imole|downvotes=0|id=1779419|lastaccessdate=2025-07-10 18:46:49.263|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25482677|creationdate=2022-06-06 03:15:10.997|displayname=Jiahua Wu|downvotes=0|id=1204868|lastaccessdate=2022-06-06 04:12:38.473|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=440244|creationdate=2017-08-20 06:29:34.577|displayname=galex|downvotes=0|id=368456|lastaccessdate=2023-06-29 08:43:07.203|location=Tel Aviv, Israel|reputation=101|upvotes=1|views=0|

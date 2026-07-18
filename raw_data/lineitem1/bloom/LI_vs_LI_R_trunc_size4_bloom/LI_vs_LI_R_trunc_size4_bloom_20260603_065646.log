@@ -1,0 +1,48 @@
+Dataset: LI_vs_LI_R_dup_size4 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 47711.9 ms
+  Heap growth   : 3715104768 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 47867.8 ms
+  Heap growth   : 3643801600 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 169869312 B
+  Per-round breakdown:
+    Round 0: src→ver 8388608 B, ver→src 8388608 B
+    Round 1: src→ver 152043520 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 897879
+  False negatives : 0
+  False positives : 2885
+  Negative predictive value       : 100.0%
+  Specificity          : 99.7%
+
+  Differing rows (897879)
+    l_comment= regular de|l_commitdate=1994-03-01|l_discount=0.04|l_extendedprice=64061.68|l_linenumber=2|l_linestatus=F|l_orderkey=66|l_partkey=173489|l_quantity=41.00|l_receiptdate=1994-03-18|l_returnflag=A|l_shipdate=1994-02-21|l_shipinstruct=COLLE                    |l_shipmode=AIR       |l_suppkey=3490|l_tax=0.07|
+    l_comment=d, regular d|l_commitdate=1993-11-18|l_discount=0.03|l_extendedprice=25326.00|l_linenumber=4|l_linestatus=F|l_orderkey=641|l_partkey=70043|l_quantity=25.00|l_receiptdate=1993-12-18|l_returnflag=A|l_shipdate=1993-12-04|l_shipinstruct=TAKE                     |l_shipmode=FOB       |l_suppkey=5058|l_tax=0.02|
+    l_comment=t the fluffily|l_commitdate=1996-11-22|l_discount=0.06|l_extendedprice=43215.90|l_linenumber=6|l_linestatus=O|l_orderkey=1283|l_partkey=7533|l_quantity=30.00|l_receiptdate=1996-12-15|l_returnflag=N|l_shipdate=1996-11-22|l_shipinstruct=COLLE                    |l_shipmode=TRUCK     |l_suppkey=5034|l_tax=0.07|
+    l_comment=ind quickly. accounts ca|l_commitdate=1994-10-21|l_discount=0.05|l_extendedprice=49820.05|l_linenumber=6|l_linestatus=F|l_orderkey=1762|l_partkey=93430|l_quantity=35.00|l_receiptdate=1994-11-28|l_returnflag=A|l_shipdate=1994-11-25|l_shipinstruct=COLLE                    |l_shipmode=AIR       |l_suppkey=8449|l_tax=0.05|
+    l_comment=y quickly |l_commitdate=1995-09-26|l_discount=0.09|l_extendedprice=92838.00|l_linenumber=1|l_linestatus=O|l_orderkey=2306|l_partkey=195761|l_quantity=50.00|l_receiptdate=1995-08-06|l_returnflag=N|l_shipdate=1995-07-27|l_shipinstruct=DELIV                    |l_shipmode=FOB       |l_suppkey=800|l_tax=0.01|
+    l_comment=sts. slyly close ideas shall h|l_commitdate=1998-01-02|l_discount=0.01|l_extendedprice=29029.00|l_linenumber=2|l_linestatus=O|l_orderkey=2464|l_partkey=100451|l_quantity=20.00|l_receiptdate=1998-01-24|l_returnflag=N|l_shipdate=1997-12-26|l_shipinstruct=DELIV                    |l_shipmode=FOB       |l_suppkey=5472|l_tax=0.07|
+    l_comment=thely regular dolphi|l_commitdate=1995-01-03|l_discount=0.04|l_extendedprice=10860.64|l_linenumber=2|l_linestatus=F|l_orderkey=3492|l_partkey=125526|l_quantity=7.00|l_receiptdate=1995-03-16|l_returnflag=R|l_shipdate=1995-03-10|l_shipinstruct=COLLE                    |l_shipmode=FOB       |l_suppkey=3063|l_tax=0.00|
+    l_comment=gular deposits-- furiously regular |l_commitdate=1996-05-29|l_discount=0.10|l_extendedprice=63419.60|l_linenumber=2|l_linestatus=O|l_orderkey=3780|l_partkey=189496|l_quantity=40.00|l_receiptdate=1996-07-01|l_returnflag=N|l_shipdate=1996-06-06|l_shipinstruct=COLLE                    |l_shipmode=SHIP      |l_suppkey=7051|l_tax=0.04|
+    l_comment= slyly quie|l_commitdate=1995-12-15|l_discount=0.00|l_extendedprice=78800.36|l_linenumber=2|l_linestatus=O|l_orderkey=4672|l_partkey=60961|l_quantity=41.00|l_receiptdate=1995-12-12|l_returnflag=N|l_shipdate=1995-12-01|l_shipinstruct=COLLE                    |l_shipmode=RAIL      |l_suppkey=3468|l_tax=0.00|
+    l_comment=slowly! bli|l_commitdate=1995-07-05|l_discount=0.10|l_extendedprice=72142.56|l_linenumber=1|l_linestatus=O|l_orderkey=5251|l_partkey=138965|l_quantity=36.00|l_receiptdate=1995-07-28|l_returnflag=N|l_shipdate=1995-07-16|l_shipinstruct=DELIV                    |l_shipmode=FOB       |l_suppkey=3992|l_tax=0.01|
+    l_comment=unts detect furiously even d|l_commitdate=1995-08-23|l_discount=0.04|l_extendedprice=23862.56|l_linenumber=1|l_linestatus=O|l_orderkey=5284|l_partkey=172419|l_quantity=16.00|l_receiptdate=1995-08-26|l_returnflag=N|l_shipdate=1995-08-17|l_shipinstruct=DELIV                    |l_shipmode=TRUCK     |l_suppkey=9971|l_tax=0.02|
+    l_comment=ffily. sly|l_commitdate=1996-01-21|l_discount=0.06|l_extendedprice=53200.46|l_linenumber=2|l_linestatus=O|l_orderkey=6982|l_partkey=117220|l_quantity=43.00|l_receiptdate=1996-01-26|l_returnflag=N|l_shipdate=1996-01-24|l_shipinstruct=TAKE                     |l_shipmode=AIR       |l_suppkey=2243|l_tax=0.02|
+    l_comment=he careful|l_commitdate=1997-06-16|l_discount=0.09|l_extendedprice=16605.29|l_linenumber=1|l_linestatus=O|l_orderkey=8421|l_partkey=44333|l_quantity=13.00|l_receiptdate=1997-07-29|l_returnflag=N|l_shipdate=1997-06-30|l_shipinstruct=DELIV                    |l_shipmode=MAIL      |l_suppkey=6838|l_tax=0.05|
+    l_comment=he furiousl|l_commitdate=1992-06-16|l_discount=0.00|l_extendedprice=59964.84|l_linenumber=1|l_linestatus=F|l_orderkey=9828|l_partkey=71566|l_quantity=39.00|l_receiptdate=1992-05-23|l_returnflag=R|l_shipdate=1992-04-29|l_shipinstruct=COLLE                    |l_shipmode=RAIL      |l_suppkey=9088|l_tax=0.05|
+    l_comment=gular deposits. |l_commitdate=1994-12-04|l_discount=0.00|l_extendedprice=68314.00|l_linenumber=3|l_linestatus=F|l_orderkey=10371|l_partkey=185281|l_quantity=50.00|l_receiptdate=1994-12-11|l_returnflag=A|l_shipdate=1994-12-05|l_shipinstruct=DELIV                    |l_shipmode=MAIL      |l_suppkey=7800|l_tax=0.02|
+    l_comment=lly regular request|l_commitdate=1997-09-19|l_discount=0.09|l_extendedprice=73174.34|l_linenumber=7|l_linestatus=O|l_orderkey=10855|l_partkey=140744|l_quantity=41.00|l_receiptdate=1997-10-04|l_returnflag=N|l_shipdate=1997-09-21|l_shipinstruct=COLLE                    |l_shipmode=AIR       |l_suppkey=3259|l_tax=0.05|
+    l_comment=e blithely. pin|l_commitdate=1996-10-09|l_discount=0.05|l_extendedprice=35421.96|l_linenumber=4|l_linestatus=O|l_orderkey=12193|l_partkey=20766|l_quantity=21.00|l_receiptdate=1996-11-02|l_returnflag=N|l_shipdate=1996-10-28|l_shipinstruct=DELIV                    |l_shipmode=RAIL      |l_suppkey=5771|l_tax=0.07|
+    l_comment=nic deposits. c|l_commitdate=1993-04-10|l_discount=0.04|l_extendedprice=18003.34|l_linenumber=4|l_linestatus=F|l_orderkey=14023|l_partkey=137022|l_quantity=17.00|l_receiptdate=1993-03-22|l_returnflag=A|l_shipdate=1993-02-28|l_shipinstruct=DELIV                    |l_shipmode=SHIP      |l_suppkey=4562|l_tax=0.05|
+    l_comment=osits nag sly|l_commitdate=1998-02-27|l_discount=0.01|l_extendedprice=39117.60|l_linenumber=1|l_linestatus=O|l_orderkey=14595|l_partkey=166889|l_quantity=20.00|l_receiptdate=1998-02-10|l_returnflag=N|l_shipdate=1998-01-11|l_shipinstruct=TAKE                     |l_shipmode=FOB       |l_suppkey=1922|l_tax=0.05|
+    l_comment=usual theodoli|l_commitdate=1993-07-26|l_discount=0.04|l_extendedprice=1315.27|l_linenumber=3|l_linestatus=F|l_orderkey=15846|l_partkey=138277|l_quantity=1.00|l_receiptdate=1993-08-16|l_returnflag=A|l_shipdate=1993-07-17|l_shipinstruct=TAKE                     |l_shipmode=AIR       |l_suppkey=8278|l_tax=0.06|
+    l_comment=carefully unusu|l_commitdate=1994-03-17|l_discount=0.04|l_extendedprice=7137.45|l_linenumber=3|l_linestatus=F|l_orderkey=17989|l_partkey=37490|l_quantity=5.00|l_receiptdate=1994-03-18|l_returnflag=A|l_shipdate=1994-03-01|l_shipinstruct=TAKE                     |l_shipmode=TRUCK     |l_suppkey=2497|l_tax=0.05|

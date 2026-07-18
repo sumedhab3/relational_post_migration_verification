@@ -1,0 +1,53 @@
+Dataset: U_vs_U_C_missingrow_size5
+
+=== SOURCE COST ===
+  CPU time      : 14622 ms
+  Heap growth   : 1147482320 B
+  RSS growth    : 1120759808 B
+
+=== VERIFIER COST ===
+  CPU time      : 10012.7 ms
+  Heap growth   : 651252016 B
+  RSS growth    : 571342848 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 166234541 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 3935092 B
+    Round 1: src→ver 142623981 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=|accountid=15867261|creationdate=2019-06-26 15:57:27.587|displayname=Christopher Perry|downvotes=0|id=559309|lastaccessdate=2019-06-26 15:57:27.587|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14444786|creationdate=2019-06-26 15:56:06.493|displayname=drguiom|downvotes=0|id=559306|lastaccessdate=2019-06-26 15:56:06.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8887361|creationdate=2019-03-17 22:20:15.02|displayname=Axelly|downvotes=0|id=496273|lastaccessdate=2020-06-06 19:41:42.437|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=9681068|creationdate=2019-06-26 15:38:27.117|displayname=Tom Orsi|downvotes=0|id=559298|lastaccessdate=2022-01-13 22:23:01.86|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16209465|creationdate=2019-06-26 15:32:56.01|displayname=Bronislav|downvotes=0|id=559296|lastaccessdate=2019-06-26 15:32:56.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Geographer,Open Source Geek, Mapper, supporting @QGIS_BR , @OpenStreetMap enthusiast and volunteer. With interests in Open-Source &amp;amp; Open-geodata.&lt;/p&gt;
+|accountid=3170576|creationdate=2015-07-20 03:30:03.9|displayname=Narcélio de Sá Pereira Filho|downvotes=0|id=299604|lastaccessdate=2018-04-11 19:48:39.567|location=Fortaleza, Brazil|reputation=1|upvotes=0|views=32|
+    aboutme=|accountid=13216369|creationdate=2018-11-26 17:23:50.427|displayname=Giovani|downvotes=0|id=423676|lastaccessdate=2018-12-20 13:23:21.087|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;My day job is sales. My early-morning and late-night hobby is programming (besides few other things). I'll be happy to connect with you on LinkedIn. Please feel free to connect with me on &lt;a href="https://www.linkedin.com/in/chadhamanu/" rel="nofollow noreferrer"&gt;https://www.linkedin.com/in/chadhamanu/&lt;/a&gt;. Please don't forget to mention that you know me from StackOverflow.&lt;/p&gt;
+|accountid=8992294|creationdate=2018-11-26 17:14:21.79|displayname=Manu Chadha|downvotes=0|id=423672|lastaccessdate=2023-05-07 10:49:02.497|location=UK|reputation=101|upvotes=1|views=10|
+    aboutme=|accountid=4814568|creationdate=2018-11-26 17:13:00.88|displayname=user3887038|downvotes=0|id=423670|lastaccessdate=2022-03-07 18:40:37.25|location=|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=9208529|creationdate=2018-11-26 17:11:44.57|displayname=Subham Gupta|downvotes=0|id=423667|lastaccessdate=2019-12-15 08:10:24.653|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16162426|creationdate=2019-06-19 05:25:58.403|displayname=Marjia Afrin|downvotes=0|id=554569|lastaccessdate=2019-06-19 05:25:58.403|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6089806|creationdate=2017-10-24 18:47:26.937|displayname=JCs|downvotes=0|id=373503|lastaccessdate=2017-11-12 21:20:33.877|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14723353|creationdate=2018-11-26 16:53:35.163|displayname=dghamir|downvotes=0|id=423657|lastaccessdate=2019-03-08 08:40:15.89|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13755485|creationdate=2018-11-26 16:52:22.153|displayname=twosheds|downvotes=0|id=423656|lastaccessdate=2018-11-26 16:52:22.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15581309|creationdate=2019-03-22 04:50:12.217|displayname=Dhananjay Bhurke|downvotes=0|id=499084|lastaccessdate=2019-03-22 05:07:13.08|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12726955|creationdate=2019-07-09 07:58:59.93|displayname=Sam Eden|downvotes=0|id=567039|lastaccessdate=2019-07-09 07:58:59.93|location=Plymouth, UK|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Wreck-it Wreck-it&lt;/p&gt;
+|accountid=16282927|creationdate=2019-07-09 07:53:27.537|displayname=nimdrak|downvotes=0|id=567036|lastaccessdate=2024-05-26 11:58:53.963|location=Daejeon, 대한민국|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;WHAT IS "DESTINATION FOR ALL HEALTH SERVICES"?
+The destination for all &lt;a href="https://www.healserv.com" rel="nofollow noreferrer"&gt;health services&lt;/a&gt; is not just a line it's thought of Every Healserver. Nowadays due to pollution, stress, an unhealthy lifestyle and lots of other things which make you worried about your health. You want to book an appointment with a &lt;a href="https://www.healserv.com/allopathic-doctors" rel="nofollow noreferrer"&gt;doctor&lt;/a&gt; to consult your problems but due to a busy lifestyle, you do not have enough time to go to the doctor's clinic and wait for the appointment. In &lt;a href="https://www.healserv.com/hospitals" rel="nofollow noreferrer"&gt;Healserv&lt;/a&gt; we know the value of your time and respect your health privacy. That's why at Healserv we introduce you to your areas best doctors, not only you can find an online doctor you can also make online doctor's appointment in your area, which will save your time and privacy.&lt;/p&gt;
+|accountid=16262508|creationdate=2019-07-09 07:52:54.95|displayname=Mukesh Kumar Pandey|downvotes=0|id=567034|lastaccessdate=2019-07-09 07:52:54.95|location=Pandav Nagar, New Delhi, Delhi, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=518939|creationdate=2019-04-21 22:12:05.993|displayname=Raphix|downvotes=0|id=518846|lastaccessdate=2019-04-21 22:12:05.993|location=France|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=8225236|creationdate=2016-05-05 10:27:15.64|displayname=William Luyima|downvotes=0|id=326940|lastaccessdate=2016-05-05 22:45:46.37|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15788400|creationdate=2019-04-21 21:54:05.593|displayname=Tricia Kord|downvotes=0|id=518838|lastaccessdate=2019-04-21 21:54:05.593|location=|reputation=1|upvotes=0|views=3|

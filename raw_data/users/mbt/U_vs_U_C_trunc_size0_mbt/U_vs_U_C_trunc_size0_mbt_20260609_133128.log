@@ -1,0 +1,95 @@
+Dataset: U_vs_U_C_trunc_size0 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 13581.5 ms
+  Heap growth   : 777388144 B
+  RSS growth    : 792891392 B
+
+=== VERIFIER COST ===
+  CPU time      : 12465.3 ms
+  Heap growth   : 772348704 B
+  RSS growth    : 775368704 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 3281488 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 1220 B
+    Round 1: src→ver 1183116 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 304
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (304)
+    aboutme=&lt;p&gt;I'm a software developer at charity: water. I love Python, Django, and jQuery.&lt;/p&gt;
+|accountid=590|creationdate=2009-06-27 00:00:00|displayname=Mat|downvotes=0|id=763|lastaccessdate=2019-10-30 15:08:55.893|location=United States|reputation=151|upvotes=24|views=43|
+    aboutme=&lt;p&gt;Geek, runner&lt;/p&gt;
+|accountid=338|creationdate=2009-06-27 00:00:00|displayname=Bra|downvotes=1|id=423|lastaccessdate=2025-05-27 22:08:26.66|location=Anchorage, AK, United States|reputation=857|upvotes=25|views=61|
+    aboutme=&lt;p&gt;I enjoy pizza.&lt;/p&gt;
+|accountid=112|creationdate=2009-06-27 00:00:00|displayname=ben|downvotes=0|id=139|lastaccessdate=2020-06-17 02:45:44.497|location=Pittsburgh, PA|reputation=101|upvotes=6|views=38|
+    aboutme=&lt;p&gt;Coding for fun and profit...mostly fun.&lt;/p&gt;
+|accountid=575|creationdate=2009-06-27 00:00:00|displayname=Chr|downvotes=2|id=741|lastaccessdate=2026-04-10 18:31:13.687|location=Seattle, WA|reputation=100|upvotes=31|views=49|
+    aboutme=Builds strange little websites for money.|accountid=210|creationdate=2009-06-27 00:00:00|displayname=Xen|downvotes=0|id=264|lastaccessdate=2012-05-07 12:03:06.68|location=Sydney, Australia|reputation=101|upvotes=2|views=66|
+    aboutme=&lt;p&gt;Web developer using Ruby on Rails, CoffeeScript, and .Net.&lt;/p&gt;
+|accountid=563|creationdate=2009-06-27 00:00:00|displayname=Sea|downvotes=0|id=729|lastaccessdate=2023-06-09 13:49:20.253|location=United States|reputation=101|upvotes=9|views=11|
+    aboutme=&lt;p&gt;Currently web (C#/ASP.NET) programmer for a printing business.&lt;br&gt;&lt;br&gt;
+Former computer science college student with a strong background in Java and C#.
+&lt;br&gt;&lt;br&gt;
+I'm a &lt;strong&gt;moderator&lt;/strong&gt; on the &lt;a href="http://android.stackexchange.com/"&gt;Android StackExchange&lt;/a&gt;.  I own a G1 running CM5 and a Motorola Droid running CM6.  I also own a rooted Nook Color and a wifi Motorola Xoom. I currently use a rooted Galaxy Nexus as my main device.
+&lt;br/&gt;&lt;br/&gt;
+You can also find me on &lt;a href="http://www.twitter.com/mandlar" rel="nofollow"&gt;Twitter&lt;/a&gt;.
+&lt;br/&gt;&lt;br/&gt;
+I'm also a new Android developer.  Check out my tipping calculator app called "Tippy Tipper" or my car dock app called "Car Dashboard" &lt;a href="http://www.mandaria.net" rel="nofollow"&gt;here&lt;/a&gt;. The source code for "Tippy Tipper" can be found &lt;a href="http://code.google.com/p/tippytipper/" rel="nofollow"&gt;here&lt;/a&gt;.&lt;/p&gt;
+|accountid=317|creationdate=2009-06-27 00:00:00|displayname=Bryan Denny|downvotes=2|id=396|lastaccessdate=2025-07-29 00:07:05.11|location=Winston-Salem, NC|reputation=364|upvotes=47|views=77|
+    aboutme=&lt;p&gt;President of &lt;a href="https://www.unstoppablesoftware.com" rel="nofollow noreferrer"&gt;Unstoppable Software, Inc.&lt;/a&gt;, a custom software development shop that focuses on building solutions for healthcare, engineering, and industrial companies.  Our ability to "bolt on" to your team to deliver solutions on-time and on-budget set us apart from a the herd of staff aug consultants that it's your problem to manage.  Reach out to us at 513-382-8499 if you'd like to learn more about how we engage for incredible ROI, or read the case studies below to learn just how great that ROI can be:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/portfolio-posts/inspection-fines-management-system/" rel="nofollow noreferrer"&gt;Inspection Fines Management System&lt;/a&gt;: &lt;strong&gt;4000% ROI over two years&lt;/strong&gt;
+&lt;br&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/portfolio-posts/patient-diag-treatment-mgmt-system/" rel="nofollow noreferrer"&gt;Automated Patient Diagnostics System/EMR&lt;/a&gt;: &lt;strong&gt;50%+ productivity and $200,000 annual audit risk reduction&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/portfolio-posts/3d-web-based-cad-system/" rel="nofollow noreferrer"&gt;Sales Enablement Through Automated CAD Design&lt;/a&gt;: &lt;strong&gt;1,000% ROI through lead time reduction from 2 weeks to 5 minutes&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;If you're not ready to engage for a full project, check out some of our micro-engagements which can deliver incredible value in a very short time:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://unstoppablesoftware.com/services/micro" rel="nofollow noreferrer"&gt;Micro Engagements&lt;/a&gt;
+&lt;br&gt;&lt;br&gt;
+sschutte@unstoppablesoftware.com&lt;/p&gt;
+|accountid=118|creationdate=2009-06-27 00:00:00|displayname=Sam Schutte|downvotes=0|id=146|lastaccessdate=2018-02-26 16:12:01.137|location=Cincinnati, OH|reputation=101|upvotes=2|views=56|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=297|creationdate=2009-06-27 00:00:00|displayname=Dave Anderson|downvotes=0|id=371|lastaccessdate=2025-02-17 22:25:05.39|location=Sydney, Australia|reputation=101|upvotes=12|views=22|
+    aboutme=&lt;p&gt;The same thing we do every night, Pinky. Try to take over the world!&lt;/p&gt;
+&lt;p&gt;6502 Assembly is art.&lt;/p&gt;
+|accountid=75|creationdate=2009-06-27 00:00:00|displayname=Michael Stum|downvotes=4|id=91|lastaccessdate=2026-04-15 04:02:37.1|location=|reputation=12541|upvotes=419|views=1146|
+    aboutme=|accountid=88|creationdate=2009-06-27 00:00:00|displayname=EndangeredMassa|downvotes=10|id=106|lastaccessdate=2018-05-12 20:10:10.377|location=Chicago, IL|reputation=628|upvotes=33|views=711|
+    aboutme=&lt;p&gt;Technology and software development leader, focused on SaaS software and web development.&lt;/p&gt;
+|accountid=506|creationdate=2009-06-27 00:00:00|displayname=mabwi|downvotes=0|id=655|lastaccessdate=2010-11-09 13:21:40.77|location=Bowmanville, ON, Canada|reputation=101|upvotes=1|views=15|
+    aboutme=&lt;p&gt;President Fog Creek Software Inc.
+CEO Trello Inc.&lt;/p&gt;
+|accountid=198|creationdate=2009-06-27 00:00:00|displayname=Mic|downvotes=68|id=245|lastaccessdate=2017-11-02 21:56:12.437|location=New York, NY|reputation=12157|upvotes=305|views=1980|
+    aboutme=&lt;p&gt;I'm a professional developer that used to work in PHP every day. These days I work primarily with JavaScript-based technologies and Front-End software.&lt;/p&gt;
+|accountid=28|creationdate=2009-06-27 00:00:00|displayname=Power-coder|downvotes=0|id=37|lastaccessdate=2022-07-25 13:40:20.447|location=Georgetown, Canada|reputation=101|upvotes=0|views=18|
+    aboutme=&lt;p&gt;Coder of things #SOreadytohelp&lt;/p&gt;
+|accountid=389|creationdate=2009-06-27 00:00:00|displayname=David Wengier|downvotes=0|id=489|lastaccessdate=2019-10-07 06:16:31.417|location=Melbourne, Australia|reputation=101|upvotes=0|views=37|
+    aboutme=Not much to tell! Professional developer; always looking to learn; huge fan of SO.|accountid=407|creationdate=2009-06-27 00:00:00|displayname=Adam V|downvotes=0|id=517|lastaccessdate=2024-03-26 19:56:05.017|location=Houston, TX|reputation=161|upvotes=0|views=11|
+    aboutme=&lt;p&gt;I'm just this guy, you know?&lt;/p&gt;
+|accountid=273|creationdate=2009-06-27 00:00:00|displayname=rec|downvotes=1|id=339|lastaccessdate=2023-05-04 03:13:21.12|location=New York, NY, United States|reputation=100|upvotes=10|views=27|
+    aboutme=&lt;p&gt;Software Developer in Ireland, who is fond of asking questions...&lt;/p&gt;
+|accountid=223|creationdate=2009-06-27 00:00:00|displayname=kaybenleroll|downvotes=0|id=277|lastaccessdate=2017-05-12 10:03:29.28|location=Ireland|reputation=2817|upvotes=1|views=151|
+    aboutme=&lt;p&gt;Senior Engineer at eMoney Advisor.&lt;/p&gt;
+
+&lt;p&gt;Work stuff I know how to do: agile development, C#, ASP.NET MVC, Domain Driven Design, NServiceBus, CQRS, The JavaScripts, continuous integration, automated deployment&lt;/p&gt;
+
+&lt;p&gt;Work stuff I want to know how to do better: functional programming, more JavaScripts, better devops, event sourcing&lt;/p&gt;
+
+&lt;p&gt;Outside-of-work interests include: making music (bass and guitar), cooking noms, general lulz&lt;/p&gt;
+|accountid=429|creationdate=2009-06-27 00:00:00|displayname=Jos|downvotes=0|id=549|lastaccessdate=2020-01-15 14:23:23.04|location=United States|reputation=191|upvotes=8|views=76|
+    aboutme=Developer in Oslo|accountid=182|creationdate=2009-06-27 00:00:00|displayname=vzc|downvotes=0|id=224|lastaccessdate=2025-03-25 12:53:27.123|location=Norway|reputation=101|upvotes=1|views=17|
+    aboutme=&lt;p&gt;Professionally, I’m a software engineer specializing in software engineering processes and practices. I work with product development teams, organizational leaders, and other stakeholders to streamline development and delivery processes and improve interactions between the people building software systems. I have experience with various types of software, ranging from embedded systems to desktop applications to web applications.&lt;/p&gt;
+&lt;p&gt;Outside of my professional activities, I enjoy running and have completed numerous races between 5k and half marathon distances, with the 5k and 10k distances being my favorites. I occasionally attend local theater and musical performances. I enjoy playing board, card, and video games to unwind and relax.&lt;/p&gt;
+&lt;p&gt;Find me on &lt;a href="https://www.linkedin.com/in/thomasjowens/" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt;, &lt;a href="https://x.com/TomOwens" rel="nofollow noreferrer"&gt;X&lt;/a&gt;, &lt;a href="https://mastodon.social/@TomOwens" rel="nofollow noreferrer"&gt;Mastodon&lt;/a&gt;, &lt;a href="https://bsky.app/profile/thomasowens.bsky.social" rel="nofollow noreferrer"&gt;Bluesky&lt;/a&gt;, &lt;a href="https://www.reddit.com/user/TomOwens" rel="nofollow noreferrer"&gt;Reddit&lt;/a&gt;, &lt;a href="https://thomasjowens.medium.com/" rel="nofollow noreferrer"&gt;Medium&lt;/a&gt;, &lt;a href="https://github.com/ThomasOwens" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;, &lt;a href="https://www.quora.com/profile/Thomas-Owens-3" rel="nofollow noreferrer"&gt;Quora&lt;/a&gt;, &lt;a href="https://ieee-collabratec.ieee.org/app/p/ThomasOwens62853" rel="nofollow noreferrer"&gt;IEEE Collabratec&lt;/a&gt;, &lt;a href="https://www.projectmanagement.com/profile/ThomasOwens/" rel="nofollow noreferrer"&gt;ProjectManagement.com&lt;/a&gt;, &lt;a href="https://www.instagram.com/thomas_j_owens/" rel="nofollow noreferrer"&gt;Instagram&lt;/a&gt;, and &lt;a href="https://www.threads.net/@thomas_j_owens" rel="nofollow noreferrer"&gt;Threads&lt;/a&gt;. Support my freely available (CC BY and CC BY-SA) content through &lt;a href="https://www.buymeacoffee.com/ThomasOwens" rel="nofollow noreferrer"&gt;Buy me a Coffee&lt;/a&gt;, &lt;a href="https://www.patreon.com/thomasjowens?fan_landing=true&amp;amp;view_as=public" rel="nofollow noreferrer"&gt;Patreon&lt;/a&gt;, or &lt;a href="https://www.amazon.com/hz/wishlist/ls/3IJE9HCMA6LBN" rel="nofollow noreferrer"&gt;my Amazon Wishlist&lt;/a&gt;.&lt;/p&gt;
+|accountid=445|creationdate=2009-06-27 00:00:00|displayname=Tho|downvotes=130|id=572|lastaccessdate=2026-04-19 23:56:21.96|location=Rochester, NY, United States|reputation=65412|upvotes=1067|views=3618|

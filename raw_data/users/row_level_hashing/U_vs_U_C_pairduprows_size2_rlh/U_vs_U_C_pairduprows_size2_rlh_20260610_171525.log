@@ -1,0 +1,78 @@
+Dataset: U_vs_U_C_pairduprows_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12384.5 ms
+  Heap growth   : 659938464 B
+  RSS growth    : 674893824 B
+
+=== VERIFIER COST ===
+  CPU time      : 12666.7 ms
+  Heap growth   : 656818080 B
+  RSS growth    : 651165696 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (32792)
+    aboutme=|accountid=50535|creationdate=2009-09-14 17:42:43.037|displayname=Chris Thompson|downvotes=0|id=135856|lastaccessdate=2025-10-27 15:32:51.233|location=Nashville, TN|reputation=326|upvotes=1|views=79|
+    aboutme=|accountid=50535|creationdate=2009-09-14 17:42:43.037|displayname=Chris Thompson|downvotes=0|id=135856|lastaccessdate=2025-10-27 15:32:51.233|location=Nashville, TN|reputation=326|upvotes=1|views=79|
+    aboutme=&lt;p&gt;Life:&lt;br&gt;
+I am happily married and we have a wonderful baby girl.&lt;br&gt;
+School:&lt;br&gt;
+I have a BS in Physics with a minor in Computer Science.&lt;br&gt;
+Work:&lt;br&gt;
+I am a Software Engineer for Orbit Logic Inc.&lt;br&gt;&lt;/p&gt;
+|accountid=505072|creationdate=2010-07-30 19:45:15.477|displayname=Jack|downvotes=0|id=149310|lastaccessdate=2010-08-23 17:13:32.98|location=Maryland|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Life:&lt;br&gt;
+I am happily married and we have a wonderful baby girl.&lt;br&gt;
+School:&lt;br&gt;
+I have a BS in Physics with a minor in Computer Science.&lt;br&gt;
+Work:&lt;br&gt;
+I am a Software Engineer for Orbit Logic Inc.&lt;br&gt;&lt;/p&gt;
+|accountid=505072|creationdate=2010-07-30 19:45:15.477|displayname=Jack|downvotes=0|id=149310|lastaccessdate=2010-08-23 17:13:32.98|location=Maryland|reputation=101|upvotes=0|views=3|
+    aboutme=Into shiny happy objects, and unmitigated disasters...|accountid=36266|creationdate=2010-04-29 00:15:39.65|displayname=boymc|downvotes=0|id=146607|lastaccessdate=2025-09-17 06:40:05.367|location=Sydney, Australia|reputation=101|upvotes=0|views=0|
+    aboutme=Into shiny happy objects, and unmitigated disasters...|accountid=36266|creationdate=2010-04-29 00:15:39.65|displayname=boymc|downvotes=0|id=146607|lastaccessdate=2025-09-17 06:40:05.367|location=Sydney, Australia|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;nothing to write&lt;/p&gt;
+|accountid=237454|creationdate=2010-11-12 11:05:56.627|displayname=Navruk|downvotes=0|id=153370|lastaccessdate=2017-10-21 13:20:36.083|location=Hyderabad, India|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;p&gt;nothing to write&lt;/p&gt;
+|accountid=237454|creationdate=2010-11-12 11:05:56.627|displayname=Navruk|downvotes=0|id=153370|lastaccessdate=2017-10-21 13:20:36.083|location=Hyderabad, India|reputation=101|upvotes=0|views=7|
+    aboutme=|accountid=12196|creationdate=2010-06-12 09:13:54.03|displayname=Samuel Meacham|downvotes=0|id=147877|lastaccessdate=2010-08-19 05:12:54.103|location=Arizona|reputation=101|upvotes=3|views=38|
+    aboutme=|accountid=12196|creationdate=2010-06-12 09:13:54.03|displayname=Samuel Meacham|downvotes=0|id=147877|lastaccessdate=2010-08-19 05:12:54.103|location=Arizona|reputation=101|upvotes=3|views=38|
+    aboutme=&lt;p&gt;IT developer since 1989. Currently working with Enterprise Java, XHTML/CSS and LAMP. Previously worked in C and a variety of client/server languages de jure.&lt;/p&gt;
+
+&lt;p&gt;Wrote the game &lt;i&gt;Peregrination&lt;/i&gt; for the TI-99/4A back in the day, published by now-defunct Midwest Software.&lt;/p&gt;
+|accountid=3769|creationdate=2009-06-27 00:00:00|displayname=KeithL|downvotes=0|id=5478|lastaccessdate=2019-10-14 19:40:10.477|location=Massachusetts|reputation=101|upvotes=2|views=56|
+    aboutme=&lt;p&gt;IT developer since 1989. Currently working with Enterprise Java, XHTML/CSS and LAMP. Previously worked in C and a variety of client/server languages de jure.&lt;/p&gt;
+
+&lt;p&gt;Wrote the game &lt;i&gt;Peregrination&lt;/i&gt; for the TI-99/4A back in the day, published by now-defunct Midwest Software.&lt;/p&gt;
+|accountid=3769|creationdate=2009-06-27 00:00:00|displayname=KeithL|downvotes=0|id=5478|lastaccessdate=2019-10-14 19:40:10.477|location=Massachusetts|reputation=101|upvotes=2|views=56|
+    aboutme=&lt;p&gt;I like Ruby, Lua, Io, JavaScript…and my real-life children and wife :)&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;"It is better to illuminate than merely to shine; to deliver to others contemplated truths than merely to contemplate." &lt;em&gt;~Thomas Aquinas&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=175180|creationdate=2010-11-22 16:26:55.24|displayname=Phrogz|downvotes=24|id=153741|lastaccessdate=2025-10-29 05:25:15.587|location=Boulder, CO|reputation=2746|upvotes=215|views=376|
+    aboutme=&lt;p&gt;I like Ruby, Lua, Io, JavaScript…and my real-life children and wife :)&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;"It is better to illuminate than merely to shine; to deliver to others contemplated truths than merely to contemplate." &lt;em&gt;~Thomas Aquinas&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=175180|creationdate=2010-11-22 16:26:55.24|displayname=Phrogz|downvotes=24|id=153741|lastaccessdate=2025-10-29 05:25:15.587|location=Boulder, CO|reputation=2746|upvotes=215|views=376|
+    aboutme=|accountid=142207|creationdate=2010-05-25 12:32:19.493|displayname=NinjaBunny|downvotes=0|id=147402|lastaccessdate=2010-05-25 12:32:19.493|location=Brooklyn, NY|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=142207|creationdate=2010-05-25 12:32:19.493|displayname=NinjaBunny|downvotes=0|id=147402|lastaccessdate=2010-05-25 12:32:19.493|location=Brooklyn, NY|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=9119|creationdate=2010-06-08 10:24:35.987|displayname=yanjost|downvotes=0|id=147755|lastaccessdate=2020-01-22 11:20:37.773|location=Strasbourg, France|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=9119|creationdate=2010-06-08 10:24:35.987|displayname=yanjost|downvotes=0|id=147755|lastaccessdate=2020-01-22 11:20:37.773|location=Strasbourg, France|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=21905|creationdate=2009-08-26 06:40:09.243|displayname=bbetances|downvotes=0|id=134820|lastaccessdate=2011-01-03 03:15:56.94|location=|reputation=101|upvotes=1|views=9|
+    aboutme=|accountid=21905|creationdate=2009-08-26 06:40:09.243|displayname=bbetances|downvotes=0|id=134820|lastaccessdate=2011-01-03 03:15:56.94|location=|reputation=101|upvotes=1|views=9|
+    aboutme=|accountid=30796|creationdate=2009-12-20 00:14:02.607|displayname=Berry Tsakala|downvotes=0|id=140692|lastaccessdate=2023-04-24 13:58:26.88|location=|reputation=101|upvotes=0|views=0|

@@ -1,0 +1,65 @@
+Dataset: U_vs_U_C_missingrow_size5 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 14035.5 ms
+  Heap growth   : 1179368384 B
+  RSS growth    : 1203957760 B
+
+=== VERIFIER COST ===
+  CPU time      : 9532.67 ms
+  Heap growth   : 722275328 B
+  RSS growth    : 555085824 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 146363777 B
+  Per-round breakdown:
+    Round 0: src→ver 2459445 B, ver→src 1721616 B
+    Round 1: src→ver 142182716 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 490381
+  False negatives : 0
+  False positives : 1505
+  Negative predictive value       : 100.0%
+  Specificity          : 99.7%
+
+  Differing rows (490381)
+    aboutme=|accountid=17556679|creationdate=2020-01-18 07:04:00.927|displayname=suchvslf|downvotes=0|id=688040|lastaccessdate=2020-01-18 07:04:00.927|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17547206|creationdate=2020-01-18 07:06:48.697|displayname=Mahady Hasan|downvotes=0|id=688041|lastaccessdate=2020-03-16 08:23:34.967|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I've been professionally programming since 2018&lt;/p&gt;
+|accountid=10223538|creationdate=2020-01-18 07:11:10.25|displayname=Aleksandr Belugin|downvotes=0|id=688042|lastaccessdate=2020-07-16 09:07:25.933|location=Tallinn, Estonia|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=16539714|creationdate=2020-01-18 07:14:47.177|displayname=ajax|downvotes=0|id=688043|lastaccessdate=2020-01-18 07:14:47.177|location=Kerala, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Focused and Self Motivated.
+Confident and like to work with team.
+Able to discuss and present issues.
+Like Honesty and Punctuality.
+Can Communicate in Urdu and English&lt;/p&gt;
+|accountid=8193098|creationdate=2020-01-18 07:20:21.953|displayname=Shahroz Khan|downvotes=0|id=688044|lastaccessdate=2020-01-21 11:24:31.803|location=|reputation=101|upvotes=0|views=5|
+    aboutme=&lt;p&gt;A fanatic of computer programming&lt;/p&gt;
+|accountid=12019026|creationdate=2020-01-18 07:21:50.677|displayname=sasiplusplus|downvotes=0|id=688045|lastaccessdate=2020-01-18 07:21:50.677|location=Lesotho|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13273783|creationdate=2020-01-18 07:23:41.367|displayname=Ethan Unger|downvotes=0|id=688046|lastaccessdate=2020-01-18 07:23:41.367|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556669|creationdate=2020-01-18 07:28:33.74|displayname=Syncoders Tutorial|downvotes=0|id=688048|lastaccessdate=2020-04-28 07:14:24.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16114930|creationdate=2020-01-18 07:35:19.657|displayname=Williams|downvotes=0|id=688050|lastaccessdate=2020-01-18 07:35:19.657|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=17521166|creationdate=2020-01-18 07:38:15.203|displayname=guillaume|downvotes=0|id=688051|lastaccessdate=2020-02-29 17:19:24.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556874|creationdate=2020-01-18 07:41:33.157|displayname=Michelle Epperson|downvotes=0|id=688052|lastaccessdate=2020-01-18 07:41:33.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Postdoc researcher&lt;/p&gt;
+|accountid=10276191|creationdate=2020-01-18 07:43:37.153|displayname=SonerAlbayrak|downvotes=0|id=688053|lastaccessdate=2025-04-04 16:07:37.157|location=Amsterdam, Netherlands|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=17446363|creationdate=2020-01-18 07:55:00.29|displayname=Ruchit Patel|downvotes=0|id=688055|lastaccessdate=2021-03-25 16:52:00.207|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=17556824|creationdate=2020-01-18 07:55:34.547|displayname=joemardevs|downvotes=0|id=688056|lastaccessdate=2020-01-18 08:34:48.873|location=Cabatuan, Isabela, Philippines|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556945|creationdate=2020-01-18 07:56:45.187|displayname=Anuni|downvotes=0|id=688057|lastaccessdate=2020-01-19 13:16:55.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9055890|creationdate=2020-01-18 07:57:26.907|displayname=Anuj Subedi|downvotes=0|id=688058|lastaccessdate=2024-01-02 04:59:10.693|location=Nepal|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17556972|creationdate=2020-01-18 08:04:58.437|displayname=Adultvibes Sex toys |downvotes=0|id=688059|lastaccessdate=2020-02-03 07:19:12.113|location=Kolkata, West Bengal, India|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=17556993|creationdate=2020-01-18 08:10:07.103|displayname=kuma_loveliver|downvotes=0|id=688060|lastaccessdate=2020-01-18 08:10:07.103|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;LaptopDT - Laptop Cũ | Mua Bán Laptop Cũ Nhập Khẩu Uy Tín | Giá Rẻ Hà Nội 
+LaptopDT là một trong những đơn vị hoạt động trong lĩnh vực kinh doanh các dòng sản phẩm laptop cũ thức đẹp. LaptopDT được thành lập từ năm 2014 đến nay, sau 6 năm thành lập, LaptopDT luôn nỗ lực hết mình để đem đến dịch vụ chuyên nghiệp, khách hàng cảm nhận thấy sự khác biệt - tin cậy, an tâm đến từ chất lượng sản phẩm, chế độ hậu mãi.
+Đi theo phương châm “CHỈ BÁN HÀNG ĐẸP VÀ CHẤT LƯỢNG”, chúng tôi luôn lắng nghe và quan tâm tới nhu cầu của khách hàng.
+Add : Số 109, Nhà A3, Ngõ 13 Khuất Duy Tiến, Thanh Xuân Bắc, Thanh Xuân, Hà Nội
+Phone : 0988.293.005
+Website : &lt;a href="https://laptopdt.com/" rel="nofollow noreferrer"&gt;https://laptopdt.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=17375142|creationdate=2020-01-18 08:12:38.83|displayname=laptopdt|downvotes=0|id=688062|lastaccessdate=2020-01-18 08:12:38.83|location=Hà Nội, Hoàn Kiếm, Hanoi, Vietnam|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a Senior Software Engineer at PHARMARUN, a leading platform for healthcare services. In this role, I excel as a Full Stack developer, seamlessly merging frontend and backend expertise to create dynamic and user-centric applications. My focus lies in enhancing design, optimizing user experience, and ensuring robust functionality. As a result of my efforts, the platform has achieved a 65% increase in service delivery and a 20% reduction in customer complaints.&lt;/p&gt;
+&lt;p&gt;With almost a decade of experience in the IT industry, I possess a deep proficiency in Full Stack development, with expertise in designing visually appealing and intuitive user interfaces and implementing scalable and efficient backend architectures using JavaScript, NodeJs, React, Typescript, NestJS, MongoDB, and relational databases. I also have a strong background in collaborating with cross-functional teams and business stakeholders to understand and address their unique requirements, and leading projects involving CRM systems, reconciliation applications, health applications, e-commerce platforms, and other business automation tools.&lt;/p&gt;
+&lt;p&gt;I hold a Bachelor of Science in Computer Science from Ajayi Crowther University, and I am passionate about technology and its potential for the world of development. In my free time, I enjoy watching movies, sports and exploring new places. I am open to relocation on a global level and also 100% remote opportunities in React, NextJs, Node/Express or any other Full Stack technologies. Please feel free to reach out to me at boladebode@gmail.com to discuss further.&lt;/p&gt;
+|accountid=6745684|creationdate=2020-01-18 08:17:51.51|displayname=Akinniyi Akinbode Bolade|downvotes=0|id=688063|lastaccessdate=2024-06-24 21:08:16.56|location=Lagos, Nigeria|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=6545466|creationdate=2019-10-01 13:15:26.843|displayname=cykeromens|downvotes=0|id=620598|lastaccessdate=2019-10-01 13:15:26.843|location=Lekki, Lagos, Nigeria|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,31 @@
+Dataset: ntaxi_vs_ntaxi_R_duprows_size4 [RIBLT chunkSize=325000 maxSymbols=19500000]
+
+=== SOURCE COST ===
+  CPU time      : 166398 ms
+  Heap growth   : 8194795280 B
+  RSS growth    : 7939985408 B
+
+=== VERIFIER COST ===
+  CPU time      : 203222 ms
+  Heap growth   : 8825909952 B
+  RSS growth    : 8688001024 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 46800035 B
+  Per-round breakdown:
+    Round 0: src→ver 7800005 B, ver→src 1 B
+    Round 1: src→ver 7800005 B, ver→src 1 B
+    Round 2: src→ver 7800005 B, ver→src 1 B
+    Round 3: src→ver 7800005 B, ver→src 1 B
+    Round 4: src→ver 7800005 B, ver→src 1 B
+    Round 5: src→ver 7800005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_badcase_size4 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 2567 ms
+  Heap growth   : 229953280 B
+  RSS growth    : 235851776 B
+
+=== VERIFIER COST ===
+  CPU time      : 2555.72 ms
+  Heap growth   : 241523824 B
+  RSS growth    : 212508672 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13057281 B
+  Per-round breakdown:
+    Round 0: src→ver 2062983 B, ver→src 2062983 B
+    Round 1: src→ver 8931315 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,27 @@
+Dataset: N_vs_N_R_missingrow_size0 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 129944 ms
+  Heap growth   : 17889059264 B
+  RSS growth    : 16285687808 B
+
+=== VERIFIER COST ===
+  CPU time      : 128086 ms
+  Heap growth   : 9130443296 B
+  RSS growth    : 23748374528 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 7560375042 B
+  Per-round breakdown:
+    Round 0: src→ver 134217736 B, ver→src 33563412 B
+    Round 1: src→ver 7392593894 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

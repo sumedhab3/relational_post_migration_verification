@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_wrongval_size5 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 3404.76 ms
+  Heap growth   : 349602720 B
+  RSS growth    : 314994688 B
+
+=== VERIFIER COST ===
+  CPU time      : 3265.83 ms
+  Heap growth   : 310368288 B
+  RSS growth    : 308981760 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 93296772 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 524020 B
+    Round 1: src→ver 90675600 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

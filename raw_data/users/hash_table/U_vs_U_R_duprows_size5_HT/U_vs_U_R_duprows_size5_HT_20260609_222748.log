@@ -1,0 +1,85 @@
+Dataset: U_vs_U_R_duprows_size5
+
+=== SOURCE COST ===
+  CPU time      : 13936.8 ms
+  Heap growth   : 736248432 B
+  RSS growth    : 742141952 B
+
+=== VERIFIER COST ===
+  CPU time      : 17812.5 ms
+  Heap growth   : 867000912 B
+  RSS growth    : 914620416 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=|accountid=40497405|creationdate=2025-02-26 14:25:00.723|displayname=Ela Tila|downvotes=0|id=1707756|lastaccessdate=2025-02-26 14:25:00.723|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;بايوني للأدوات الصحية يقدم منتجات عالية الجودة تشمل الخلاطات و المرايات وأنظمة الشاور بتصاميم متفردة&lt;/p&gt;
+|accountid=40497016|creationdate=2025-02-26 14:09:32.573|displayname=بايوني للأدوات الصحية|downvotes=0|id=1707744|lastaccessdate=2025-02-26 14:09:32.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40496973|creationdate=2025-02-26 14:07:34.883|displayname=Md Rubel Mia|downvotes=0|id=1707743|lastaccessdate=2025-02-26 14:07:34.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40496096|creationdate=2025-02-26 14:06:02.147|displayname=Lily Cheung|downvotes=0|id=1707741|lastaccessdate=2025-02-26 14:06:02.147|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;CoderKube Technologies is a professional Web and Mobile App development company having more than 15 years of experience in Web &amp;amp; Mobile application development. We have 2500+ satisfied customers, 1M USD earnings and 100% 5-Star ratings. Our professionals are the best in the industry and are updated with the latest technology.&lt;/p&gt;
+&lt;p&gt;We work on below technologies for development:&lt;/p&gt;
+&lt;p&gt;: Kotlin, Java
+: Swift, Objective-C
+- (): Flutter (Dart), React Native
+ / : PHP, Node.js, Python, Laravel, WordPress, Express.js, Nest,js, Django, Shopify
+: React.Js, HTML5, CSS3, BootStrap, JavaScript, jQuery
+E-commerce Store : Shopify Store, Magento Store.&lt;/p&gt;
+&lt;p&gt;PHP Development:
+PHP, PHP7, Custom PHP, MySQL, JavaScript, Json, jQuery, Bootstrap, Laravel, Codeigniter, Cake PHP.&lt;/p&gt;
+&lt;p&gt;WordPress Development:
+WordPress Responsive Theme Development
+WordPress Custom Theme Development
+WordPress Custom Plugin Development
+WordPress Maintenance
+Woocommerce Setup&lt;/p&gt;
+&lt;p&gt;Web Design:
+PSD to HTML, HTML to WordPress, Psd Design, Logo Design, Illustrator Design, Graphics Design, Layout Design, HTML, HTML5, CSS , SCSS, Javascript, Twitter Bootstrap, AJAX, AngularJS.&lt;/p&gt;
+&lt;p&gt;Mobile Application Development:
+Interaction with backend - Rest API, JSON, XML, PHP, Node.js, Python
+Databases / Data Management - SQLite, MySQL, Parse, MongoDB
+Social Integration - Facebook, Twitter, Youtube, Instagram, Snapchat, Tinder
+Chat - XMPP, Socket, Firebase, GetStream, Twilio
+Version Control Tools - Github, Bitbucket, Gitlab
+Google Map, Apple Map kit, Geolocation, GPS, Location Tracking
+Audio / Video Live Streaming
+Firebase APIs
+Paypal, Braintree, Stripe Payment Gateway
+QR Codes, Bar Codes, VIN Scanner, NFC Tags Reading
+In-App Purchase, Advertisement, Push Notifications, GCM, Google Analytics
+Photo &amp;amp; Video Sharing, Editor, Filter&lt;/p&gt;
+&lt;p&gt;During last 15 years, We have developed many different types of laravel based application websites, Wordpress themes, Wordpress plugins, e-commerce stores, Iphone and Android applications.
+  , - ,   ,  ,  ,  , - ,    ,   ,  ,    ,   .&lt;/p&gt;
+&lt;p&gt;If you wish to get in touch with us, use the buttons at the top of the page.&lt;/p&gt;
+&lt;p&gt;Thanks
+CoderKube Technologies&lt;/p&gt;
+|accountid=31827113|creationdate=2024-04-26 11:39:15.36|displayname=Adnan Pothiwala|downvotes=0|id=1503270|lastaccessdate=2024-04-30 05:34:27.39|location=India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30798900|creationdate=2024-04-26 11:25:28.113|displayname=chris Schlösser|downvotes=0|id=1503266|lastaccessdate=2024-04-30 17:41:56.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019829|creationdate=2026-03-31 23:39:46.16|displayname=Bilal Attire|downvotes=0|id=1891161|lastaccessdate=2026-03-31 23:39:46.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019608|creationdate=2026-03-31 22:45:37.837|displayname=কফহ হফহ|downvotes=0|id=1891156|lastaccessdate=2026-03-31 22:45:37.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29726226|creationdate=2026-03-31 22:37:26.243|displayname=Ioana Borza|downvotes=0|id=1891153|lastaccessdate=2026-03-31 22:37:26.243|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019533|creationdate=2026-03-31 22:20:27.767|displayname=Julio Cesar Quiterio|downvotes=0|id=1891146|lastaccessdate=2026-03-31 22:36:32.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23761653|creationdate=2026-03-31 20:48:13.943|displayname=L Mckinney|downvotes=0|id=1891134|lastaccessdate=2026-03-31 20:48:13.943|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46017196|creationdate=2026-03-31 19:49:08.383|displayname=user154881|downvotes=0|id=1891121|lastaccessdate=2026-03-31 22:00:46.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46018680|creationdate=2026-03-31 19:23:40.097|displayname=Amyah|downvotes=0|id=1891117|lastaccessdate=2026-03-31 19:23:40.097|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45869058|creationdate=2026-03-31 19:18:14.237|displayname=Zoten|downvotes=0|id=1891116|lastaccessdate=2026-03-31 19:18:14.237|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42532549|creationdate=2025-06-14 04:23:56.14|displayname=Edy Lc Ni Vek|downvotes=0|id=1766286|lastaccessdate=2025-06-14 04:23:56.14|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42532280|creationdate=2025-06-14 03:54:51.413|displayname=tworky Chu|downvotes=0|id=1766284|lastaccessdate=2025-06-14 03:54:51.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42531931|creationdate=2025-06-14 03:09:10.47|displayname=Scott|downvotes=0|id=1766276|lastaccessdate=2025-06-14 03:09:10.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42531302|creationdate=2025-06-14 01:58:42.88|displayname=Solana|downvotes=0|id=1766265|lastaccessdate=2025-06-14 01:58:42.88|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42531265|creationdate=2025-06-14 01:44:22.283|displayname=Youssef  Argoubi|downvotes=0|id=1766263|lastaccessdate=2025-06-14 01:44:22.283|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29953143|creationdate=2025-11-11 06:58:29.32|displayname=ZZ oo|downvotes=0|id=1834564|lastaccessdate=2025-11-11 06:58:29.32|location=china|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38894551|creationdate=2025-11-11 06:33:34.757|displayname=Marius Strandum|downvotes=0|id=1834555|lastaccessdate=2025-11-11 06:33:34.757|location=|reputation=1|upvotes=0|views=0|

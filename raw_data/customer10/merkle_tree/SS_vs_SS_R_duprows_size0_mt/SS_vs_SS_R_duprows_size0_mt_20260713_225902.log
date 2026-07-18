@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_duprows_size0 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 6257.75 ms
+  Heap growth   : 761286496 B
+  RSS growth    : 745349120 B
+
+=== VERIFIER COST ===
+  CPU time      : 6223.98 ms
+  Heap growth   : 485947456 B
+  RSS growth    : 975196160 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 243719734 B
+  Per-round breakdown:
+    Round 0: src→ver 4194312 B, ver→src 1918028 B
+    Round 1: src→ver 237607394 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,65 @@
+Dataset: U_vs_U_C_wrongval_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13386.5 ms
+  Heap growth   : 780050512 B
+  RSS growth    : 839876608 B
+
+=== VERIFIER COST ===
+  CPU time      : 13093.6 ms
+  Heap growth   : 771765296 B
+  RSS growth    : 705429504 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 67203075 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 1311700 B
+    Round 1: src→ver 52774395 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 327924
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=|accountid=184908|creationdate=2010-09-16 16:44:00.55|displayname=blah blah blah|downvotes=0|id=151362|lastaccessdate=2025-01-24 06:59:09.76|location=Seattle, WA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=1271153|creationdate=2012-05-09 18:38:38.387|displayname=blah blah blah|downvotes=0|id=185438|lastaccessdate=2012-05-09 18:38:38.387|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1113703|creationdate=2014-01-04 17:23:34.13|displayname=blah blah blah|downvotes=0|id=246840|lastaccessdate=2021-12-30 16:44:20.96|location=United States|reputation=1|upvotes=0|views=2|
+    aboutme=I'm a Java developer during the day and a python charmer at night.|accountid=71185|creationdate=2011-06-02 21:01:54.21|displayname=blah blah blah|downvotes=3|id=163070|lastaccessdate=2025-01-31 14:28:43.34|location=Montreal, Canada|reputation=100|upvotes=7|views=4|
+    aboutme=|accountid=1896627|creationdate=2012-10-05 06:05:08.117|displayname=blah blah blah|downvotes=0|id=197619|lastaccessdate=2012-10-15 19:54:11.6|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1046447|creationdate=2011-11-18 10:09:41.437|displayname=blah blah blah|downvotes=0|id=172928|lastaccessdate=2021-01-29 09:22:51.847|location=|reputation=101|upvotes=0|views=5|
+    aboutme=|accountid=6689185|creationdate=2016-06-21 08:22:58.617|displayname=blah blah blah|downvotes=0|id=333290|lastaccessdate=2022-01-12 09:47:02.967|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1291727|creationdate=2016-05-07 04:05:21.303|displayname=blah blah blah|downvotes=0|id=327169|lastaccessdate=2016-05-07 07:44:00.657|location=Chennai, India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3408463|creationdate=2015-02-06 16:32:40.107|displayname=blah blah blah|downvotes=0|id=282232|lastaccessdate=2015-03-10 21:00:00.85|location=|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=63727|creationdate=2014-10-06 19:53:26.417|displayname=blah blah blah|downvotes=0|id=271974|lastaccessdate=2014-10-07 06:26:55.417|location=Earth, TX|reputation=101|upvotes=0|views=9|
+    aboutme=&lt;p&gt;I dabble with both Biology and Computer Science. Unfortunately that makes me a jack of both trades and a master of none. I try my best to adhere to the goals of StackOverflow and ask good quality questions. Please don't be a self-righteous prick if you don't like my question; kindly help me improve it.&lt;/p&gt;
+|accountid=7770650|creationdate=2016-05-25 15:15:46.67|displayname=blah blah blah|downvotes=0|id=329564|lastaccessdate=2024-05-19 13:49:30.653|location=Boston, MA, United States|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Functional programmer with physics and math background.&lt;/p&gt;
+|accountid=178548|creationdate=2010-12-12 17:41:01.85|displayname=blah blah blah|downvotes=0|id=154529|lastaccessdate=2017-08-27 00:52:20.19|location=Brno, Czech Republic|reputation=365|upvotes=9|views=164|
+    aboutme=|accountid=2692488|creationdate=2013-04-27 09:54:54.41|displayname=blah blah blah|downvotes=0|id=220584|lastaccessdate=2019-08-31 16:24:50.397|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=1966304|creationdate=2013-07-27 10:02:17.153|displayname=blah blah blah|downvotes=0|id=229521|lastaccessdate=2013-07-27 10:02:17.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://i.sstatic.net/hP2Cy.gif" rel="nofollow"&gt;&lt;img src="https://i.sstatic.net/hP2Cy.gif" alt="https://i.sstatic.net/hP2Cy.gif"&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://stackoverflow.com/users/4662759/saty"&gt;
+&lt;img src="http://stackoverflow.com/users/flair/4662759.png" width="208" height="58" alt="profile for Saty at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="profile for Saty at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;&lt;/p&gt;
+|accountid=5927200|creationdate=2016-06-24 10:44:41.293|displayname=blah blah blah|downvotes=0|id=333625|lastaccessdate=2020-08-17 05:56:03.497|location=Indore, India|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;iOS developer..&lt;/p&gt;
+|accountid=1271601|creationdate=2012-07-21 13:08:06.363|displayname=blah blah blah|downvotes=0|id=191258|lastaccessdate=2022-01-26 07:26:32.96|location=China|reputation=101|upvotes=0|views=5|
+    aboutme=&lt;p&gt;I am Training working on Magento,Wordpress.
+Enthusistic to learn new updates.&lt;/p&gt;
+|accountid=5487406|creationdate=2016-03-22 06:16:53.633|displayname=blah blah blah|downvotes=0|id=319798|lastaccessdate=2016-05-02 09:12:06.043|location=Bhavnagar, Gujarat, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28075|creationdate=2010-05-12 13:13:20.193|displayname=blah blah blah|downvotes=2|id=147009|lastaccessdate=2025-01-14 09:54:12.897|location=Belgium|reputation=5182|upvotes=63|views=257|
+    aboutme=|accountid=6811689|creationdate=2016-09-05 03:26:21.433|displayname=blah blah blah|downvotes=0|id=339498|lastaccessdate=2023-08-01 04:26:31.73|location=Cambodia|reputation=101|upvotes=0|views=4|
+    aboutme=&lt;p&gt;Java,
+JSF,
+Spring,
+Hibernate,
+Android, 
+a web-mobile developer&lt;/p&gt;
+|accountid=807494|creationdate=2011-11-11 05:52:41.333|displayname=blah blah blah|downvotes=0|id=172434|lastaccessdate=2011-11-11 05:52:41.333|location=Kaiserslautern, Germany|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Challanges have always been a sort of magical attraction for me, May be thats why i became a Developer  xD&lt;/p&gt;
+|accountid=3795534|creationdate=2014-07-02 16:54:31.73|displayname=blah blah blah|downvotes=0|id=263111|lastaccessdate=2023-01-29 14:57:07.937|location=|reputation=113|upvotes=5|views=46|

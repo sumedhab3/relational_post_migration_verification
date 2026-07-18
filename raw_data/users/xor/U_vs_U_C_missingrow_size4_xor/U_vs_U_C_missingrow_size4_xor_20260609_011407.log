@@ -1,0 +1,91 @@
+Dataset: U_vs_U_C_missingrow_size4 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12442.8 ms
+  Heap growth   : 886231744 B
+  RSS growth    : 866914304 B
+
+=== VERIFIER COST ===
+  CPU time      : 10722.6 ms
+  Heap growth   : 749745392 B
+  RSS growth    : 729886720 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 56382950 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 1815117 B
+    Round 1: src→ver 52551044 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163284
+  False negatives : 0
+  False positives : 678
+  Negative predictive value       : 100.0%
+  Specificity          : 99.6%
+
+  Differing rows (163284)
+    aboutme=&lt;p&gt;Living to Learn.....
+Learning to Live...............&lt;/p&gt;
+|accountid=118510|creationdate=2011-01-04 14:22:25.967|displayname=RaM|downvotes=0|id=155274|lastaccessdate=2016-11-15 08:34:58.727|location=|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;Web Developer&lt;/p&gt;
+
+&lt;p&gt;UX and Usability Geek&lt;/p&gt;
+
+&lt;p&gt;Open Data Enthusiast&lt;/p&gt;
+
+&lt;p&gt;(aspiring) Social Good Entrepreneur&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://twitter.com/daniel_sedlacek" rel="nofollow"&gt;http://twitter.com/daniel_sedlacek&lt;/a&gt;&lt;/p&gt;
+|accountid=226623|creationdate=2011-01-04 14:42:13.017|displayname=daniel.sedlacek|downvotes=1|id=155275|lastaccessdate=2024-05-20 10:08:58.383|location=London, United Kingdom|reputation=614|upvotes=6|views=253|
+    aboutme=&lt;p&gt;.NET developer and fan of continuous self-improvement. &lt;/p&gt;
+
+&lt;p&gt;Author of &lt;a href="http://teamcitycompanion.github.io/" rel="nofollow noreferrer"&gt;TeamCity Companion&lt;/a&gt; and &lt;a href="https://github.com/BrokenGlass/AsfMojo" rel="nofollow noreferrer"&gt;AsfMojo&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Stuff I am interested in:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;.NET technology stack in general, C# and F# in particular as languages&lt;/li&gt;
+&lt;li&gt;Test driven development, DI, IoC and mocking frameworks&lt;/li&gt;
+&lt;li&gt;Data access with ORMs and SQL&lt;/li&gt;
+&lt;li&gt;ASP.NET MVC&lt;/li&gt;
+&lt;li&gt;Scala and functional programming&lt;/li&gt;
+&lt;li&gt;javascript, jQuery and related frontend frameworks&lt;/li&gt;
+&lt;li&gt;Open source projects&lt;/li&gt;
+&lt;li&gt;Mobile development with iOS and Xamarin&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=130472|creationdate=2011-01-04 15:40:57.007|displayname=BrokenGlass|downvotes=1|id=155278|lastaccessdate=2023-02-25 06:28:09.543|location=United States|reputation=203|upvotes=22|views=44|
+    aboutme=|accountid=271184|creationdate=2011-01-04 15:36:45.573|displayname=A Question Asker|downvotes=0|id=155279|lastaccessdate=2024-08-29 13:58:48.15|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=266997|creationdate=2011-01-04 15:42:58.953|displayname=Rehman|downvotes=0|id=155280|lastaccessdate=2013-03-14 12:57:43.307|location=|reputation=101|upvotes=0|views=6|
+    aboutme=&lt;p&gt;I am currently interested in Functional Programming, Machine Learning and Computer Vision (Kinect). I have 10 years of experience with .Net framework and worked in Telecom, Utility, Oil and Natural Gas, Healtcare and Financial industries.&lt;/p&gt;
+|accountid=189435|creationdate=2011-01-04 16:55:30.017|displayname=Srikanth Remani|downvotes=0|id=155282|lastaccessdate=2015-11-23 22:41:50.563|location=Dallas, TX|reputation=1|upvotes=0|views=22|
+    aboutme=|accountid=127164|creationdate=2011-01-04 17:02:19.79|displayname=MRalwasser|downvotes=0|id=155283|lastaccessdate=2023-10-10 16:39:37.093|location=|reputation=101|upvotes=7|views=0|
+    aboutme=&lt;p&gt;Currently working for a startup as an iPhone/iPad developer. I'm also doing independent consulting for iPhone, mobile web and Android during my off hours. When i'm not working I have a wife, baby and two dogs to occupy my time. I really love to play disk golf and working out with kettlebells. &lt;/p&gt;
+|accountid=221463|creationdate=2011-01-04 17:03:50.117|displayname=fmcauley|downvotes=0|id=155284|lastaccessdate=2011-07-19 16:09:31.693|location=Columbus, OH|reputation=1|upvotes=0|views=16|
+    aboutme=&lt;p&gt;twitter: @jcatterfeld&lt;/p&gt;
+
+&lt;p&gt;blog: blog.ajcw.com&lt;/p&gt;
+|accountid=118858|creationdate=2011-01-04 17:05:34.517|displayname=ajcw|downvotes=0|id=155285|lastaccessdate=2014-12-10 20:48:04.88|location=London, United Kingdom|reputation=101|upvotes=3|views=0|
+    aboutme=&lt;p&gt;Pro-Am Mac Developer&lt;/p&gt;
+|accountid=3195|creationdate=2011-01-04 17:07:34.42|displayname=Ashley Clark|downvotes=0|id=155286|lastaccessdate=2011-04-05 05:54:14.92|location=San Francisco, CA|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=236955|creationdate=2011-01-04 17:23:10.477|displayname=Jake|downvotes=0|id=155287|lastaccessdate=2016-11-18 15:29:16.687|location=Indianapolis, IN, United States|reputation=215|upvotes=0|views=39|
+    aboutme=Architect, developer, and most importantly, user.|accountid=76076|creationdate=2011-01-04 17:39:54.627|displayname=Dave|downvotes=2|id=155288|lastaccessdate=2023-01-29 08:17:27.14|location=United States|reputation=353|upvotes=25|views=47|
+    aboutme=|accountid=72290|creationdate=2011-01-04 17:48:00.47|displayname=HiQ CJ|downvotes=0|id=155289|lastaccessdate=2019-11-02 17:56:37.933|location=Stockholm, Sweden|reputation=101|upvotes=1|views=3|
+    aboutme=|accountid=272061|creationdate=2011-01-04 18:00:14.233|displayname=user155290|downvotes=0|id=155290|lastaccessdate=2012-01-23 16:26:10.99|location=|reputation=1|upvotes=0|views=50|
+    aboutme=|accountid=272051|creationdate=2011-01-04 18:02:46.62|displayname=xzesse25|downvotes=0|id=155291|lastaccessdate=2011-01-04 18:02:46.62|location=|reputation=1|upvotes=0|views=11|
+    aboutme=&lt;p&gt;Works on GitHub's security team.&lt;/p&gt;
+&lt;p&gt;He/they.&lt;/p&gt;
+|accountid=229440|creationdate=2011-01-04 18:13:23.863|displayname=vcsjones|downvotes=49|id=155292|lastaccessdate=2026-01-05 11:28:50.303|location=Alexandria, VA|reputation=2930|upvotes=323|views=196|
+    aboutme=|accountid=85137|creationdate=2011-01-04 18:51:13.677|displayname=Meli|downvotes=0|id=155293|lastaccessdate=2011-01-04 18:51:13.677|location=|reputation=1|upvotes=0|views=49|
+    aboutme=&lt;p&gt;&lt;a href="http://linkedin.com/in/kirkstrobeck" rel="nofollow noreferrer"&gt;http://linkedin.com/in/kirkstrobeck&lt;/a&gt;&lt;/p&gt;
+|accountid=256941|creationdate=2011-01-04 18:55:28.913|displayname=Kirk Strobeck|downvotes=0|id=155294|lastaccessdate=2017-05-10 15:56:12.303|location=Portland, OR|reputation=101|upvotes=0|views=8|
+    aboutme=|accountid=262563|creationdate=2011-01-04 19:03:03.003|displayname=Rahul Titare|downvotes=0|id=155295|lastaccessdate=2011-05-31 11:33:43.203|location=|reputation=101|upvotes=0|views=9|
+    aboutme=&lt;p&gt;I get paid to do what I love: program, collaborate, innovate.&lt;/p&gt;
+|accountid=108170|creationdate=2010-12-30 10:52:15.617|displayname=pellepim|downvotes=0|id=155296|lastaccessdate=2017-04-01 21:30:08.963|location=Stockholm, Sweden|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;C/C++/Objective-C/C#/Javascript/shell-script/Japanese/Go/Spanish/English&lt;/p&gt;
+
+&lt;p&gt;I love this site. So Helpful!&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://twitter.com/nacho4d" rel="nofollow"&gt;https://twitter.com/nacho4d&lt;/a&gt;&lt;br&gt;
+&lt;a href="http://nacho4d-nacho4d.blogspot.com/" rel="nofollow"&gt;http://nacho4d-nacho4d.blogspot.com/&lt;/a&gt;&lt;/p&gt;
+|accountid=49981|creationdate=2011-01-04 19:22:56.523|displayname=nacho4d|downvotes=0|id=155297|lastaccessdate=2023-05-21 23:41:03.067|location=Japan|reputation=143|upvotes=5|views=91|

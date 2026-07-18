@@ -1,0 +1,90 @@
+Dataset: U_vs_U_C_trunc_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 16453 ms
+  Heap growth   : 4567291200 B
+  RSS growth    : 4348182528 B
+
+=== VERIFIER COST ===
+  CPU time      : 19308.8 ms
+  Heap growth   : 3492592432 B
+  RSS growth    : 3474808832 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866866924 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1221 B
+    Round 1: src→ver 63190 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 304
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (304)
+    aboutme=&lt;p&gt;I'm a software developer currently working on a new stealth startup&lt;/p&gt;
+|accountid=63|creationdate=2009-06-27 00:00:00|displayname=Dar|downvotes=0|id=77|lastaccessdate=2023-11-28 20:02:13.217|location=North Potomac, MD, USA|reputation=1665|upvotes=2|views=186|
+    aboutme=I'm a consultant working primarily on java based content management web applications on the Documentum platform.  Therefore my current primary focus professionally is on java but i was schooled in c/c++ and love playing with new technologies, currently python and scala.|accountid=237|creationdate=2009-06-27 00:00:00|displayname=shs|downvotes=1|id=292|lastaccessdate=2015-05-01 23:16:10.22|location=United States|reputation=121|upvotes=1|views=20|
+    aboutme=&lt;p&gt;The desire to attempt the impossible is a key trait of most great programmers.&lt;/p&gt;
+|accountid=96|creationdate=2009-06-27 00:00:00|displayname=Unk|downvotes=3|id=115|lastaccessdate=2025-09-17 20:47:56.81|location=Madison, Wisconsin, United States|reputation=190|upvotes=78|views=131|
+    aboutme=&lt;p&gt;Programming is fun. And hard.  But mostly fun.  Well, actually, it changes hour by hour.&lt;/p&gt;
+&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=188|creationdate=2009-06-27 00:00:00|displayname=Mat|downvotes=0|id=232|lastaccessdate=2022-10-04 18:39:48.243|location=Coronado, CA, USA|reputation=101|upvotes=5|views=14|
+    aboutme=|accountid=328|creationdate=2009-06-27 00:00:00|displayname=Cal|downvotes=0|id=411|lastaccessdate=2019-07-20 18:06:39.48|location=Columbus, OH|reputation=101|upvotes=0|views=11|
+    aboutme=&lt;p&gt;I'm a co-founder at AppScale, located in Santa Barbara, California. I love programming and learning new programming languages.&lt;/p&gt;
+
+&lt;p&gt;Some open source projects I've been involved in:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://github.com/AppScale/appscale" rel="nofollow"&gt;AppScale&lt;/a&gt; - an open source implementation of the Google App Engine APIs. Runs App Engine apps written in Python, Java, Go, or PHP over Amazon EC2, Google Compute Engine, Eucalyptus, Xen, or KVM.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://active-cloud-db.appspot.com/" rel="nofollow"&gt;Active Cloud DB&lt;/a&gt; - a software-as-a-service that exposes a REST API to any of the databases that AppScale supports (e.g., HBase, Cassandra, MongoDB) or the Datastore that App Engine supports.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.neptune-lang.org/" rel="nofollow"&gt;Neptune&lt;/a&gt; - a domain specific language that automatically configures and deploys high performance computing apps over AppScale. Run your MPI, MapReduce, X10, and other codes automatically over EC2 without needing to know how to start them and configure them!&lt;/p&gt;
+|accountid=337|creationdate=2009-06-27 00:00:00|displayname=Chr|downvotes=0|id=422|lastaccessdate=2011-10-28 21:28:40.243|location=Santa Barbara, CA|reputation=101|upvotes=3|views=15|
+    aboutme=&lt;p&gt;Geek, runner&lt;/p&gt;
+|accountid=338|creationdate=2009-06-27 00:00:00|displayname=Bra|downvotes=1|id=423|lastaccessdate=2025-05-27 22:08:26.66|location=Anchorage, AK, United States|reputation=857|upvotes=25|views=61|
+    aboutme=&lt;p&gt;VP of Information Security @ &lt;a href="http://www.joinroot.com/" rel="nofollow noreferrer"&gt;Root&lt;/a&gt;&lt;/p&gt;
+|accountid=163|creationdate=2009-06-27 00:00:00|displayname=Joh|downvotes=0|id=200|lastaccessdate=2020-02-26 22:28:36.587|location=Chicago, IL, United States|reputation=101|upvotes=0|views=73|
+    aboutme=|accountid=247|creationdate=2009-06-27 00:00:00|displayname=Mar|downvotes=0|id=305|lastaccessdate=2024-10-21 13:49:08.613|location=Louisville, KY|reputation=376|upvotes=14|views=171|
+    aboutme=&lt;p&gt;Freelance software developer living in the UK.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://boncey.org/" rel="nofollow"&gt;http://boncey.org/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://twitter.com/boncey" rel="nofollow"&gt;http://twitter.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/boncey" rel="nofollow"&gt;https://github.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=123|creationdate=2009-06-27 00:00:00|displayname=Dar|downvotes=0|id=151|lastaccessdate=2019-03-09 11:31:34.83|location=London, United Kingdom|reputation=101|upvotes=2|views=76|
+    aboutme=&lt;p&gt;Former Software Developer / Current Teacher&lt;/p&gt;
+|accountid=572|creationdate=2009-06-27 00:00:00|displayname=Dyr|downvotes=0|id=738|lastaccessdate=2010-10-07 15:08:30.32|location=Madison, WI|reputation=101|upvotes=0|views=24|
+    aboutme=Software Developer at Negative predictive value Estimating and Graduate Student at Washington State University Vancouver|accountid=257|creationdate=2009-06-27 00:00:00|displayname=Jos|downvotes=0|id=317|lastaccessdate=2016-04-20 02:51:10.617|location=Vancouver, WA|reputation=101|upvotes=1|views=5|
+    aboutme=&lt;p&gt;I'm a software developer at charity: water. I love Python, Django, and jQuery.&lt;/p&gt;
+|accountid=590|creationdate=2009-06-27 00:00:00|displayname=Mat|downvotes=0|id=763|lastaccessdate=2019-10-30 15:08:55.893|location=United States|reputation=151|upvotes=24|views=43|
+    aboutme=&lt;p&gt;Former professional install ninja, spent some years working on cloud platform infrastructure/capacity for bing.com in Seattle. Now in Sunshine Coast, Australia&lt;/p&gt;
+|accountid=461|creationdate=2009-06-27 00:00:00|displayname=sas|downvotes=2|id=592|lastaccessdate=2012-07-25 02:41:21.12|location=Maroochydore, Queensland, Australia|reputation=101|upvotes=7|views=58|
+    aboutme=&lt;p&gt;softwaremachen&lt;/p&gt;
+|accountid=477|creationdate=2009-06-27 00:00:00|displayname=Nea|downvotes=0|id=619|lastaccessdate=2010-07-16 12:44:26.547|location=Columbus, Ohio, United States|reputation=101|upvotes=0|views=42|
+    aboutme=Network Security|accountid=463|creationdate=2009-06-27 00:00:00|displayname=Dav|downvotes=0|id=602|lastaccessdate=2008-08-07 05:07:46.833|location=United States|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;p&gt;Developer with background in:&lt;p&gt;
+&lt;p&gt;Assembler, Pascal, Visual Basic, 
+Vb.Net, C#, SQL, .Net,
+and the almighty COBOL!&lt;/p&gt;
+&lt;p&gt;Founder of Dark Sorrow Games&lt;/p&gt;
+|accountid=594|creationdate=2009-06-27 00:00:00|displayname=Mar|downvotes=10|id=770|lastaccessdate=2024-04-08 05:03:55.037|location=Bicester, UK|reputation=220|upvotes=41|views=115|
+    aboutme=&lt;p&gt;Web developer using Ruby on Rails, CoffeeScript, and .Net.&lt;/p&gt;
+|accountid=563|creationdate=2009-06-27 00:00:00|displayname=Sea|downvotes=0|id=729|lastaccessdate=2023-06-09 13:49:20.253|location=United States|reputation=101|upvotes=9|views=11|
+    aboutme=&lt;p&gt;I started coding at about age 8 on an Apple II with a friend when we decided the Lemonade Stand game just wasn't awesome enough. Since then I have had deep exposure to C, C++, Java, C# and JavaScript. I have recently taken a deeper interest in Python, F# and PowerShell.&lt;/p&gt;
+&lt;p&gt;Currently co-founder of Aritus Computer Services, my own successful consulting firm and currently the Director of IT Operations at &lt;a href="https://www.serenitymentalhealthcenters.com/" rel="nofollow noreferrer"&gt;Serenity Healthcare&lt;/a&gt;. I continue to demonstrate excellent leadership, technical skills, and deep experience across all aspects of software engineering and IT operations, having excelled in many industries like Aerospace, Branding, Energy, Healthcare, Marketing, Retail, and Software. Often on the leading edge of technology and with extensive experience developing with many products in the Microsoft and Linux stacks. My three best qualities are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;People skills: I am not just a stereotypical introverted engineer. I can work comfortably in groups, present to any gathering of people and generally provide a valuable bridge into the technical world. I actively participate in local user groups and regularly present at various conferences and events.&lt;/li&gt;
+&lt;li&gt;Ability to understand the technology stack / systems, how they work and integrate together. Very few systems live in isolation these days - it is important to understand not only how to make them talk, but also understand the communication between them.&lt;/li&gt;
+&lt;li&gt;Wide range of skills and talents. With over two decades of industry experience I can sit down to most any task and pick the right set of tools and get the job done.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Did my answers help you? Say thanks with something from my &lt;a href="http://www.amazon.com/gp/registry/wishlist/1DRYNF2J67E3O/" rel="nofollow noreferrer"&gt;Amazon.com Wishlist&lt;/a&gt;.&lt;/p&gt;
+|accountid=196|creationdate=2009-06-27 00:00:00|displayname=Goy|downvotes=1|id=243|lastaccessdate=2024-12-27 20:21:33.99|location=Salt Lake City, UT|reputation=312|upvotes=100|views=24|
+    aboutme=&lt;p&gt;I enjoy pizza.&lt;/p&gt;
+|accountid=112|creationdate=2009-06-27 00:00:00|displayname=ben|downvotes=0|id=139|lastaccessdate=2020-06-17 02:45:44.497|location=Pittsburgh, PA|reputation=101|upvotes=6|views=38|
+    aboutme=&lt;p&gt;Not a real doctor.&lt;/p&gt;
+|accountid=300|creationdate=2009-06-27 00:00:00|displayname=Dan|downvotes=0|id=375|lastaccessdate=2025-01-22 16:17:07.993|location=United States|reputation=101|upvotes=4|views=37|

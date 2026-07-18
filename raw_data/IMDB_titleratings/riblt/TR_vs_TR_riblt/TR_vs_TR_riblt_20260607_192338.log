@@ -1,0 +1,26 @@
+Dataset: TR_vs_TR [RIBLT chunkSize=50 maxSymbols=2000]
+
+=== SOURCE COST ===
+  CPU time      : 3902.22 ms
+  Heap growth   : 338852416 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 3955.42 ms
+  Heap growth   : 338851744 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 805 B
+  Per-round breakdown:
+    Round 0: src→ver 805 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

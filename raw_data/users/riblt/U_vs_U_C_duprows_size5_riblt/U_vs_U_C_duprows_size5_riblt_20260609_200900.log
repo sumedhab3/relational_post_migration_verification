@@ -1,0 +1,58 @@
+Dataset: U_vs_U_C_duprows_size5 [RIBLT chunkSize=125000 maxSymbols=7500000]
+
+=== SOURCE COST ===
+  CPU time      : 15761.6 ms
+  Heap growth   : 785823232 B
+  RSS growth    : 764366848 B
+
+=== VERIFIER COST ===
+  CPU time      : 21352.2 ms
+  Heap growth   : 1050142176 B
+  RSS growth    : 938430464 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 18000035 B
+  Per-round breakdown:
+    Round 0: src→ver 3000005 B, ver→src 1 B
+    Round 1: src→ver 3000005 B, ver→src 1 B
+    Round 2: src→ver 3000005 B, ver→src 1 B
+    Round 3: src→ver 3000005 B, ver→src 1 B
+    Round 4: src→ver 3000005 B, ver→src 1 B
+    Round 5: src→ver 3000005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=|accountid=13213549|creationdate=2019-02-04 14:45:55.25|displayname=Twherking55|downvotes=0|id=469218|lastaccessdate=2019-02-04 14:45:55.25|location=Laguna, Philippines|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Currently I'm investing my time to answer simple questions (:&lt;/p&gt;
+|accountid=6171250|creationdate=2015-05-26 08:10:10.19|displayname=vanadium23|downvotes=0|id=294328|lastaccessdate=2016-12-09 11:57:34.013|location=Moscow, Russia|reputation=101|upvotes=1|views=18|
+    aboutme=|accountid=15330555|creationdate=2019-02-15 03:33:09.22|displayname=Cary Cowan|downvotes=0|id=476288|lastaccessdate=2019-02-18 08:00:35.123|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=68948|creationdate=2009-11-11 06:42:12.693|displayname=user138776|downvotes=0|id=138776|lastaccessdate=2018-11-29 01:49:15.957|location=|reputation=111|upvotes=1|views=29|
+    aboutme=|accountid=16757037|creationdate=2019-09-24 11:17:30.307|displayname=haoqi|downvotes=0|id=615912|lastaccessdate=2019-09-25 02:18:24.553|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15146988|creationdate=2019-01-17 21:11:50.407|displayname=CARLOS LAZARO VALADEZ JR|downvotes=0|id=457652|lastaccessdate=2019-01-17 21:11:50.407|location=90 Brook Rapids Drive, Woodstock, GA, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Unique developer, I'm always looking forward to improve my skills and support other developers, feel free to reach my videos at my YouTube channel:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.youtube.com/c/smartbug0" rel="nofollow noreferrer"&gt;https://www.youtube.com/c/smartbug0&lt;/a&gt;&lt;/p&gt;
+|accountid=12535822|creationdate=2019-09-09 07:34:59.477|displayname=Mohamed Wahshey|downvotes=0|id=605620|lastaccessdate=2019-09-09 07:34:59.477|location=Egypt|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=15575474|creationdate=2019-03-22 01:52:31.257|displayname=tank|downvotes=0|id=499029|lastaccessdate=2019-03-22 01:52:31.257|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Developer with a background in Python, and C++. Aspiring Full Stack Developer. Currently learning PHP and Javascript.&lt;/p&gt;
+|accountid=16338207|creationdate=2019-11-21 16:30:59.09|displayname=JAvila-R|downvotes=0|id=654596|lastaccessdate=2020-01-01 10:07:11.48|location=New York, NY, USA|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15666572|creationdate=2019-04-03 08:08:32.993|displayname=aghori babaji|downvotes=0|id=507379|lastaccessdate=2019-04-03 08:08:32.993|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14827821|creationdate=2018-11-29 10:23:52.347|displayname=Hồng đô Võ|downvotes=0|id=425547|lastaccessdate=2018-11-29 15:48:16.803|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15058956|creationdate=2020-01-16 13:31:10.033|displayname=Cardioid_Ass_22|downvotes=0|id=686983|lastaccessdate=2025-01-05 19:26:39.257|location=|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=3748905|creationdate=2013-12-18 21:31:18.48|displayname=user3116904|downvotes=0|id=245265|lastaccessdate=2020-12-30 09:11:00.21|location=|reputation=101|upvotes=0|views=20|
+    aboutme=|accountid=15574154|creationdate=2019-03-21 06:26:41.3|displayname=Yue Liu|downvotes=0|id=498495|lastaccessdate=2019-03-21 06:26:41.3|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2339529|creationdate=2013-08-06 12:43:20.143|displayname=Remi.b|downvotes=0|id=230561|lastaccessdate=2023-08-07 14:51:08.797|location=Lausanne, Switzerland|reputation=211|upvotes=8|views=58|
+    aboutme=|accountid=2443490|creationdate=2014-11-29 21:47:41.417|displayname=Tobias Hochgürtel|downvotes=0|id=276165|lastaccessdate=2024-12-30 21:33:29.953|location=Gifhorn|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am software engineer with a knack for solving problems. Love contributing to open source  and I am always up for learning and deep-diving into new tools and technologies.&lt;/p&gt;
+|accountid=4357461|creationdate=2016-01-30 06:03:43.533|displayname=lakhansamani|downvotes=0|id=315346|lastaccessdate=2016-06-14 07:09:52.51|location=India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15198540|creationdate=2019-10-15 07:17:27.557|displayname=Gao Yifeng|downvotes=0|id=630422|lastaccessdate=2019-10-15 07:17:27.557|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12672323|creationdate=2018-09-01 13:41:51.51|displayname=omar yaser|downvotes=0|id=401101|lastaccessdate=2018-09-01 13:41:51.51|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16782058|creationdate=2019-10-02 15:00:06.737|displayname=Artyom Lazovikov|downvotes=0|id=621395|lastaccessdate=2019-11-22 21:45:07.517|location=|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=2635566|creationdate=2019-10-11 03:52:46.23|displayname=SteveW|downvotes=0|id=627594|lastaccessdate=2024-04-25 22:14:09.963|location=|reputation=131|upvotes=0|views=69|

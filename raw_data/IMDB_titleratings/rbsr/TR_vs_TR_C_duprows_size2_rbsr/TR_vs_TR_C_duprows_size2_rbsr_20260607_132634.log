@@ -1,0 +1,26 @@
+Dataset: TR_vs_TR_C_duprows_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 3567.48 ms
+  Heap growth   : 228117840 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 3533.69 ms
+  Heap growth   : 228118848 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 37 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 16771
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

@@ -1,0 +1,54 @@
+Dataset: U_vs_U_R_wrongval_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17814.4 ms
+  Heap growth   : 1819936 B
+  RSS growth    : 6287360 B
+
+=== VERIFIER COST ===
+  CPU time      : 18002 ms
+  Heap growth   : 502432 B
+  RSS growth    : 921600 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419208 B
+  Per-round breakdown:
+    Round 0: src→ver 419208 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 295
+  False negatives : 9
+  False positives : 31
+  Negative predictive value       : 97.0%
+  Specificity          : 90.5%
+
+  Differing rows (304)
+    aboutme=|accountid=27759195|creationdate=2023-02-11 08:32:05.953|displayname=Zhassulan Kaitanov|downvotes=0|id=1325224|lastaccessdate=2023-02-11 08:32:05.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://actuallyhc.com/" rel="nofollow noreferrer"&gt;Actually, Health Chat&lt;/a&gt; developed a free online platform for patients, caregivers, and health care staff  where they can discuss health-related stories and information based on personal experiences. All information is remain strictly confidential between members. We do not share the information with any other groups.&lt;/p&gt;
+|accountid=23148666|creationdate=2021-10-26 12:03:44.96|displayname=Christina William|downvo
+    aboutme=|accountid=1355118|creationdate=2014-02-27 15:16:44.183|displayname=Jawad ZOULGAMI|downvotes=0|id=253820|lastaccessdate=2014-02-27 15:16:44.183|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13972243|creationdate=2023-09-06 13:16:06.36|displayname=Hardik Vekariya|downvotes=0|id=1408744|lastaccessdate=2023-10-31 19:34:55.533|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39738364|creationdate=2025-01-30 03:46:25.523|displayname=Jenni Rivera|downvotes=0|id=1688886|lastaccessdate=2025-01-30 03:46:25.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11217315|creationdate=2019-10-28 14:33:16.227|displayname=russsell phillips|downvotes=0|id=639488|lastaccessdate=2019-10-28 14:33:16.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16912164|creationdate=2020-01-13 10:54:54.883|displayname=Gaurav Chavan|downvotes=0|id=684801|lastaccessdate=2020-01-14 09:54:16.037|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=13416988|creationdate=2019-12-06 06:02:13.327|displayname=Aashutosh Swami|downvotes=0|id=663539|lastaccessdate=2019-12-06 06:02:13.327|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15561957|creationdate=2019-05-21 07:05:17.447|displayname=Yozamu|downvotes=0|id=536964|lastaccessdate=2019-10-09 05:52:27.777|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Electronic Engineer, Developer and Programmer. SW/HW&lt;/p&gt;
+|accountid=14401328|creationdate=2024-03-10 04:45:13.857|displayname=DSalomon|downvotes=0|id=1479652|lastaccessdate=2024-03-10 04:45:13.857|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2534715|creationdate=2013-03-25 17:27:07.663|displayname=Martin Thee Drummer|downvotes=0|id=216788|lastaccessdate=2013-04-09 21:23:39.637|location=|reputation=1|upvotes=0|views=95|
+    aboutme=|accountid=18677581|creationdate=2020-06-24 00:59:36.013|displayname=bannas12|downvotes=0|id=799619|lastaccessdate=2020-06-24 00:59:36.013|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41715274|creationdate=2025-05-01 01:32:39.853|displayname=Kamile|downvotes=0|id=1741454|lastaccessdate=2025-05-01 01:32:39.853|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;MERN STACK DEVELOPER&lt;/p&gt;
+|accountid=22501751|creationdate=2022-01-29 07:41:40.243|displayname=Lakhina|downvotes=0|id=1138240|lastaccessdate=2022-07-22 08:20:44.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23031775|creationdate=2024-12-12 10:36:44.017|displayname=oneneedsanswers|downvotes=0|id=1656400|lastaccessdate=2025-08-20 22:57:39.357|location=|reputation=101|upvotes=0|views=0|
+    aboutme=Long-time developer, from assembly language and C to Pascal and Java, to Ruby, databases, internet work, and so on. Worked for many startups over the years.|accountid=49903|creationdate=2012-02-28 06:48:08.157|displayname=Masonoise|downvotes=0|id=179771|lastaccessdate=2012-02-28 06:48:08.157|location=San Francisco, CA|reputation=141|upvotes=0|views=51|
+    aboutme=|accountid=22815658|creationdate=2022-03-29 20:45:41.03|displayname=Basil R Robinson|downvotes=0|id=1171651|lastaccessdate=2022-03-29 20:45:41.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;hi arman&lt;em&gt;&lt;strong&gt;তৌহিদ ইসলাম লিটন শাহনারা 2604 text&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+|accountid=45265575|creationdate=2026-01-11 12:12:22.883|displayname=Imran Mahmudul|downvotes=0|id=1861935|lastaccessdate=2026-01-11 12:31:38.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&amp;quot;Don't quote anybody, Sir!&amp;quot;&lt;/p&gt;
+&lt;p&gt;— Krishnamurti&lt;/p&gt;
+|accountid=194784|creationdate=2015-12-03 03:02:13.15|displayname=jimiayler|downvotes=0|id=310598|lastaccessdate=2023-06-22 02:04:50.083|location=Poughkeepsie, NY, USA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=41319216|creationdate=2025-09-07 18:45:41.46|displayname=Ali Abzakh|downvotes=0|id=1806768|lastaccessdate=2025-09-07 18:45:41.46|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Gentle Primary Care is the best Primary Care Near Richmond tx under the supervision of dr parkar. We provide medical attention for all women's health issues and provide treatment for infertility, pregnancy and even cancer treatment.&lt;/p&gt;
+|accountid=29084214|creationdate=2023-07-25 01:36:02.227|displayname=Gentle Primary Care|downvotes=0|id=1393112|lastaccessdate=2023-07-25 01:36:02.227|location=6909 Brisbane Court, ste 300. Sugarland TX 77479|reputation=1|upvotes=0|views=0|

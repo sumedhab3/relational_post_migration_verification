@@ -1,0 +1,32 @@
+Dataset: ntaxi_vs_ntaxi_R_missingrow_size2 [RIBLT chunkSize=32500 maxSymbols=1950000]
+
+=== SOURCE COST ===
+  CPU time      : 170799 ms
+  Heap growth   : 8222836672 B
+  RSS growth    : 7991046144 B
+
+=== VERIFIER COST ===
+  CPU time      : 178964 ms
+  Heap growth   : 8089075040 B
+  RSS growth    : 7859593216 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 65632126 B
+  Per-round breakdown:
+    Round 0: src→ver 780005 B, ver→src 1 B
+    Round 1: src→ver 780005 B, ver→src 1 B
+    Round 2: src→ver 780005 B, ver→src 1 B
+    Round 3: src→ver 780005 B, ver→src 1 B
+    Round 4: src→ver 780005 B, ver→src 1 B
+    Round 5: src→ver 780005 B, ver→src 1019917 B
+    Round 6: src→ver 59932174 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

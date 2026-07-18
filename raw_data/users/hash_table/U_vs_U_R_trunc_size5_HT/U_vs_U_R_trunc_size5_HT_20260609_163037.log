@@ -1,0 +1,52 @@
+Dataset: U_vs_U_R_trunc_size5
+
+=== SOURCE COST ===
+  CPU time      : 14903.3 ms
+  Heap growth   : 1144075440 B
+  RSS growth    : 1110265856 B
+
+=== VERIFIER COST ===
+  CPU time      : 14820 ms
+  Heap growth   : 1020717200 B
+  RSS growth    : 946470912 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 162661476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 3828564 B
+    Round 1: src→ver 139157444 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 957140
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (957140)
+    aboutme=|accountid=40496951|creationdate=2025-02-26 14:15:30.93|displayname=Lut|downvotes=0|id=1707751|lastaccessdate=2025-02-26 14:15:30.93|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=23761653|creationdate=2026-03-31 20:48:13.943|displayname=L M|downvotes=0|id=1891134|lastaccessdate=2026-03-31 20:48:13.943|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42532280|creationdate=2025-06-14 03:54:51.413|displayname=two|downvotes=0|id=1766284|lastaccessdate=2025-06-14 03:54:51.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28117806|creationdate=2025-06-14 03:34:57.723|displayname=Muh|downvotes=0|id=1766280|lastaccessdate=2025-06-14 03:34:57.723|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Passion Minds stands as a premier Digital Marketing Agency Europe, delivering comprehensive Digital Marketing Services in Europe tailored for B2B success. Our expert team combines cutting-edge digital strategies with traditional marketing excellence to build powerful brands and drive measurable results.&lt;/p&gt;
+|accountid=43904554|creationdate=2025-11-11 06:59:00.2|displayname=Pas|downvotes=0|id=1834565|lastaccessdate=2025-11-11 09:26:56.897|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=34631987|creationdate=2024-08-07 11:31:15.27|displayname=Tec|downvotes=0|id=1568521|lastaccessdate=2024-08-07 11:31:15.27|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34631707|creationdate=2024-08-07 11:19:20.027|displayname=Ayu|downvotes=0|id=1568509|lastaccessdate=2024-08-07 11:19:20.027|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=33031863|creationdate=2024-11-13 12:23:26.31|displayname=Bod|downvotes=0|id=1636326|lastaccessdate=2024-11-13 12:23:26.31|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15561017|creationdate=2024-11-13 11:37:16.53|displayname=mic|downvotes=0|id=1636306|lastaccessdate=2025-03-13 17:16:40.757|location=|reputation=1|upvotes=0|views=2|
+    aboutme=&lt;p&gt;&lt;a href="https://money6x.com" rel="nofollow noreferrer"&gt;MONEY6X.com&lt;/a&gt; is your one-stop shop for insightful financial news, research reports, and expert analysis – all designed to equip you with the knowledge and confidence to navigate the ever-changing investment landscape.&lt;/p&gt;
+&lt;p&gt;Our mission is simple: We want to help you multiply your wealth. We believe that with the right information and guidance, anyone can achieve financial success.&lt;/p&gt;
+|accountid=37496521|creationdate=2024-11-13 08:59:28.333|displayname=Mon|downvotes=0|id=1636200|lastaccessdate=2024-11-13 08:59:28.333|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Looking to remodel your home in Palm Haven? Our skilled team offers high-quality remodeling solutions tailored to your needs. Discover how we can enhance your home—contact us for a free consultation!&lt;/p&gt;
+|accountid=37488943|creationdate=2024-11-13 08:18:20.173|displayname=Pal|downvotes=0|id=1636167|lastaccessdate=2024-11-13 08:18:20.173|location=United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37493723|creationdate=2024-11-13 07:13:42.497|displayname=Kyl|downvotes=0|id=1636124|lastaccessdate=2025-03-23 13:35:35.463|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=37486408|creationdate=2024-11-13 02:26:16.7|displayname=Nic|downvotes=0|id=1635968|lastaccessdate=2024-11-13 02:26:16.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37486761|creationdate=2024-11-13 01:54:19.927|displayname=aln|downvotes=0|id=1635956|lastaccessdate=2024-11-13 01:54:19.927|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9449439|creationdate=2024-11-13 01:36:28.08|displayname=Ade|downvotes=0|id=1635950|lastaccessdate=2024-11-13 01:36:28.08|location=Texas, EE. UU.|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3202913|creationdate=2024-11-13 00:56:37.873|displayname=use|downvotes=0|id=1635933|lastaccessdate=2024-11-13 00:56:37.873|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37476807|creationdate=2024-11-12 20:15:07.973|displayname=San|downvotes=0|id=1635814|lastaccessdate=2024-11-12 20:31:21.137|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37471428|creationdate=2024-11-12 19:48:28.78|displayname=Yan|downvotes=0|id=1635802|lastaccessdate=2024-11-12 19:48:28.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37477833|creationdate=2024-11-12 18:48:46.06|displayname=Kha|downvotes=0|id=1635769|lastaccessdate=2024-11-12 19:34:29.033|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=37472192|creationdate=2024-11-12 15:48:59.213|displayname=Sco|downvotes=0|id=1635679|lastaccessdate=2024-11-12 15:48:59.213|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37470161|creationdate=2024-11-12 14:56:01.273|displayname=puj|downvotes=0|id=1635637|lastaccessdate=2024-11-12 14:56:01.273|location=|reputation=1|upvotes=0|views=0|

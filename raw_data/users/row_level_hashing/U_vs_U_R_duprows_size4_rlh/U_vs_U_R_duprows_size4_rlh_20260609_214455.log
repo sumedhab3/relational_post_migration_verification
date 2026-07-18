@@ -1,0 +1,49 @@
+Dataset: U_vs_U_R_duprows_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12940 ms
+  Heap growth   : 659934288 B
+  RSS growth    : 671559680 B
+
+=== VERIFIER COST ===
+  CPU time      : 13879.7 ms
+  Heap growth   : 700042016 B
+  RSS growth    : 692453376 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163962
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163962)
+    aboutme=|accountid=30491739|creationdate=2024-02-08 16:59:48.23|displayname=Gaber A Fouda|downvotes=0|id=1466234|lastaccessdate=2024-02-08 16:59:48.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34398935|creationdate=2024-07-28 15:19:42.903|displayname=Luisgerardo Metzger|downvotes=0|id=1561562|lastaccessdate=2024-07-28 15:19:42.903|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=21113029|creationdate=2021-03-31 08:44:56.197|displayname=Zhainaqova Yenlik|downvotes=0|id=971206|lastaccessdate=2021-03-31 08:44:56.197|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26706247|creationdate=2023-02-19 18:59:49.99|displayname=Willie Joseph|downvotes=0|id=1329267|lastaccessdate=2023-02-19 18:59:49.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=4572298|creationdate=2020-08-20 11:30:50.417|displayname=Kęstutis Kazlauskas|downvotes=0|id=835533|lastaccessdate=2020-08-20 11:30:50.417|location=Vilnius, Lithuania|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14597981|creationdate=2018-10-28 23:16:30.027|displayname=WinstonWalrus|downvotes=0|id=406720|lastaccessdate=2021-06-14 10:00:06.593|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=27410265|creationdate=2023-01-03 09:18:39.447|displayname=mr_mm|downvotes=0|id=1307915|lastaccessdate=2023-01-03 09:18:39.447|location=|reputation=1|upvotes=0|views=6|
+    aboutme=|accountid=28806529|creationdate=2023-06-12 17:16:13.493|displayname=theone82|downvotes=0|id=1377237|lastaccessdate=2023-06-12 17:16:13.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12394064|creationdate=2019-01-06 21:02:02.977|displayname=Djordje Vuckovic|downvotes=0|id=450726|lastaccessdate=2022-04-08 17:51:16.83|location=|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=16449899|creationdate=2019-08-05 09:07:27.223|displayname=krygenxlprice|downvotes=0|id=584318|lastaccessdate=2019-08-05 09:07:27.223|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43801354|creationdate=2025-09-05 02:31:10.4|displayname=zinkonaing FoxyGod|downvotes=0|id=1805758|lastaccessdate=2025-09-05 02:31:10.4|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36871826|creationdate=2024-10-24 06:07:57.873|displayname=Muhammad Sarfaraz|downvotes=0|id=1622483|lastaccessdate=2024-10-24 06:07:57.873|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39876525|creationdate=2025-02-04 07:50:35.82|displayname=John brex Kaguya|downvotes=0|id=1692289|lastaccessdate=2025-02-04 07:50:35.82|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16084988|creationdate=2019-06-08 14:52:53.093|displayname=l1chorpe|downvotes=0|id=548324|lastaccessdate=2019-06-08 15:49:06.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37905234|creationdate=2024-12-24 11:16:15.26|displayname=Sevaram Chouhan|downvotes=0|id=1664348|lastaccessdate=2024-12-24 11:16:15.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2281711|creationdate=2019-11-19 20:20:51.203|displayname=4LegsDrivenCat|downvotes=1|id=653284|lastaccessdate=2023-03-05 08:50:51.743|location=Ukraine|reputation=101|upvotes=5|views=0|
+    aboutme=|accountid=7736212|creationdate=2020-01-19 20:28:05.267|displayname=Ben |downvotes=0|id=688894|lastaccessdate=2020-01-19 20:28:05.267|location=Morocco|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15508721|creationdate=2019-03-14 19:15:41.43|displayname=Howie|downvotes=0|id=494580|lastaccessdate=2019-04-11 18:33:10.857|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Whimsical Exhibits is a leading &lt;strong&gt;&lt;a href="https://whimsicalexhibitsuae.com/" rel="nofollow noreferrer"&gt;Exhibition stand builders company in Dubai&lt;/a&gt;&lt;/strong&gt;. Our services include design, fabrication, installation, dismantling, and storage. We also have a presence in Dubai, Abu Dhabi, Sharjah, Qatar, Kuwait, Oman, Saudi Arabia, and Bahrain. Our focus is on details, creativity, and timely delivery. Choose us to build your exhibition stand in the UAE!&lt;/p&gt;
+|accountid=41587608|creationdate=2025-04-24 08:27:33.31|displayname=Whimsical Exhibits|downvotes=0|id=1738230|lastaccessdate=2025-09-19 08:31:19.143|location=Dubai, UAE|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16382186|creationdate=2019-07-24 22:11:38.183|displayname=Thu|downvotes=0|id=577309|lastaccessdate=2019-07-24 22:11:38.183|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=28187946|creationdate=2025-02-01 10:10:02.793|displayname=Mr. Python|downvotes=0|id=1690423|lastaccessdate=2025-02-01 10:10:02.793|location=|reputation=1|upvotes=0|views=0|

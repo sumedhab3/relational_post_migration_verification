@@ -1,0 +1,50 @@
+Dataset: U_vs_U_C_wrongval_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 23138.5 ms
+  Heap growth   : 2096983936 B
+  RSS growth    : 2101215232 B
+
+=== VERIFIER COST ===
+  CPU time      : 31511.7 ms
+  Heap growth   : 1309791632 B
+  RSS growth    : 1305726976 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1048000008 B
+  Per-round breakdown:
+    Round 0: src→ver 1048000008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 898031
+  False negatives : 26897
+  False positives : 85741
+  Negative predictive value       : 97.1%
+  Specificity          : 91.3%
+
+  Differing rows (924928)
+    aboutme=|accountid=15364052|creationdate=2019-02-24 13:05:42.92|displayname=Bangun|downvotes=0|id=482406|lastaccessdate=2019-02-24 13:49:28.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16421027|creationdate=2019-07-31 07:35:05.367|displayname=Narendra|downvotes=0|id=581257|lastaccessdate=2019-07-31 07:35:05.367|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14861803|creationdate=2018-12-03 16:21:23.607|displayname=Begginer|downvotes=0|id=430066|lastaccessdate=2019-01-19 03:20:10.243|location=Bangalore, Karnataka, India|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a self-taught 2D animator. I am working on my major project.&lt;/p&gt;
+|accountid=17195945|creationdate=2019-11-28 16:18:27.003|displayname=Katherine|downvotes=0|id=658996|lastaccessdate=2019-11-28 16:18:27.003|location=United States|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I'm a PHP/Laravel Developer by profession, Electronics and IoT enthusiastic, photographer hobbyists. Love to code and apart from PHP, I know little bit of C, C++ and Python.&lt;/p&gt;
+|accountid=4970117|creationdate=2019-03-04 11:25:49.013|displayname=nirmeets|downvotes=0|id=487427|lastaccessdate=2019-04-10 09:56:24.16|location=Mumbai, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14694887|creationdate=2018-11-10 00:47:42.093|displayname=ancient_polaroid|downvotes=0|id=414168|lastaccessdate=2019-06-04 01:00:38.907|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=13344847|creationdate=2018-04-11 17:08:44.04|displayname=PANKAJ KUMAR SONI|downvotes=0|id=388274|lastaccessdate=2018-04-11 17:08:44.04|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15736379|creationdate=2019-04-13 09:25:38.81|displayname=WilliamYang|downvotes=0|id=513869|lastaccessdate=2019-04-13 09:25:38.81|location=Shanghai, 上海市中国|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=10851573|creationdate=2017-05-08 07:23:18.49|displayname=jerryVenkat|downvotes=0|id=358507|lastaccessdate=2017-05-08 07:23:18.49|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13002158|creationdate=2019-04-16 13:49:40.013|displayname=evan|downvotes=0|id=515753|lastaccessdate=2019-04-16 13:49:40.013|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=10963690|creationdate=2019-02-28 13:26:34.247|displayname=Ferkin San|downvotes=0|id=485201|lastaccessdate=2021-12-04 20:11:14.123|location=Spain|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=8556269|creationdate=2019-01-27 18:48:30.693|displayname=Daniel Chen|downvotes=0|id=464046|lastaccessdate=2021-09-01 06:38:50.663|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1308640|creationdate=2012-05-11 15:38:25.823|displayname=user1257114|downvotes=0|id=185598|lastaccessdate=2020-06-12 10:28:34.347|location=|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=13854|creationdate=2009-07-15 19:23:29.14|displayname=Mathew|downvotes=0|id=131301|lastaccessdate=2009-07-15 19:23:29.14|location=|reputation=179|upvotes=0|views=41|
+    aboutme=|accountid=14733992|creationdate=2018-11-12 12:18:18.137|displayname=Mads Mammen|downvotes=0|id=415396|lastaccessdate=2021-04-05 14:06:10.1|location=Denmark, Europe|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Data science and analysis - just a general fan of deeper analysis and visualization within the hospitality industry.&lt;/p&gt;
+|accountid=1379804|creationdate=2018-09-19 12:59:42.193|displayname=Hatt|downvotes=0|id=402354|lastaccessdate=2018-12-12 14:31:31.88|location=Bethesda, MD, United States|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=16353532|creationdate=2019-07-20 08:20:54.737|displayname=ali|downvotes=0|id=574331|lastaccessdate=2019-07-20 08:20:54.737|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1927740|creationdate=2012-12-20 11:08:20.157|displayname=max-holland|downvotes=0|id=205063|lastaccessdate=2012-12-20 11:08:20.157|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15261796|creationdate=2019-06-05 13:38:22.777|displayname=kuzguwu|downvotes=0|id=546469|lastaccessdate=2019-06-05 13:38:22.777|location=Wrocław, Polska|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16536990|creationdate=2019-08-21 13:07:02.12|displayname=Sebastian Nicolas Alfonso|downvotes=0|id=594399|lastaccessdate=2019-08-28 15:01:02.09|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1688378|creationdate=2014-02-20 16:25:22.977|displayname=Kadrisoft|downvotes=0|id=252885|lastaccessdate=2014-02-20 16:25:22.977|location=Algeria|reputation=1|upvotes=0|views=1|

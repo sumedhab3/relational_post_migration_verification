@@ -1,0 +1,55 @@
+Dataset: U_vs_U_R_pairduprows_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 18194.9 ms
+  Heap growth   : 84823600 B
+  RSS growth    : 89333760 B
+
+=== VERIFIER COST ===
+  CPU time      : 19010.5 ms
+  Heap growth   : 51266320 B
+  RSS growth    : 51511296 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 41920008 B
+  Per-round breakdown:
+    Round 0: src→ver 41920008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 29490
+  False negatives : 2951
+  False positives : 3126
+  Negative predictive value       : 90.9%
+  Specificity          : 90.4%
+
+  Differing rows (32441)
+    aboutme=|accountid=18365506|creationdate=2022-11-03 02:39:30.747|displayname=メイカー|downvotes=0|id=1279504|lastaccessdate=2022-11-03 02:39:30.747|location=|reputation=1|upvotes=0|views=5|
+    aboutme=&lt;p&gt;Now you can save the extra money spent on false lashes with the help of Hydroluxe serum . It works in the right direction to give you the perfect look. hydroluxe serum  reviews are a proof that you can rely on the formula. To get more info visit here: &lt;a href="http://www.healthcare2k.org/hydroluxe-serum-ca/" rel="nofollow noreferrer"&gt;http://www.healthcare2k.org/hydroluxe-serum-ca/&lt;/a&gt;&lt;/p&gt;
+|accountid=10640916|creationdate=2017-04-08 06:18:09.353|displayname=saillokl sampile
+    aboutme=|accountid=39195179|creationdate=2025-01-11 16:31:34.873|displayname=Orianna Jaimea|downvotes=0|id=1676152|lastaccessdate=2025-01-11 16:31:34.873|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39813640|creationdate=2025-02-01 21:24:26.857|displayname=Laura Holanda|downvotes=0|id=1690733|lastaccessdate=2025-10-25 04:13:55.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16217223|creationdate=2019-06-27 17:12:30.813|displayname=Guilherme Henrique|downvotes=0|id=560105|lastaccessdate=2019-06-27 20:20:55.26|location=São Paulo, SP, Brasil|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Casual software developer that's always willing to learn more and help out where I can.&lt;/p&gt;
+|accountid=7422512|creationdate=2022-05-19 15:20:29.11|displayname=Beepo|downvotes=0|id=1196877|lastaccessdate=2022-05-19 15:20:29.11|location=Australia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20102747|creationdate=2022-11-27 21:21:50.057|displayname=mehran maroofi|downvotes=0|id=1292244|lastaccessdate=2022-12-02 22:32:25.01|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34591542|creationdate=2024-08-06 15:54:55.253|displayname=Ayaan Grover|downvotes=0|id=1567934|lastaccessdate=2024-08-08 16:06:55.117|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Bếp 365 Vinh là nhà phân phối thiết bị bếp và gia dụng đáng tin cậy tại Việt Nam, chuyên cung cấp bếp từ, máy hút mùi, lò vi sóng hiện đại với chất lượng vượt trội. Chúng tôi cam kết mang đến những sản phẩm ứng dụng công nghệ tiên tiến, tiết kiệm điện, an toàn và thân thiện với người dùng. Các thiết bị tại Bếp 365 Vinh có thiết kế sang trọng, tích hợp tính năng hiện đại, g
+    aboutme=&lt;p&gt;&lt;a href="https://westwaydental.vn/" rel="nofollow noreferrer"&gt;https://westwaydental.vn/&lt;/a&gt; - Nha khoa Westway chuyên làm bọc phủ dán sứ, chỉnh niềng răng mắc cái kim loại sứ trong suốt, trồng cấy cắm răng implant, cắt nhấn lợi, nhổ răng khôn, tẩy trắng,điều trị răng hô vẩu móm khớp cắn ngược lệch lạc khấp khểnh.&lt;/p&gt;
+|accountid=21079654|creationdate=2021-03-27 13:14:27.76|displayname=nhakhoawestway|downvo
+    aboutme=&lt;p&gt;Hi everyone,&lt;/p&gt;
+&lt;p&gt;I am actually student on sensors engineering and am on internship with the task of solving a software issue since June. The thing is that the program wasn't made by me but by an other experienced engineer. The device works fine except that there is a problem inside a function apparently.&lt;/p&gt;
+&lt;p&gt;I share some post when i can to describe my issue and am more available on discord #chanif4581 you can find me on one lone coder for example and tag me i l
+    aboutme=|accountid=13397690|creationdate=2019-11-26 16:28:26.747|displayname=Hari Krishna|downvotes=0|id=657588|lastaccessdate=2020-02-20 04:01:01.16|location=Hyderabad, Telangana, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22339093|creationdate=2021-07-30 06:15:37.843|displayname=Max Payen|downvotes=0|id=1045009|lastaccessdate=2021-07-30 06:15:37.843|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1010036|creationdate=2018-12-05 00:46:53.03|displayname=AndyMax|downvotes=0|id=431241|lastaccessdate=2018-12-05 00:46:53.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16771852|creationdate=2019-09-26 09:35:46.153|displayname=Trung Phạm|downvotes=0|id=617267|lastaccessdate=2019-09-26 09:35:46.153|location=Hà Nội, Việt Nam|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Works with JavaScript&lt;/p&gt;
+|accountid=15556083|creationdate=2022-08-22 10:46:43.237|displayname=minikdev|downvotes=0|id=1244660|lastaccessdate=2022-08-22 10:46:43.237|location=Izmir, Turkey|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1428228|creationdate=2012-04-23 12:09:28.623|displayname=user1351235|downvotes=0|id=195096|lastaccessdate=2015-12-31 19:15:30.793|location=|reputation=101|upvotes=0|views=7|
+    aboutme=|accountid=150905|creationdate=2021-02-06 02:32:20.573|displayname=Daoen Pan|downvotes=0|id=936711|lastaccessdate=2021-02-06 02:32:20.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27955556|creationdate=2023-03-07 10:23:48.697|displayname=Arooha Travels|downvotes=0|id=1337401|lastaccessdate=2023-03-07 10:23:48.697|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Job oriented Certification Training Institute in Bangalore, Chennai, Hyderabad. 100% Guarantee Placement Support.
+&lt;a href="http://www.techzera.com/" rel="nofollow noreferrer"&gt;Best Software &amp;amp; Corporate Training Institute in Bangalore India&lt;/a&gt;&lt;/p&gt;
+|accountid=21403832|creationdate=2021-04-26 05:47:34.847|displayname=Techzerasolution|downvotes=0|id=987657|lastaccessdate=2021-04-26 06:07:33.997|location=Bangalore, Karnataka, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21594070|creationdate=2021-05-14 06:43:56.943|displayname=عبدالله الجبوري|downvotes=0|id=998876|lastaccessdate=2021-05-14 09:04:43.143|location=|reputation=1|upvotes=0|views=0|

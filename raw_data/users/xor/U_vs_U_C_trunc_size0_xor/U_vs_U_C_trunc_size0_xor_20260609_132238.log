@@ -1,0 +1,84 @@
+Dataset: U_vs_U_C_trunc_size0 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12094.8 ms
+  Heap growth   : 766562848 B
+  RSS growth    : 769515520 B
+
+=== VERIFIER COST ===
+  CPU time      : 11170.5 ms
+  Heap growth   : 765540528 B
+  RSS growth    : 751988736 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 4095981 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 62403 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 302
+  False negatives : 0
+  False positives : 2
+  Negative predictive value       : 100.0%
+  Specificity          : 99.3%
+
+  Differing rows (302)
+    aboutme=...|accountid=495|creationdate=2009-06-27 00:00:00|displayname=tbr|downvotes=0|id=637|lastaccessdate=2018-03-29 13:38:36.22|location=|reputation=605|upvotes=0|views=40|
+    aboutme=&lt;p&gt;Programmer and wearer of many hats.&lt;/p&gt;
+|accountid=50|creationdate=2009-06-27 00:00:00|displayname=Ber|downvotes=1|id=61|lastaccessdate=2022-03-08 03:45:39.353|location=Auckland, New Zealand|reputation=120|upvotes=11|views=35|
+    aboutme=I'm a software developer living in Canada. I work with .NET on a daily basis, but dabble in anything else I can get my hands on.|accountid=277|creationdate=2009-06-27 00:00:00|displayname=Jon|downvotes=1|id=343|lastaccessdate=2021-11-09 01:43:37.18|location=Canada|reputation=100|upvotes=14|views=44|
+    aboutme=&lt;p&gt;Professional and hobbyist developer&lt;/p&gt;
+|accountid=285|creationdate=2009-06-27 00:00:00|displayname=Din|downvotes=2|id=356|lastaccessdate=2022-06-09 14:42:29.303|location=North Carolina|reputation=835|upvotes=44|views=176|
+    aboutme=&lt;p&gt;I am a software developer primarily working with Microsoft technologies and you can find me on &lt;a href="https://twitter.com/johnkilmister" rel="nofollow noreferrer"&gt;twitter&lt;/a&gt;, on &lt;a href="https://www.blueboxes.co.uk/" rel="nofollow noreferrer"&gt;my blog&lt;/a&gt; or on &lt;a href="https://www.youtube.com/@blueboxes" rel="nofollow noreferrer"&gt;You Tube&lt;/a&gt;&lt;/p&gt;
+|accountid=24|creationdate=2009-06-27 00:00:00|displayname=Joh|downvotes=1|id=33|lastaccessdate=2025-11-27 10:17:22.663|location=Southampton, United Kingdom|reputation=1356|upvotes=59|views=272|
+    aboutme=&lt;p&gt;I'm a professional developer that used to work in PHP every day. These days I work primarily with JavaScript-based technologies and Front-End software.&lt;/p&gt;
+|accountid=28|creationdate=2009-06-27 00:00:00|displayname=Pow|downvotes=0|id=37|lastaccessdate=2022-07-25 13:40:20.447|location=Georgetown, Canada|reputation=101|upvotes=0|views=18|
+    aboutme=&lt;p&gt;More of a lurker than an asker.&lt;/p&gt;
+
+&lt;p&gt;Currently working with Javascript, Python, and whatever else is necessary.&lt;/p&gt;
+|accountid=35|creationdate=2009-06-27 00:00:00|displayname=Tom|downvotes=0|id=44|lastaccessdate=2016-08-16 22:20:31.2|location=Austin, TX|reputation=101|upvotes=0|views=25|
+    aboutme=&lt;p&gt;Specializes in the design and creation of web and desktop applications. Contributes in all aspects of the software development process such as: requirements analysis and product definition; prototyping; choosing architecture and framework; interface design; database design; installation and integration; documentation and training; gathering feedback; and maintenance.&lt;/p&gt;
+|accountid=69|creationdate=2009-06-27 00:00:00|displayname=Zac|downvotes=0|id=83|lastaccessdate=2021-04-08 05:30:11.633|location=Des Moines, Iowa, United States|reputation=151|upvotes=19|views=54|
+    aboutme=&lt;p&gt;Husband, father, learner, and programmer. Trying to live life as it should be lived.&lt;/p&gt;
+&lt;p&gt;Formerly @ Stack Overflow, from 2013-10-28 thru 2023-12-7, as Staff Software Engineer, Tech Lead, and Community Advocate on PubPlat and Team Lead on Internal Dev. Anything that I authored on Meta sites between these dates was done so in this capacity.&lt;/p&gt;
+|accountid=41|creationdate=2009-06-27 00:00:00|displayname=Yaa|downvotes=28|id=51|lastaccessdate=2026-02-28 20:21:56.327|location=Israel|reputation=64346|upvotes=721|views=11571|
+    aboutme=I'm a computer engineering student at the University of Waterloo.|accountid=44|creationdate=2009-06-27 00:00:00|displayname=Rya|downvotes=2|id=55|lastaccessdate=2020-04-01 17:18:59.37|location=Toronto, Ontario, Canada|reputation=1224|upvotes=5|views=93|
+    aboutme=&lt;p&gt;I'm both a Mac and Windows user. I like programming web applications. My languages of choice are Python, Javascript and C#.&lt;/p&gt;
+|accountid=45|creationdate=2009-06-27 00:00:00|displayname=doe|downvotes=0|id=56|lastaccessdate=2025-01-06 07:30:32.937|location=Groningen, Netherlands|reputation=209|upvotes=8|views=64|
+    aboutme=&lt;p&gt;Advanced Software Engineer at Kroger Technology.&lt;/p&gt;
+&lt;p&gt;Co-Author of HTML, XHTML and CSS All-in-one Desk Reference for Dummies.&lt;/p&gt;
+&lt;p&gt;Graduated from IU with a Bachelors of Media Arts and Science and a Certificate in Applied Computer Science.&lt;/p&gt;
+&lt;p&gt;Tech Editor for Building Facebook Applications for Dummies and Building Websites All-in-one for Dummies 2nd Edition.&lt;/p&gt;
+&lt;p&gt;Creator and maintainer of the (long-since defunct) Status-bar Calculator Firefox and Chrome extensions.&lt;/p&gt;
+&lt;p&gt;Well over a decade of professional JS experience, three years professional Java E-Commerce experience, and four years professional experience with PHP.&lt;/p&gt;
+&lt;p&gt;Taught Server Side Programming with PHP and Mobile Applications Development at IUPUI.&lt;/p&gt;
+|accountid=47|creationdate=2009-06-27 00:00:00|displayname=cmc|downvotes=0|id=58|lastaccessdate=2023-10-06 19:34:47.737|location=Indianapolis, IN|reputation=1388|upvotes=12|views=71|
+    aboutme=&lt;p&gt;Manager, Builder Tools @ Amazon. I'm hiring! Previously Engineering Director @ Inmar; Qorvo, Volvo. Author of &lt;a href="https://github.com/rexm/handlebars.net" rel="nofollow noreferrer"&gt;Handlebars.Net&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;
+Connect with me on &lt;a href="http://twitter.com/rexm" rel="nofollow noreferrer"&gt;Twitter @rexm&lt;/a&gt; or &lt;a href="http://github.com/rexm" rel="nofollow noreferrer"&gt;GitHub @rexm&lt;/a&gt;, or directly at rex@rexmorgan.net.&lt;/p&gt;
+&lt;p&gt;Opinions mine, not Amazon's. He/him.&lt;/p&gt;
+|accountid=55|creationdate=2009-06-27 00:00:00|displayname=Rex|downvotes=25|id=67|lastaccessdate=2023-03-06 19:23:44.33|location=United States|reputation=4665|upvotes=315|views=337|
+    aboutme=&lt;p&gt;&lt;em&gt;Bonum, Veritas, Pulcher, Techne.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Living. Loving. Forgiving. Never giving up...&lt;/em&gt;&lt;/p&gt;
+|accountid=58|creationdate=2009-06-27 00:00:00|displayname=Dil|downvotes=1|id=71|lastaccessdate=2020-01-20 23:20:52.53|location=Fife Heights, WA|reputation=1647|upvotes=80|views=199|
+    aboutme=I am a software engineer whose job includes coding in about every language that's ever been involved in the web.  C, C++, PHP, Java, Javascript, Python, and Perl.|accountid=61|creationdate=2009-06-27 00:00:00|displayname=Rya|downvotes=0|id=75|lastaccessdate=2020-09-14 15:07:08.533|location=Baltimore, MD|reputation=101|upvotes=0|views=8|
+    aboutme=&lt;p&gt;I'm a software developer currently working on a new stealth startup&lt;/p&gt;
+|accountid=63|creationdate=2009-06-27 00:00:00|displayname=Dar|downvotes=0|id=77|lastaccessdate=2023-11-28 20:02:13.217|location=North Potomac, MD, USA|reputation=1665|upvotes=2|views=186|
+    aboutme=&lt;p&gt;Maintainer of &lt;a href="https://github.com/unittest-cpp/" rel="nofollow" title="UnitTest++"&gt;https://github.com/unittest-cpp/&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Happily married, gainfully employed, and pleased with life in general.&lt;/p&gt;
+|accountid=292|creationdate=2009-06-27 00:00:00|displayname=Pat|downvotes=0|id=363|lastaccessdate=2018-06-06 21:46:23.15|location=Missouri|reputation=101|upvotes=1|views=30|
+    aboutme=|accountid=295|creationdate=2009-06-27 00:00:00|displayname=Blo|downvotes=173|id=369|lastaccessdate=2026-04-06 19:08:56.913|location=|reputation=6193|upvotes=646|views=335|
+    aboutme=&lt;p&gt;#SOreadytohelp&lt;/p&gt;
+|accountid=297|creationdate=2009-06-27 00:00:00|displayname=Dav|downvotes=0|id=371|lastaccessdate=2025-02-17 22:25:05.39|location=Sydney, Australia|reputation=101|upvotes=12|views=22|
+    aboutme=&lt;p&gt;Not a real doctor.&lt;/p&gt;
+|accountid=300|creationdate=2009-06-27 00:00:00|displayname=Dan|downvotes=0|id=375|lastaccessdate=2025-01-22 16:17:07.993|location=United States|reputation=101|upvotes=4|views=37|
+    aboutme=&lt;p&gt;Freelance software developer living in the UK.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://boncey.org/" rel="nofollow"&gt;http://boncey.org/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://twitter.com/boncey" rel="nofollow"&gt;http://twitter.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/boncey" rel="nofollow"&gt;https://github.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=123|creationdate=2009-06-27 00:00:00|displayname=Dar|downvotes=0|id=151|lastaccessdate=2019-03-09 11:31:34.83|location=London, United Kingdom|reputation=101|upvotes=2|views=76|

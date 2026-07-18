@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC_R_missingrow_size2
+
+=== SOURCE COST ===
+  CPU time      : 10189.1 ms
+  Heap growth   : 611585648 B
+  RSS growth    : 607985664 B
+
+=== VERIFIER COST ===
+  CPU time      : 10072.3 ms
+  Heap growth   : 588814512 B
+  RSS growth    : 595996672 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 12133624 B
+  Per-round breakdown:
+    Round 0: src→ver 6972148 B, ver→src 46484 B
+    Round 1: src→ver 5114992 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

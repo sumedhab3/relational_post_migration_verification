@@ -1,0 +1,50 @@
+Dataset: U_vs_U_R_trunc_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17592.1 ms
+  Heap growth   : 1819504 B
+  RSS growth    : 5894144 B
+
+=== VERIFIER COST ===
+  CPU time      : 17379.4 ms
+  Heap growth   : 500912 B
+  RSS growth    : 942080 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 419208 B
+  Per-round breakdown:
+    Round 0: src→ver 419208 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 292
+  False negatives : 8
+  False positives : 28
+  Negative predictive value       : 97.3%
+  Specificity          : 91.2%
+
+  Differing rows (300)
+    aboutme=|accountid=17350885|creationdate=2019-12-20 07:21:01.703|displayname=Branko Vrhovac|downvotes=0|id=672138|lastaccessdate=2019-12-20 07:21:01.703|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13972243|creationdate=2023-09-06 13:16:06.36|displayname=Hardik Vekariya|downvotes=0|id=1408744|lastaccessdate=2023-10-31 19:34:55.533|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39738364|creationdate=2025-01-30 03:46:25.523|displayname=Jenni Rivera|downvotes=0|id=1688886|lastaccessdate=2025-01-30 03:46:25.523|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34922806|creationdate=2026-01-10 21:20:21.56|displayname=Mike Tester|downvotes=0|id=1861746|lastaccessdate=2026-01-10 21:20:21.56|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11217315|creationdate=2019-10-28 14:33:16.227|displayname=russsell phillips|downvotes=0|id=639488|lastaccessdate=2019-10-28 14:33:16.227|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25328461|creationdate=2022-05-18 21:43:34.62|displayname=nameisnoname|downvotes=0|id=1196437|lastaccessdate=2022-05-18 21:43:34.62|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16912164|creationdate=2020-01-13 10:54:54.883|displayname=Gaurav Chavan|downvotes=0|id=684801|lastaccessdate=2020-01-14 09:54:16.037|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=15561957|creationdate=2019-05-21 07:05:17.447|displayname=Yozamu|downvotes=0|id=536964|lastaccessdate=2019-10-09 05:52:27.777|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=Kawika Mahi|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Electronic Engineer, Developer and Programmer. SW/HW&lt;/p&gt;
+|accountid=14401328|creationdate=2024-03-10 04:45:13.857|displayname=DSalomon|downvotes=0|id=1479652|lastaccessdate=2024-03-10 04:45:13.857|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2534715|creationdate=2013-03-25 17:27:07.663|displayname=Martin Thee Drummer|downvotes=0|id=216788|lastaccessdate=2013-04-09 21:23:39.637|location=|reputation=1|upvotes=0|views=95|
+    aboutme=|accountid=18677581|creationdate=2020-06-24 00:59:36.013|displayname=bannas12|downvotes=0|id=799619|lastaccessdate=2020-06-24 00:59:36.013|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14977902|creationdate=2018-12-19 19:12:17.16|displayname=Gaius-Velleius|downvotes=0|id=442002|lastaccessdate=2018-12-19 19:12:17.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer. Always learning.&lt;/p&gt;
+|accountid=4079813|creationdate=2025-01-03 14:39:04.77|displayname=Deimoks|downvotes=0|id=1670629|lastaccessdate=2025-01-03 15:08:04.587|location=Madrid, España|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=30205397|creationdate=2023-12-23 18:50:21.553|displayname=Faisal Mohsin|downvotes=0|id=1449828|lastaccessdate=2023-12-24 11:38:31.627|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16837381|creationdate=2022-11-19 10:43:16.897|displayname=Miroslav Blaho|downvotes=0|id=1288046|lastaccessdate=2022-11-19 10:43:16.897|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;MERN STACK DEVELOPER&lt;/p&gt;
+|accountid=22501751|creationdate=2022-01-29 07:41:40.243|displayname=Lakhina|downvotes=0|id=1138240|lastaccessdate=2022-07-22 08:20:44.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=Long-time developer, from assembly language and C to Pascal and Java, to Ruby, databases, internet work, and so on. Worked for many startups over the years.|accountid=49903|creationdate=2012-02-28 06:48:08.157|displayname=Masonoise|downvotes=0|id=179771|lastaccessdate=2012-02-28 06:48:08.157|location=San Francisco, CA|reputation=141|upvotes=0|views=51|
+    aboutme=|accountid=1315174|creationdate=2012-03-11 12:17:34.99|displayname=Ed Banger|downvotes=0|id=181006|lastaccessdate=2012-03-11 16:10:57.16|location=|reputation=1|upvotes=0|views=25|
+    aboutme=|accountid=41715274|creationdate=2025-05-01 01:32:39.853|displayname=Kamile|downvotes=0|id=1741454|lastaccessdate=2025-05-01 01:32:39.853|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=43801354|creationdate=2025-09-05 02:31:10.4|displayname=zinkonaing FoxyGod|downvotes=0|id=1805758|lastaccessdate=2025-09-05 02:31:10.4|location=|reputation=1|upvotes=0|views=0|

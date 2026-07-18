@@ -1,0 +1,37 @@
+Dataset: U_vs_U_R_pairduprows_size2 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 8389.15 ms
+  Heap growth   : 921296 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 8706.64 ms
+  Heap growth   : 12000 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1109 B
+  Per-round breakdown:
+    Round 0: src→ver 1109 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 11
+  False positives : 32616
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (11)
+    ROW_COUNT
+    COL:aboutme:NULLS
+    COL:accountid:SUM
+    COL:creationdate:SUM
+    COL:downvotes:SUM
+    COL:id:SUM
+    COL:lastaccessdate:SUM
+    COL:location:NULLS
+    COL:reputation:SUM
+    COL:upvotes:SUM
+    COL:views:SUM

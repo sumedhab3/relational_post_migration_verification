@@ -1,0 +1,48 @@
+Dataset: U_vs_U_R_wrongval_size5 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 12710.6 ms
+  Heap growth   : 1176647232 B
+  RSS growth    : 1046683648 B
+
+=== VERIFIER COST ===
+  CPU time      : 12655.9 ms
+  Heap growth   : 1095285072 B
+  RSS growth    : 1099730944 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 145624712 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 141591134 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 979801
+  False negatives : 0
+  False positives : 3971
+  Negative predictive value       : 100.0%
+  Specificity          : 99.6%
+
+  Differing rows (979801)
+    aboutme=|accountid=49546|creationdate=2013-07-25 22:56:18.44|displayname=blah blah blah|downvotes=0|id=229333|lastaccessdate=2017-04-10 21:04:57.153|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2936138|creationdate=2013-06-26 04:49:18.643|displayname=blah blah blah|downvotes=0|id=226557|lastaccessdate=2013-06-26 05:10:47.747|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=124587|creationdate=2013-01-29 21:02:33.663|displayname=blah blah blah|downvotes=0|id=209620|lastaccessdate=2017-09-26 13:04:39.06|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23056|creationdate=2013-12-04 20:42:59.233|displayname=blah blah blah|downvotes=0|id=243683|lastaccessdate=2024-05-17 20:23:39.357|location=|reputation=101|upvotes=6|views=0|
+    aboutme=|accountid=2539208|creationdate=2013-09-07 10:51:57.25|displayname=blah blah blah|downvotes=0|id=233558|lastaccessdate=2013-09-07 10:51:57.25|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3422566|creationdate=2013-10-11 09:21:36.907|displayname=blah blah blah|downvotes=0|id=236551|lastaccessdate=2013-10-11 11:44:08.133|location=|reputation=63|upvotes=0|views=32|
+    aboutme=|accountid=3116115|creationdate=2013-07-31 06:28:56.16|displayname=blah blah blah|downvotes=0|id=229901|lastaccessdate=2013-07-31 06:28:56.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3280090|creationdate=2013-09-09 09:24:32.477|displayname=blah blah blah|downvotes=0|id=233674|lastaccessdate=2013-09-09 09:24:32.477|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16201412|creationdate=2019-06-25 12:46:04.493|displayname=blah blah blah|downvotes=0|id=558480|lastaccessdate=2019-06-25 12:46:04.493|location=|reputation=1|upvotes=0|views=17|
+    aboutme=|accountid=418171|creationdate=2013-12-05 18:57:50.973|displayname=blah blah blah|downvotes=0|id=243846|lastaccessdate=2013-12-05 18:57:50.973|location=|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=1427392|creationdate=2014-05-09 05:14:47.543|displayname=blah blah blah|downvotes=0|id=260229|lastaccessdate=2017-05-01 09:24:30.59|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23935|creationdate=2013-08-06 14:51:01.663|displayname=blah blah blah|downvotes=0|id=230577|lastaccessdate=2019-06-28 01:15:40.03|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2726460|creationdate=2013-05-05 06:48:19.733|displayname=blah blah blah|downvotes=0|id=221352|lastaccessdate=2013-05-06 13:12:23.047|location=|reputation=1|upvotes=0|views=8|
+    aboutme=|accountid=6133|creationdate=2013-09-17 17:47:27.047|displayname=blah blah blah|downvotes=0|id=234381|lastaccessdate=2013-09-17 17:47:27.047|location=|reputation=101|upvotes=2|views=0|
+    aboutme=|accountid=3450087|creationdate=2013-10-17 10:07:51.967|displayname=blah blah blah|downvotes=0|id=237058|lastaccessdate=2015-03-16 08:34:01.647|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1964421|creationdate=2013-05-07 07:39:16.25|displayname=blah blah blah|downvotes=0|id=221535|lastaccessdate=2020-02-12 09:55:00.573|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=3325886|creationdate=2013-09-19 15:52:37.47|displayname=blah blah blah|downvotes=0|id=234572|lastaccessdate=2016-04-20 18:46:17.77|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=3019068|creationdate=2013-07-08 15:51:35.04|displayname=blah blah blah|downvotes=0|id=227682|lastaccessdate=2023-06-11 20:10:23.963|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=207961|creationdate=2013-08-12 06:36:39.33|displayname=blah blah blah|downvotes=0|id=231110|lastaccessdate=2020-01-15 09:53:21.943|location=|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=3164364|creationdate=2013-08-12 11:08:18.007|displayname=blah blah blah|downvotes=0|id=231141|lastaccessdate=2013-08-12 14:55:36.673|location=Turkey|reputation=1|upvotes=0|views=5|
+    aboutme=|accountid=3165631|creationdate=2013-12-11 11:32:49.16|displayname=blah blah blah|downvotes=0|id=244497|lastaccessdate=2025-12-15 09:52:13.513|location=|reputation=253|upvotes=0|views=76|

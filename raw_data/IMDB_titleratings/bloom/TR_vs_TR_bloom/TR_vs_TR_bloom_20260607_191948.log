@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 3673.45 ms
+  Heap growth   : 205477632 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 3589.55 ms
+  Heap growth   : 205477296 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 5031560 B
+  Per-round breakdown:
+    Round 0: src→ver 2515778 B, ver→src 2515778 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

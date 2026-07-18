@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_scaling [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 577218 ms
+  Heap growth   : 32558307216 B
+  RSS growth    : 32283496448 B
+
+=== VERIFIER COST ===
+  CPU time      : 572273 ms
+  Heap growth   : 32557317760 B
+  RSS growth    : 32283369472 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 180300376 B
+  Per-round breakdown:
+    Round 0: src→ver 89979090 B, ver→src 89979090 B
+    Round 1: src→ver 342196 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

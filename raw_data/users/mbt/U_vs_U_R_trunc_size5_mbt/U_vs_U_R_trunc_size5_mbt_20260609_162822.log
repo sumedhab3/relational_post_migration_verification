@@ -1,0 +1,67 @@
+Dataset: U_vs_U_R_trunc_size5 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15373.6 ms
+  Heap growth   : 1312688112 B
+  RSS growth    : 1267204096 B
+
+=== VERIFIER COST ===
+  CPU time      : 14703.2 ms
+  Heap growth   : 1091736064 B
+  RSS growth    : 1092521984 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 478881814 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 523932 B
+    Round 1: src→ver 476260730 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 957140
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (957140)
+    aboutme=|accountid=16550338|creationdate=2019-08-21 19:22:17.213|displayname=Jel|downvotes=0|id=594618|lastaccessdate=2019-08-21 19:22:17.213|location=Germany|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19000020|creationdate=2022-05-31 12:18:49.057|displayname=Chr|downvotes=0|id=1202430|lastaccessdate=2022-05-31 12:18:49.057|location=|reputation=1|upvotes=0|views=21|
+    aboutme=|accountid=19989530|creationdate=2021-02-15 18:49:45.99|displayname=Chu|downvotes=0|id=942438|lastaccessdate=2021-02-15 18:49:45.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21273375|creationdate=2021-04-17 00:38:51.493|displayname=JOSE PEREZ|downvotes=0|id=982059|lastaccessdate=2021-04-17 00:38:51.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30025079|creationdate=2023-11-30 18:55:59.717|displayname=Alk|downvotes=0|id=1440513|lastaccessdate=2023-11-30 18:55:59.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=42257789|creationdate=2025-05-29 07:14:26.857|displayname=Ama|downvotes=0|id=1758824|lastaccessdate=2025-06-07 17:23:13.013|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=44726836|creationdate=2025-11-18 23:37:37.717|displayname=eul|downvotes=0|id=1838178|lastaccessdate=2025-11-18 23:37:37.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5813235|creationdate=2020-05-16 23:51:32.98|displayname=Adam|downvotes=0|id=773597|lastaccessdate=2022-02-17 02:07:47.5|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Your one-stop shop for all of your wedding needs. Browse 1000+ party halls &amp;amp; wedding banquets. Get budget-friendly photographers, mehndi artists, makeup artists, &amp;amp; more...
+Main Description Of home page
+visit now-&lt;a href="https://weddingbanquets.in/" rel="nofollow noreferrer"&gt;https://weddingbanquets.in/&lt;/a&gt;&lt;/p&gt;
+|accountid=29438569|creationdate=2023-09-30 06:41:14.747|displayname=Wed|downvotes=0|id=1417443|lastaccessdate=2023-10-20 12:42:10.093|location=Shop No. 1, Shivaji Marg, Meenakshi Garden, Subhash Nagar, New Delhi, Delhi 110018|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=11736712|creationdate=2019-04-11 05:56:08.487|displayname=har|downvotes=0|id=512417|lastaccessdate=2019-04-11 05:56:08.487|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13909412|creationdate=2019-11-18 14:59:49.707|displayname=danc.940|downvotes=0|id=652373|lastaccessdate=2023-03-08 12:55:17.75|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=16059232|creationdate=2019-06-02 17:42:28.527|displayname=Gaming Official|downvotes=0|id=544642|lastaccessdate=2019-06-02 17:42:28.527|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23188712|creationdate=2021-10-30 06:00:10.227|displayname=bharath22|downvotes=0|id=1092967|lastaccessdate=2021-10-30 06:00:10.227|location=IIT Bhilai|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=28299287|creationdate=2024-12-02 21:59:04.223|displayname=Goo|downvotes=0|id=1649820|lastaccessdate=2025-03-14 16:49:59.533|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39693788|creationdate=2025-01-28 15:59:53.043|displayname=Farhad Shamsabadi|downvotes=0|id=1687863|lastaccessdate=2025-01-28 15:59:53.043|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Highly experienced Data Engineer(Google Cloud Platform) at JLR. Along with this I am skilled in Python, SQL and have exposure in HTML5, CSS and JavaScript, API Development. I'm passionate about making change wherever needed. I'm a team player and quick learner .&lt;/p&gt;
+|accountid=8862099|creationdate=2022-05-30 14:33:30.007|displayname=Pravin Maske|downvotes=0|id=1201941|lastaccessdate=2024-10-10 14:28:10.42|location=Pune|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Snyder Psychology provides evidence-based psychotherapy to individuals and families across Calgary, Alberta. Founded by McKenzie Snyder, the practice brings structured, goal-focused treatment to clients in Beltline, Kensington, Mission, Inglewood, Eau Claire, Bridgeland, Mount Pleasant, and Forest Lawn.
+The practice specializes in anxiety therapy, depression treatment, and trauma recovery using proven clinical methods. Every therapist on the team holds full registration with the Alberta College of Psychologists and maintains active training in current research-backed approaches.
+Treatment at Snyder Psychology follows a clear framework. Clients receive collaborative goal-setting in the first session, structured interventions based on clinical evidence, and measurable progress tracking throughout therapy. This approach appeals to Calgary professionals who value accountability and concrete results.
+The practice serves diverse Calgary communities. Corporate professionals from downtown towers find evening appointments that fit demanding schedules. Young families in Mount Pleasant access parenting support and child therapy. Healthcare workers and educators throughout the city use evidence-based treatment for burnout and compassion fatigue. First responders find trauma-informed care that respects the unique demands of emergency services.
+Snyder Psychology operates with full transparency about treatment methods and expected timelines. No vague promises or indefinite therapy commitments. Clients understand what they're working toward and how progress gets measured. This clarity matters in a field where outcomes often feel subjective.
+The practice maintains strong connections to Calgary's mental health ecosystem. Referral relationships with family physicians, pediatricians, and psychiatrists ensure coordinated care. When medication consultation or specialized services make sense, clients receive guided connections to appropriate providers.
+Calgary's mental health needs continue growing. The practice responds with accessible scheduling, including evening and weekend options for working professionals. Virtual sessions serve clients across Alberta who prefer remote support or face mobility challenges.
+Snyder Psychology doesn't follow trendy therapy models that lack research support. The team sticks to methods with documented effectiveness. Cognitive Behavioral Therapy for anxiety and depression. EMDR for trauma processing. Attachment-based interventions for relationship issues. These approaches work because decades of clinical trials prove they work.
+The practice culture emphasizes continuous learning. Therapists participate in ongoing supervision, attend professional development workshops, and stay current with emerging research. This commitment to growth ensures Calgary clients receive care informed by the latest clinical knowledge.&lt;/p&gt;
+&lt;p&gt;Phone: 403-397-6671&lt;/p&gt;
+|accountid=45826160|creationdate=2026-03-09 08:51:13.037|displayname=Snyder Psychology|downvotes=0|id=1883782|lastaccessdate=2026-03-09 08:51:13.037|location=1700 Varsity Estates Dr NW, Calgary, AB T3B 2W9, Canada|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;docungcohon Mâm đồ cúng cô hồn Vạn Sự gồm: trái cây ngũ quả, gạo, muối, rượu nếp mới, nước cúng, giấy cúng cô hồn, cháo trắng, tam sên, gà luộc,...&lt;/p&gt;
+&lt;p&gt;Địa chỉ: HH3B, Linh Đàm, Hoàng Mai, Hà Nội&lt;/p&gt;
+&lt;p&gt;Email: docungcohon@gmail.com&lt;/p&gt;
+&lt;p&gt;Hotline: 0963515678&lt;/p&gt;
+&lt;p&gt;Website: &lt;a href="https://docungvansu.com/do-cung-co-hon/" rel="nofollow noreferrer"&gt;https://docungvansu.com/do-cung-co-hon/&lt;/a&gt;&lt;/p&gt;
+|accountid=22539496|creationdate=2021-08-23 05:21:24.65|displayname=docungcohon|downvotes=0|id=1057852|lastaccessdate=2021-08-23 05:21:24.65|location=HH3B, Linh Đàm, Hoàng Mai, Hà Nội|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23393042|creationdate=2021-11-19 14:18:49.907|displayname=noursonnette|downvotes=0|id=1102976|lastaccessdate=2021-11-19 14:18:49.907|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25772579|creationdate=2022-07-22 17:10:27.47|displayname=Spa|downvotes=0|id=1230521|lastaccessdate=2022-07-22 17:10:27.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26696871|creationdate=2024-08-23 16:17:59.747|displayname=Brice Roberts|downvotes=0|id=1579742|lastaccessdate=2024-08-23 16:17:59.747|location=|reputation=1|upvotes=0|views=0|

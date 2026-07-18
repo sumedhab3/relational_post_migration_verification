@@ -1,0 +1,26 @@
+Dataset: ntaxi_vs_ntaxi [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 146951 ms
+  Heap growth   : 12972342800 B
+  RSS growth    : 12670844928 B
+
+=== VERIFIER COST ===
+  CPU time      : 148920 ms
+  Heap growth   : 11897712832 B
+  RSS growth    : 11769909248 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 866802513 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

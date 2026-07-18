@@ -1,0 +1,74 @@
+Dataset: U_vs_U_R_pairduprows_size0 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12349.2 ms
+  Heap growth   : 659938464 B
+  RSS growth    : 674189312 B
+
+=== VERIFIER COST ===
+  CPU time      : 12247.9 ms
+  Heap growth   : 642322144 B
+  RSS growth    : 640155648 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=|accountid=43801354|creationdate=2025-09-05 02:31:10.4|displayname=zinkonaing FoxyGod|downvotes=0|id=1805758|lastaccessdate=2025-09-05 02:31:10.4|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22651377|creationdate=2021-09-03 20:45:27.153|displayname=Daniel Boyanovsky|downvotes=0|id=1065168|lastaccessdate=2021-09-03 20:45:27.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27667067|creationdate=2023-01-31 14:29:42.963|displayname=Mladja|downvotes=0|id=1320143|lastaccessdate=2023-01-31 14:29:42.963|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27993053|creationdate=2023-03-11 18:11:26.29|displayname=Favour Oluwafemi|downvotes=0|id=1339333|lastaccessdate=2023-03-11 18:11:26.29|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=vihaan|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=17160325|creationdate=2019-11-23 09:42:09.46|displayname=jecol|downvotes=0|id=655604|lastaccessdate=2020-04-05 10:23:08.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;A) I love programming computers.&lt;/p&gt;
+
+&lt;p&gt;B) I've packed a lot of living into my life and love to meet interesting people and do interesting things.&lt;/p&gt;
+
+&lt;p&gt;C) I generally do not like Stack Exchange (too many copy-pasters, weenies, and rep whores).&lt;/p&gt;
+|accountid=16110811|creationdate=2019-08-20 00:21:48.367|displayname=w3Develops|downvotes=0|id=593229|lastaccessdate=2021-02-02 15:50:57.1|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=14550443|creationdate=2018-10-15 20:17:18.717|displayname=ICTE|downvotes=0|id=404522|lastaccessdate=2018-12-06 18:53:30.357|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32967199|creationdate=2024-06-16 04:07:57.46|displayname=Eduardo Valenzuela|downvotes=0|id=1529668|lastaccessdate=2024-06-16 04:07:57.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21889997|creationdate=2022-09-06 06:29:55.38|displayname=Ujwal Chilakandi|downvotes=0|id=1251327|lastaccessdate=2022-09-06 06:29:55.38|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15960439|creationdate=2019-05-17 18:27:10.197|displayname=Lizzy|downvotes=0|id=534938|lastaccessdate=2019-05-17 19:41:30.723|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=231093|creationdate=2014-08-14 23:42:12.913|displayname=Frank|downvotes=0|id=267671|lastaccessdate=2014-08-15 00:03:28.593|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22616704|creationdate=2021-10-10 14:58:02.623|displayname=KapilGahlot|downvotes=0|id=1083102|lastaccessdate=2021-10-10 15:39:52.04|location=Pune, Maharashtra, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Ladorax chia sẻ &lt;a href="http://ladorax.com/cach-lam-trang-da/" rel="nofollow noreferrer"&gt;&lt;strong&gt;&lt;em&gt;cách làm trắng da tại nhà&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;
+&lt;br&gt;Địa chỉ: 124 Lương Trúc Đàm – P. Hiệp Tân – Q. Tân phú – TP. HCM
+&lt;br&gt;Email: cskh.andong@gmail.com
+&lt;br&gt;Điện thoại: (08) 3976 0686
+&lt;br&gt;Hotline: 0933 910 866&lt;/p&gt;
+|accountid=13306967|creationdate=2018-04-06 08:41:46|displayname=cachlamtrangda|downvotes=0|id=387849|lastaccessdate=2018-04-06 08:41:46|location=Vietnam|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=29731177|creationdate=2023-10-23 00:25:17.973|displayname=David R Polizzo|downvotes=0|id=1425564|lastaccessdate=2023-10-23 00:25:17.973|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24039530|creationdate=2023-02-07 03:30:59.473|displayname=manoj |downvotes=0|id=1323090|lastaccessdate=2023-05-14 08:18:23.55|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer. Always learning.&lt;/p&gt;
+|accountid=4079813|creationdate=2025-01-03 14:39:04.77|displayname=Deimoks|downvotes=0|id=1670629|lastaccessdate=2025-01-03 15:08:04.587|location=Madrid, España|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=41319216|creationdate=2025-09-07 18:45:41.46|displayname=Ali Abzakh|downvotes=0|id=1806768|lastaccessdate=2025-09-07 18:45:41.46|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=22815658|creationdate=2022-03-29 20:45:41.03|displayname=Basil R Robinson|downvotes=0|id=1171651|lastaccessdate=2022-03-29 20:45:41.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Website Ftx Mlb aims to elevate the level of commercial knowledge around the world to a level that suits the mind and perception of the trader, so that it becomes the reliable and trusted resource for everyone who is seeking accurate commercial information, or trying to find a convincing answer to their commercial inquiries.&lt;/p&gt;
+&lt;p&gt;Website Ftx Mlb also aims to enrich the content with unique and exclusive articles containing accurate and well-organized commercial information presented in a simple and practical manner.&lt;/p&gt;
+&lt;p&gt;Our Vision
+Website Ftx Mlb has a wide and integrated vision to provide the reader with useful content that competes with and supports the rest of the international contents with the accuracy and fluency of its articles and the information it provides. All this guarantees the delivery of information with ultimate accuracy, and the maximum benefit of each published article.&lt;/p&gt;
+&lt;p&gt;Our Values
+Website Ftx Mlb is committed to all of the social and ethical values and principles, and respects all denominations, religions, and cultures in every article it presents. It also emphasizes the importance of mutual respect of different opinions, and commitment to subjectivity and professionality, to help create an educated society that is aware of the importance of acceptance of others and respect of different opinions.&lt;/p&gt;
+&lt;p&gt;Our Qualifications
+Website Ftx Mlb crew consists of experts, managers, and experienced writers in the field of commerce, united by a single goal; to produce rich commercial articles covering all aspects that interest the trader, and fits the values of commerce and requirements of modern commerce.&lt;/p&gt;
+&lt;p&gt;Keywords:  ftx mlb / FTX MLB / Ftx Mlb&lt;/p&gt;
+&lt;p&gt;Social Link :&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.facebook.com/ftxmlb" rel="nofollow noreferrer"&gt;https://www.facebook.com/ftxmlb&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.pinterest.co.uk/ftxmlb" rel="nofollow noreferrer"&gt;https://www.pinterest.co.uk/ftxmlb&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/ftxmlb" rel="nofollow noreferrer"&gt;https://www.linkedin.com/in/ftxmlb&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Contact Us:&lt;/p&gt;
+&lt;p&gt;Phone   :  +44 07537144536&lt;/p&gt;
+|accountid=26029558|creationdate=2022-08-10 14:07:34.703|displayname=FTX MLB|downvotes=0|id=1239378|lastaccessdate=2022-08-10 14:07:34.703|location=71-75, Shelton Street, Covent Garden, London WC2H 9JQ UK|reputation=1|upvotes=0|views=0|

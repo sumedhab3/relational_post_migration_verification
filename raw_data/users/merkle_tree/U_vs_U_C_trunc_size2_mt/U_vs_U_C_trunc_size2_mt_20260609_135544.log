@@ -1,0 +1,214 @@
+Dataset: U_vs_U_C_trunc_size2 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 12819 ms
+  Heap growth   : 839948784 B
+  RSS growth    : 821407744 B
+
+=== VERIFIER COST ===
+  CPU time      : 12952.9 ms
+  Heap growth   : 810222416 B
+  RSS growth    : 799592448 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 22723426 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 62336 B
+    Round 1: src→ver 5883866 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31166
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31166)
+    aboutme=
+
+&lt;p&gt;&lt;a href="http://stackexchange.com/users/217f678aa6094a5da24aa00988f8f1b7"&gt;
+&lt;img src="https://stackexchange.com/users/flair/217f678aa6094a5da24aa00988f8f1b7.png" width="208" height="58" alt="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Asking and answering questions for fun, challenge, and self-improvement.&lt;/p&gt;
+|accountid=13678|creationdate=2009-10-19 11:00:31.127|displayname=razlebe|downvotes=209|id=137484|lastaccessdate=2025-06-12 10:01:18.683|location=Derby, United Kingdom|reputation=5574|upvotes=675|views=320|
+    aboutme=
+
+&lt;p&gt;&lt;a href="http://stackexchange.com/users/217f678aa6094a5da24aa00988f8f1b7"&gt;
+&lt;img src="https://stackexchange.com/users/flair/217f678aa6094a5da24aa00988f8f1b7.png" width="208" height="58" alt="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for razlebe on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Asking and answering questions for fun, challenge, and self-improvement.&lt;/p&gt;
+|accountid=13678|creationdate=2009-10-19 11:00:31.127|displayname=raz|downvotes=209|id=137484|lastaccessdate=2025-06-12 10:01:18.683|location=Derby, United Kingdom|reputation=5574|upvotes=675|views=320|
+    aboutme=
+
+&lt;p&gt;Check out &lt;a href="http://sports.stackexchange.com"&gt;sports.stackexchange.com&lt;/a&gt;! Unless you're just not into the whole thing. That's okay, too.&lt;/p&gt;
+
+&lt;p&gt;&lt;hr /&gt;
+Mostly boring Twitter account: &lt;a href="http://twitter.com/mich_myers" rel="nofollow noreferrer"&gt;http://twitter.com/mich_myers&lt;/a&gt;.&lt;/p&gt;
+|accountid=7745|creationdate=2009-06-27 00:00:00|displayname=mmyers|downvotes=64|id=13531|lastaccessdate=2026-04-10 15:39:09.393|location=United States|reputation=25427|upvotes=1789|views=4010|
+    aboutme=
+
+&lt;p&gt;Check out &lt;a href="http://sports.stackexchange.com"&gt;sports.stackexchange.com&lt;/a&gt;! Unless you're just not into the whole thing. That's okay, too.&lt;/p&gt;
+
+&lt;p&gt;&lt;hr /&gt;
+Mostly boring Twitter account: &lt;a href="http://twitter.com/mich_myers" rel="nofollow noreferrer"&gt;http://twitter.com/mich_myers&lt;/a&gt;.&lt;/p&gt;
+|accountid=7745|creationdate=2009-06-27 00:00:00|displayname=mmy|downvotes=64|id=13531|lastaccessdate=2026-04-10 15:39:09.393|location=United States|reputation=25427|upvotes=1789|views=4010|
+    aboutme=
+
+&lt;p&gt;Credit for Avatar image: &lt;a href="http://www.assaultandroidcactus.com/" rel="nofollow"&gt;http://www.assaultandroidcactus.com/&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;I'm a Microsoft Software Development Engineer on the &lt;a href="http://www.google.com/url?sa=t&amp;amp;source=web&amp;amp;cd=2&amp;amp;sqi=2&amp;amp;ved=0CCoQFjAB&amp;amp;url=http%3A%2F%2Fwww.microsoft.com%2Fabout%2Ftwc%2Fen%2Fus%2Fdefault.aspx&amp;amp;ei=uwGxTYXFDtS3twfYjOX1Cw&amp;amp;usg=AFQjCNHjax-j-nbvg2O_W7lLKnARjmTadw&amp;amp;sig2=GCL3G8uG6gbxKsn3wLRsaA" rel="nofollow"&gt;Trustworthy Computing&lt;/a&gt; Team. I've worked at several security related places previously, including &lt;a href="http://www.malwarebytes.org/" rel="nofollow"&gt;Malware Bytes&lt;/a&gt; and &lt;a href="http://preemptive.com/" rel="nofollow"&gt;PreEmptive Solutions&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;On StackOverflow I mostly answer &lt;a href="/questions/tagged/c%2b%2b" class="post-tag" title="show questions tagged 'c++'" rel="tag"&gt;c++&lt;/a&gt; related questions, though I occasionally forray into &lt;a href="/questions/tagged/c%23" class="post-tag" title="show questions tagged 'c#'" rel="tag"&gt;c#&lt;/a&gt; and a couple of others.&lt;/p&gt;
+
+&lt;p&gt;I am the author of &lt;a href="https://bitbucket.org/BillyONeal/pevfind" rel="nofollow"&gt;pevFind&lt;/a&gt;, a component of the &lt;a href="http://www.bleepingcomputer.com/combofix/how-to-use-combofix" rel="nofollow"&gt;ComboFix&lt;/a&gt; malware removal tool, and volunteer at &lt;a href="http://BleepingComputer.com" rel="nofollow"&gt;BleepingComputer.com&lt;/a&gt; as a &lt;a href="http://www.bleepingcomputer.com/forums/index.php?showuser=184215" rel="nofollow"&gt;malware response instructor&lt;/a&gt;. My Twitter account is &lt;a href="http://twitter.com/#!/MalwareMinigun" rel="nofollow"&gt;@MalwareMinigun&lt;/a&gt;.&lt;/p&gt;
+|accountid=30237|creationdate=2009-10-24 20:51:43.077|displayname=Billy ONeal|downvotes=61|id=137785|lastaccessdate=2020-11-09 23:52:52.17|location=Redmond, WA|reputation=11373|upvotes=400|views=609|
+    aboutme=
+
+&lt;p&gt;Credit for Avatar image: &lt;a href="http://www.assaultandroidcactus.com/" rel="nofollow"&gt;http://www.assaultandroidcactus.com/&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;I'm a Microsoft Software Development Engineer on the &lt;a href="http://www.google.com/url?sa=t&amp;amp;source=web&amp;amp;cd=2&amp;amp;sqi=2&amp;amp;ved=0CCoQFjAB&amp;amp;url=http%3A%2F%2Fwww.microsoft.com%2Fabout%2Ftwc%2Fen%2Fus%2Fdefault.aspx&amp;amp;ei=uwGxTYXFDtS3twfYjOX1Cw&amp;amp;usg=AFQjCNHjax-j-nbvg2O_W7lLKnARjmTadw&amp;amp;sig2=GCL3G8uG6gbxKsn3wLRsaA" rel="nofollow"&gt;Trustworthy Computing&lt;/a&gt; Team. I've worked at several security related places previously, including &lt;a href="http://www.malwarebytes.org/" rel="nofollow"&gt;Malware Bytes&lt;/a&gt; and &lt;a href="http://preemptive.com/" rel="nofollow"&gt;PreEmptive Solutions&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;On StackOverflow I mostly answer &lt;a href="/questions/tagged/c%2b%2b" class="post-tag" title="show questions tagged 'c++'" rel="tag"&gt;c++&lt;/a&gt; related questions, though I occasionally forray into &lt;a href="/questions/tagged/c%23" class="post-tag" title="show questions tagged 'c#'" rel="tag"&gt;c#&lt;/a&gt; and a couple of others.&lt;/p&gt;
+
+&lt;p&gt;I am the author of &lt;a href="https://bitbucket.org/BillyONeal/pevfind" rel="nofollow"&gt;pevFind&lt;/a&gt;, a component of the &lt;a href="http://www.bleepingcomputer.com/combofix/how-to-use-combofix" rel="nofollow"&gt;ComboFix&lt;/a&gt; malware removal tool, and volunteer at &lt;a href="http://BleepingComputer.com" rel="nofollow"&gt;BleepingComputer.com&lt;/a&gt; as a &lt;a href="http://www.bleepingcomputer.com/forums/index.php?showuser=184215" rel="nofollow"&gt;malware response instructor&lt;/a&gt;. My Twitter account is &lt;a href="http://twitter.com/#!/MalwareMinigun" rel="nofollow"&gt;@MalwareMinigun&lt;/a&gt;.&lt;/p&gt;
+|accountid=30237|creationdate=2009-10-24 20:51:43.077|displayname=Bil|downvotes=61|id=137785|lastaccessdate=2020-11-09 23:52:52.17|location=Redmond, WA|reputation=11373|upvotes=400|views=609|
+    aboutme=
+
+&lt;p&gt;Currently a developer at Microsoft, working on the Azure DevOps platform. You can find me on &lt;a href="https://github.com/eldarerathis" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt; if you'd like.&lt;/p&gt;
+|accountid=166689|creationdate=2010-08-21 03:37:10.47|displayname=eldarerathis|downvotes=811|id=150283|lastaccessdate=2018-11-04 18:42:42.693|location=North Carolina|reputation=3189|upvotes=937|views=302|
+    aboutme=
+
+&lt;p&gt;Currently a developer at Microsoft, working on the Azure DevOps platform. You can find me on &lt;a href="https://github.com/eldarerathis" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt; if you'd like.&lt;/p&gt;
+|accountid=166689|creationdate=2010-08-21 03:37:10.47|displayname=eld|downvotes=811|id=150283|lastaccessdate=2018-11-04 18:42:42.693|location=North Carolina|reputation=3189|upvotes=937|views=302|
+    aboutme=
+
+&lt;p&gt;I like programming, astronomy, history, language, and music.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Come unto me, all ye that labor and are heavy laden, and I will give you rest. Take my yoke upon you and learn of me for I am meek and lowly in heart and ye shall find rest unto your soul. For my yoke is easy and my burden is light.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=94735|creationdate=2010-01-25 22:13:54.087|displayname=Arlen Beiler|downvotes=7|id=142369|lastaccessdate=2026-02-03 15:17:12.703|location=Lititz, PA|reputation=2037|upvotes=64|views=403|
+    aboutme=
+
+&lt;p&gt;I like programming, astronomy, history, language, and music.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Come unto me, all ye that labor and are heavy laden, and I will give you rest. Take my yoke upon you and learn of me for I am meek and lowly in heart and ye shall find rest unto your soul. For my yoke is easy and my burden is light.&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=94735|creationdate=2010-01-25 22:13:54.087|displayname=Arl|downvotes=7|id=142369|lastaccessdate=2026-02-03 15:17:12.703|location=Lititz, PA|reputation=2037|upvotes=64|views=403|
+    aboutme=
+
+&lt;p&gt;（╯°□°）╯ ︵ ┻━┻   &lt;/p&gt;
+
+&lt;p&gt;┬──┬ ノ( ゜-゜ノ)   &lt;/p&gt;
+
+&lt;p&gt;&lt;code&gt;(0 '_' )╯´´(╯_&amp;lt;º )&lt;/code&gt;&lt;/p&gt;
+
+&lt;p&gt;อ_อ&lt;/p&gt;
+
+&lt;p&gt;☜(ﾟヮﾟ☜)&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;&lt;em&gt;I know a bar out in Mars...&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://i.sstatic.net/4cFNv.png" rel="nofollow"&gt;Rage&lt;/a&gt;&lt;/p&gt;
+|accountid=170019|creationdate=2010-07-21 04:59:56.227|displayname=NullUserException  อ_อ|downvotes=444|id=149052|lastaccessdate=2024-12-22 02:00:07.503|location=Austin, TX|reputation=25670|upvotes=1091|views=2897|
+    aboutme=
+
+&lt;p&gt;（╯°□°）╯ ︵ ┻━┻   &lt;/p&gt;
+
+&lt;p&gt;┬──┬ ノ( ゜-゜ノ)   &lt;/p&gt;
+
+&lt;p&gt;&lt;code&gt;(0 '_' )╯´´(╯_&amp;lt;º )&lt;/code&gt;&lt;/p&gt;
+
+&lt;p&gt;อ_อ&lt;/p&gt;
+
+&lt;p&gt;☜(ﾟヮﾟ☜)&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;&lt;em&gt;I know a bar out in Mars...&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://i.sstatic.net/4cFNv.png" rel="nofollow"&gt;Rage&lt;/a&gt;&lt;/p&gt;
+|accountid=170019|creationdate=2010-07-21 04:59:56.227|displayname=Nul|downvotes=444|id=149052|lastaccessdate=2024-12-22 02:00:07.503|location=Austin, TX|reputation=25670|upvotes=1091|views=2897|
+    aboutme=
+&lt;br /&gt;
+Full Stack Developer and Architect with over 20 years of experience in designing, building and testing distributed enterprise applications.
+&lt;p&gt;&lt;strong&gt;Achievements &amp;amp; Groups:&lt;/strong&gt; Microsoft p&amp;amp;p champion, Member of Enterprise Library &amp;amp; Unity Advisory Boards, Microsoft Certified Professional.&lt;/p&gt;
+|accountid=39719|creationdate=2009-08-06 12:25:38.693|displayname=Randy Levy|downvotes=10|id=133156|lastaccessdate=2024-09-04 17:18:22.203|location=Toronto, Canada|reputation=140|upvotes=200|views=51|
+    aboutme=
+&lt;br /&gt;
+Full Stack Developer and Architect with over 20 years of experience in designing, building and testing distributed enterprise applications.
+&lt;p&gt;&lt;strong&gt;Achievements &amp;amp; Groups:&lt;/strong&gt; Microsoft p&amp;amp;p champion, Member of Enterprise Library &amp;amp; Unity Advisory Boards, Microsoft Certified Professional.&lt;/p&gt;
+|accountid=39719|creationdate=2009-08-06 12:25:38.693|displayname=Ran|downvotes=10|id=133156|lastaccessdate=2024-09-04 17:18:22.203|location=Toronto, Canada|reputation=140|upvotes=200|views=51|
+    aboutme=
+&lt;p&gt;
+&lt;a href="https://se-flair.appspot.com/40671.html" rel="nofollow noreferrer"&gt;
+&lt;img src="https://se-flair.appspot.com/40671.png" alt="Combined flair from Stack Exchange sites." title="Combined flair from Stack Exchange sites"&gt;
+&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p&gt;&lt;strike&gt;I used to be the team leader of a freelance software developing group mainly specialising in Desktop Application development. &lt;em&gt;(not anymore, since 2019)&lt;/em&gt;&lt;/strike&gt;&lt;br /&gt;
+I am a GIS Analyst/Developer working primarily with ESRI's ArcGIS suite, QGIS, and more frequently than I care to admit, Python.&lt;/p&gt;
+&lt;p&gt;I taught myself programming in 2005.&lt;br /&gt;
+My primary languages are Visual Basic (VB6 &amp;amp; VB.NET), C# and Python.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Contact:&lt;/strong&gt;&lt;br /&gt;
+&lt;strong&gt;email:&lt;/strong&gt; &lt;a href="https://www.google.com/recaptcha/mailhide/d?k=0164k-LkNCUGn2q4EjJILttQ==&amp;amp;c=LHpQQNs7KxaivSCqo6ZGFL6vgu6xxJoXmm0hWrea_us=" rel="nofollow noreferrer" title="Solve the reCAPTCHA to view email"&gt;f______e@gmail.com&lt;/a&gt; (Solve reCAPTCHA to view email)&lt;br /&gt;
+I am #SOreadytohelp&lt;/p&gt;
+
+&lt;p&gt;Please start the title of your message with &lt;strong&gt;StackOverflow&lt;/strong&gt; so it gets filtered and I get to you faster.&lt;/p&gt;
+|accountid=40671|creationdate=2010-11-02 12:00:04.227|displayname=Alex Essilfie|downvotes=0|id=153038|lastaccessdate=2025-07-17 15:53:31.153|location=Kumasi, Ghana|reputation=2002|upvotes=65|views=144|
+    aboutme=
+&lt;p&gt;
+&lt;a href="https://se-flair.appspot.com/40671.html" rel="nofollow noreferrer"&gt;
+&lt;img src="https://se-flair.appspot.com/40671.png" alt="Combined flair from Stack Exchange sites." title="Combined flair from Stack Exchange sites"&gt;
+&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p&gt;&lt;strike&gt;I used to be the team leader of a freelance software developing group mainly specialising in Desktop Application development. &lt;em&gt;(not anymore, since 2019)&lt;/em&gt;&lt;/strike&gt;&lt;br /&gt;
+I am a GIS Analyst/Developer working primarily with ESRI's ArcGIS suite, QGIS, and more frequently than I care to admit, Python.&lt;/p&gt;
+&lt;p&gt;I taught myself programming in 2005.&lt;br /&gt;
+My primary languages are Visual Basic (VB6 &amp;amp; VB.NET), C# and Python.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Contact:&lt;/strong&gt;&lt;br /&gt;
+&lt;strong&gt;email:&lt;/strong&gt; &lt;a href="https://www.google.com/recaptcha/mailhide/d?k=0164k-LkNCUGn2q4EjJILttQ==&amp;amp;c=LHpQQNs7KxaivSCqo6ZGFL6vgu6xxJoXmm0hWrea_us=" rel="nofollow noreferrer" title="Solve the reCAPTCHA to view email"&gt;f______e@gmail.com&lt;/a&gt; (Solve reCAPTCHA to view email)&lt;br /&gt;
+I am #SOreadytohelp&lt;/p&gt;
+
+&lt;p&gt;Please start the title of your message with &lt;strong&gt;StackOverflow&lt;/strong&gt; so it gets filtered and I get to you faster.&lt;/p&gt;
+|accountid=40671|creationdate=2010-11-02 12:00:04.227|displayname=Ale|downvotes=0|id=153038|lastaccessdate=2025-07-17 15:53:31.153|location=Kumasi, Ghana|reputation=2002|upvotes=65|views=144|
+    aboutme=
+&lt;p&gt;&lt;del&gt;Lightweight&lt;/del&gt; rower.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://pfish.zone/" rel="nofollow noreferrer"&gt;ＰＦＩＳＨ　ＺＯＮＥ&lt;/a&gt;&lt;/p&gt;
+|accountid=17676|creationdate=2009-06-27 00:00:00|displayname=Paul Fisher|downvotes=0|id=39808|lastaccessdate=2025-03-06 19:39:12.58|location=Cambridge, MA, United States|reputation=2363|upvotes=8|views=191|
+    aboutme=
+&lt;p&gt;&lt;del&gt;Lightweight&lt;/del&gt; rower.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://pfish.zone/" rel="nofollow noreferrer"&gt;ＰＦＩＳＨ　ＺＯＮＥ&lt;/a&gt;&lt;/p&gt;
+|accountid=17676|creationdate=2009-06-27 00:00:00|displayname=Pau|downvotes=0|id=39808|lastaccessdate=2025-03-06 19:39:12.58|location=Cambridge, MA, United States|reputation=2363|upvotes=8|views=191|
+    aboutme=
+&lt;p&gt;Before I introduce myself, I just want to politely ask people to &lt;strong&gt;not&lt;/strong&gt; email me with programming questions.  I have my own work to attend to.  If you want my help, ask a question here, and I might see it :-)&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Anyway. I'm just your typical web developer.  PHP, JavaScript, Vue.js... the works.&lt;/p&gt;
+&lt;p&gt;I usually hang out at &lt;code&gt;/home/nticompass&lt;/code&gt;.  Sometimes I'll &lt;code&gt;cd&lt;/code&gt; to other folders, but I usually just chill at home.  I like to hang with my friends at &lt;code&gt;/usr/share&lt;/code&gt;, or sometimes even &lt;code&gt;/opt&lt;/code&gt;, when I'm feeling adventurous.&lt;/p&gt;
+&lt;p&gt;My shell is zsh and my editor of choice is Geany, when I want a GUI, or Vim, when I don't.  I use Google Chrome, and sometimes Firefox.&lt;/p&gt;
+&lt;p&gt;I use either Arch Linux or Gentoo, though I have been known to use Mac OS X or even Windows at times.&lt;/p&gt;
+&lt;p&gt;I discovered StackOverflow after realizing that Yahoo Answers wasn't taking it seriously and Experts Exchange made you pay for answers.  I love to answer questions and help people out and I am so grateful to those who have answered my questions.  I know that programming is much better when you have people to reach out to and you're not in your office pulling your hair out over a missing semicolon!  I am #SOreadytohelp&lt;/p&gt;
+
+|accountid=71329|creationdate=2010-10-22 18:30:22.71|displayname=gen_Eric|downvotes=88|id=152620|lastaccessdate=2026-03-17 15:29:42.123|location=Rochester, NY, USA|reputation=2800|upvotes=752|views=409|
+    aboutme=
+&lt;p&gt;Before I introduce myself, I just want to politely ask people to &lt;strong&gt;not&lt;/strong&gt; email me with programming questions.  I have my own work to attend to.  If you want my help, ask a question here, and I might see it :-)&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Anyway. I'm just your typical web developer.  PHP, JavaScript, Vue.js... the works.&lt;/p&gt;
+&lt;p&gt;I usually hang out at &lt;code&gt;/home/nticompass&lt;/code&gt;.  Sometimes I'll &lt;code&gt;cd&lt;/code&gt; to other folders, but I usually just chill at home.  I like to hang with my friends at &lt;code&gt;/usr/share&lt;/code&gt;, or sometimes even &lt;code&gt;/opt&lt;/code&gt;, when I'm feeling adventurous.&lt;/p&gt;
+&lt;p&gt;My shell is zsh and my editor of choice is Geany, when I want a GUI, or Vim, when I don't.  I use Google Chrome, and sometimes Firefox.&lt;/p&gt;
+&lt;p&gt;I use either Arch Linux or Gentoo, though I have been known to use Mac OS X or even Windows at times.&lt;/p&gt;
+&lt;p&gt;I discovered StackOverflow after realizing that Yahoo Answers wasn't taking it seriously and Experts Exchange made you pay for answers.  I love to answer questions and help people out and I am so grateful to those who have answered my questions.  I know that programming is much better when you have people to reach out to and you're not in your office pulling your hair out over a missing semicolon!  I am #SOreadytohelp&lt;/p&gt;
+
+|accountid=71329|creationdate=2010-10-22 18:30:22.71|displayname=gen|downvotes=88|id=152620|lastaccessdate=2026-03-17 15:29:42.123|location=Rochester, NY, USA|reputation=2800|upvotes=752|views=409|
+    aboutme=
+&lt;p&gt;Ben Duguid works in London, UK as Head of Development for &lt;a href="https://www.mrm.com/" rel="nofollow noreferrer"&gt;MRM&lt;/a&gt;, mostly delivering web sites on various Microsoft based platforms.&lt;/p&gt;
+&lt;p&gt;He has run internal training sessions helping other developers get up to speed in the technologies he knows about, and tries hard to get others to do the same.&lt;/p&gt;
+&lt;p&gt;For what it's worth he is currently a moderator on &lt;a href="https://bricks.stackexchange.com/"&gt;Bricks&lt;/a&gt; - a Stack Exchange site for LEGO and building block enthusiasts.&lt;/p&gt;
+|accountid=15574|creationdate=2009-06-27 00:00:00|displayname=Zhaph - Ben Duguid|downvotes=8|id=33051|lastaccessdate=2026-03-12 07:46:55.597|location=United Kingdom|reputation=3257|upvotes=239|views=377|

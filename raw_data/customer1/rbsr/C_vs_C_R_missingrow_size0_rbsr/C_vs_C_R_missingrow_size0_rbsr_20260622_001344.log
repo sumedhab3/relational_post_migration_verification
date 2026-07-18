@@ -1,0 +1,40 @@
+Dataset: C_vs_C_R_missingrow_size0 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 1098.84 ms
+  Heap growth   : 97582944 B
+  RSS growth    : 99696640 B
+
+=== VERIFIER COST ===
+  CPU time      : 1061.23 ms
+  Heap growth   : 97442976 B
+  RSS growth    : 96337920 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 555307 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 15249 B
+    Round 1: src→ver 8145 B, ver→src 151099 B
+    Round 2: src→ver 9987 B, ver→src 168534 B
+    Round 3: src→ver 9832 B, ver→src 169210 B
+    Round 4: src→ver 23214 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 10
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (10)
+    c_birth_country=ANTIGUA AND BARBUDA|c_birth_day=11|c_birth_month=5|c_birth_year=1983|c_current_addr_sk=30405|c_current_cdemo_sk=1605285|c_current_hdemo_sk=2845|c_customer_id=AAAAAAAAMEOHAAAA|c_customer_sk=32332|c_email_address=Benjamin.Strong@1ERviln.edu                       |c_first_name=Benjamin            |c_first_sales_date_sk=2449089|c_first_shipto_date_sk=2449119|c_last_name=Strong                        |c_last_review_date_sk=2452464|c_login=|c_preferred_cust_flag=Y|c_salutation=Sir       |
+    c_birth_country=CHILE|c_birth_day=22|c_birth_month=1|c_birth_year=1940|c_current_addr_sk=32628|c_current_cdemo_sk=1594480|c_current_hdemo_sk=1554|c_customer_id=AAAAAAAAHFMLAAAA|c_customer_sk=48215|c_email_address=Elizabeth.Montgomery@ZA.com                       |c_first_name=Elizabeth           |c_first_sales_date_sk=2449623|c_first_shipto_date_sk=2449653|c_last_name=Montgomery                    |c_last_review_date_sk=2452582|c_login=|c_preferred_cust_flag=Y|c_salutation=Mrs.      |
+    c_birth_country=GUAM|c_birth_day=13|c_birth_month=9|c_birth_year=1992|c_current_addr_sk=10685|c_current_cdemo_sk=1371898|c_current_hdemo_sk=5115|c_customer_id=AAAAAAAAMONDBAAA|c_customer_sk=81388|c_email_address=Gloria.Gill@zmQMO3qMiqQR.org                      |c_first_name=Gloria              |c_first_sales_date_sk=2450288|c_first_shipto_date_sk=2450318|c_last_name=Gill                          |c_last_review_date_sk=2452365|c_login=|c_preferred_cust_flag=Y|c_salutation=Mrs.      |
+    c_birth_country=HONG KONG|c_birth_day=18|c_birth_month=5|c_birth_year=1944|c_current_addr_sk=16765|c_current_cdemo_sk=1000480|c_current_hdemo_sk=1246|c_customer_id=AAAAAAAAKNNHBAAA|c_customer_sk=97754|c_email_address=Darren.Andrews@BAXZ.edu                           |c_first_name=Darren              |c_first_sales_date_sk=2452197|c_first_shipto_date_sk=2452227|c_last_name=Andrews                       |c_last_review_date_sk=2452451|c_login=|c_preferred_cust_flag=Y|c_salutation=Sir       |
+    c_birth_country=JORDAN|c_birth_day=1|c_birth_month=4|c_birth_year=1992|c_current_addr_sk=3579|c_current_cdemo_sk=468604|c_current_hdemo_sk=515|c_customer_id=AAAAAAAADPPEAAAA|c_customer_sk=20467|c_email_address=Barry.Fairchild@NP2kOfsP9Z.org                    |c_first_name=Barry               |c_first_sales_date_sk=2452254|c_first_shipto_date_sk=2452284|c_last_name=Fairchild                     |c_last_review_date_sk=2452333|c_login=|c_preferred_cust_flag=N|c_salutation=Dr.       |
+    c_birth_country=PERU|c_birth_day=17|c_birth_month=7|c_birth_year=1979|c_current_addr_sk=45191|c_current_cdemo_sk=447091|c_current_hdemo_sk=3341|c_customer_id=AAAAAAAAPLFAAAAA|c_customer_sk=1471|c_email_address=Mauricio.Nelson@21KHI0b6fgAugC63O.edu             |c_first_name=Mauricio            |c_first_sales_date_sk=2449170|c_first_shipto_date_sk=2449200|c_last_name=Nelson                        |c_last_review_date_sk=2452592|c_login=|c_preferred_cust_flag=Y|c_salutation=Sir       |
+    c_birth_country=PUERTO RICO|c_birth_day=8|c_birth_month=|c_birth_year=1957|c_current_addr_sk=48328|c_current_cdemo_sk=1500148|c_current_hdemo_sk=|c_customer_id=AAAAAAAAILEGAAAA|c_customer_sk=25784|c_email_address=Alice.Sanders@GVZEuYqDyQLB2aruGs.org              |c_first_name=Alice               |c_first_sales_date_sk=|c_first_shipto_date_sk=2449620|c_last_name=Sanders                       |c_last_review_date_sk=2452412|c_login=|c_preferred_cust_flag=|c_salutation=|
+    c_birth_country=SPAIN|c_birth_day=21|c_birth_month=8|c_birth_year=1947|c_current_addr_sk=49023|c_current_cdemo_sk=1446250|c_current_hdemo_sk=4413|c_customer_id=AAAAAAAACNJPAAAA|c_customer_sk=63954|c_email_address=Vance.Hubbard@ZM.org                              |c_first_name=Vance               |c_first_sales_date_sk=2449666|c_first_shipto_date_sk=2449696|c_last_name=Hubbard                       |c_last_review_date_sk=2452607|c_login=|c_preferred_cust_flag=N|c_salutation=Mr.       |
+    c_birth_country=TURKEY|c_birth_day=20|c_birth_month=3|c_birth_year=1926|c_current_addr_sk=13521|c_current_cdemo_sk=728351|c_current_hdemo_sk=4136|c_customer_id=AAAAAAAAPKNGAAAA|c_customer_sk=28079|c_email_address=Eric.King@9pD4blJnQMHGX5etU.com                   |c_first_name=Eric                |c_first_sales_date_sk=2450535|c_first_shipto_date_sk=2450565|c_last_name=King                          |c_last_review_date_sk=2452285|c_login=|c_preferred_cust_flag=N|c_salutation=Mr.       |
+    c_birth_country=|c_birth_day=29|c_birth_month=|c_birth_year=|c_current_addr_sk=13797|c_current_cdemo_sk=|c_current_hdemo_sk=5447|c_customer_id=AAAAAAAAPMABBAAA|c_customer_sk=69839|c_email_address=|c_first_name=Justin              |c_first_sales_date_sk=2452385|c_first_shipto_date_sk=2452415|c_last_name=Lopez                         |c_last_review_date_sk=2452557|c_login=|c_preferred_cust_flag=|c_salutation=Sir       |

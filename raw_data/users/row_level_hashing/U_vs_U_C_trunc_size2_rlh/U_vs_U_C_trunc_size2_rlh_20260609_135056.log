@@ -1,0 +1,121 @@
+Dataset: U_vs_U_C_trunc_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12469.9 ms
+  Heap growth   : 674374896 B
+  RSS growth    : 683651072 B
+
+=== VERIFIER COST ===
+  CPU time      : 12363.5 ms
+  Heap growth   : 654915584 B
+  RSS growth    : 642514944 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19063182 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 124668 B
+    Round 1: src→ver 5821534 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31166
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31166)
+    aboutme=&lt;p&gt;It turns out if you join stackoverflow early enough you just collect reputation point dividends forever. Engineering leader. Computers and people are neat.&lt;/p&gt;
+|accountid=29028|creationdate=2009-09-28 15:15:33.793|displayname=Jam|downvotes=0|id=136497|lastaccessdate=2018-12-21 19:21:39.65|location=Utah, United States|reputation=101|upvotes=5|views=1|
+    aboutme=&lt;ul&gt;
+&lt;li&gt;Application Development&lt;/li&gt;
+&lt;li&gt;Systems Integration&lt;/li&gt;
+&lt;li&gt;Linux, Unix, IBM Midrange Systems specialist&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=23229|creationdate=2010-05-15 16:10:24.963|displayname=jam|downvotes=0|id=147109|lastaccessdate=2019-09-30 12:57:21.457|location=United States|reputation=111|upvotes=2|views=63|
+    aboutme=&lt;p&gt;&lt;a href="http://www.welton.it" rel="nofollow"&gt;http://www.welton.it&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.dedasys.com" rel="nofollow"&gt;http://www.dedasys.com&lt;/a&gt;&lt;/p&gt;
+|accountid=19233|creationdate=2010-02-02 12:33:08.597|displayname=Dav|downvotes=0|id=142708|lastaccessdate=2010-09-03 20:03:51.527|location=Padua, Italy|reputation=111|upvotes=0|views=2|
+    aboutme=Languages: &#x0d;
+  C/C++&#x0d;
+  Python&#x0d;
+  Ruby&#x0d;
+  Fortran&#x0d;
+&#x0d;
+&lt;br/&gt;&#x0d;
+Frameworks &amp; APIs:&#x0d;
+  Rails|accountid=17972|creationdate=2009-07-09 16:33:06.067|displayname=Pet|downvotes=1|id=130662|lastaccessdate=2025-07-02 20:29:40.29|location=Boulder, CO|reputation=369|upvotes=96|views=97|
+    aboutme=&lt;li&gt;C++17 and XSLT: &lt;a href="https://launchpad.net/aptcp" rel="nofollow noreferrer"&gt;Aptcp&lt;/a&gt;
+&lt;li&gt;C++ and I18N: &lt;a href="https://launchpad.net/asklib" rel="nofollow noreferrer"&gt;Ask Library (C++)&lt;/a&gt;
+&lt;li&gt;Perl, Javascript, XUL: &lt;a href="http://julianlocals.com/stevedore/" rel="nofollow noreferrer"&gt;Stevedore - DocWorker&lt;/a&gt;
+&lt;li&gt;JavaScript, SVG, DOM, XML and XSLT:
+&lt;a href="http://emle.sf.net" rel="nofollow noreferrer"&gt; Emle &lt;/a&gt;- Electronic Mathematics Laboratory Equipment &lt;a href="http://julianlocals.com/cwhii/res/software/emle020406_BL0012/emle/dev/contribute_introduction.html" rel="nofollow noreferrer"&gt;documentation&lt;/a&gt;
+&lt;li&gt;VAX FORTRAN: &lt;a href="https://launchpad.net/sdsu-asklib" rel="nofollow noreferrer"&gt;SDSU_AskLib&lt;/a&gt;
+&lt;li&gt;VMS, VAXELN, RSX-11M/M+, C, DCL, TCL/Tk, Scala
+&lt;li&gt;&lt;a href="https://www.openhub.net/accounts/cwhii" rel="nofollow noreferrer"&gt;OpenHub/cwhii&lt;/a&gt;
+&lt;li&gt;&lt;a href="http://julianlocals.com/cwhii/resume" rel="nofollow noreferrer"&gt;Resume&lt;/a&gt;
+&lt;li&gt;CPP2 cppfront (HerbSutter) C++23
+&lt;li&gt;Windows NT looks like MS-Windows with features from VMS but in its heart it is like VAXELN...ZuckOS
+|accountid=35880|creationdate=2009-06-29 14:28:38.843|displayname=CW |downvotes=0|id=130131|lastaccessdate=2024-08-23 21:57:17.79|location=Julian, CA|reputation=633|upvotes=7|views=120|
+    aboutme=&lt;p&gt;Engineering Manager for Customer Conversion Web Experience at &lt;a href="https://en.zalando.de/" rel="nofollow noreferrer"&gt;Zalando SE&lt;/a&gt; (&lt;a href="https://stackoverflow.com/jobs/companies/zalando"&gt;come work with me&lt;/a&gt;). Previously worked in finance for &lt;a href="https://www.iongroup.com" rel="nofollow noreferrer"&gt;ION Group&lt;/a&gt;, in healthcare at &lt;a href="https://crosscurrentinc.com" rel="nofollow noreferrer"&gt;CrossCurrent&lt;/a&gt;, and government at &lt;a href="https://multco.us" rel="nofollow noreferrer"&gt;MultCo&lt;/a&gt; on web and desktop apps.&lt;/p&gt;
+|accountid=40591|creationdate=2010-08-06 18:49:05.733|displayname=Ed |downvotes=0|id=149772|lastaccessdate=2021-05-07 20:07:57.75|location=Berlin, Germany|reputation=243|upvotes=13|views=26|
+    aboutme=&lt;p&gt;Travis Illig is a .NET developer who enjoys the art of solving problems with technology. He is currently a Tech Lead with &lt;a href="http://www.fiserv.com" rel="nofollow"&gt;Fiserv&lt;/a&gt; working on next-generation online banking products. He holds a BS in Computer Science from Portland State University and is a Microsoft Certified Solutions Developer (MCSD) for .NET. He is a co-owner of the &lt;a href="http://autofac.googlecode.com" rel="nofollow"&gt;Autofac&lt;/a&gt; project and a &lt;a href="http://www.typemock.com" rel="nofollow"&gt;Typemock&lt;/a&gt; MVP.&lt;/p&gt;
+|accountid=5136|creationdate=2010-05-12 00:15:00.707|displayname=Tra|downvotes=0|id=146989|lastaccessdate=2024-03-27 14:21:46.783|location=Hillsboro, OR|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=21194|creationdate=2009-06-27 00:00:00|displayname=Kev|downvotes=0|id=51330|lastaccessdate=2010-07-26 00:00:42.267|location=California|reputation=161|upvotes=1|views=40|
+    aboutme=&lt;p&gt;software developer&lt;/p&gt;
+|accountid=36339|creationdate=2010-08-05 08:59:17.357|displayname=ofr|downvotes=0|id=149490|lastaccessdate=2021-07-26 07:28:38.587|location=Hamburg, Germany|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;There's a couple of packages I maintain for Fedora, my distro of choice (most of the time). Most of those packages have to do with Yubikeys, a tiny, nifty device that generates one-time passwords. Check them out on Yubico's website.
+&lt;br&gt;&lt;br&gt;
+I do a little programming in Python, Ruby, PHP, Bash and a (very) little C in my - almost nonexistent - spare time.
+&lt;br&gt;&lt;br&gt;
+I currently work as a solution architect for Red Hat.&lt;/p&gt;
+|accountid=16682|creationdate=2009-06-27 00:00:00|displayname=wzz|downvotes=0|id=36610|lastaccessdate=2020-08-13 09:23:17.957|location=Netherlands|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=885721|creationdate=2009-11-01 06:35:08.587|displayname=Ale|downvotes=0|id=138182|lastaccessdate=2009-11-18 14:51:09.76|location=|reputation=111|upvotes=0|views=62|
+    aboutme=&lt;p&gt;&lt;img src="https://i.sstatic.net/1DgCl.png" alt="my hero" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://gist.github.com/NickHeiner/a0c4116565a310eb9d2c" rel="nofollow noreferrer"&gt;Talks I've Done&lt;/a&gt;&lt;/p&gt;
+|accountid=49568|creationdate=2010-01-27 02:36:38.73|displayname=Nic|downvotes=0|id=142436|lastaccessdate=2025-09-17 01:20:03.093|location=Arlington, VA|reputation=101|upvotes=0|views=1|
+    aboutme=I am a software engineer, working for a non-profit professional engineering association in Houston, Texas. I mostly do web development using ASP.NET and C#.|accountid=10154|creationdate=2009-06-27 00:00:00|displayname=Mat|downvotes=0|id=134566|lastaccessdate=2018-04-02 21:58:40.573|location=Edmond, Oklahoma|reputation=101|upvotes=0|views=9|
+    aboutme=&lt;p&gt;I hold a 5-year degree in "Business Management and Administration" (completed in 1999) and a 3-year degree in "Computer Science" (completed in 2016).&lt;/p&gt;
+
+&lt;p&gt;Nowadays, professionally I'm mainly:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;a Linux server admin (mostly SUSE - openSUSE and SLES - and some Red Hat - RHEL) of Testing, Development and Production servers (both physical servers and virtual machines - usually VMware) &lt;/li&gt;
+&lt;li&gt;...and an admin of VMware vSphere ESXi/vCenter Server clusters. So, I work regularly with VMware products, namely vSphere (began on ESX 4.0, now on ESXi 6.0 and vCenter Server 6.0). &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;My laptop and netbook also run Linux (namely Ubuntu).&lt;/p&gt;
+
+&lt;p&gt;The coding that I do is mostly in Perl and "shell scripts" (for the "bash" shell) for automating system administration tasks in Linux servers. In "previous lives", I coded web applications in PHP for LAMP based projects and also in ASP ("Active Server Pages"), both "classic ASP" - ASP + VBScript - and ASP.Net - using C#&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Some of my Certifications:&lt;/strong&gt;  &lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;RHCE&lt;/strong&gt; - "&lt;em&gt;Red Hat Certified Engineer&lt;/em&gt;" (valid, but no longer current since December 2017)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;SCE&lt;/strong&gt; - "&lt;em&gt;SUSE Certified Engineer&lt;/em&gt;" in Enterprise Linux 12&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LFCE&lt;/strong&gt; - "&lt;em&gt;Linux Foundation Certified Engineer&lt;/em&gt;"&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RHCSA&lt;/strong&gt; - "&lt;em&gt;Red Hat Certified System Administrator&lt;/em&gt;"  (valid, but no longer current since December 2017)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LFCS&lt;/strong&gt; - "&lt;em&gt;Linux Foundation Certified System Administrator&lt;/em&gt;"&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;VCP&lt;/strong&gt; - "&lt;em&gt;VMware Certified Professional&lt;/em&gt;" ("VCP4-DCV", "VCP5-DCV" and "VCP6-DCV")&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MCP&lt;/strong&gt; - "&lt;em&gt;Microsoft Certified Professional&lt;/em&gt;"&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=61477|creationdate=2009-10-02 16:11:24.017|displayname=ric|downvotes=10|id=136705|lastaccessdate=2026-03-21 23:29:23.717|location=Portugal|reputation=245|upvotes=575|views=70|
+    aboutme=&lt;p&gt;Live in Edinburgh, Scotland. Speak English and Yiddish&lt;/p&gt;
+|accountid=74736|creationdate=2009-12-21 21:59:36.343|displayname=Gau|downvotes=1|id=151708|lastaccessdate=2019-08-18 13:11:10.5|location=London, United Kingdom|reputation=101|upvotes=1|views=4|
+    aboutme=|accountid=187641|creationdate=2010-08-20 19:19:41.863|displayname=use|downvotes=0|id=150272|lastaccessdate=2016-05-17 01:48:09.003|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=11405|creationdate=2009-09-25 06:11:24.87|displayname=use|downvotes=0|id=136393|lastaccessdate=2023-12-08 07:28:12.467|location=Melbourne, Victoria, Australia|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Hi, I'm Salman. I do full stack web development, iOS app dev &amp;amp; system administration.&lt;/p&gt;
+&lt;p&gt;I have extensive experience with TypeScript, Python, Java, Kotlin, PHP and Swift.&lt;/p&gt;
+&lt;p&gt;Email me for queries at: salman@osalman.com&lt;/p&gt;
+|accountid=149487|creationdate=2010-11-21 15:37:19.607|displayname=Cel|downvotes=0|id=153682|lastaccessdate=2023-07-22 22:06:14.277|location=UAE|reputation=101|upvotes=39|views=30|
+    aboutme=&lt;p&gt;&lt;kbd&gt;TINKER&lt;/kbd&gt; &lt;kbd&gt;HACKER&lt;/kbd&gt; &lt;kbd&gt;MAKER&lt;/kbd&gt; &lt;kbd&gt;DAD&lt;/kbd&gt;&lt;/p&gt;
+&lt;p&gt;Friendly Hacker with long experience in programming and security.&lt;/p&gt;
+&lt;p&gt;I also do have significant experience in embedded work (microcontrollers, circuit boards, robotics, etc.) as well as woodwork and metalwork.&lt;/p&gt;
+&lt;p&gt;Some highlights of my professional life include running an independent security consulting firm, working at Microsoft (Azure Cloud Security) and working at Google (Google Cloud Security).&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;This account is used exclusively for voicing my own personal opinions and research.&lt;/strong&gt; Nothing I write here represents the views of any employer of mine -- neither past, present, nor future. Nor does any information shared on this site reflect any proprietary or &amp;quot;insider&amp;quot; knowledge.&lt;/em&gt;&lt;/p&gt;
+|accountid=31368|creationdate=2009-09-03 00:07:54.02|displayname=tyl|downvotes=1|id=135283|lastaccessdate=2026-01-05 20:08:08.79|location=United States|reputation=2071|upvotes=18|views=129|
+    aboutme=&lt;p&gt;Everyone should be a comic fan!&lt;/p&gt;
+|accountid=9044|creationdate=2009-08-10 03:05:53.7|displayname=nad|downvotes=0|id=133361|lastaccessdate=2026-03-08 11:29:55.24|location=New York, United States|reputation=101|upvotes=2|views=6|
+    aboutme=&lt;p&gt;Programmer... some infos on my &lt;a href="https://www.andreagriffini.com" rel="nofollow noreferrer"&gt;personal webpage&lt;/a&gt; or something more structured on an &lt;a href="http://www.gripho.it" rel="nofollow noreferrer"&gt;older version&lt;/a&gt; (that is abandonware because I found no way to create time yet, so I had to take decisions instead).&lt;/p&gt;
+|accountid=125141|creationdate=2010-07-02 06:18:18.967|displayname=650|downvotes=0|id=148479|lastaccessdate=2026-04-04 11:03:41.823|location=Italy|reputation=397|upvotes=12|views=122|

@@ -1,0 +1,27 @@
+Dataset: U_vs_U_R_trunc_size2 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 10662.7 ms
+  Heap growth   : 779659792 B
+  RSS growth    : 773242880 B
+
+=== VERIFIER COST ===
+  CPU time      : 10646.3 ms
+  Heap growth   : 775804816 B
+  RSS growth    : 755544064 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 8685939 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 2016789 B
+    Round 1: src→ver 4652361 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

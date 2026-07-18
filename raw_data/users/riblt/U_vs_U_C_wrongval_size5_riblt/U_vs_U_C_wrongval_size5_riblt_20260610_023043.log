@@ -1,0 +1,69 @@
+Dataset: U_vs_U_C_wrongval_size5 [RIBLT chunkSize=250000 maxSymbols=15000000]
+
+=== SOURCE COST ===
+  CPU time      : 16369.1 ms
+  Heap growth   : 1144443392 B
+  RSS growth    : 1093533696 B
+
+=== VERIFIER COST ===
+  CPU time      : 17972.3 ms
+  Heap growth   : 1250351472 B
+  RSS growth    : 1126174720 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 186494198 B
+  Per-round breakdown:
+    Round 0: src→ver 6000005 B, ver→src 1 B
+    Round 1: src→ver 6000005 B, ver→src 1 B
+    Round 2: src→ver 6000005 B, ver→src 1 B
+    Round 3: src→ver 6000005 B, ver→src 1 B
+    Round 4: src→ver 6000005 B, ver→src 1 B
+    Round 5: src→ver 6000005 B, ver→src 3935093 B
+    Round 6: src→ver 146559070 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 983772
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=|accountid=15693861|creationdate=2019-04-07 09:36:13.33|displayname=blah blah blah|downvotes=0|id=509879|lastaccessdate=2019-04-07 09:36:13.33|location=Finland|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13867218|creationdate=2018-12-21 23:23:25.77|displayname=blah blah blah|downvotes=0|id=443263|lastaccessdate=2018-12-21 23:23:25.77|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I am a mobile developer.
+Always eager to learn new technologies.&lt;/p&gt;
+|accountid=14497315|creationdate=2019-04-22 15:31:35.793|displayname=blah blah blah|downvotes=0|id=519289|lastaccessdate=2021-11-13 03:14:29.537|location=Surat, Gujarat, India|reputation=101|upvotes=1|views=3|
+    aboutme=|accountid=16076109|creationdate=2019-06-06 11:28:30.377|displayname=blah blah blah|downvotes=0|id=547108|lastaccessdate=2020-08-06 06:03:21.24|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2656426|creationdate=2018-05-25 05:22:02.663|displayname=blah blah blah|downvotes=0|id=391902|lastaccessdate=2023-02-09 00:06:00.92|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I'm a developer evangelist for Microsoft, working out of Chicago.&lt;/p&gt;
+
+&lt;p&gt;You can follow me at:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;web: &lt;a href="http://www.stratospher.es" rel="nofollow"&gt;http://www.stratospher.es&lt;/a&gt; &lt;/li&gt;
+&lt;li&gt;rss: &lt;a href="http://www.stratospher.es/blog/rss" rel="nofollow"&gt;http://www.stratospher.es/blog/rss&lt;/a&gt; &lt;/li&gt;
+&lt;li&gt;twitter: &lt;a href="http://twitter.com/stratospher_es" rel="nofollow"&gt;@stratospher_es&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=1104789|creationdate=2014-11-13 01:01:07.017|displayname=blah blah blah|downvotes=0|id=275191|lastaccessdate=2017-08-12 17:18:19.367|location=Chicago, IL|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=16255847|creationdate=2019-07-04 12:43:42.307|displayname=blah blah blah|downvotes=0|id=564286|lastaccessdate=2019-10-17 06:07:35.22|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=422547|creationdate=2011-06-15 12:52:02.417|displayname=blah blah blah|downvotes=0|id=163794|lastaccessdate=2011-06-15 13:10:09.273|location=|reputation=1|upvotes=0|views=20|
+    aboutme=|accountid=390971|creationdate=2011-10-20 17:56:23.853|displayname=blah blah blah|downvotes=0|id=171155|lastaccessdate=2020-06-30 13:37:26.39|location=Poznan, Wielkopolskie, Poland|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Graph/Complex Network, Machine Learning Researcher.&lt;/p&gt;
+|accountid=470035|creationdate=2011-09-27 23:23:00.16|displayname=blah blah blah|downvotes=0|id=169926|lastaccessdate=2012-10-14 21:26:21.17|location=Tampa, FL|reputation=1|upvotes=0|views=32|
+    aboutme=|accountid=3162084|creationdate=2014-10-10 14:41:52.42|displayname=blah blah blah|downvotes=0|id=272288|lastaccessdate=2014-10-10 14:41:52.42|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=14436675|creationdate=2019-02-22 11:12:57.407|displayname=blah blah blah|downvotes=0|id=481253|lastaccessdate=2024-04-22 12:49:55.38|location=Philippines|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Prodigy Mortgage Lenders Fort Worth TX is dedicating its resources to assembling a network of pre-qualified professionals in many fields. realty Brokerage, Finance, Telecommunications, Law, and Health ar a number of the aras we have a tendency to are that specialize in.&lt;/p&gt;
+|accountid=16661905|creationdate=2019-09-09 12:56:03.12|displayname=blah blah blah|downvotes=0|id=605804|lastaccessdate=2019-09-09 12:56:03.12|location=550 Bailey Ave #320, Fort Worth, TX 76107, United States|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15500755|creationdate=2019-06-27 05:56:12.777|displayname=blah blah blah|downvotes=0|id=559647|lastaccessdate=2019-07-26 03:33:43.373|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=365082|creationdate=2011-06-10 14:01:04.303|displayname=blah blah blah|downvotes=0|id=163531|lastaccessdate=2011-11-02 17:18:59.58|location=Orlando, FL|reputation=101|upvotes=0|views=8|
+    aboutme=&lt;p&gt;Excel VBA Developer.&lt;/p&gt;
+|accountid=10070920|creationdate=2017-02-14 02:18:52.607|displayname=blah blah blah|downvotes=0|id=351190|lastaccessdate=2020-11-15 01:16:40.593|location=Sydney, New South Wales, Australia|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;Newbie programmer, right at the beginning of my journey. Dont know up from down at the moment but ready and willing to learn.&lt;/p&gt;
+|accountid=16607386|creationdate=2019-09-08 00:26:34.313|displayname=blah blah blah|downvotes=0|id=605062|lastaccessdate=2019-09-18 03:00:57.027|location=Australia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15390882|creationdate=2019-02-22 20:45:14.81|displayname=blah blah blah|downvotes=0|id=481585|lastaccessdate=2019-02-22 20:45:14.81|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6636898|creationdate=2015-07-16 13:32:54.82|displayname=blah blah blah|downvotes=0|id=299388|lastaccessdate=2015-07-16 14:37:06.46|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7909268|creationdate=2016-06-08 08:01:17.863|displayname=blah blah blah|downvotes=0|id=331990|lastaccessdate=2021-11-17 06:45:20.907|location=Chennai, Tamil Nadu, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a professional full-stack developer, my focus is on C#, MVC/Razer, and clear architecture. I aim at learning all aspects of development from designing interfaces to databases. I aim to one day be good enough to lead a project and provide recommendations and skills to deliver a complete application from start to finish.&lt;/p&gt;
+|accountid=7203008|creationdate=2016-07-13 16:40:18.057|displayname=blah blah blah|downvotes=0|id=335042|lastaccessdate=2021-01-11 03:22:22.347|location=|reputation=1|upvotes=0|views=0|

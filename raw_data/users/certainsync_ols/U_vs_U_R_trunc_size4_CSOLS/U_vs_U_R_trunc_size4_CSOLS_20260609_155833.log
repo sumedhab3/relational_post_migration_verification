@@ -1,0 +1,80 @@
+Dataset: U_vs_U_R_trunc_size4 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22581.8 ms
+  Heap growth   : 8354814432 B
+  RSS growth    : 7930314752 B
+
+=== VERIFIER COST ===
+  CPU time      : 30291.2 ms
+  Heap growth   : 6206718352 B
+  RSS growth    : 6159626240 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1781238395 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1276237 B
+    Round 2: src→ver 46357131 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 319058
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (319058)
+    aboutme=&lt;p&gt;I like &lt;strong&gt;coding&lt;/strong&gt;! &lt;strong&gt;:]&lt;/strong&gt;&lt;/p&gt;
+|accountid=18980757|creationdate=2022-01-23 13:11:26.847|displayname=zew|downvotes=0|id=1135103|lastaccessdate=2022-07-03 15:18:54.45|location=România|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=3406873|creationdate=2013-10-08 08:20:43.773|displayname=Ale|downvotes=0|id=236228|lastaccessdate=2013-10-08 08:20:43.773|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm a &lt;code&gt;Software Engineer(python/django)&lt;/code&gt; And my best skills are &lt;code&gt;Python, Django, HTML5, CSS3, Reactjs, Django-Rest-Framework, Docker&lt;/code&gt;.&lt;/p&gt;
+|accountid=23797361|creationdate=2022-11-03 05:14:26.137|displayname=Man|downvotes=0|id=1279543|lastaccessdate=2022-12-07 09:22:23.817|location=India|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;I am a BCA last years Student.&lt;/p&gt;
+|accountid=16991723|creationdate=2019-11-05 10:35:16.22|displayname=Sha|downvotes=0|id=644252|lastaccessdate=2025-07-15 05:13:57.083|location=Varanasi, Uttar Pradesh, India|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;Tony Stark&lt;/strong&gt;: My armor was never a distraction or a hobby, it was a cocoon, and now I’m a changed man. You can take away my house, all my tricks and toys, but one thing you can’t take away – &lt;strong&gt;I am Iron Man&lt;/strong&gt;.&lt;/p&gt;
+|accountid=1405483|creationdate=2015-12-11 11:45:21.453|displayname=Gnt|downvotes=0|id=311144|lastaccessdate=2020-08-12 15:00:56.26|location=Hamburg, Germany|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2107752|creationdate=2023-11-14 20:22:37.853|displayname=ale|downvotes=0|id=1434308|lastaccessdate=2023-11-14 20:22:37.853|location=Israel|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I Talk about actual concerns from SRA Survivors and what they dont talk about and share.
+Thanks for watching the video, if you really enjoyed it then hit the LIKE button, COMMENT your suggestions, SHARE it with your friends &amp;amp; don't forget to SUBSCRIBE the channel, Thanks!
+&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=09feo7czKbs&amp;amp;t=366s" rel="nofollow noreferrer"&gt;SRA Survivors&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+|accountid=30298571|creationdate=2024-01-09 15:10:17.937|displayname=Max|downvotes=0|id=1455255|lastaccessdate=2024-01-09 15:56:30.28|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Worked as an Aerospace Engineer for 43 years. Technical Fellow, The Boeing Co., Ret.
+Used applied math extensively. Math is my hobby but I am not a true Mathematician.&lt;/p&gt;
+|accountid=4994948|creationdate=2022-01-18 03:21:44.663|displayname=Joh|downvotes=0|id=1132404|lastaccessdate=2026-03-18 02:58:13.27|location=Madison AL|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17265845|creationdate=2019-12-09 02:26:34.39|displayname=lai|downvotes=0|id=664984|lastaccessdate=2019-12-09 03:29:06.297|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=5197296|creationdate=2020-06-18 08:37:06.283|displayname=Bhu|downvotes=0|id=795769|lastaccessdate=2021-06-08 05:46:06.25|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=3746803|creationdate=2018-10-29 05:39:53.02|displayname=Ras|downvotes=0|id=406844|lastaccessdate=2018-10-29 05:39:53.02|location=Bhubaneswar, India|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;If you're looking for natural Rhino Gold Gel Germany male enhancement capsules that paintings as an opportunity to a prescription drug such as Viagra®, Cialis®, or Levitra®, make sure to check out the various natural male enhancement products and drugs on the market. No Rhino Gold Gel Preis remember what Erectile Dysfunction or Male Impotence treatment you pick, prescribed drugs or a herbal male enhancement product, constantly take into account to review the components and dosages carefully. Buy here: &lt;a href="http://flekosteelbalzam.com/de/rhino-gold-gel-germany/" rel="nofollow noreferrer"&gt;http://flekosteelbalzam.com/de/rhino-gold-gel-germany/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.facebook.com/rhinogoldgel2020/" rel="nofollow noreferrer"&gt;https://www.facebook.com/rhinogoldgel2020/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.247adverts.com/for-sale/health-beauty/rhino-gold-gel-germany_i212111" rel="nofollow noreferrer"&gt;http://www.247adverts.com/for-sale/health-beauty/rhino-gold-gel-germany_i212111&lt;/a&gt;
+&lt;a href="http://ning.spruz.com/pt/Rhino-Gold-Gel-Germany-10.30.2020/discussion.htm" rel="nofollow noreferrer"&gt;http://ning.spruz.com/pt/Rhino-Gold-Gel-Germany-10.30.2020/discussion.htm&lt;/a&gt;&lt;/p&gt;
+|accountid=19865215|creationdate=2020-10-31 04:50:55.697|displayname=hur|downvotes=0|id=878087|lastaccessdate=2020-10-31 04:50:55.697|location=Germany|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=27026824|creationdate=2022-11-23 16:39:30.023|displayname=use|downvotes=0|id=1290267|lastaccessdate=2023-10-13 15:51:23.02|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;**&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;Blockquote&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;The format is called
+QOMX_COLOR_FormatYUV420PackedSemiPlanar64x32Tile2m8ka &amp;gt; Blockquote&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr /&gt;
+&lt;p&gt;**&lt;/p&gt;
+|accountid=22853378|creationdate=2021-09-25 03:49:05.6|displayname=Jos|downvotes=0|id=1075294|lastaccessdate=2021-09-25 04:31:53.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Engineer for Conoptica AS, programming image recognition/sensor control software for the machine tool industry in C++.&lt;/p&gt;
+|accountid=31528|creationdate=2012-01-30 13:49:50.207|displayname=dar|downvotes=0|id=177858|lastaccessdate=2024-08-31 11:23:44.457|location=Trondheim, Norway|reputation=141|upvotes=13|views=7|
+    aboutme=|accountid=15779470|creationdate=2019-04-23 04:32:28.273|displayname=Sow|downvotes=0|id=519587|lastaccessdate=2021-05-18 12:53:32.143|location=Osaka, Préfecture d'Osaka, Japon|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6518502|creationdate=2016-10-24 09:11:33.293|displayname=TC.|downvotes=0|id=342756|lastaccessdate=2016-10-24 09:11:33.293|location=|reputation=1|upvotes=0|views=3|
+    aboutme=&lt;p&gt;novice tester&lt;/p&gt;
+|accountid=3593760|creationdate=2026-01-11 03:12:19.44|displayname=psy|downvotes=0|id=1861815|lastaccessdate=2026-01-11 03:12:19.44|location=Taganrog, Russia|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Node.JS Backend Developer.&lt;/p&gt;
+|accountid=17092587|creationdate=2021-05-29 11:09:26.417|displayname=Den|downvotes=0|id=1007845|lastaccessdate=2022-02-11 19:40:07.09|location=Ukraine|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=28558101|creationdate=2023-06-27 21:14:51.993|displayname=Dar|downvotes=0|id=1383013|lastaccessdate=2023-08-07 03:08:18.183|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6487865|creationdate=2019-03-23 15:35:30.883|displayname=Moh|downvotes=0|id=499910|lastaccessdate=2019-03-23 15:35:30.883|location=Mumbai, Maharashtra, India|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,66 @@
+Dataset: U_vs_U_R_duprows_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17575.5 ms
+  Heap growth   : 1401088 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 17473.7 ms
+  Heap growth   : 258384 B
+  RSS growth    : 393216 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 209608 B
+  Per-round breakdown:
+    Round 0: src→ver 209608 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 148
+  False negatives : 15
+  False positives : 15
+  Negative predictive value       : 90.8%
+  Specificity          : 90.8%
+
+  Differing rows (163)
+    aboutme=|accountid=18677581|creationdate=2020-06-24 00:59:36.013|displayname=bannas12|downvotes=0|id=799619|lastaccessdate=2020-06-24 00:59:36.013|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15345142|creationdate=2019-02-16 09:23:37.51|displayname=aryhyorris|downvotes=0|id=477104|lastaccessdate=2019-02-16 09:23:37.51|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43208170|creationdate=2025-08-03 10:59:19.83|displayname=Matias Scribe|downvotes=0|id=1791354|lastaccessdate=2025-08-03 10:59:19.83|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://actuallyhc.com/" rel="nofollow noreferrer"&gt;Actually, Health Chat&lt;/a&gt; developed a free online platform for patients, caregivers, and health care staff  where they can discuss health-related stories and information based on personal experiences. All information is remain strictly confidential between members. We do not share the information with any other groups.&lt;/p&gt;
+|accountid=23148666|creationdate=2021-10-26 12:03:44.96|displayname=Christina William|downvo
+    aboutme=|accountid=1355118|creationdate=2014-02-27 15:16:44.183|displayname=Jawad ZOULGAMI|downvotes=0|id=253820|lastaccessdate=2014-02-27 15:16:44.183|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17350885|creationdate=2019-12-20 07:21:01.703|displayname=Branko Vrhovac|downvotes=0|id=672138|lastaccessdate=2019-12-20 07:21:01.703|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25784969|creationdate=2022-07-11 21:29:26|displayname=Pike Eddie|downvotes=0|id=1223149|lastaccessdate=2022-07-11 21:29:26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30003978|creationdate=2024-04-25 20:09:08.47|displayname=MRKH|downvotes=0|id=1502907|lastaccessdate=2024-04-25 20:09:08.47|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=20549829|creationdate=2021-01-26 09:08:38.22|displayname=Chris Lim|downvotes=0|id=929584|lastaccessdate=2021-01-26 09:08:38.22|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34922806|creationdate=2026-01-10 21:20:21.56|displayname=Mike Tester|downvotes=0|id=1861746|lastaccessdate=2026-01-10 21:20:21.56|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;At DFW Property Remedies, LLC, we are genuine cash buyers and don’t charge hidden fees. Our fast cash home buyer near me can help you solve your house problem, so you can sell your house quickly for cash with a SIMPLE 4-step process. Our cash home buyers Fort Worth focus on giving exceptional realty solutions by making your house sale as positive and hassle-free as we can! If you are wondering “how to sell my house fast Arlington” &amp;amp; Wish to sell fast by FSBO? For far better di
+    aboutme=|accountid=25328461|creationdate=2022-05-18 21:43:34.62|displayname=nameisnoname|downvotes=0|id=1196437|lastaccessdate=2022-05-18 21:43:34.62|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29772303|creationdate=2023-10-28 06:19:50.463|displayname=Jesse Elias|downvotes=0|id=1427717|lastaccessdate=2023-10-28 19:09:46.687|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41575542|creationdate=2025-04-23 17:27:57.38|displayname=hasan ali|downvotes=0|id=1737977|lastaccessdate=2025-04-23 17:27:57.38|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Phone No:
++61 2 9186 3700
+Hour:
+24/7
+Services:
+Electrician,
+Electrical outlet &amp;amp; switch installation,
+Electrical outlet &amp;amp; switch relocation,
+Electrical outlet &amp;amp; switch repair,
+Light fixture installation,
+Outdoor lighting installation,
+Electrical fixture installation,
+Electrical fuse changing,
+Electrical inspections,
+Electrical panel repair,
+Electrical panel replacement or upgrading,
+Electrical parts assembly,
+Electrical power restoration,
+Electrical wiring installatio
+    aboutme=|accountid=14797291|creationdate=2018-11-21 15:14:51.473|displayname=Real คุณชาย|downvotes=0|id=420997|lastaccessdate=2018-11-21 15:14:51.473|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14846331|creationdate=2018-12-24 23:27:38.293|displayname=kushal karki|downvotes=0|id=444470|lastaccessdate=2018-12-24 23:27:38.293|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16912164|creationdate=2020-01-13 10:54:54.883|displayname=Gaurav Chavan|downvotes=0|id=684801|lastaccessdate=2020-01-14 09:54:16.037|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=7229118|creationdate=2017-05-18 09:27:11.703|displayname=Mathy Vermeiren|downvotes=0|id=359217|lastaccessdate=2017-05-18 09:27:11.703|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=36132996|creationdate=2024-10-02 02:55:07.023|displayname=Kawika Mahi|downvotes=0|id=1607164|lastaccessdate=2024-10-02 02:55:07.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34502318|creationdate=2024-08-01 17:12:15.023|displayname=Biruk Tesfa|downvotes=0|id=1564573|lastaccessdate=2024-08-01 17:12:15.023|location=|reputation=1|upvotes=0|views=0|

@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC_R_wrongval_size4 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 10228.4 ms
+  Heap growth   : 699417856 B
+  RSS growth    : 680296448 B
+
+=== VERIFIER COST ===
+  CPU time      : 9879.4 ms
+  Heap growth   : 680678976 B
+  RSS growth    : 675831808 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 56263824 B
+  Per-round breakdown:
+    Round 0: src→ver 4648100 B, ver→src 464812 B
+    Round 1: src→ver 51150912 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

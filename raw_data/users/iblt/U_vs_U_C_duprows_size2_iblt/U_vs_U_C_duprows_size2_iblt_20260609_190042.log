@@ -1,0 +1,68 @@
+Dataset: U_vs_U_C_duprows_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 18837 ms
+  Heap growth   : 42901808 B
+  RSS growth    : 26185728 B
+
+=== VERIFIER COST ===
+  CPU time      : 18811.3 ms
+  Heap growth   : 27071488 B
+  RSS growth    : 90832896 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 20960008 B
+  Per-round breakdown:
+    Round 0: src→ver 20960008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 13817
+  False negatives : 2579
+  False positives : 2579
+  Negative predictive value       : 84.3%
+  Specificity          : 84.3%
+
+  Differing rows (16396)
+    aboutme=|accountid=7192|creationdate=2010-03-28 10:11:01.797|displayname=tlgm2|downvotes=0|id=145325|lastaccessdate=2021-02-08 06:31:40.657|location=United Arab Emirates|reputation=101|upvotes=3|views=7|
+    aboutme=LOL|accountid=44695|creationdate=2010-10-01 20:08:50.77|displayname=Billy Hamlin|downvotes=0|id=151920|lastaccessdate=2019-01-30 19:50:37.78|location=South Carolina|reputation=1|upvotes=0|views=29|
+    aboutme=|accountid=20017|creationdate=2009-09-10 09:51:36.017|displayname=ewalshe|downvotes=0|id=135653|lastaccessdate=2025-01-08 13:56:49.09|location=Ireland|reputation=337|upvotes=0|views=39|
+    aboutme=&lt;p&gt;Passionate programmer&lt;/p&gt;
+|accountid=17535|creationdate=2009-09-17 11:30:41.893|displayname=JuanDeLosMuertos|downvotes=0|id=136016|lastaccessdate=2025-12-15 16:56:20.423|location=|reputation=101|upvotes=0|views=46|
+    aboutme=I'm primarily a C# and Java developer. I also know Objective-C and have done some work with the iPhone SDK. I know some PHP, ASP.net, C++, and dabbled in some other languages.|accountid=7818|creationdate=2010-03-22 18:47:26.383|displayname=Joel|downvotes=0|id=145066|lastaccessdate=2011-12-19 20:11:48.68|location=Utah|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;I am an Engineering Manager at Stack Overflow. My Developer Story is &lt;a href="//careers.stackoverflow.com/mwsherman"&gt;here&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;My personal blog is &lt;a href="http://clipperhouse.com" rel="nofollow noreferrer"&gt;clipperhouse.com&lt;/a&gt;. I tweet pithily &lt;a href="//twitter.com/clipperhouse" rel="nofollow noreferrer"&gt;@clipperhouse&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;I made a &lt;a href="http://alikewise.com" rel="nofollow noreferrer"&gt;dating site&lt;/a&gt
+    aboutme=I'm a web developer primarily focusing on PHP, MySQL, HTML, CSS and a bit of Flash too - However I have some experience in Python and C++ too.&#x0d;
+&lt;br&gt;&lt;br&gt;&#x0d;
+Always there to try out new things!|accountid=91780|creationdate=2010-02-19 18:51:47.79|displayname=lamas|downvotes=0|id=143604|lastaccessdate=2010-05-15 09:45:13.037|location=|reputation=101|upvotes=20|views=0|
+    aboutme=&lt;p&gt;Technical Director @ WarnerBros, Discovery&lt;/p&gt;
+|accountid=199650|creationdate=2009-06-27 00:00:00|displayname=Joseph|downvotes=2|id=69979|lastaccessdate=2019-10-17 15:42:29.54|location=Loganville, GA, USA|reputation=350|upvotes=32|views=159|
+    aboutme=|accountid=56470|creationdate=2010-01-31 12:36:19.63|displayname=fatNjazzy|downvotes=0|id=142615|lastaccessdate=2021-01-19 06:30:08.817|location=|reputation=227|upvotes=0|views=25|
+    aboutme= |accountid=122|creationdate=2010-02-03 16:51:24.23|displayname=ESV|downvotes=0|id=142780|lastaccessdate=2025-05-22 15:05:30.47|location= |reputation=101|upvotes=9|views=0|
+    aboutme=|accountid=132190|creationdate=2010-07-09 22:19:10.77|displayname=Phil Lamb|downvotes=0|id=148675|lastaccessdate=2011-11-29 19:48:13.07|location=Portland, OR|reputation=101|upvotes=7|views=2|
+    aboutme=|accountid=59707|creationdate=2009-11-03 15:32:14.22|displayname=enguerran|downvotes=0|id=138301|lastaccessdate=2018-04-14 20:01:38.543|location=|reputation=101|upvotes=1|views=4|
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Head of R&amp;amp;D at &lt;a href="https://baxenergy.com" rel="nofollow noreferrer"&gt;Bax Energy&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Stack Overflow Contributor since 2008&lt;/li&gt;
+&lt;li&gt;Skeptics mod since 2011&lt;/li&gt;
+&lt;li&gt;Core dev since March 2013&lt;/li&gt;
+&lt;li&gt;Stack Overflow alumnus since February 2017&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You can find me on&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://sklivvz.com" rel="nofollow noreferrer"&gt;Personal site&lt;/a
+    aboutme=&lt;p&gt;I develop for the Cloud mostly using Microsoft .net stack.&lt;/p&gt;
+|accountid=27436|creationdate=2009-06-27 00:00:00|displayname=Sruly|downvotes=0|id=72453|lastaccessdate=2018-06-03 15:08:12.19|location=Israel|reputation=101|upvotes=3|views=15|
+    aboutme=Ruby Soho|accountid=1051|creationdate=2009-07-24 20:47:20.127|displayname=go minimal|downvotes=0|id=132252|lastaccessdate=2020-10-20 21:27:04.507|location=New York, NY|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;p&gt;Software developer for 13+ years primarily on full-stack web projects. Self-published 2 mobile games using Unity3d. Well-versed in a variety of technologies and languages but working primarily in C# and TypeScript. BA in Comp Sci from Harding University.&lt;/p&gt;
+|accountid=35700|creationdate=2010-01-08 09:04:59.517|displayname=McAden|downvotes=0|id=141527|lastaccessdate=2024-04-22 17:26:57.227|location=Sherwood, AR, USA|reputation=101|upvotes=2|views=0|
+    aboutme=&lt;p&gt;Core developer of mbed TLS (formerly PolarSSL) at ARM.&lt;/p&gt;
+|accountid=479239|creationdate=2010-11-01 17:13:19.923|displayname=mpg|downvotes=0|id=153016|lastaccessdate=2010-11-11 02:49:54.12|location=Paris, France|reputation=101|upvotes=2|views=64|
+    aboutme=&lt;p&gt;&lt;a href="http://www.widescreenhdwallpapers.com/wp-content/uploads/2012/09/abstract-3d-vector-hd-wallpaper-1024x576.jpg" rel="nofollow noreferrer"&gt;http://www.widescreenhdwallpapers.com/wp-content/uploads/2012/09/abstract-3d-vector-hd-wallpaper-1024x576.jpg&lt;/a&gt;&lt;/p&gt;
+|accountid=153306|creationdate=2010-06-16 17:00:33.83|displayname=Pratik|downvotes=0|id=147978|lastaccessdate=2015-10-07 05:03:52.413|location=Mumbai, Maharashtra, India|reputation=101|upvotes=2|views=3|
+    aboutme=Internet Evangelist and Critic|accountid=18527|creationdate=2009-06-27 00:00:00|displayname=Maciej Łebkowski|downvotes=0|id=42522|lastaccessdate=2025-02-07 12:50:10.057|location=Warsaw, Poland|reputation=101|upvotes=2|views=9|
+    aboutme=Software developer based in Sioux Falls, South Dakota but of Ugandan extraction. Interests include photography, chess, literature, and sports.|accountid=53|creationdate=2009-09-02 04:13:01.833|displayname=David in Dakota|downvotes=0|id=135235|lastaccessdate=2024-02-21 18:34:20.393|location=United States|reputation=101|upvotes=4|views=6|

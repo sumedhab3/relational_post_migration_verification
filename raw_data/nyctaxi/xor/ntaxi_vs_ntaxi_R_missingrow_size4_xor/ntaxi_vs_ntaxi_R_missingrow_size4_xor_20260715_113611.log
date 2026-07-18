@@ -1,0 +1,27 @@
+Dataset: ntaxi_vs_ntaxi_R_missingrow_size4 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 126257 ms
+  Heap growth   : 9961699776 B
+  RSS growth    : 9360654336 B
+
+=== VERIFIER COST ===
+  CPU time      : 113461 ms
+  Heap growth   : 8200128800 B
+  RSS growth    : 8002924544 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 616675741 B
+  Per-round breakdown:
+    Round 0: src→ver 15681306 B, ver→src 14113182 B
+    Round 1: src→ver 586881253 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

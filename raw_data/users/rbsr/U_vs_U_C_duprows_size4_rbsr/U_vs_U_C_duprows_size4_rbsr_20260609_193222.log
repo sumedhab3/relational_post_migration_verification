@@ -1,0 +1,26 @@
+Dataset: U_vs_U_C_duprows_size4 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 13762 ms
+  Heap growth   : 790614896 B
+  RSS growth    : 780161024 B
+
+=== VERIFIER COST ===
+  CPU time      : 14995.6 ms
+  Heap growth   : 789859392 B
+  RSS growth    : 860332032 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 37 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 163962
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

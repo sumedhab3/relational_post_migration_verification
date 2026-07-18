@@ -1,0 +1,70 @@
+Dataset: U_vs_U_C_trunc_size2 [RIBLT chunkSize=10000 maxSymbols=600000]
+
+=== SOURCE COST ===
+  CPU time      : 14990.4 ms
+  Heap growth   : 759563920 B
+  RSS growth    : 736542720 B
+
+=== VERIFIER COST ===
+  CPU time      : 15196.6 ms
+  Heap growth   : 757887360 B
+  RSS growth    : 731967488 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 7270897 B
+  Per-round breakdown:
+    Round 0: src→ver 240005 B, ver→src 1 B
+    Round 1: src→ver 240005 B, ver→src 1 B
+    Round 2: src→ver 240005 B, ver→src 1 B
+    Round 3: src→ver 240005 B, ver→src 1 B
+    Round 4: src→ver 240005 B, ver→src 124669 B
+    Round 5: src→ver 5946199 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31166
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31166)
+    aboutme=|accountid=94260|creationdate=2010-01-25 23:06:27.023|displayname=Fut|downvotes=0|id=142371|lastaccessdate=2016-04-05 18:09:30.017|location=|reputation=101|upvotes=1|views=7|
+    aboutme=&lt;p&gt;I'm building &lt;a href="https://healthchecks.io" rel="nofollow noreferrer"&gt;healthchecks.io&lt;/a&gt;, a tool for monitoring the execution of cron jobs and scheduled tasks.&lt;/p&gt;
+|accountid=3964|creationdate=2009-11-10 22:59:16.607|displayname=Pēt|downvotes=0|id=138766|lastaccessdate=2024-12-09 13:05:57.943|location=Valmiera, Latvia|reputation=101|upvotes=2|views=2|
+    aboutme=&lt;p&gt;Married, father of two, I am building software for more than 25 years&lt;/p&gt;
+&lt;p&gt;I am currently Senior Software Engineer for iron and steel industry. I like to help people who actually ask for help to get things done.&lt;/p&gt;
+&lt;p&gt;Have a look to &lt;a href="https://gist.github.com/Larry57" rel="nofollow noreferrer"&gt;my snippets&lt;/a&gt; and pick up anything you want.&lt;/p&gt;
+|accountid=12438|creationdate=2010-08-31 07:41:53.5|displayname=Lar|downvotes=0|id=150597|lastaccessdate=2025-11-18 14:09:30.487|location=|reputation=211|upvotes=17|views=71|
+    aboutme=Erlang zealot, Python adept, Emacs lover, console warrior.|accountid=24521|creationdate=2009-08-18 13:01:07.353|displayname=gle|downvotes=0|id=134004|lastaccessdate=2011-12-19 15:33:25.1|location=Warsaw, Poland|reputation=101|upvotes=0|views=3|
+    aboutme=&lt;p&gt;Performance-minded web-focused engineer @Automattic.&lt;/p&gt;
+|accountid=68409|creationdate=2010-10-21 19:53:53.213|displayname=Sér|downvotes=0|id=152582|lastaccessdate=2012-03-02 15:14:45.283|location=Lisbon, Portugal|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;My website is &lt;a href="http://benrowe.info" rel="nofollow"&gt;benrowe.info&lt;/a&gt;&lt;/p&gt;
+|accountid=42372|creationdate=2010-03-10 05:50:43.353|displayname=Ben|downvotes=0|id=144421|lastaccessdate=2018-01-17 20:11:35.293|location=Sydney, Australia|reputation=101|upvotes=5|views=56|
+    aboutme=|accountid=489078|creationdate=2010-10-17 21:22:54.407|displayname=use|downvotes=0|id=152442|lastaccessdate=2022-10-24 17:24:09.253|location=|reputation=1|upvotes=0|views=47|
+    aboutme=I am a software developer in Denver.  I am a database geek, work with dot Net winforms apps, PHP and more.  Mostly, however, I can be found chasing a Frisbee, either on the treadmill or playing Ultimate!|accountid=16150|creationdate=2009-06-27 00:00:00|displayname=Ste|downvotes=0|id=34889|lastaccessdate=2011-03-10 19:53:37.783|location=Denver, CO|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;&lt;img src="https://i.sstatic.net/1DgCl.png" alt="my hero" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://gist.github.com/NickHeiner/a0c4116565a310eb9d2c" rel="nofollow noreferrer"&gt;Talks I've Done&lt;/a&gt;&lt;/p&gt;
+|accountid=49568|creationdate=2010-01-27 02:36:38.73|displayname=Nic|downvotes=0|id=142436|lastaccessdate=2025-09-17 01:20:03.093|location=Arlington, VA|reputation=101|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I'm me.&lt;/p&gt;
+|accountid=156953|creationdate=2010-11-08 12:12:43.88|displayname=Jos|downvotes=0|id=153240|lastaccessdate=2010-11-24 12:29:26.683|location=You, Burkina Faso|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=141090|creationdate=2010-09-17 08:22:47.383|displayname=Mad|downvotes=1835|id=151385|lastaccessdate=2026-04-20 19:59:55.357|location=|reputation=200860|upvotes=2438|views=7714|
+    aboutme=|accountid=202515|creationdate=2010-09-16 14:32:23.59|displayname=RFo|downvotes=0|id=151349|lastaccessdate=2014-02-10 09:58:38.533|location=Århus, Denmark|reputation=1|upvotes=0|views=37|
+    aboutme=|accountid=230887|creationdate=2010-11-22 13:55:09.673|displayname=use|downvotes=0|id=153715|lastaccessdate=2010-11-22 13:55:09.673|location=|reputation=1|upvotes=0|views=16|
+    aboutme=&lt;p&gt;I'm a Delphi developer mainly, with 12+ years of experience, having done things ranging from ActiveX controls, maintaing and evolving systems to  creating an (private) web service acting as business layer in Delphi.net.&lt;/p&gt;
+
+&lt;p&gt;I have some experience with C#/Vb.net too.&lt;/p&gt;
+|accountid=6181|creationdate=2009-12-19 17:35:22.19|displayname=Fab|downvotes=0|id=140673|lastaccessdate=2023-08-18 21:17:51.803|location=Rio de Janeiro, Brazil|reputation=111|upvotes=10|views=45|
+    aboutme=|accountid=157473|creationdate=2010-05-18 08:50:52.41|displayname=Bre|downvotes=0|id=147187|lastaccessdate=2010-05-18 08:50:52.41|location=|reputation=1|upvotes=0|views=13|
+    aboutme=&lt;p&gt;&lt;em&gt;Software developer and consultant, specialising in .NET data, web and cross-platform solutions. Into clean code, usability, design and typography. Curious. Not a coffee drinker.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The passion for creating useful applications for people and continuous improvement in coding has kept me in the software development business for over 20 years and counting. I started with Basic, Pascal and C++, however for the past 15 years my focus has been on C# and .NET technologies on several platforms, together with databases, JavaScript and PHP. This includes customer projects for data processing and analysis in sectors like power supply, finance, medical and manufacturing, as well as my own product ideas that I draw from everyday work. I also enjoy contributing to open source projects.&lt;/p&gt;
+&lt;p&gt;In my leisure time I also like travelling and photographing the beauty of our world. Read more about me on my website.&lt;/p&gt;
+|accountid=48358|creationdate=2010-03-03 13:09:55.18|displayname=ygo|downvotes=0|id=144124|lastaccessdate=2024-07-14 13:51:00.737|location=Erlangen, Germany|reputation=265|upvotes=2|views=101|
+    aboutme=|accountid=93423|creationdate=2010-10-29 07:40:28.72|displayname=Mon|downvotes=0|id=152903|lastaccessdate=2015-08-05 01:09:37.84|location=Tokyo, Japan|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Engineer / Professional Game Developer.&lt;/p&gt;
+|accountid=171271|creationdate=2010-08-12 17:02:10.597|displayname=Sim|downvotes=0|id=150006|lastaccessdate=2016-01-09 10:23:24.563|location=Sweden|reputation=101|upvotes=0|views=40|
+    aboutme=&lt;p&gt;Geek with a heart of gold.&lt;/p&gt;
+|accountid=14015|creationdate=2009-07-03 17:12:22.117|displayname=kdm|downvotes=0|id=130306|lastaccessdate=2014-10-10 21:57:51.51|location=British Columbia, Canada|reputation=151|upvotes=3|views=59|
+    aboutme=|accountid=8763|creationdate=2009-10-08 16:57:07.31|displayname=Luc|downvotes=2|id=136977|lastaccessdate=2024-11-25 14:59:37.08|location=France|reputation=129|upvotes=26|views=114|
+    aboutme=&lt;p&gt;I'm only doing this to get the autobiographer badge :P&lt;/p&gt;
+|accountid=39106|creationdate=2009-07-03 00:57:57.23|displayname=Sea|downvotes=0|id=130283|lastaccessdate=2013-12-03 00:19:22.217|location=Canada|reputation=330|upvotes=3|views=97|

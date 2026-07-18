@@ -1,0 +1,445 @@
+Dataset: U_vs_U_R_pairduprows_size4 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 13887.6 ms
+  Heap growth   : 1376242240 B
+  RSS growth    : 1316249600 B
+
+=== VERIFIER COST ===
+  CPU time      : 16970.9 ms
+  Heap growth   : 1068687744 B
+  RSS growth    : 2122944512 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 509272155 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 7870180 B
+    Round 1: src→ver 484624751 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 311522
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (327924)
+    aboutme=
+
+
+
+
+
+
+
+
+let graph = {};   // full graph
+let nodes = new vis.DataSet();
+let edges = new vis.DataSet();
+
+fetch("lineage_graph.json")
+.then(r =&gt; r.json())
+.then(data =&gt; {
+
+    graph.nodes = data.nodes;
+    graph.edges = data.edges;
+
+    // starting node
+    let start = data.nodes[0];
+
+    nodes.add({id:start,label:start});
+});
+
+let container = document.getElementById("network");
+
+let network = new vis.Network(
+    container,
+    {nodes:nodes, edges:edges},
+    {physics:false}
+);
+
+// expand neighbors on click
+network.on("click", function(params){
+
+    if(params.nodes.length===0) return;
+
+    let node = params.nodes[0];
+
+    graph.edges.forEach(e =&gt; {
+
+        if(e[0]===node){
+
+            if(!nodes.get(e[1])){
+                nodes.add({id:e[1],label:e[1]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+        if(e[1]===node){
+
+            if(!nodes.get(e[0])){
+                nodes.add({id:e[0],label:e[0]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+    });
+
+});
+
+
+
+
+|accountid=20408054|creationdate=2025-09-12 06:00:02.633|displayname=Brij Bhushan Maurya|downvotes=0|id=1808808|lastaccessdate=2025-12-12 11:53:13.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+
+
+
+
+
+
+let graph = {};   // full graph
+let nodes = new vis.DataSet();
+let edges = new vis.DataSet();
+
+fetch("lineage_graph.json")
+.then(r =&gt; r.json())
+.then(data =&gt; {
+
+    graph.nodes = data.nodes;
+    graph.edges = data.edges;
+
+    // starting node
+    let start = data.nodes[0];
+
+    nodes.add({id:start,label:start});
+});
+
+let container = document.getElementById("network");
+
+let network = new vis.Network(
+    container,
+    {nodes:nodes, edges:edges},
+    {physics:false}
+);
+
+// expand neighbors on click
+network.on("click", function(params){
+
+    if(params.nodes.length===0) return;
+
+    let node = params.nodes[0];
+
+    graph.edges.forEach(e =&gt; {
+
+        if(e[0]===node){
+
+            if(!nodes.get(e[1])){
+                nodes.add({id:e[1],label:e[1]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+        if(e[1]===node){
+
+            if(!nodes.get(e[0])){
+                nodes.add({id:e[0],label:e[0]});
+            }
+
+            edges.add({from:e[0],to:e[1]});
+        }
+
+    });
+
+});
+
+
+
+
+|accountid=20408054|creationdate=2025-09-12 06:00:02.633|displayname=Brij Bhushan Maurya|downvotes=0|id=1808808|lastaccessdate=2025-12-12 11:53:13.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+
+  
+  
+  REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+  
+
+
+  
+    REAL CHANGE OF SOCIETY ORGANISATION (RCSO)
+    প্রকৃত সমাজ পরিবর্তনের একটি উদ্যোগ&lt;/p&gt;
+  
+  
+    আমাদের সম্পর্কে
+    &lt;p&gt;RCSO একটি সমাজসেবা সংস্থা, যার লক্ষ্য হলো সমাজের অসহায়, দরিদ্র জনগোষ্ঠীর পাশে দাঁড়ানো। আমরা দরিদ্র ছাত্র-ছাত্রীদের শিক্ষা সহায়তা, ত্রাণ বিতরণ এবং মানবিক কাজে অংশ নিয়ে একটি ন্যায়ভিত্তিক সমাজ গড়ার জন্য কাজ করছি।&lt;/p&gt;
+  
+  
+    কার্যক্রম
+    
+      &lt;li&gt;দরিদ্র ছাত্রছাত্রীদের শিক্ষা উপকরণ ও সহায়তা প্রদান&lt;/li&gt;
+      &lt;li&gt;ত্রাণ বিতরণ কার্যক্রম&lt;/li&gt;
+      &lt;li&gt;খাদ্য ও বস্ত্র বিতরণ&lt;/li&gt;
+      &lt;li&gt;মানবিক সচেতনতামূলক প্রোগ্রাম&lt;/li&gt;
+    
+  
+  
+    যোগাযোগ
+    &lt;p&gt;আমাদের সাথে যোগাযোগ করুন:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;ফোন: ০১XXXXXXXXX&lt;/li&gt;
+      &lt;li&gt;ইমেইল: rcso@example.com&lt;/li&gt;
+      &lt;li&gt;ফেসবুক: facebook.com/rcso&lt;/li&gt;
+    &lt;/ul&gt;
+  
+  
+    &lt;p&gt;&amp;copy; 2025 REAL CHANGE OF SOCIETY ORGANISATION (RCSO). সর্বস্বত্ব সংরক্ষিত।&lt;/p&gt;
+  
+
+
+|accountid=41855883|creationdate=2025-05-08 10:27:37.427|displayname=REAL CHANGE OF SOCIETY ORG|downvotes=0|id=1744946|lastaccessdate=2025-05-08 10:43:03.59|location=Kaliarcira,shantiram,sundorgonj, Gaibandha|reputation=1|upvotes=0|views=0|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;a href="https://stackexchange.com/users/flair/1224532.png?theme=dark" title="hjpotter92&amp;#39;s profile link"&gt;&lt;img src="https://stackexchange.com/users/flair/1224532.png?theme=dark" alt="Profile link" title="hjpotter92&amp;#39;s profile link"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;teh twitters be horrific!!! #SOreadytohelp&lt;/p&gt;
+|accountid=1224532|creationdate=2013-02-18 04:32:08.633|displayname=hjpotter92|downvotes=482|id=212576|lastaccessdate=2026-04-20 17:33:24.903|location=India|reputation=5585|upvotes=1399|views=686|
+    aboutme=
+
+&lt;blockquote&gt;
+  &lt;p&gt;You have your way. I have my way. As for the right way, the correct way, and the only way, it does not exist.&lt;br&gt;
+  -Nietzsche&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=297929|creationdate=2017-01-23 20:58:46.66|displayname=Dan|downvotes=2|id=349683|lastaccessdate=2025-02-14 13:02:48.317|location=|reputation=99|upvotes=3|views=1|
+    aboutme=
+
+&lt;h2&gt;Other Links&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Stack Exchange is now openly publishing the &lt;a href="http://meta.stackexchange.com/questions/177269/please-upload-dmca-takedowns-to-the-chilling-effects-clearinghouse"&gt;DMCA Notices&lt;/a&gt; they receive on &lt;a href="https://www.chillingeffects.org" rel="nofollow noreferrer"&gt;Chilling Effects&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://blog.stackoverflow.com/2010/01/stack-overflow-where-we-hate-fun/"&gt;We Hate Fun&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="http://www.w3fools.com/" rel="nofollow noreferrer"&gt;W3Fools - A W3Schools Intervention&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;XKCD&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="http://xkcd.com/1244/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/six_words.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1316/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/inexplicable.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://xkcd.com/1319/" rel="nofollow noreferrer"&gt;&lt;img src="https://imgs.xkcd.com/comics/automation.png" /&gt;&lt;/a&gt;&lt;/p&gt;
+|accountid=1953742|creationdate=2013-07-08 15:40:58.437|displayname=DanteTheEgregore|downvotes=15|id=227680|lastaccessdate=2023-06-02 14:33:41.787|location=Missouri, United States|reputation=1727|upvotes=227|views=198|
+    aboutme=
+
+&lt;p&gt;&lt;a href="https://www.gofundme.com/f/stop-stack-overflow-from-defaming-its-users" rel="nofollow noreferrer"&gt;&lt;img src="https://i.sstatic.net/zktfr.png?s=328&amp;amp;g=1" alt="Fund efforts to stop the harm to Monica Cellio" title="Additional funds appreciated"&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://stackexchange.com/users/1048581/michaelb958?tab=activity"&gt;&lt;img src="https://stackexchange.com/users/flair/1048581.png?theme=dark" alt="profile for michaelb958 on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="Look, I&amp;#39;m on Stack Exchange!"&gt;&lt;/a&gt;&lt;/p&gt;
+
+
+|accountid=1048581|creationdate=2013-05-22 04:54:18.823|displayname=michaelb958--GoFundMonica|downvotes=185|id=223030|lastaccessdate=2021-09-10 04:26:51.33|location=Melbourne, Australia|reputation=6885|upvotes=2325|views=987|
+    aboutme=
+
+&lt;p&gt;&lt;img src="https://stackexchange.com/users/flair/1245478.png"&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;A subject of Smokey and the many &lt;a href="https://chat.stackexchange.com/transcript/message/37029532#37029532"&gt;Blue Overloads&lt;/a&gt; from Charcoal HQ&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Consequently, I do a lot of spam flagging across SE. Current stats are &lt;strong&gt;5900 helpful&lt;/strong&gt; across the network. &lt;em&gt;November 2018&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Just because I was last seen a few hours ago, it doesn't mean I'm around. There are various bots using my account, and not just Smokey. I may even be a bot. We all might be!&lt;/p&gt;
+
+&lt;p&gt;If you're wondering how I got my badges, that's &lt;a href="https://meta.stackexchange.com/questions/296849"&gt;explained here&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Editing to test for Secret Hats!&lt;/p&gt;
+
+&lt;p&gt;PS: The edit worked ;)&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://i.sstatic.net/i7o1v.png" alt=""&gt;&lt;/p&gt;
+|accountid=1245478|creationdate=2012-12-03 20:27:54.027|displayname=CalvT|downvotes=4|id=203553|lastaccessdate=2026-03-02 18:49:51.21|location=Buenos Aires|reputation=515|upvotes=164|views=70|
+    aboutme=
+
+&lt;p&gt;&lt;strong&gt;&gt;&gt;&gt;English:&amp;lt;&amp;lt;&amp;lt;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;I am a student of Computer Engineering in Spain. I use Ubuntu and I like to support the world of free software.&lt;/p&gt;
+
+&lt;p&gt;Currently developing a project on an online role-playing game as RPG-based web interfaces and aspirations motor 3D based Blender.&lt;/p&gt;
+
+&lt;p&gt;The website of the project:&lt;/p&gt;
+
+&lt;p&gt;www.apogeus.es&lt;/p&gt;
+
+&lt;p&gt;Other projects:
+Tivion - A simple player for online TV streaming.&lt;/p&gt;
+
+&lt;p&gt;www.shakaran.net/blog/tivion&lt;/p&gt;
+
+&lt;p&gt;Quijost - A really cheap and professional hosting&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.quijost.com" rel="nofollow"&gt;www.quijost.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;&lt;strong&gt;&gt;&gt;&gt;Spanish&amp;lt;&amp;lt;&amp;lt;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Soy un estudiante de Ingeniería Informática en España. Utilizo Ubuntu y me gusta apoyar el mundo del software libre.&lt;/p&gt;
+
+&lt;p&gt;Actualmente desarrollo un proyecto sobre un juego de rol online como RPG basado en interfaces web y con aspiraciones de motor en 3D basado en Blender.&lt;/p&gt;
+
+&lt;p&gt;La pagina web del proyecto:&lt;/p&gt;
+
+&lt;p&gt;www.apogeus.es&lt;/p&gt;
+
+&lt;p&gt;Otros proyectos:
+Tivion - Un simple reproductor para canales de TV streaming.&lt;/p&gt;
+
+&lt;p&gt;www.shakaran.net/blog/tivion&lt;/p&gt;
+
+&lt;p&gt;Quijost - Un hospedaje realmente barato y profesional&lt;/p&gt;
+
+&lt;p&gt;www.quijost.com&lt;/p&gt;
+|accountid=153318|creationdate=2013-04-03 22:15:24.5|displayname=shakaran|downvotes=0|id=217991|lastaccessdate=2016-04-27 20:58:59.487|location=Spain|reputation=101|upvotes=2|views=0|
+    aboutme=
+
+&lt;p&gt;I am a recent college graduate. Though my degree is in political science, my interests lie mainly in technology and computing. As a result, I've spent a fair amount of time with several languages and have become rather profficient with several:&lt;/p&gt;
+
+&lt;p&gt;Advanced: &lt;a href="https://en.wikipedia.org/wiki/C_(programming_language)" rel="nofollow noreferrer"&gt;C&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Lua_(programming_language)" rel="nofollow noreferrer"&gt;Lua&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Java_(programming_language)" rel="nofollow noreferrer"&gt;Java&lt;/a&gt;&lt;br&gt;
+Intermediate: &lt;a href="https://en.wikipedia.org/wiki/Rust_(programming_language)" rel="nofollow noreferrer"&gt;Rust&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Unix_shell" rel="nofollow noreferrer"&gt;shell&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/PHP" rel="nofollow noreferrer"&gt;PHP&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Haskell_(programming_language)" rel="nofollow noreferrer"&gt;Haskell&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Python_(programming_language)" rel="nofollow noreferrer"&gt;Python&lt;/a&gt;&lt;br&gt;
+Basic: &lt;a href="https://en.wikipedia.org/wiki/Lisp_(programming_language)" rel="nofollow noreferrer"&gt;Lisp&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;I have also become quite proficient with several means of markup:&lt;/p&gt;
+
+&lt;p&gt;Advanced: &lt;a href="https://en.wikipedia.org/wiki/ReStructuredText" rel="nofollow noreferrer"&gt;ReST&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Markdown" rel="nofollow noreferrer"&gt;Markdown&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noreferrer"&gt;HTML&lt;/a&gt;/&lt;a href="https://en.wikipedia.org/wiki/Cascading_Style_Sheets" rel="nofollow noreferrer"&gt;CSS&lt;/a&gt;&lt;/p&gt;
+|accountid=1089932|creationdate=2014-06-25 23:50:13.237|displayname=HalosGhost|downvotes=0|id=262720|lastaccessdate=2016-12-07 16:05:08.917|location=Saint Paul, MN|reputation=101|upvotes=0|views=21|
+    aboutme=
+
+&lt;p&gt;I work -or have worked- with: &lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Go/Golang (weapon of choice ATM)&lt;/li&gt;
+&lt;li&gt;NoSQL: Couchbase, Cassandra&lt;/li&gt;
+&lt;li&gt;SQL: MySQL, PostgreSQL&lt;/li&gt;
+&lt;li&gt;PHP&lt;/li&gt;
+&lt;li&gt;C (ANSI C99)&lt;/li&gt;
+&lt;li&gt;Perl &amp;amp; Bash&lt;/li&gt;
+&lt;li&gt;current OS's: Linux (Slackware, Fedora)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;I don't like:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Java&lt;/li&gt;
+&lt;li&gt;Solutions that are needlessly complex&lt;/li&gt;
+&lt;li&gt;COBOL&lt;/li&gt;
+&lt;li&gt;Answers with Regular expressions to solve a problem that didn't require Regex's&lt;/li&gt;
+&lt;li&gt;Java&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Stuff I find to be true:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Java is the new COBOL&lt;/li&gt;
+&lt;li&gt;If your solution relies on more than 3 regular expressions at any given time, you're part of the problem. &lt;/li&gt;
+&lt;li&gt;&lt;em&gt;'Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.' — Brian Kernighan&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=1275459|creationdate=2012-06-06 15:36:57.207|displayname=Elias Van Ootegem|downvotes=0|id=187465|lastaccessdate=2025-06-05 14:36:29.62|location=London, United Kingdom|reputation=372|upvotes=6|views=73|
+    aboutme=
+
+&lt;p&gt;I work IT as a Developer, The following languages are the ones I use:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="/questions/tagged/android" class="post-tag" title="show questions tagged 'android'" rel="tag"&gt;&lt;img src="https://i.sstatic.net/tKsDb.png" height="16" width="18" alt="" class="sponsor-tag-img"&gt;android&lt;/a&gt; &lt;a href="/questions/tagged/vb.net" class="post-tag" title="show questions tagged 'vb.net'" rel="tag"&gt;vb.net&lt;/a&gt; &lt;a href="/questions/tagged/java" class="post-tag" title="show questions tagged 'java'" rel="tag"&gt;java&lt;/a&gt; &lt;a href="/questions/tagged/vb6" class="post-tag" title="show questions tagged 'vb6'" rel="tag"&gt;vb6&lt;/a&gt; &lt;a href="/questions/tagged/vba" class="post-tag" title="show questions tagged 'vba'" rel="tag"&gt;vba&lt;/a&gt;&lt;br&gt;&lt;/p&gt;
+
+&lt;p&gt;I am currently trying to figure out Android Game Development.&lt;/p&gt;
+|accountid=3013909|creationdate=2013-07-11 15:11:48.267|displayname=ObieMD5|downvotes=0|id=227994|lastaccessdate=2018-08-29 19:28:19.393|location=United States|reputation=115|upvotes=2|views=58|
+    aboutme=
+
+&lt;p&gt;I work on Servo and Rust at Mozilla. Former physics student.&lt;/p&gt;
+
+&lt;p&gt;I used to moderate Physics and Chemistry, however I'm no longer very active. You can contact me on &lt;a href="https://twitter.com/ManishEarth" rel="nofollow noreferrer"&gt;Twitter&lt;/a&gt;.&lt;/p&gt;
+|accountid=1212053|creationdate=2012-02-08 09:33:46.627|displayname=Manishearth|downvotes=891|id=178438|lastaccessdate=2025-03-05 18:37:50.15|location=Berkeley, CA, United States|reputation=79666|upvotes=4386|views=7792|
+    aboutme=
+
+&lt;p&gt;I'm Drew, an eCommerce &amp;amp; UX consultant based in Amsterdam. I'm American, but have been living in Europe since 2008. I speak Dutch and French, in addition to English. I like pink unicorns and long walks on the beach.&lt;/p&gt;
+
+&lt;p&gt;One of the above statements might not be entirely true.&lt;/p&gt;
+|accountid=2432532|creationdate=2013-07-03 07:07:29.517|displayname=Andrew Lott|downvotes=0|id=227233|lastaccessdate=2022-12-30 00:10:33.283|location=Amsterdam, Netherlands|reputation=253|upvotes=23|views=20|
+    aboutme=
+
+&lt;p&gt;I'm a computer and tech enthusiast with a variety of interests ranging from video games to fountain pens.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;I stand behind everything I post here.&lt;/strong&gt; If you find any problems with my posts, feel free to leave comments, edit them, or let me know in &lt;a href="http://chat.stackexchange.com"&gt;chat&lt;/a&gt; if you have any questions or concerns.&lt;/p&gt;
+
+&lt;p&gt;If you're curious about my &lt;strong&gt;answering style&lt;/strong&gt;, it's inspired by the answers posted by &lt;a href="http://scifi.stackexchange.com/users/2765/thaddeus-howze"&gt;Thaddeus Howze ♦&lt;/a&gt; at &lt;a href="http://scifi.stackexchange.com/"&gt;Science Fiction &amp;amp; Fantasy&lt;/a&gt;. &lt;a href="http://chat.stackexchange.com/transcript/19572/2014/12/18"&gt;This chat transcript&lt;/a&gt; details why I made this change.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;I'm also one of the resident spam fighters on Super User and can catch spam others miss.&lt;/strong&gt; If you suspect that one or more posts are spam, bring it up in the &lt;a href="http://chat.stackexchange.com/rooms/114/ask-a-super-user-moderator"&gt;Ask a Super User Moderator&lt;/a&gt; chat room, and be sure to ping me—I'm around most of the time. Don't forget to flag blatant spam—it takes just six spam flags from the community to delete it.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;It sounds like flagging posts as spam isn't enough; they need to be flagged specifically to your attention (and what are the odds that you haven't already found it). —fixer1234 (&lt;em&gt;&lt;a href="http://chat.stackexchange.com/transcript/message/19250779#19250779"&gt;source&lt;/a&gt;&lt;/em&gt;)&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;If you're wondering about &lt;strong&gt;my name&lt;/strong&gt;, it used to be &lt;strong&gt;DragonLord&lt;/strong&gt;, but I've had to change it due to a bizarre trademark dispute. Feel free to call me &lt;strong&gt;Draco&lt;/strong&gt; or by my real first name &lt;strong&gt;Brian&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;As an aside, I'm a bit of a photo enthusiast. I shoot with Pentax eqiuipment, and you can find me on &lt;a href="http://www.pentaxforums.com/forums/members/28598-dragonlord/" rel="nofollow noreferrer"&gt;Pentax Forums&lt;/a&gt;.&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;&lt;a href="https://stackexchange.com/users/347241"&gt;
+&lt;img src="https://stackexchange.com/users/flair/347241.png" width="208" height="58" alt="profile for bwDraco on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for bwDraco on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+|accountid=347241|creationdate=2011-04-08 00:51:57.39|displayname=bwDraco|downvotes=29|id=160017|lastaccessdate=2026-04-14 10:28:48.667|location=New York, United States|reputation=11645|upvotes=593|views=1004|
+    aboutme=
+
+&lt;p&gt;I'm an electrical engineer working mostly with &lt;a href="http://stackoverflow.com/search?q=user%3A2861669%20%5Bc%2B%2B%5D"&gt;C++&lt;/a&gt; on &lt;a href="http://stackoverflow.com/search?q=user%3A2861669%20%5Breal-time%5D"&gt;real-time&lt;/a&gt; &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[embedded]"&gt;embedded&lt;/a&gt; systems as well as &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[FPGA]"&gt;FPGA&lt;/a&gt;s in &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[VHDL]"&gt;VHDL&lt;/a&gt;, but also proficient in &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[matlab]"&gt;Matlab&lt;/a&gt;/&lt;a href="http://stackoverflow.com/search?q=user:2861669%20[simulink]"&gt;Simulink&lt;/a&gt; and interested in control, signal- and &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[image-processing]"&gt;image-processing&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+|accountid=3411940|creationdate=2014-02-23 20:34:05.683|displayname=mbschenkel|downvotes=0|id=253253|lastaccessdate=2024-09-16 11:49:14.15|location=Zurich, Switzerland|reputation=163|upvotes=13|views=18|
+    aboutme=
+
+&lt;p&gt;I'm an electrical engineer working mostly with &lt;a href="http://stackoverflow.com/search?q=user%3A2861669%20%5Bc%2B%2B%5D"&gt;C++&lt;/a&gt; on &lt;a href="http://stackoverflow.com/search?q=user%3A2861669%20%5Breal-time%5D"&gt;real-time&lt;/a&gt; &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[embedded]"&gt;embedded&lt;/a&gt; systems as well as &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[FPGA]"&gt;FPGA&lt;/a&gt;s in &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[VHDL]"&gt;VHDL&lt;/a&gt;, but also proficient in &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[matlab]"&gt;Matlab&lt;/a&gt;/&lt;a href="http://stackoverflow.com/search?q=user:2861669%20[simulink]"&gt;Simulink&lt;/a&gt; and interested in control, signal- and &lt;a href="http://stackoverflow.com/search?q=user:2861669%20[image-processing]"&gt;image-processing&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+|accountid=3411940|creationdate=2014-02-23 20:34:05.683|displayname=mbschenkel|downvotes=0|id=253253|lastaccessdate=2024-09-16 11:49:14.15|location=Zurich, Switzerland|reputation=163|upvotes=13|views=18|
+    aboutme=
+
+&lt;p&gt;I'm...&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;...Wouter de Jong;&lt;/li&gt;
+&lt;li&gt;...a dutch guy;&lt;/li&gt;
+&lt;li&gt;...a dev at &lt;a href="https://driveamber.com/" rel="nofollow noreferrer"&gt;Amber&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;...a Symfony Documentation co-other;&lt;/li&gt;
+&lt;li&gt;...a Symfony/Sensio entusiast;&lt;/li&gt;
+&lt;li&gt;...a Git geek;&lt;/li&gt;
+&lt;li&gt;...a Nerd because I use Vim, don't I?&lt;/li&gt;
+&lt;li&gt;...someone who can answer you questions if it belongs to &lt;a href="/questions/tagged/php" class="post-tag" title="show questions tagged &amp;#39;php&amp;#39;" rel="tag"&gt;php&lt;/a&gt;, &lt;a href="/questions/tagged/html" class="post-tag" title="show questions tagged &amp;#39;html&amp;#39;" rel="tag"&gt;html&lt;/a&gt;, &lt;a href="/questions/tagged/javascript" class="post-tag" title="show questions tagged &amp;#39;javascript&amp;#39;" rel="tag"&gt;javascript&lt;/a&gt;, &lt;a href="/questions/tagged/css" class="post-tag" title="show questions tagged &amp;#39;css&amp;#39;" rel="tag"&gt;css&lt;/a&gt; and every framework that is&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=1172691|creationdate=2012-01-28 16:04:23.757|displayname=Wouter J|downvotes=52|id=177764|lastaccessdate=2021-10-19 11:34:10.84|location=Netherlands|reputation=1607|upvotes=96|views=152|
+    aboutme=
+
+&lt;p&gt;Just some dude on StackOverflow who tries to help whenever he can.&lt;/p&gt;
+|accountid=8020448|creationdate=2019-02-18 11:54:37.203|displayname=OldMcDonald|downvotes=0|id=478321|lastaccessdate=2021-03-25 18:13:48.867|location=Germany|reputation=101|upvotes=0|views=0|
+    aboutme=
+
+&lt;p&gt;Need to remake this. In the meantime, &lt;a href="https://pokefarm.com/" rel="nofollow noreferrer"&gt;check out my game&lt;/a&gt;!&lt;/p&gt;
+|accountid=238644|creationdate=2012-02-04 22:54:47.123|displayname=Niet the Dark Absol|downvotes=0|id=178220|lastaccessdate=2021-10-31 19:56:07.963|location=United Kingdom|reputation=1966|upvotes=9|views=304|
+    aboutme=
+
+&lt;pre&gt;&lt;code&gt;NSString* iOS-development = @"Learning fast";
+puts(["Really","liking","Ruby"].join(' ')) if self.likesRuby
+&amp;lt;?= "Messes around with PHP" ?&amp;gt;
+$('#jquery').fan(function(){return true});
+function javascript-coder() {return true;}
+&amp;lt;html can-write-while-blindfolded="yes"&amp;gt;
+.css3 {user-type:confident}
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Overall: Just another nut asking silly questions, while attempting to ask (and answer) good questions.&lt;/p&gt;
+|accountid=325471|creationdate=2013-04-23 01:37:55.337|displayname=Simon M|downvotes=0|id=220049|lastaccessdate=2013-10-05 04:56:45.983|location=01000001 01010101 01010011|reputation=101|upvotes=5|views=3|

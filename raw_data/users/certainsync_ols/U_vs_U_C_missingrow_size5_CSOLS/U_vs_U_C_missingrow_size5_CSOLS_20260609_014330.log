@@ -1,0 +1,52 @@
+Dataset: U_vs_U_C_missingrow_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22951.6 ms
+  Heap growth   : 8652378176 B
+  RSS growth    : 8128757760 B
+
+=== VERIFIER COST ===
+  CPU time      : 26561.6 ms
+  Heap growth   : 6010966032 B
+  RSS growth    : 5983920128 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1880164102 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 3935093 B
+    Round 2: src→ver 142623982 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=&lt;p&gt;I am Coder...&lt;/p&gt;
+|accountid=2774052|creationdate=2014-03-28 17:02:52.323|displayname=Rupesh|downvotes=0|id=256796|lastaccessdate=2020-08-16 07:22:29.393|location=India|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=17540770|creationdate=2020-01-16 08:03:11.347|displayname=min|downvotes=0|id=686784|lastaccessdate=2020-01-16 08:03:11.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8260662|creationdate=2016-04-20 04:12:37.62|displayname=Divakar Upadhyay|downvotes=0|id=322400|lastaccessdate=2025-02-11 03:14:25.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=465939|creationdate=2011-12-22 19:30:45.033|displayname=Novice User|downvotes=0|id=175231|lastaccessdate=2017-04-27 18:09:01.313|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=4969625|creationdate=2019-02-15 09:02:16.353|displayname=Alubio|downvotes=0|id=476453|lastaccessdate=2025-10-18 07:14:09.417|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3172380|creationdate=2019-05-24 05:09:13.387|displayname=Getsomepeaches|downvotes=0|id=539111|lastaccessdate=2021-08-20 16:01:35.4|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=1062392|creationdate=2011-11-24 10:35:24.803|displayname=Tomi Savolainen|downvotes=0|id=173326|lastaccessdate=2016-04-19 14:20:32.423|location=Helsinki, Finland|reputation=1|upvotes=0|views=20|
+    aboutme=|accountid=1952690|creationdate=2012-11-15 08:18:36.457|displayname=user1756447|downvotes=0|id=202131|lastaccessdate=2019-01-16 07:53:17.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2601087|creationdate=2013-10-27 08:11:50.093|displayname=Patrik Martinsson|downvotes=0|id=237982|lastaccessdate=2025-07-07 20:20:43.41|location=Sweden|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=15622881|creationdate=2019-03-28 10:32:23.23|displayname=vosko|downvotes=0|id=502916|lastaccessdate=2019-03-28 10:32:23.23|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14885343|creationdate=2018-12-11 09:30:34.93|displayname=Jeevanantham Saravanan|downvotes=0|id=436074|lastaccessdate=2019-02-25 00:17:38.803|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16547502|creationdate=2019-08-22 10:40:49.337|displayname=Namith Anil|downvotes=0|id=595022|lastaccessdate=2019-08-22 10:40:49.337|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16323880|creationdate=2019-07-15 23:04:02.573|displayname=likonaus|downvotes=0|id=571245|lastaccessdate=2019-07-16 14:08:23.603|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1706730|creationdate=2014-02-07 10:33:27.297|displayname=namefieldcleared|downvotes=0|id=251187|lastaccessdate=2014-02-07 10:33:27.297|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;You use arithmetic but you are religious. A.N. Whitehead.&lt;/p&gt;
+|accountid=2784601|creationdate=2017-10-28 01:29:03.137|displayname=Diero|downvotes=0|id=373805|lastaccessdate=2017-10-28 01:29:03.137|location=Jakarta, Special Capital Region of Jakarta, Indonesia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=281161|creationdate=2011-06-13 03:43:34.987|displayname=Francois Deschenes|downvotes=0|id=163645|lastaccessdate=2011-07-18 22:09:56.033|location=London, United Kingdom|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=2112874|creationdate=2015-01-30 20:59:01|displayname=ernest_bruce|downvotes=0|id=281758|lastaccessdate=2015-02-11 02:56:39.503|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=15114482|creationdate=2019-01-13 10:18:43.173|displayname=Mohd Robel|downvotes=0|id=454719|lastaccessdate=2019-01-13 10:38:01.303|location=Chittagong, Bangladesh|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Enjoying Programming! I am working as freelancer since 2012 and wish to pursue it forever.&lt;/p&gt;
+|accountid=4269943|creationdate=2017-10-16 15:16:37.743|displayname=Heemanshu Bhalla|downvotes=0|id=372829|lastaccessdate=2025-09-09 12:03:12.633|location=Ludhiana, Punjab, India|reputation=101|upvotes=1|views=9|
+    aboutme=|accountid=5137317|creationdate=2019-04-11 01:38:25.307|displayname=nathan.j.mcdougall|downvotes=3|id=512321|lastaccessdate=2026-04-09 04:22:46.077|location=|reputation=101|upvotes=23|views=0|
+    aboutme=|accountid=1110494|creationdate=2012-05-09 21:22:45.197|displayname=stphndemos|downvotes=0|id=185447|lastaccessdate=2012-05-09 21:22:45.197|location=Rochester, NY|reputation=1|upvotes=0|views=1|

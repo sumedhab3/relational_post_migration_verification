@@ -1,0 +1,26 @@
+Dataset: TR_vs_TR [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 77663.6 ms
+  Heap growth   : 214838688 B
+  RSS growth    : 28311552 B
+
+=== VERIFIER COST ===
+  CPU time      : 78156.7 ms
+  Heap growth   : 211870768 B
+  RSS growth    : 348160 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 2097152 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

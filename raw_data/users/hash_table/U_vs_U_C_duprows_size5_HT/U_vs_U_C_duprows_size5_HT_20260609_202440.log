@@ -1,0 +1,58 @@
+Dataset: U_vs_U_C_duprows_size5
+
+=== SOURCE COST ===
+  CPU time      : 13887.8 ms
+  Heap growth   : 736247744 B
+  RSS growth    : 740880384 B
+
+=== VERIFIER COST ===
+  CPU time      : 18625.6 ms
+  Heap growth   : 867572400 B
+  RSS growth    : 915013632 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=|accountid=2671654|creationdate=2018-01-23 16:19:36.277|displayname=Pedro|downvotes=0|id=380801|lastaccessdate=2024-11-06 04:57:36.083|location=|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=14875122|creationdate=2018-12-03 23:34:36.593|displayname=Mahlet Melesse|downvotes=0|id=430273|lastaccessdate=2018-12-03 23:34:36.593|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;h1&gt;Eco-Socialist&lt;/h1&gt;
+
+&lt;p&gt;Love my &lt;em&gt;family&lt;/em&gt;, inspirational &lt;strong&gt;programming&lt;/strong&gt;&lt;/p&gt;
+|accountid=6383885|creationdate=2019-07-27 11:46:22.95|displayname=Alex Shtromberg|downvotes=0|id=578944|lastaccessdate=2021-09-23 05:54:44.107|location=Tel Aviv, Israel|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=2709899|creationdate=2018-10-21 18:55:21.41|displayname=MeowingInsanley|downvotes=0|id=405034|lastaccessdate=2018-11-30 23:43:15.34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;CTO @ Looka&lt;/p&gt;
+|accountid=1642546|creationdate=2013-04-09 19:25:17.913|displayname=ABM|downvotes=0|id=218645|lastaccessdate=2020-11-12 21:16:34.177|location=Toronto, Canada|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=16991583|creationdate=2019-10-29 11:23:33.043|displayname=Ekla|downvotes=0|id=640018|lastaccessdate=2019-10-29 11:23:33.043|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16606372|creationdate=2019-08-30 18:04:17.403|displayname=Aviator|downvotes=0|id=600293|lastaccessdate=2019-08-30 18:04:17.403|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7720986|creationdate=2018-07-25 04:54:27.27|displayname=pravin kale|downvotes=0|id=397864|lastaccessdate=2018-07-25 04:54:27.27|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8862966|creationdate=2019-09-11 08:46:41.51|displayname=Rudesh_Bala|downvotes=0|id=608009|lastaccessdate=2019-09-11 08:46:41.51|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1921455|creationdate=2019-07-22 11:55:26.78|displayname=Mohammed Saad|downvotes=0|id=575483|lastaccessdate=2019-07-22 11:55:26.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16136757|creationdate=2019-06-14 16:41:55.01|displayname=Bestquivel|downvotes=0|id=552142|lastaccessdate=2019-06-14 17:04:08.213|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;GNU/Linux programmer/performance engineer and command line junkie.  He/him.&lt;/p&gt;
+&lt;p&gt;Primary maintainer of the Stack Overflow &lt;a href="/questions/tagged/x86" class="s-tag post-tag" title="show questions tagged &amp;#39;x86&amp;#39;" aria-label="show questions tagged &amp;#39;x86&amp;#39;" rel="tag" aria-labelledby="tag-x86-tooltip-container" data-tag-menu-origin="Unknown"&gt;x86&lt;/a&gt; &lt;a href="http://stackoverflow.com/tags/x86/info"&gt;tag wiki&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I like efficient code, and knowing how things &lt;em&gt;really&lt;/em&gt; work.&lt;/p&gt;
+&lt;p&gt;I mostly use C/C++ (and perl/bash) on Linux, but I mostly look at assembly-language stuff on SO because it's more interesting to me, and there are fewer people posting good asm answers.&lt;/p&gt;
+&lt;p&gt;(profile pic is from &lt;a href="https://xkcd.com/386/" rel="nofollow noreferrer"&gt;https://xkcd.com/386/&lt;/a&gt;, and describes me perfectly.  Incomplete answers/explanations make me crazy.)&lt;/p&gt;
+|accountid=78868|creationdate=2015-01-17 14:42:18.7|displayname=Peter Cordes|downvotes=28|id=280924|lastaccessdate=2026-04-14 19:50:32.633|location=Halifax, Canada|reputation=328|upvotes=697|views=128|
+    aboutme=|accountid=9803937|creationdate=2019-11-29 09:30:26.787|displayname=cyberking|downvotes=0|id=659341|lastaccessdate=2019-11-29 09:30:26.787|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I am a Web Developer and is willing to learn more and more about it.&lt;/p&gt;
+|accountid=2235232|creationdate=2013-11-12 06:42:59.307|displayname=Shathish|downvotes=0|id=241394|lastaccessdate=2016-03-21 06:11:52.227|location=Chennai, India|reputation=143|upvotes=1|views=17|
+    aboutme=|accountid=16027210|creationdate=2019-05-28 11:30:14.343|displayname=davy_jones|downvotes=0|id=541491|lastaccessdate=2019-05-28 11:30:14.343|location=Bokaro Steel City, Jharkhand, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7505733|creationdate=2018-04-27 08:29:11.707|displayname=Shi Jieming|downvotes=0|id=389378|lastaccessdate=2018-04-27 08:29:11.707|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=11562505|creationdate=2019-03-05 08:09:42.577|displayname=Tanveer Rafique|downvotes=0|id=488048|lastaccessdate=2019-03-05 08:09:42.577|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15811927|creationdate=2019-04-25 05:26:17.797|displayname=Jabirul Fatim|downvotes=0|id=521019|lastaccessdate=2019-04-25 05:26:17.797|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=11573141|creationdate=2019-03-23 13:57:04.493|displayname=Humagain Basanta|downvotes=0|id=499875|lastaccessdate=2019-03-23 13:57:04.493|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=190955|creationdate=2010-08-25 21:22:36.823|displayname=Corsae|downvotes=0|id=150416|lastaccessdate=2014-04-01 14:55:45.147|location=Ohio|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=9959996|creationdate=2019-09-11 11:33:52.37|displayname=bastien enjalbert|downvotes=0|id=608103|lastaccessdate=2020-05-04 13:55:21.207|location=Paris, France|reputation=101|upvotes=0|views=2|

@@ -1,0 +1,26 @@
+Dataset: U_vs_U_C_wrongval_size2 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 9143.3 ms
+  Heap growth   : 920096 B
+  RSS growth    : 5898240 B
+
+=== VERIFIER COST ===
+  CPU time      : 9089.95 ms
+  Heap growth   : 11600 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1109 B
+  Per-round breakdown:
+    Round 0: src→ver 1109 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 32792
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

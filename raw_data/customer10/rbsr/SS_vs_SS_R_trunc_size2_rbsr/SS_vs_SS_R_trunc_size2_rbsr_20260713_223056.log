@@ -1,0 +1,30 @@
+Dataset: SS_vs_SS_R_trunc_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 5454.5 ms
+  Heap growth   : 520484064 B
+  RSS growth    : 483237888 B
+
+=== VERIFIER COST ===
+  CPU time      : 5591.3 ms
+  Heap growth   : 561680128 B
+  RSS growth    : 552742912 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 69782487 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 15353 B
+    Round 1: src→ver 15356 B, ver→src 272592 B
+    Round 2: src→ver 257816 B, ver→src 4376932 B
+    Round 3: src→ver 2568200 B, ver→src 43575500 B
+    Round 4: src→ver 18700701 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

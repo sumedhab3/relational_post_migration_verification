@@ -1,0 +1,59 @@
+Dataset: U_vs_U_R_missingrow_size5
+
+=== SOURCE COST ===
+  CPU time      : 14741.7 ms
+  Heap growth   : 1147011360 B
+  RSS growth    : 1120329728 B
+
+=== VERIFIER COST ===
+  CPU time      : 10182.4 ms
+  Heap growth   : 651222528 B
+  RSS growth    : 571736064 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 165758272 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 3935092 B
+    Round 1: src→ver 142147712 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 491886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (491886)
+    aboutme=|accountid=40806939|creationdate=2025-03-11 12:50:41.703|displayname=NISHTHA|downvotes=0|id=1715789|lastaccessdate=2025-03-11 12:50:41.703|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I am a .NET Core Developer willing to learn and adapt to new technologies .I love C#  programming and I'd like engage with the business by developing customized systems.
+I also authored several successful books, including the C# for kids, Entity framework in action, Computer for kids, Network in a simple word, Javascript magic, And Asp.Net Core in Action.
+you can find my books in &lt;a href="https://ketabrah.ir/author/1115" rel="nofollow noreferrer"&gt;https://ketabrah.ir/author/1115&lt;/a&gt;&lt;/p&gt;
+|accountid=13039316|creationdate=2023-02-09 11:32:58.223|displayname=Zahra Bayat|downvotes=0|id=1324345|lastaccessdate=2023-02-09 11:32:58.223|location=Tehran, Tehran Province, Iran|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=36384120|creationdate=2024-10-11 13:41:25.617|displayname=Martyn Walmsley|downvotes=0|id=1613845|lastaccessdate=2024-10-11 13:41:25.617|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6089806|creationdate=2017-10-24 18:47:26.937|displayname=JCs|downvotes=0|id=373503|lastaccessdate=2017-11-12 21:20:33.877|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13755485|creationdate=2018-11-26 16:52:22.153|displayname=twosheds|downvotes=0|id=423656|lastaccessdate=2018-11-26 16:52:22.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12726955|creationdate=2019-07-09 07:58:59.93|displayname=Sam Eden|downvotes=0|id=567039|lastaccessdate=2019-07-09 07:58:59.93|location=Plymouth, UK|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29919293|creationdate=2023-11-19 15:11:23.96|displayname=Nonstop Printing|downvotes=0|id=1436162|lastaccessdate=2023-11-19 15:11:23.96|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=25341887|creationdate=2022-08-20 12:23:53.863|displayname=user313866|downvotes=0|id=1243951|lastaccessdate=2022-08-20 12:23:53.863|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=16209532|creationdate=2019-06-26 15:00:58.99|displayname=samson victoria|downvotes=0|id=559272|lastaccessdate=2019-06-26 15:00:58.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Retired software engineer in Silicon Valley.&lt;/p&gt;
+|accountid=4780757|creationdate=2021-05-16 17:23:04.933|displayname=Barry|downvotes=0|id=1000186|lastaccessdate=2021-05-16 17:23:04.933|location=Mountain View, CA, USA|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=15889342|creationdate=2023-02-24 10:23:19.783|displayname=yuhaoooo|downvotes=0|id=1331598|lastaccessdate=2023-02-24 10:23:19.783|location=Beijing, 北京市中国|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I have 8+ years demonstrated hands on experience in managing full software development life cycle, establishing and maintaining healthy working relationship with stakeholders and teammates to deliver well tested and vetted quality codes which translates to tangible contributions towards achieving customer satisfaction.&lt;/p&gt;
+|accountid=9984796|creationdate=2019-02-21 08:39:05.967|displayname=Henry Otuadinma|downvotes=0|id=480393|lastaccessdate=2019-02-27 10:08:02.457|location=Abuja, Nigeria|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm starting to code, and i want to learn more about VBA and other software. I'll often just look at answers and cuestions, and rarely ask or answer. By the way i'm currently making an excell VBA site where you can log in, out, and even create accounts without the help of an admin. The profile picture i made was for the login window ;-) (I don't have a website so don't click on idonthaveone.com)&lt;/p&gt;
+|accountid=29809955|creationdate=2025-05-30 14:48:46.857|displayname=Harald's World|downvotes=0|id=1759491|lastaccessdate=2025-05-30 14:48:46.857|location=Somewhere|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15973277|creationdate=2019-05-20 08:39:40.393|displayname=Saylee Kulkarni|downvotes=0|id=536293|lastaccessdate=2019-05-20 08:39:40.393|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15788056|creationdate=2019-04-21 20:07:57.88|displayname=TitanHero|downvotes=0|id=518797|lastaccessdate=2021-05-14 06:50:58.987|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29506618|creationdate=2023-09-28 11:00:08.69|displayname=Kenn Rozairo|downvotes=0|id=1416819|lastaccessdate=2023-09-28 11:00:08.69|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://stackexchange.com/users/320797"&gt;
+&lt;img src="http://stackexchange.com/users/flair/320797.png??theme=clean" width="208" height="58" alt="profile for Pramod Karandikar on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites" title="profile for Pramod Karandikar on Stack Exchange, a network of free, community-driven Q&amp;amp;A sites"&gt;
+&lt;/a&gt;&lt;/p&gt;
+|accountid=320797|creationdate=2015-02-20 05:41:35.32|displayname=Pramod Karandikar|downvotes=0|id=284083|lastaccessdate=2022-03-29 04:03:51.367|location=Pune, India|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=34469492|creationdate=2024-07-31 14:19:51.657|displayname=leboombum|downvotes=0|id=1563722|lastaccessdate=2024-07-31 14:19:51.657|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Loitering around the globe and Computer Science is my dear sponsor.&lt;/p&gt;
+|accountid=65427|creationdate=2010-10-10 10:07:10.66|displayname=stim|downvotes=0|id=152173|lastaccessdate=2020-01-20 08:28:32.303|location=Issaquah, WA, USA|reputation=101|upvotes=2|views=73|
+    aboutme=|accountid=24238580|creationdate=2022-02-12 19:48:02.727|displayname=Антон Мельник|downvotes=0|id=1145892|lastaccessdate=2022-02-12 19:48:02.727|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer. Knowledge of CSS, HTML, PHP. In my free time I am developing plugins for wordpress and woocommerce.&lt;/p&gt;
+|accountid=8830978|creationdate=2019-04-21 18:53:37.64|displayname=Василий Маркин|downvotes=0|id=518769|lastaccessdate=2019-04-21 18:53:37.64|location=Belarus, Беларусь|reputation=1|upvotes=0|views=2|

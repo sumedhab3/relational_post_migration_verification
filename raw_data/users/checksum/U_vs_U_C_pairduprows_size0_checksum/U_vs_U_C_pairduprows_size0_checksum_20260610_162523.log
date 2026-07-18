@@ -1,0 +1,26 @@
+Dataset: U_vs_U_C_pairduprows_size0 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 7690.26 ms
+  Heap growth   : 916400 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 7617.66 ms
+  Heap growth   : 11104 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 230 B
+  Per-round breakdown:
+    Round 0: src→ver 230 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 163
+  Negative predictive value       : 100.0%
+  Specificity          : 0.0%
+
+  No differing rows reported.

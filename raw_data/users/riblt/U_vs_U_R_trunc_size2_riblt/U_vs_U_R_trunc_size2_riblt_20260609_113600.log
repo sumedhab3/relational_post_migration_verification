@@ -1,0 +1,59 @@
+Dataset: U_vs_U_R_trunc_size2 [RIBLT chunkSize=10000 maxSymbols=600000]
+
+=== SOURCE COST ===
+  CPU time      : 17129.4 ms
+  Heap growth   : 757262720 B
+  RSS growth    : 731922432 B
+
+=== VERIFIER COST ===
+  CPU time      : 16689.7 ms
+  Heap growth   : 755533072 B
+  RSS growth    : 730894336 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 6122330 B
+  Per-round breakdown:
+    Round 0: src→ver 240005 B, ver→src 1 B
+    Round 1: src→ver 240005 B, ver→src 1 B
+    Round 2: src→ver 240005 B, ver→src 1 B
+    Round 3: src→ver 240005 B, ver→src 1 B
+    Round 4: src→ver 240005 B, ver→src 127725 B
+    Round 5: src→ver 4794576 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 31930
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (31930)
+    aboutme=|accountid=1526548|creationdate=2016-02-14 02:08:50.917|displayname=Dog|downvotes=0|id=316298|lastaccessdate=2021-10-02 22:11:44.127|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Software Engineer &amp;amp; Manager.&lt;/p&gt;
+|accountid=1052218|creationdate=2012-02-18 08:51:39.757|displayname=Boa|downvotes=0|id=179118|lastaccessdate=2019-10-01 17:24:23.533|location=Root|reputation=101|upvotes=0|views=3|
+    aboutme=|accountid=28872439|creationdate=2024-06-23 18:59:28.157|displayname=Jay|downvotes=0|id=1535459|lastaccessdate=2026-03-11 06:07:13.323|location=Kolkata|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=38258641|creationdate=2024-12-08 06:55:01.113|displayname=val|downvotes=0|id=1653474|lastaccessdate=2024-12-08 06:55:01.113|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1119968|creationdate=2022-12-07 23:00:49.993|displayname=All|downvotes=0|id=1297101|lastaccessdate=2022-12-07 23:00:49.993|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=38527220|creationdate=2024-12-17 08:43:38.67|displayname=Sec|downvotes=0|id=1659687|lastaccessdate=2024-12-17 08:43:38.67|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Senior iOS and macOS developer&lt;/p&gt;
+|accountid=1479105|creationdate=2024-02-19 11:21:15.867|displayname=Flo|downvotes=0|id=1470281|lastaccessdate=2024-02-19 11:21:15.867|location=Germany|reputation=101|upvotes=0|views=17|
+    aboutme=|accountid=22856592|creationdate=2021-09-29 18:38:34.057|displayname=Hec|downvotes=0|id=1078204|lastaccessdate=2021-09-29 18:38:34.057|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39945773|creationdate=2025-02-06 12:54:51.49|displayname=Mer|downvotes=0|id=1693956|lastaccessdate=2025-02-06 12:54:51.49|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31171326|creationdate=2025-05-05 08:48:01.603|displayname=Tam|downvotes=0|id=1743358|lastaccessdate=2025-05-05 08:48:01.603|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22117831|creationdate=2021-07-03 11:30:50.14|displayname=Hop|downvotes=0|id=1029321|lastaccessdate=2021-07-03 11:30:50.14|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24510531|creationdate=2022-03-10 15:52:06.207|displayname=Otá|downvotes=0|id=1160024|lastaccessdate=2022-03-10 17:18:47.147|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=21602814|creationdate=2021-05-15 01:30:50.733|displayname=Sen|downvotes=0|id=999376|lastaccessdate=2021-05-15 01:30:50.733|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Bếp Lê Phan(beplephan.com) là phân phối, bán buôn, bán lẻ Thiết bị nhà bếp – Thiết bị gia dụng – Tiện ích nhập khẩu từ Đức &amp;amp; Châu âu. Với sự hợp tác với các hãng nổi tiếng như: Liebherr, Miele, Bosch, Siemens, Philips, Caso, WMF, Silit, Tefal, Dyson, Irobot, Medion, Aeg, Unold…&lt;/p&gt;
+|accountid=19555037|creationdate=2020-09-20 12:44:32.38|displayname=bep|downvotes=0|id=853237|lastaccessdate=2020-09-20 12:44:32.38|location=18-LK22, Khu đô thị Văn Khê, Hà Đông, Hà Nội 100000|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;I am a student, and I enjoy learning physics@!!&lt;/p&gt;
+|accountid=7429580|creationdate=2022-07-11 09:49:30.707|displayname=sha|downvotes=0|id=1222882|lastaccessdate=2023-03-21 14:40:38.093|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=18032533|creationdate=2023-03-25 05:45:15.98|displayname=as |downvotes=0|id=1345241|lastaccessdate=2023-03-25 05:45:15.98|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30335489|creationdate=2024-01-15 12:49:18.923|displayname=Abd|downvotes=0|id=1457274|lastaccessdate=2024-01-15 12:49:18.923|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3544610|creationdate=2019-06-25 05:17:29.277|displayname=use|downvotes=0|id=558186|lastaccessdate=2019-06-25 05:17:29.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40822551|creationdate=2025-03-16 13:11:28.15|displayname=Jey|downvotes=0|id=1718225|lastaccessdate=2025-03-16 13:11:28.15|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22018437|creationdate=2021-06-22 07:46:05.2|displayname=NC |downvotes=0|id=1023227|lastaccessdate=2021-06-22 07:46:05.2|location=Việt Nam|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Mostly a break from answering questions on Stack overflow.&lt;/p&gt;
+&lt;p&gt;If moderators delete links to machine generated, integration tested examples on stable apache links, code written by myself, well, there's no point, is there?&lt;/p&gt;
+&lt;p&gt;Also: -1 to any attempts to have a 1:1 slack chat about an issue. I don't even field support calls like that at work due to the lack of a searchable record for when the problem surfaces again. SO is to share knowledge, not to field more support calls.&lt;/p&gt;
+|accountid=2611206|creationdate=2021-07-08 14:42:58.273|displayname=ste|downvotes=0|id=1032040|lastaccessdate=2024-03-01 12:16:25.717|location=Bristol, England|reputation=101|upvotes=0|views=0|

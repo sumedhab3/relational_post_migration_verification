@@ -1,0 +1,28 @@
+Dataset: TR_vs_TR_R_badcase_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 12770.6 ms
+  Heap growth   : 7741799488 B
+  RSS growth    : 7284883456 B
+
+=== VERIFIER COST ===
+  CPU time      : 22530.7 ms
+  Heap growth   : 5635121872 B
+  RSS growth    : 5641314304 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1764528325 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 4025229 B
+    Round 2: src→ver 26898069 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

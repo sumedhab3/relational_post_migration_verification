@@ -1,0 +1,32 @@
+Dataset: LI_vs_LI_scaling [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 512069 ms
+  Heap growth   : 33390761584 B
+  RSS growth    : 33160540160 B
+
+=== VERIFIER COST ===
+  CPU time      : 509680 ms
+  Heap growth   : 33437704240 B
+  RSS growth    : 33238949888 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 42680640 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 10631 B
+    Round 1: src→ver 10634 B, ver→src 191170 B
+    Round 2: src→ver 178293 B, ver→src 3030102 B
+    Round 3: src→ver 623012 B, ver→src 10545039 B
+    Round 4: src→ver 705291 B, ver→src 11954036 B
+    Round 5: src→ver 722470 B, ver→src 12248082 B
+    Round 6: src→ver 2461843 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

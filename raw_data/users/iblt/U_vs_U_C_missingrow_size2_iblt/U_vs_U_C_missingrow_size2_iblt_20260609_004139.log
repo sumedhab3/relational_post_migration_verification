@@ -1,0 +1,56 @@
+Dataset: U_vs_U_C_missingrow_size2 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 18469.1 ms
+  Heap growth   : 32419088 B
+  RSS growth    : 21110784 B
+
+=== VERIFIER COST ===
+  CPU time      : 18219.8 ms
+  Heap growth   : 21832064 B
+  RSS growth    : 69992448 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 15720008 B
+  Per-round breakdown:
+    Round 0: src→ver 15720008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 13817
+  False negatives : 2579
+  False positives : 2579
+  Negative predictive value       : 84.3%
+  Specificity          : 84.3%
+
+  Differing rows (16396)
+    aboutme=&lt;p&gt;please delete me&lt;/p&gt;
+|accountid=36392|creationdate=2010-01-26 02:30:04.217|displayname=please delete me|downvotes=0|id=152048|lastaccessdate=2012-01-29 01:00:01.48|location=|reputation=101|upvotes=0|views=6|
+    aboutme=&lt;p&gt;I've been programming for about 24 years now (eek!).  My first job was in COBOL, but mainframes and I do not mix.  I coded several years in Java back in the JDK 1.0.2 days.  Did some C++ and COM.  Worked on Java + WFC from Microsoft.  Been writing C# and SQL code since 2004.&lt;/p&gt;
+&lt;p&gt;Married with two kids.  Kids are destined to either game or sympathize with gamers.  Wife is wonderful, understanding, and sympathetic, but she=g=d=+++----CARRIER LOST&lt;/p&gt;
+|accountid=13829|creat
+    aboutme=|accountid=141577|creationdate=2010-11-07 12:42:14.887|displayname=aligray|downvotes=8|id=153216|lastaccessdate=2022-03-21 12:53:25.517|location=Tenerife, Spain|reputation=499|upvotes=120|views=77|
+    aboutme=&lt;p&gt;(Insert witty comment about me here)&lt;/p&gt;
+|accountid=177684|creationdate=2010-08-15 15:31:31.073|displayname=Dave Ferguson|downvotes=0|id=150079|lastaccessdate=2013-01-12 00:44:33.717|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=37657|creationdate=2009-07-25 10:26:26.723|displayname=Regent|downvotes=1|id=132274|lastaccessdate=2019-01-03 12:43:40.327|location=London, United Kingdom|reputation=123|upvotes=21|views=34|
+    aboutme=|accountid=1851|creationdate=2009-07-31 09:25:44.8|displayname=Remou|downvotes=20|id=132757|lastaccessdate=2017-03-15 11:00:31.613|location=|reputation=1656|upvotes=148|views=216|
+    aboutme=|accountid=15119|creationdate=2009-07-18 17:52:20.61|displayname=Geo|downvotes=0|id=131636|lastaccessdate=2018-05-22 13:19:01.683|location=|reputation=349|upvotes=3|views=99|
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=71460|creationdate=2010-05-19 08:22:25.633|displayname=Ondrej Slinták|downvotes=0|id=147221|lastaccessdate=2022-08-21 19:11:49.913|location=Slovakia|reputation=101|upvotes=6|views=0|
+    aboutme=Python hacker, GIMP hacker|accountid=37811|creationdate=2010-07-09 15:47:13.037|displayname=jsbueno|downvotes=0|id=148666|lastaccessdate=2026-02-19 17:24:18.313|location=Campinas - State of São Paulo, Brazil|reputation=109|upvotes=15|views=36|
+    aboutme=|accountid=34362|creationdate=2010-03-12 02:57:27.413|displayname=markdorison|downvotes=0|id=144537|lastaccessdate=2020-06-15 18:35:02.78|location=St. Petersburg, FL|reputation=101|upvotes=6|views=2|
+    aboutme=Long time developer - going back to the days when Ford was President.|accountid=8739|creationdate=2009-11-03 15:57:14.66|displayname=David|downvotes=0|id=138305|lastaccessdate=2021-05-30 18:34:46.38|location=Hudson, NH|reputation=101|upvotes=0|views=7|
+    aboutme=&lt;p&gt;Web developer and Microsoft MVP. Founder of the Red River .NET User Group.&lt;/p&gt;
+|accountid=592|creationdate=2009-09-02 17:46:18.103|displayname=Brian Sullivan|downvotes=0|id=135270|lastaccessdate=2017-03-13 20:00:23.213|location=Frisco, TX|reputation=111|upvotes=3|views=4|
+    aboutme=&lt;p&gt;Full-stack hacker w/ design chops. I learned to code in BASIC when I was 8 and never stopped. After 15+ years of professional experience, I'm now happiest designing and building entire websites, or complex user interfaces.&lt;/p&gt;
+&lt;p&gt;My personal heroes:
+Paul Graham / Rob Pike / Bret Victor / Rich Hickey / Doug Engelbart / Edward Tufte / Jakob Neilson / Jef Raskin / Clay Shirky / C.A.R. Hoare / Joel Spolsky / Peter Norvig / Tim Pope / Steven Wittens / @antirez&lt;/p&gt;
+&lt;p&gt;My f
+    aboutme=|accountid=47522|creationdate=2009-09-08 20:22:26.287|displayname=Alvin Row|downvotes=8|id=135546|lastaccessdate=2024-03-09 03:13:03.563|location=United States|reputation=292|upvotes=72|views=81|
+    aboutme=|accountid=45153|creationdate=2010-03-23 00:03:46.413|displayname=Broken Link|downvotes=0|id=145085|lastaccessdate=2016-06-15 18:10:05.837|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=29046|creationdate=2009-08-17 02:58:10.9|displayname=Stefan Kendall|downvotes=3|id=133879|lastaccessdate=2016-10-14 19:44:49.327|location=Raleigh, NC, United States|reputation=191|upvotes=12|views=86|
+    aboutme=Dude... For the last time.... I'm not answering this question...|accountid=146395|creationdate=2010-06-09 20:59:39.623|displayname=Lord Otori|downvotes=0|id=147806|lastaccessdate=2010-06-09 20:59:39.623|location=Argentina|reputation=101|upvotes=0|views=4|
+    aboutme=|accountid=89584|creationdate=2010-06-26 13:01:13.797|displayname=0fnt|downvotes=9|id=148324|lastaccessdate=2019-11-02 13:38:36.187|location=|reputation=177|upvotes=3|views=65|
+    aboutme=|accountid=5158|creationdate=2009-08-21 23:41:25.973|displayname=whatsisname|downvotes=3|id=134401|lastaccessdate=2024-02-25 06:44:33.853|location=Minnesota|reputation=101|upvotes=2|views=6|
+    aboutme=&lt;p&gt;Looking forward to learn more and more :)&lt;/p&gt;
+|accountid=138063|creationdate=2010-06-28 06:01:22.963|displayname=Prix|downvotes=8|id=148364|lastaccessdate=2021-07-27 11:22:49.723|location=Brazil|reputation=469|upvotes=28|views=133|

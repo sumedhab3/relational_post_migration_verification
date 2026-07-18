@@ -1,0 +1,58 @@
+Dataset: U_vs_U_R_missingrow_size0
+
+=== SOURCE COST ===
+  CPU time      : 13804.3 ms
+  Heap growth   : 736366320 B
+  RSS growth    : 742453248 B
+
+=== VERIFIER COST ===
+  CPU time      : 14623.2 ms
+  Heap growth   : 701738208 B
+  RSS growth    : 750649344 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19721622 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1308 B
+    Round 1: src→ver 44846 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 163
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;Vietnamtravellog cổng thông tin về lễ hội, sự kiện, ẩm thực khi du lịch trên 63 tỉnh thành Việt nam, du lịch hà nội, đà nẵng, phú quốc, long an, bắc ninh...&lt;/p&gt;
+|accountid=20917102|creationdate=2021-03-10 07:59:12.033|displayname=phvietnamtravellog|downvotes=0|id=956766|lastaccessdate=2021-03-10 07:59:12.033|location=Hanoi, Hoàn Kiếm, Hanoi, Vietnam|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14977902|creationdate=2018-12-19 19:12:17.16|displayname=Gaius-Velleius|downvotes=0|id=442002|lastaccessdate=2018-12-19 19:12:17.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26387803|creationdate=2022-09-20 07:18:23.15|displayname=Azadeh Dehghan|downvotes=0|id=1258075|lastaccessdate=2022-09-20 07:18:23.15|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=13956546|creationdate=2019-01-21 14:33:38.083|displayname=Navin Tamilchelvam|downvotes=0|id=459855|lastaccessdate=2020-03-21 01:26:27.713|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Ladorax chia sẻ &lt;a href="http://ladorax.com/cach-lam-trang-da/" rel="nofollow noreferrer"&gt;&lt;strong&gt;&lt;em&gt;cách làm trắng da tại nhà&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;
+&lt;br&gt;Địa chỉ: 124 Lương Trúc Đàm – P. Hiệp Tân – Q. Tân phú – TP. HCM
+&lt;br&gt;Email: cskh.andong@gmail.com
+&lt;br&gt;Điện thoại: (08) 3976 0686
+&lt;br&gt;Hotline: 0933 910 866&lt;/p&gt;
+|accountid=13306967|creationdate=2018-04-06 08:41:46|displayname=cachlamtrangda|downvotes=0|id=387849|lastaccessdate=2018-04-06 08:41:46|location=Vietnam|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=27759195|creationdate=2023-02-11 08:32:05.953|displayname=Zhassulan Kaitanov|downvotes=0|id=1325224|lastaccessdate=2023-02-11 08:32:05.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Self appointed Internationalization Specialist, author of &lt;a href="http://www.apptranslator.com" rel="nofollow noreferrer"&gt;appTranslator&lt;/a&gt;, which was once a great tool to translate the UI of your programs. No longer since I never took the necessary time to keep it up with recent frameworks...&lt;/p&gt;
+
+&lt;p&gt;Currently managing a great team that develops and operates &lt;a href="http://www.talk2m.com" rel="nofollow noreferrer"&gt;Talk2M&lt;/a&gt;: One of the largest OpenVPN setup worldwide (Yes sir!)&lt;/p&gt;
+|accountid=7193|creationdate=2009-11-11 09:17:41.733|displayname=Serge Wautier|downvotes=0|id=138782|lastaccessdate=2021-01-08 08:44:39.923|location=Belgium|reputation=101|upvotes=9|views=11|
+    aboutme=|accountid=32798394|creationdate=2024-08-22 12:45:31.99|displayname=Tia Milicevic|downvotes=0|id=1578876|lastaccessdate=2024-08-22 12:45:31.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37370936|creationdate=2024-11-09 13:47:22.81|displayname=Arijeet Karmakar|downvotes=0|id=1633588|lastaccessdate=2024-11-09 13:47:22.81|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23061870|creationdate=2021-11-23 12:44:23.42|displayname=Taylor Winnie|downvotes=0|id=1104957|lastaccessdate=2024-06-01 15:23:20.78|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31474269|creationdate=2025-10-09 05:37:05.45|displayname=user24297021|downvotes=0|id=1819633|lastaccessdate=2025-10-09 05:37:05.45|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2585778|creationdate=2013-04-03 17:17:28.547|displayname=vihaan|downvotes=0|id=217961|lastaccessdate=2013-04-04 17:06:45.28|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=19896793|creationdate=2026-01-29 10:03:45.237|displayname=faris iskandar|downvotes=0|id=1869590|lastaccessdate=2026-01-29 10:03:45.237|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23232289|creationdate=2023-09-06 23:36:27.69|displayname=ELM|downvotes=0|id=1408888|lastaccessdate=2023-09-06 23:36:27.69|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Plumbing installations are categorized into underground rough-in, aboveground rough-in phases, and the finishing phase. &lt;a href="https://profixersdubai.com/plumbing-repair/" rel="nofollow noreferrer"&gt;Professional Plumbers Dubai&lt;/a&gt; The underground rough-in phase requires the plumbing company to locate the plumbing systems that connect the building systems to the public systems. The majority of the plumbing installations are done at the aboveground rough-in phase. These installations include showers, bathtubs, and water line installation. &lt;a href="https://profixersdubai.com/water-heater-repair/" rel="nofollow noreferrer"&gt;Water Heater Repair Dubai&lt;/a&gt; The finishing phase involves checking leakages on appliances and fixtures. Replacement is done for damaged pipes.&lt;/p&gt;
+|accountid=25560601|creationdate=2024-07-11 08:04:02.813|displayname=profixersdubai|downvotes=0|id=1549007|lastaccessdate=2024-07-11 08:04:02.813|location=Dubai|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41715274|creationdate=2025-05-01 01:32:39.853|displayname=Kamile|downvotes=0|id=1741454|lastaccessdate=2025-05-01 01:32:39.853|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=25556827|creationdate=2022-06-16 14:40:01.863|displayname=Nolan Martin|downvotes=0|id=1210538|lastaccessdate=2025-10-08 18:30:33.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22928507|creationdate=2021-10-03 09:39:20.277|displayname=Charles Centen|downvotes=0|id=1079775|lastaccessdate=2021-10-03 09:39:20.277|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34922806|creationdate=2026-01-10 21:20:21.56|displayname=Mike Tester|downvotes=0|id=1861746|lastaccessdate=2026-01-10 21:20:21.56|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30868760|creationdate=2024-03-20 18:12:39.18|displayname=Meta625|downvotes=0|id=1484709|lastaccessdate=2024-03-20 18:12:39.18|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12273085|creationdate=2024-12-23 12:20:55.34|displayname=Tasnim Ragab|downvotes=0|id=1663709|lastaccessdate=2024-12-23 12:20:55.34|location=|reputation=1|upvotes=0|views=0|

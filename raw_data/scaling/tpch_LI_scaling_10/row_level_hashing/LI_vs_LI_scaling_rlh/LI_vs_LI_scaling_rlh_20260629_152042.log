@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_scaling [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 468914 ms
+  Heap growth   : 27001855120 B
+  RSS growth    : 26916753408 B
+
+=== VERIFIER COST ===
+  CPU time      : 465581 ms
+  Heap growth   : 26463989648 B
+  RSS growth    : 26404380672 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 480238947 B
+  Per-round breakdown:
+    Round 0: src→ver 479888420 B, ver→src 8004 B
+    Round 1: src→ver 342523 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

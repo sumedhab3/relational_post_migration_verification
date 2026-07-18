@@ -1,0 +1,85 @@
+Dataset: U_vs_U_C_duprows_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 12538 ms
+  Heap growth   : 659934272 B
+  RSS growth    : 673722368 B
+
+=== VERIFIER COST ===
+  CPU time      : 12926.8 ms
+  Heap growth   : 649494672 B
+  RSS growth    : 643301376 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16396
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16396)
+    aboutme=|accountid=50535|creationdate=2009-09-14 17:42:43.037|displayname=Chris Thompson|downvotes=0|id=135856|lastaccessdate=2025-10-27 15:32:51.233|location=Nashville, TN|reputation=326|upvotes=1|views=79|
+    aboutme=&lt;p&gt;Life:&lt;br&gt;
+I am happily married and we have a wonderful baby girl.&lt;br&gt;
+School:&lt;br&gt;
+I have a BS in Physics with a minor in Computer Science.&lt;br&gt;
+Work:&lt;br&gt;
+I am a Software Engineer for Orbit Logic Inc.&lt;br&gt;&lt;/p&gt;
+|accountid=505072|creationdate=2010-07-30 19:45:15.477|displayname=Jack|downvotes=0|id=149310|lastaccessdate=2010-08-23 17:13:32.98|location=Maryland|reputation=101|upvotes=0|views=3|
+    aboutme=Into shiny happy objects, and unmitigated disasters...|accountid=36266|creationdate=2010-04-29 00:15:39.65|displayname=boymc|downvotes=0|id=146607|lastaccessdate=2025-09-17 06:40:05.367|location=Sydney, Australia|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;nothing to write&lt;/p&gt;
+|accountid=237454|creationdate=2010-11-12 11:05:56.627|displayname=Navruk|downvotes=0|id=153370|lastaccessdate=2017-10-21 13:20:36.083|location=Hyderabad, India|reputation=101|upvotes=0|views=7|
+    aboutme=|accountid=12196|creationdate=2010-06-12 09:13:54.03|displayname=Samuel Meacham|downvotes=0|id=147877|lastaccessdate=2010-08-19 05:12:54.103|location=Arizona|reputation=101|upvotes=3|views=38|
+    aboutme=&lt;p&gt;IT developer since 1989. Currently working with Enterprise Java, XHTML/CSS and LAMP. Previously worked in C and a variety of client/server languages de jure.&lt;/p&gt;
+
+&lt;p&gt;Wrote the game &lt;i&gt;Peregrination&lt;/i&gt; for the TI-99/4A back in the day, published by now-defunct Midwest Software.&lt;/p&gt;
+|accountid=3769|creationdate=2009-06-27 00:00:00|displayname=KeithL|downvotes=0|id=5478|lastaccessdate=2019-10-14 19:40:10.477|location=Massachusetts|reputation=101|upvotes=2|views=56|
+    aboutme=&lt;p&gt;I like Ruby, Lua, Io, JavaScript…and my real-life children and wife :)&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;"It is better to illuminate than merely to shine; to deliver to others contemplated truths than merely to contemplate." &lt;em&gt;~Thomas Aquinas&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+|accountid=175180|creationdate=2010-11-22 16:26:55.24|displayname=Phrogz|downvotes=24|id=153741|lastaccessdate=2025-10-29 05:25:15.587|location=Boulder, CO|reputation=2746|upvotes=215|views=376|
+    aboutme=|accountid=142207|creationdate=2010-05-25 12:32:19.493|displayname=NinjaBunny|downvotes=0|id=147402|lastaccessdate=2010-05-25 12:32:19.493|location=Brooklyn, NY|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=9119|creationdate=2010-06-08 10:24:35.987|displayname=yanjost|downvotes=0|id=147755|lastaccessdate=2020-01-22 11:20:37.773|location=Strasbourg, France|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=21905|creationdate=2009-08-26 06:40:09.243|displayname=bbetances|downvotes=0|id=134820|lastaccessdate=2011-01-03 03:15:56.94|location=|reputation=101|upvotes=1|views=9|
+    aboutme=|accountid=30796|creationdate=2009-12-20 00:14:02.607|displayname=Berry Tsakala|downvotes=0|id=140692|lastaccessdate=2023-04-24 13:58:26.88|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;strong&gt;500 Internal Server Error&lt;/strong&gt;&lt;/p&gt;
+|accountid=127032|creationdate=2010-10-28 03:13:08.927|displayname=Cheng Chen|downvotes=0|id=152847|lastaccessdate=2019-07-15 07:16:06.987|location=Shanghai, China|reputation=101|upvotes=2|views=28|
+    aboutme=&lt;p&gt;I'm a technologist &lt;a href="http://www.morestuffabout.net/jeremy-mcgee" rel="nofollow noreferrer"&gt;available for hire&lt;/a&gt; in the West of England. &lt;/p&gt;
+
+&lt;p&gt;At the moment I'm working with a rather large building society helping them figure out how to use Kubernetes at scale, with .NET Core applications and a bit of the ELK stack for good measure.&lt;/p&gt;
+
+&lt;p&gt;Previously I helped an insurance firm in London figure out how to deploy their code quickly and reliably into Azure without getting large numbers of people out of bed in the middle of the night. &lt;/p&gt;
+
+&lt;p&gt;Before this I was at Global Radio in Reading, having fun with AWS, and before that I was with Nokia / MixRadio in Bristol, optimising how music files are ingested and transcoded. And a long time ago, amongst other things, I was the Product Marketing Manager in Europe for Borland Delphi.&lt;/p&gt;
+|accountid=2542|creationdate=2009-06-27 00:00:00|displayname=Jeremy McGee|downvotes=0|id=3546|lastaccessdate=2021-07-23 18:15:34.833|location=Cheltenham, United Kingdom|reputation=101|upvotes=15|views=96|
+    aboutme=|accountid=45553|creationdate=2010-03-22 23:02:23.293|displayname=w0rd-driven|downvotes=0|id=145084|lastaccessdate=2019-10-04 00:48:20.59|location=Woodstock, GA|reputation=101|upvotes=0|views=60|
+    aboutme=&lt;p&gt;Experience:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Software Engineer currently working at a large software firm.&lt;/li&gt;
+&lt;li&gt;30 years in software.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Education:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;BSEE w/Honors 1994 University of Texas at Austin&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=94468|creationdate=2010-01-24 18:56:13.263|displayname=bgoodr|downvotes=2|id=142333|lastaccessdate=2024-06-01 20:04:44.22|location=|reputation=2091|upvotes=30|views=171|
+    aboutme=&lt;p&gt;.&lt;/p&gt;
+|accountid=10452|creationdate=2009-06-27 00:00:00|displayname=alexandrul|downvotes=0|id=19756|lastaccessdate=2025-06-15 15:48:12.07|location=Bucharest, Romania|reputation=431|upvotes=23|views=111|
+    aboutme=|accountid=164512|creationdate=2010-08-16 03:04:04.887|displayname=Nathan Craike|downvotes=0|id=150098|lastaccessdate=2024-03-30 12:46:52.253|location=Brisbane, Australia|reputation=101|upvotes=0|views=32|
+    aboutme=|accountid=66246|creationdate=2010-09-24 06:08:53.117|displayname=Shekhar|downvotes=0|id=151644|lastaccessdate=2021-04-27 21:57:48.987|location=Macclesfield, United Kingdom|reputation=107|upvotes=4|views=4|
+    aboutme=&lt;p&gt;Flex,Android,webOS&lt;/p&gt;
+|accountid=171313|creationdate=2010-07-22 02:48:10.843|displayname=Tsung.W|downvotes=0|id=149087|lastaccessdate=2010-09-06 02:46:00.813|location=China|reputation=1|upvotes=0|views=2|
+    aboutme=Web developer, C#, PHP, SQL|accountid=2334|creationdate=2009-07-15 17:51:49.3|displayname=GloryFish|downvotes=0|id=131286|lastaccessdate=2023-02-08 23:03:03.413|location=United States|reputation=101|upvotes=0|views=7|
+    aboutme=|accountid=35386|creationdate=2010-03-22 15:22:33.803|displayname=rxmnnxfpvg|downvotes=2|id=145052|lastaccessdate=2018-04-05 20:44:58.467|location=Berlin, Germany|reputation=348|upvotes=11|views=138|

@@ -1,0 +1,27 @@
+Dataset: U_vs_U [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 13484.8 ms
+  Heap growth   : 659934096 B
+  RSS growth    : 674426880 B
+
+=== VERIFIER COST ===
+  CPU time      : 12635 ms
+  Heap growth   : 642229552 B
+  RSS growth    : 638976000 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

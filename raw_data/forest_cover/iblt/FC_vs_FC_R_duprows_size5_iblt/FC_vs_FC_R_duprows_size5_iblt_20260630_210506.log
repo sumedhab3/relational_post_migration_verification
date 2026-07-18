@@ -1,0 +1,26 @@
+Dataset: FC_vs_FC_R_duprows_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 11417 ms
+  Heap growth   : 378179520 B
+  RSS growth    : 381251584 B
+
+=== VERIFIER COST ===
+  CPU time      : 15657.8 ms
+  Heap growth   : 289078464 B
+  RSS growth    : 286248960 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 188640008 B
+  Per-round breakdown:
+    Round 0: src→ver 188640008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

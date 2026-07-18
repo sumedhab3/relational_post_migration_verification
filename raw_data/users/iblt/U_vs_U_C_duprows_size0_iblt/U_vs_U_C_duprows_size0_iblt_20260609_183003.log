@@ -1,0 +1,81 @@
+Dataset: U_vs_U_C_duprows_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 17823.8 ms
+  Heap growth   : 1401072 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 17492.9 ms
+  Heap growth   : 260576 B
+  RSS growth    : 786432 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 209608 B
+  Per-round breakdown:
+    Round 0: src→ver 209608 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 131
+  False negatives : 32
+  False positives : 32
+  Negative predictive value       : 80.4%
+  Specificity          : 80.4%
+
+  Differing rows (163)
+    aboutme=&lt;p&gt;Im mint&lt;/p&gt;
+|accountid=186|creationdate=2009-06-27 00:00:00|displayname=Dan|downvotes=2|id=230|lastaccessdate=2023-10-04 18:23:49.297|location= United Kingdom|reputation=101|upvotes=8|views=18|
+    aboutme=|accountid=269|creationdate=2009-06-27 00:00:00|displayname=Wedge|downvotes=3|id=332|lastaccessdate=2024-05-09 01:18:11.35|location=Seattle, WA|reputation=373|upvotes=21|views=121|
+    aboutme=I'm a programmer currently working on a ruby on rails intranet site.|accountid=588|creationdate=2009-06-27 00:00:00|displayname=salt.racer|downvotes=0|id=757|lastaccessdate=2011-07-12 18:09:27.927|location=California|reputation=101|upvotes=1|views=23|
+    aboutme=Builds strange little websites for money.|accountid=210|creationdate=2009-06-27 00:00:00|displayname=Xenph Yan|downvotes=0|id=264|lastaccessdate=2012-05-07 12:03:06.68|location=Sydney, Australia|reputation=101|upvotes=2|views=66|
+    aboutme=&lt;p&gt;I'm both a Mac and Windows user. I like programming web applications. My languages of choice are Python, Javascript and C#.&lt;/p&gt;
+|accountid=45|creationdate=2009-06-27 00:00:00|displayname=doekman|downvotes=0|id=56|lastaccessdate=2025-01-06 07:30:32.937|location=Groningen, Netherlands|reputation=209|upvotes=8|views=64|
+    aboutme=&lt;p&gt;Surfing Vilano since 1983&lt;/p&gt;
+&lt;p&gt;Manipulating the DOM since 1994.&lt;/p&gt;
+&lt;p&gt;First program Applesoft Basic on Apple IIe 1983.&lt;/p&gt;
+&lt;p&gt;Currently enjoying C# MVC Razor, Ektron, Surface Duo&lt;/p&gt;
+|accountid=351|creationdate=2009-06-27 00:00:00|displayname=KP.|downvotes=0|id=439|lastaccessdate=2019-08-06 14:59:00.383|location=St Augustine, FL|reputation=363|upvotes=11|views=102|
+    aboutme=Software Developer at Negative predictive value Estimating and Graduate Student at Washington State University Vancouver|accountid=257|creationdate=2009-06-27 00:00:00|displayname=Joseph Sturtevant|downvotes=0|id=317|lastaccessdate=2016-04-20 02:51:10.617|location=Vancouver, WA|reputation=101|upvotes=1|views=5|
+    aboutme=&lt;p&gt;&lt;em&gt;Bonum, Veritas, Pulcher, Techne.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Living. Loving. Forgiving. Never giving up...&lt;/em&gt;&lt;/p&gt;
+|accountid=58|creationdate=2009-06-27 00:00:00|displayname=Dillie-O|downvotes=1|id=71|lastaccessdate=2020-01-20 23:20:52.53|location=Fife Heights, WA|reputation=1647|upvotes=80|views=199|
+    aboutme=&lt;p&gt;The desire to attempt the impossible is a key trait of most great programmers.&lt;/p&gt;
+|accountid=96|creationdate=2009-06-27 00:00:00|displayname=Unkwntech|downvotes=3|id=115|lastaccessdate=2025-09-17 20:47:56.81|location=Madison, Wisconsin, United States|reputation=190|upvotes=78|views=131|
+    aboutme=&lt;p&gt;some code monkey that uses predominantly C++ on windows platforms.&lt;/p&gt;&#x0d;
+&lt;p&gt;&#x0d;
+have worked for companies such as ntl broadcast(an ex UK Telco now renamed and nothing to do with CATV) Honeywell (an experience never to be repeated) and McLaren Electronics, doing whizzy F1 telemetry type stuff (cool!)&#x0d;
+now works in a small place, producing legal Database UI software while trying to think up an interesting handheld game concept or trying to hack some hardware beyond rec
+    aboutme=&lt;p&gt;SQL Server → .NET → SharePoint → Informatica PowerCenter → Hadoop → Python / Data analytics&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.linkedin.com/in/marekgrzenkowicz" rel="nofollow noreferrer"&gt;LinkedIn&lt;/a&gt; | &lt;a href="http://www.last.fm/user/chopeen" rel="nofollow noreferrer"&gt;Last.fm&lt;/a&gt; | &lt;a href="https://github.com/chopeen" rel="nofollow noreferrer"&gt;GitHub&lt;/a&gt;&lt;/p&gt;
+|accountid=79|creationdate=2009-06-27 00:00:00|displayname=Marek Grzenkowicz|
+    aboutme=&lt;p&gt;I'm a software developer at charity: water. I love Python, Django, and jQuery.&lt;/p&gt;
+|accountid=590|creationdate=2009-06-27 00:00:00|displayname=Matt Miller|downvotes=0|id=763|lastaccessdate=2019-10-30 15:08:55.893|location=United States|reputation=151|upvotes=24|views=43|
+    aboutme=&lt;p&gt;Educator. Community Organizer. Consultant.&lt;/p&gt;
+
+&lt;p&gt;I teach Mid- and Senior-level Developers how to be more effective.&lt;/p&gt;
+
+&lt;p&gt;I teach development teams how to be more efficient and focus on the right things.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="http://www.jeremyprivett.com" rel="nofollow"&gt;http://www.jeremyprivett.com&lt;/a&gt;&lt;/p&gt;
+|accountid=437|creationdate=2009-06-27 00:00:00|displayname=Jeremy Privett|downvotes=0|id=560|lastaccessdate=2014-10-27 13:39:30.723|l
+    aboutme=&lt;p&gt;I'm a professional developer that used to work in PHP every day. These days I work primarily with JavaScript-based technologies and Front-End software.&lt;/p&gt;
+|accountid=28|creationdate=2009-06-27 00:00:00|displayname=Power-coder|downvotes=0|id=37|lastaccessdate=2022-07-25 13:40:20.447|location=Georgetown, Canada|reputation=101|upvotes=0|views=18|
+    aboutme=&lt;p&gt;Software engineer, DBA, video gamer, dad.&lt;/p&gt;
+|accountid=399|creationdate=2009-06-27 00:00:00|displayname=Matthew Ruston|downvotes=1|id=506|lastaccessdate=2022-08-03 16:17:56.063|location=Sarnia, Canada|reputation=101|upvotes=55|views=6|
+    aboutme=&lt;p&gt;softwaremachen&lt;/p&gt;
+|accountid=477|creationdate=2009-06-27 00:00:00|displayname=Neall|downvotes=0|id=619|lastaccessdate=2010-07-16 12:44:26.547|location=Columbus, Ohio, United States|reputation=101|upvotes=0|views=42|
+    aboutme=|accountid=474|creationdate=2009-06-27 00:00:00|displayname=Tomi Kyöstilä|downvotes=0|id=616|lastaccessdate=2010-01-09 22:13:50.793|location=Finland|reputation=101|upvotes=0|views=3|
+    aboutme=Python &amp; Objective-C + Cocoa Developer.&#x0d;
+Scheme &amp; Prolog fanboi.&#x0d;
+Touch Football Coach &amp; Player.|accountid=151|creationdate=2009-06-27 00:00:00|displayname=Matthew Schinckel|downvotes=1|id=188|lastaccessdate=2019-11-22 04:24:46.36|location=Adelaide, Australia|reputation=199|upvotes=4|views=75|
+    aboutme=I'm a programmer with a computer science background.  I got very good at C and C++ in college with one coding internship using Visual C++, MFC, and Direct Sound.   I got familiar with J++ by doing my algorithms class in it, I've done some Sun Java as well.  Most of my coding has been in VB to automate MS Access however.  I'm currently teaching myself C# by creating a utility I hope to sell online.|accountid=144|creationdate=2009-06-27 00:00:00|displayname=Fred|downvotes=0|id=177|lastaccessdate=2016-
+    aboutme=I'm a computer engineering student at the University of Waterloo.|accountid=44|creationdate=2009-06-27 00:00:00|displayname=Ryan Fox|downvotes=2|id=55|lastaccessdate=2020-04-01 17:18:59.37|location=Toronto, Ontario, Canada|reputation=1224|upvotes=5|views=93|
+    aboutme=&lt;p&gt;Freelance software developer living in the UK.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://boncey.org/" rel="nofollow"&gt;http://boncey.org/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://twitter.com/boncey" rel="nofollow"&gt;http://twitter.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/boncey" rel="nofollow"&gt;https://github.com/boncey&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=123|creationdate=2009-06-27 00:00:00|displayname=Darren Greaves|downvotes=0

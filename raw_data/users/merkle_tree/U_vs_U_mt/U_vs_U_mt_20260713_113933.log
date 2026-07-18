@@ -1,0 +1,26 @@
+Dataset: U_vs_U [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 11396.6 ms
+  Heap growth   : 831489392 B
+  RSS growth    : 818282496 B
+
+=== VERIFIER COST ===
+  CPU time      : 11332.2 ms
+  Heap growth   : 797014592 B
+  RSS growth    : 785412096 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 16777224 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

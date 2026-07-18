@@ -1,0 +1,121 @@
+Dataset: U_vs_U_R_pairduprows_size4 [RIBLT chunkSize=100000 maxSymbols=6000000]
+
+=== SOURCE COST ===
+  CPU time      : 17901.8 ms
+  Heap growth   : 1041429744 B
+  RSS growth    : 906047488 B
+
+=== VERIFIER COST ===
+  CPU time      : 22328.6 ms
+  Heap growth   : 1119906704 B
+  RSS growth    : 1000108032 B
+
+=== COMMUNICATION ===
+  Rounds        : 60
+  Total bytes   : 144000359 B
+  Per-round breakdown:
+    Round 0: src→ver 2400005 B, ver→src 1 B
+    Round 1: src→ver 2400005 B, ver→src 1 B
+    Round 2: src→ver 2400005 B, ver→src 1 B
+    Round 3: src→ver 2400005 B, ver→src 1 B
+    Round 4: src→ver 2400005 B, ver→src 1 B
+    Round 5: src→ver 2400005 B, ver→src 1 B
+    Round 6: src→ver 2400005 B, ver→src 1 B
+    Round 7: src→ver 2400005 B, ver→src 1 B
+    Round 8: src→ver 2400005 B, ver→src 1 B
+    Round 9: src→ver 2400005 B, ver→src 1 B
+    Round 10: src→ver 2400005 B, ver→src 1 B
+    Round 11: src→ver 2400005 B, ver→src 1 B
+    Round 12: src→ver 2400005 B, ver→src 1 B
+    Round 13: src→ver 2400005 B, ver→src 1 B
+    Round 14: src→ver 2400005 B, ver→src 1 B
+    Round 15: src→ver 2400005 B, ver→src 1 B
+    Round 16: src→ver 2400005 B, ver→src 1 B
+    Round 17: src→ver 2400005 B, ver→src 1 B
+    Round 18: src→ver 2400005 B, ver→src 1 B
+    Round 19: src→ver 2400005 B, ver→src 1 B
+    Round 20: src→ver 2400005 B, ver→src 1 B
+    Round 21: src→ver 2400005 B, ver→src 1 B
+    Round 22: src→ver 2400005 B, ver→src 1 B
+    Round 23: src→ver 2400005 B, ver→src 1 B
+    Round 24: src→ver 2400005 B, ver→src 1 B
+    Round 25: src→ver 2400005 B, ver→src 1 B
+    Round 26: src→ver 2400005 B, ver→src 1 B
+    Round 27: src→ver 2400005 B, ver→src 1 B
+    Round 28: src→ver 2400005 B, ver→src 1 B
+    Round 29: src→ver 2400005 B, ver→src 1 B
+    Round 30: src→ver 2400005 B, ver→src 1 B
+    Round 31: src→ver 2400005 B, ver→src 1 B
+    Round 32: src→ver 2400005 B, ver→src 1 B
+    Round 33: src→ver 2400005 B, ver→src 1 B
+    Round 34: src→ver 2400005 B, ver→src 1 B
+    Round 35: src→ver 2400005 B, ver→src 1 B
+    Round 36: src→ver 2400005 B, ver→src 1 B
+    Round 37: src→ver 2400005 B, ver→src 1 B
+    Round 38: src→ver 2400005 B, ver→src 1 B
+    Round 39: src→ver 2400005 B, ver→src 1 B
+    Round 40: src→ver 2400005 B, ver→src 1 B
+    Round 41: src→ver 2400005 B, ver→src 1 B
+    Round 42: src→ver 2400005 B, ver→src 1 B
+    Round 43: src→ver 2400005 B, ver→src 1 B
+    Round 44: src→ver 2400005 B, ver→src 1 B
+    Round 45: src→ver 2400005 B, ver→src 1 B
+    Round 46: src→ver 2400005 B, ver→src 1 B
+    Round 47: src→ver 2400005 B, ver→src 1 B
+    Round 48: src→ver 2400005 B, ver→src 1 B
+    Round 49: src→ver 2400005 B, ver→src 1 B
+    Round 50: src→ver 2400005 B, ver→src 1 B
+    Round 51: src→ver 2400005 B, ver→src 1 B
+    Round 52: src→ver 2400005 B, ver→src 1 B
+    Round 53: src→ver 2400005 B, ver→src 1 B
+    Round 54: src→ver 2400005 B, ver→src 1 B
+    Round 55: src→ver 2400005 B, ver→src 1 B
+    Round 56: src→ver 2400005 B, ver→src 1 B
+    Round 57: src→ver 2400005 B, ver→src 1 B
+    Round 58: src→ver 2400005 B, ver→src 1 B
+    Round 59: src→ver 2400005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 295108
+  False negatives : 1
+  False positives : 16414
+  Negative predictive value       : 100.0%
+  Specificity          : 94.7%
+
+  Differing rows (295109)
+    aboutme=&lt;p&gt;Hobbies:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AmateurRadio;&lt;/li&gt;
+&lt;li&gt;Raspberry Pi projects;&lt;/li&gt;
+&lt;li&gt;Arduino/ESP projects;&lt;/li&gt;
+&lt;li&gt;Linux.&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=5907390|creationdate=2019-07-20 07:33:59.467|displayname=Mihai|downvotes=0|id=574313|lastaccessdate=2019-07-20 07:33:59.467|location=Romania|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7399412|creationdate=2024-02-15 11:19:21.85|displayname=Paapaa|downvotes=0|id=1468765|lastaccessdate=2024-05-27 20:57:49.013|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=2235350|creationdate=2013-01-12 06:21:23.487|displayname=iantang|downvotes=0|id=208013|lastaccessdate=2013-01-12 06:37:23.907|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=29406430|creationdate=2023-09-11 14:34:03.737|displayname=Pascal Bisson|downvotes=0|id=1410391|lastaccessdate=2023-10-06 19:46:49.483|location=|reputation=29|upvotes=0|views=58|
+    aboutme=&lt;p&gt;Programadora&lt;/p&gt;
+|accountid=11691155|creationdate=2019-06-27 11:36:03.213|displayname=Nfernandez|downvotes=0|id=559880|lastaccessdate=2023-12-05 13:36:02.873|location=|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;I am 83 years old and maintained my website's music pages from 1995-2018 and my stamp collecting pages since 2018.&lt;/p&gt;
+|accountid=39016366|creationdate=2025-01-06 22:52:27.407|displayname=user29063868|downvotes=0|id=1672750|lastaccessdate=2025-01-06 22:52:27.407|location=Ripon, WI|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14032118|creationdate=2019-07-24 15:53:06.603|displayname=Fiufściak|downvotes=0|id=577127|lastaccessdate=2021-08-05 10:00:07.04|location=Kraków, Poland|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=31103388|creationdate=2025-03-08 04:45:04.713|displayname=Timir Bhingradiya|downvotes=0|id=1713902|lastaccessdate=2025-03-16 12:09:33.193|location=|reputation=1|upvotes=0|views=22|
+    aboutme=|accountid=13199019|creationdate=2018-03-22 06:13:06.643|displayname=juliewinn|downvotes=0|id=386590|lastaccessdate=2018-03-22 06:13:06.643|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=41395113|creationdate=2025-05-11 11:56:23.7|displayname=yp Chin|downvotes=0|id=1746356|lastaccessdate=2025-05-11 11:56:23.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;We are the one-stop-shop for device owners that are experiencing a problem and need it fixed right away. Cell Phone, Tablet, and Computer Repair business located near you. Specializing on iPhone Screen Repair with Lifetime Warranty and Same Day Repairs. We Repair All Brands / Models Samsung, iPhone, HTC, LG, Motorola, and fix all issues from Cracked Screen, Dead Battery, Charging Port Issue, Slow Computer, broken or damaged buttons, and more. We fix both minor and major problems because we know how important your device is to everyday work and life. Techy - By DrPhoneFix Boca Raton is a recognized leader in the mobile repair industry with the highest of standards when it comes to serving our customers. For more info visit now: &lt;a href="https://techycompany.com/boca-raton-fl/" rel="nofollow noreferrer"&gt;https://techycompany.com/boca-raton-fl/&lt;/a&gt;&lt;/p&gt;
+|accountid=19327334|creationdate=2020-09-18 06:31:33.943|displayname=Techy - By DrPhoneFix|downvotes=0|id=852111|lastaccessdate=2021-07-01 14:39:05.723|location=Boca Raton, FL 33434, United States|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=17450211|creationdate=2020-01-20 05:07:02.533|displayname=user12650351|downvotes=0|id=689052|lastaccessdate=2020-01-21 14:07:19.117|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Rails Programmer on the side.&lt;/p&gt;
+|accountid=2167151|creationdate=2012-12-20 21:08:21.987|displayname=Tom|downvotes=0|id=205152|lastaccessdate=2012-12-20 21:08:21.987|location=United States|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=400771|creationdate=2014-03-30 17:41:03.68|displayname=kami|downvotes=0|id=256959|lastaccessdate=2014-03-30 19:56:55.553|location=|reputation=1|upvotes=0|views=21|
+    aboutme=&lt;p&gt;&lt;a href="https://pro-answers.com/" rel="nofollow noreferrer"&gt;https://pro-answers.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Here u will get the information about different courses with answers. Many new tricks and how to get an Internship in a very easy way, Tutorials of different courses are also available here.&lt;a href="https://pro-answers.com/" rel="nofollow noreferrer"&gt;proanswers&lt;/a&gt;&lt;/p&gt;
+|accountid=23915478|creationdate=2022-01-12 08:04:11.113|displayname=pro answer|downvotes=0|id=1129517|lastaccessdate=2022-01-17 14:08:38.54|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=37819373|creationdate=2024-11-23 09:29:22.353|displayname=Rizwan Rizwanali|downvotes=0|id=1643454|lastaccessdate=2024-11-23 09:29:22.353|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29523974|creationdate=2023-09-24 18:01:40.083|displayname=Sonia Singh|downvotes=0|id=1415244|lastaccessdate=2023-09-24 18:01:40.083|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16776613|creationdate=2019-09-26 22:58:23.203|displayname=ชนิศา โตสี|downvotes=0|id=617680|lastaccessdate=2019-09-26 22:58:23.203|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22531067|creationdate=2023-02-02 06:40:04.207|displayname=SpiritofRabbit|downvotes=0|id=1320942|lastaccessdate=2023-06-27 13:22:36.367|location=Redwood City, CA, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Just an ordinary person&lt;/p&gt;
+|accountid=16000619|creationdate=2020-06-24 09:04:36.563|displayname=Ismynr|downvotes=0|id=799860|lastaccessdate=2022-01-03 10:15:07.57|location=Anywhere|reputation=101|upvotes=0|views=2|
+    aboutme=&lt;p&gt;Not a Profesional, But always trying to learn something.&lt;/p&gt;
+|accountid=15097828|creationdate=2019-01-11 09:59:07.977|displayname=Admin Letsgo|downvotes=0|id=453732|lastaccessdate=2019-01-15 18:08:39.393|location=Sri Jayawardenepura Kotte, Sri Lanka|reputation=1|upvotes=0|views=0|

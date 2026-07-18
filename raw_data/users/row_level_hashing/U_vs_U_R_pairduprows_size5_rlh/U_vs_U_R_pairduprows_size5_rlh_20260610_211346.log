@@ -1,0 +1,57 @@
+Dataset: U_vs_U_R_pairduprows_size5 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 10999 ms
+  Heap growth   : 659934384 B
+  RSS growth    : 672518144 B
+
+=== VERIFIER COST ===
+  CPU time      : 18431.5 ms
+  Heap growth   : 989990192 B
+  RSS growth    : 972136448 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 13116988 B
+  Per-round breakdown:
+    Round 0: src→ver 13116980 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 835870
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (983772)
+    aboutme=|accountid=24803319|creationdate=2022-04-05 16:08:48.067|displayname=wippopo|downvotes=0|id=1175491|lastaccessdate=2022-04-05 16:08:48.067|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=35225143|creationdate=2024-08-28 13:09:49.26|displayname=Maryna Kolikova|downvotes=0|id=1583134|lastaccessdate=2024-08-28 13:09:49.26|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45135946|creationdate=2025-12-28 17:24:20.52|displayname=Kevin Bartolata|downvotes=0|id=1856314|lastaccessdate=2025-12-28 17:24:20.52|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;We are a business focused on production &amp;amp; supply of plant protection, pest control, plant nutrition, soil, water management &amp;amp; biological products.
+Indigo Specialty Products is a privately-owned Australian manufacturer and distributor of plant protection, pest control, plant nutrition, soil &amp;amp; water management &amp;amp; biological products. Specialising in Australasian Specialty and niche horticultural markets, including Turf &amp;amp; Amenity, Nursery Production, Industrial Vegetation Management, Aquatics, Pest Control and Consumer Home Garden &amp;amp; Pest Management.&lt;/p&gt;
+|accountid=29507234|creationdate=2023-10-04 11:31:28.783|displayname=indigo specialty|downvotes=0|id=1418952|lastaccessdate=2023-10-05 04:22:50.747|location=3-49 Donaldson Rd Rocklea Queensland  Australia 4106|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;We are a business focused on production &amp;amp; supply of plant protection, pest control, plant nutrition, soil, water management &amp;amp; biological products.
+Indigo Specialty Products is a privately-owned Australian manufacturer and distributor of plant protection, pest control, plant nutrition, soil &amp;amp; water management &amp;amp; biological products. Specialising in Australasian Specialty and niche horticultural markets, including Turf &amp;amp; Amenity, Nursery Production, Industrial Vegetation Management, Aquatics, Pest Control and Consumer Home Garden &amp;amp; Pest Management.&lt;/p&gt;
+|accountid=29507234|creationdate=2023-10-04 11:31:28.783|displayname=indigo specialty|downvotes=0|id=1418952|lastaccessdate=2023-10-05 04:22:50.747|location=3-49 Donaldson Rd Rocklea Queensland  Australia 4106|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=26308234|creationdate=2022-09-12 11:48:42.423|displayname=SpotLegends|downvotes=0|id=1254314|lastaccessdate=2022-09-13 13:39:15.727|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43528828|creationdate=2025-08-16 13:16:07.993|displayname=Nasr Alhasni|downvotes=0|id=1796896|lastaccessdate=2026-01-17 02:32:33.58|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Our &lt;a href="https://www.chennai.msklyroy.com/" rel="nofollow noreferrer"&gt;Chennai Escorts&lt;/a&gt; provider has now served all the consumers of Delhi and its neighboring cities. It is an escort and dates offering company that is now very well in accomplishing all your needs and desires.&lt;/p&gt;
+|accountid=41991107|creationdate=2025-05-15 07:35:59.537|displayname=Roy Maskly|downvotes=0|id=1748282|lastaccessdate=2025-05-15 07:35:59.537|location=Chennai|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Front end web developer.new but fully focesed.&lt;/p&gt;
+|accountid=24709301|creationdate=2022-03-27 18:29:01.02|displayname=Omor Faruk Rony|downvotes=0|id=1170457|lastaccessdate=2022-03-28 13:35:11.24|location=Gazipur,Dhaka,Bangladesh|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25793083|creationdate=2022-07-13 11:16:59.563|displayname=Abel jorlin|downvotes=0|id=1223927|lastaccessdate=2022-07-13 11:16:59.563|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;As a digital agency based in Germany, we design and develop modern and beautiful websites.&lt;/p&gt;
+|accountid=19415146|creationdate=2020-09-01 10:50:31.567|displayname=Fewture|downvotes=0|id=842457|lastaccessdate=2020-12-07 12:55:29.4|location=Cologne, Deutschland|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=28622135|creationdate=2023-05-17 16:54:55.297|displayname=Anders Bertelsen|downvotes=0|id=1367029|lastaccessdate=2023-05-17 16:54:55.297|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19829526|creationdate=2020-10-28 14:32:37.637|displayname=NIKHIL CHAWARE|downvotes=0|id=876439|lastaccessdate=2020-10-28 14:32:37.637|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19829526|creationdate=2020-10-28 14:32:37.637|displayname=NIKHIL CHAWARE|downvotes=0|id=876439|lastaccessdate=2020-10-28 14:32:37.637|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41015401|creationdate=2025-03-27 07:12:42.55|displayname=Lipika Guwala|downvotes=0|id=1724288|lastaccessdate=2025-03-27 07:12:42.55|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://cuddlycherub.com/" rel="nofollow noreferrer"&gt;CuddlyCherub&lt;/a&gt; aims toward offering you with valuable parenting insights that you didn't know you need. Here you will find tips, suggestions, and recommendations from experts and experienced parents who will help you navigate through different trajectories of parenting. Overall, the goal is to keep your baby happy and you relieved.&lt;/p&gt;
+|accountid=30344481|creationdate=2024-01-16 18:25:52.087|displayname=cuddlycherub|downvotes=0|id=1457742|lastaccessdate=2024-01-16 18:25:52.087|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;WeRent迷你倉為荔枝角及長沙灣市民和企業提供一條龍式迷你倉儲存服務，鄰近長沙灣與荔枝角地鐵站，包括龍翔分店、昌發分店等等。提供迷你倉費用實時報價，價格價錢實惠優惠，迷你倉佔地超過一萬平方呎。無論改善家庭空間、收藏紀念品之儲存、裝修或搬屋用迷你倉、中小企、飲食業及零售業倉存，我們WeRent迷你倉都用心助您解決，是您的迷你倉首選。&lt;/p&gt;
+|accountid=20289849|creationdate=2020-12-24 05:13:18.32|displayname=迷你倉|downvotes=0|id=910185|lastaccessdate=2020-12-24 05:13:18.32|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15132588|creationdate=2021-01-15 14:38:39.613|displayname=Trung Kien Tran|downvotes=0|id=923005|lastaccessdate=2023-03-23 07:30:33.527|location=Somewhere on the Earth|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=17629320|creationdate=2020-05-05 22:47:30.333|displayname=gIbinaghi|downvotes=0|id=765297|lastaccessdate=2020-05-26 16:08:47.137|location=|reputation=1|upvotes=0|views=3|
+    aboutme=|accountid=15334493|creationdate=2019-02-14 16:52:46.56|displayname=Ulises HybridReactor|downvotes=0|id=476021|lastaccessdate=2023-05-12 16:48:50.073|location=Mexico|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=13199019|creationdate=2018-03-22 06:13:06.643|displayname=juliewinn|downvotes=0|id=386590|lastaccessdate=2018-03-22 06:13:06.643|location=|reputation=1|upvotes=0|views=3|

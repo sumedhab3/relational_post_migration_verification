@@ -1,0 +1,86 @@
+Dataset: U_vs_U_R_pairduprows_size5
+
+=== SOURCE COST ===
+  CPU time      : 13410.8 ms
+  Heap growth   : 736252160 B
+  RSS growth    : 741584896 B
+
+=== VERIFIER COST ===
+  CPU time      : 19618 ms
+  Heap growth   : 988134656 B
+  RSS growth    : 1031012352 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19675476 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 835870
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (835870)
+    aboutme=|accountid=40497405|creationdate=2025-02-26 14:25:00.723|displayname=Ela Tila|downvotes=0|id=1707756|lastaccessdate=2025-02-26 14:25:00.723|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39545693|creationdate=2025-02-26 14:13:01.827|displayname=Pirate.exe|downvotes=0|id=1707748|lastaccessdate=2025-02-26 14:13:01.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;بايوني للأدوات الصحية يقدم منتجات عالية الجودة تشمل الخلاطات و المرايات وأنظمة الشاور بتصاميم متفردة&lt;/p&gt;
+|accountid=40497016|creationdate=2025-02-26 14:09:32.573|displayname=بايوني للأدوات الصحية|downvotes=0|id=1707744|lastaccessdate=2025-02-26 14:09:32.573|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40496973|creationdate=2025-02-26 14:07:34.883|displayname=Md Rubel Mia|downvotes=0|id=1707743|lastaccessdate=2025-02-26 14:07:34.883|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=40496096|creationdate=2025-02-26 14:06:02.147|displayname=Lily Cheung|downvotes=0|id=1707741|lastaccessdate=2025-02-26 14:06:02.147|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;CoderKube Technologies is a professional Web and Mobile App development company having more than 15 years of experience in Web &amp;amp; Mobile application development. We have 2500+ satisfied customers, 1M USD earnings and 100% 5-Star ratings. Our professionals are the best in the industry and are updated with the latest technology.&lt;/p&gt;
+&lt;p&gt;We work on below technologies for development:&lt;/p&gt;
+&lt;p&gt;: Kotlin, Java
+: Swift, Objective-C
+- (): Flutter (Dart), React Native
+ / : PHP, Node.js, Python, Laravel, WordPress, Express.js, Nest,js, Django, Shopify
+: React.Js, HTML5, CSS3, BootStrap, JavaScript, jQuery
+E-commerce Store : Shopify Store, Magento Store.&lt;/p&gt;
+&lt;p&gt;PHP Development:
+PHP, PHP7, Custom PHP, MySQL, JavaScript, Json, jQuery, Bootstrap, Laravel, Codeigniter, Cake PHP.&lt;/p&gt;
+&lt;p&gt;WordPress Development:
+WordPress Responsive Theme Development
+WordPress Custom Theme Development
+WordPress Custom Plugin Development
+WordPress Maintenance
+Woocommerce Setup&lt;/p&gt;
+&lt;p&gt;Web Design:
+PSD to HTML, HTML to WordPress, Psd Design, Logo Design, Illustrator Design, Graphics Design, Layout Design, HTML, HTML5, CSS , SCSS, Javascript, Twitter Bootstrap, AJAX, AngularJS.&lt;/p&gt;
+&lt;p&gt;Mobile Application Development:
+Interaction with backend - Rest API, JSON, XML, PHP, Node.js, Python
+Databases / Data Management - SQLite, MySQL, Parse, MongoDB
+Social Integration - Facebook, Twitter, Youtube, Instagram, Snapchat, Tinder
+Chat - XMPP, Socket, Firebase, GetStream, Twilio
+Version Control Tools - Github, Bitbucket, Gitlab
+Google Map, Apple Map kit, Geolocation, GPS, Location Tracking
+Audio / Video Live Streaming
+Firebase APIs
+Paypal, Braintree, Stripe Payment Gateway
+QR Codes, Bar Codes, VIN Scanner, NFC Tags Reading
+In-App Purchase, Advertisement, Push Notifications, GCM, Google Analytics
+Photo &amp;amp; Video Sharing, Editor, Filter&lt;/p&gt;
+&lt;p&gt;During last 15 years, We have developed many different types of laravel based application websites, Wordpress themes, Wordpress plugins, e-commerce stores, Iphone and Android applications.
+  , - ,   ,  ,  ,  , - ,    ,   ,  ,    ,   .&lt;/p&gt;
+&lt;p&gt;If you wish to get in touch with us, use the buttons at the top of the page.&lt;/p&gt;
+&lt;p&gt;Thanks
+CoderKube Technologies&lt;/p&gt;
+|accountid=31827113|creationdate=2024-04-26 11:39:15.36|displayname=Adnan Pothiwala|downvotes=0|id=1503270|lastaccessdate=2024-04-30 05:34:27.39|location=India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30798900|creationdate=2024-04-26 11:25:28.113|displayname=chris Schlösser|downvotes=0|id=1503266|lastaccessdate=2024-04-30 17:41:56.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019829|creationdate=2026-03-31 23:39:46.16|displayname=Bilal Attire|downvotes=0|id=1891161|lastaccessdate=2026-03-31 23:39:46.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019761|creationdate=2026-03-31 23:20:54.88|displayname=Rafaqat Jagsi|downvotes=0|id=1891160|lastaccessdate=2026-04-04 23:08:02.29|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019608|creationdate=2026-03-31 22:45:37.837|displayname=কফহ হফহ|downvotes=0|id=1891156|lastaccessdate=2026-03-31 22:45:37.837|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=29726226|creationdate=2026-03-31 22:37:26.243|displayname=Ioana Borza|downvotes=0|id=1891153|lastaccessdate=2026-03-31 22:37:26.243|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45552629|creationdate=2026-03-31 22:22:42.59|displayname=920111-08-5943-08-01|downvotes=0|id=1891147|lastaccessdate=2026-03-31 22:22:42.59|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46019533|creationdate=2026-03-31 22:20:27.767|displayname=Julio Cesar Quiterio|downvotes=0|id=1891146|lastaccessdate=2026-03-31 22:36:32.347|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23761653|creationdate=2026-03-31 20:48:13.943|displayname=L Mckinney|downvotes=0|id=1891134|lastaccessdate=2026-03-31 20:48:13.943|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;fluid dynamics physicist.&lt;/p&gt;
+|accountid=16030145|creationdate=2026-03-31 20:00:53.347|displayname=Wenzheng|downvotes=0|id=1891124|lastaccessdate=2026-03-31 20:00:53.347|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=44729766|creationdate=2026-03-31 19:57:39.473|displayname=GREATEST EVER|downvotes=0|id=1891122|lastaccessdate=2026-03-31 19:57:39.473|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46017196|creationdate=2026-03-31 19:49:08.383|displayname=user154881|downvotes=0|id=1891121|lastaccessdate=2026-03-31 22:00:46.827|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46018680|creationdate=2026-03-31 19:23:40.097|displayname=Amyah|downvotes=0|id=1891117|lastaccessdate=2026-03-31 19:23:40.097|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=45869058|creationdate=2026-03-31 19:18:14.237|displayname=Zoten|downvotes=0|id=1891116|lastaccessdate=2026-03-31 19:18:14.237|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=27814983|creationdate=2026-03-31 19:01:27.717|displayname=Jumpy|downvotes=0|id=1891113|lastaccessdate=2026-03-31 19:01:27.717|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=46018552|creationdate=2026-03-31 19:01:20.97|displayname=Hungry hop|downvotes=0|id=1891112|lastaccessdate=2026-03-31 19:01:20.97|location=|reputation=1|upvotes=0|views=0|

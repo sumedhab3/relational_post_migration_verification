@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC_R_trunc_size4
+
+=== SOURCE COST ===
+  CPU time      : 10254.1 ms
+  Heap growth   : 703809600 B
+  RSS growth    : 708640768 B
+
+=== VERIFIER COST ===
+  CPU time      : 10294.4 ms
+  Heap growth   : 674157312 B
+  RSS growth    : 676544512 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 45943303 B
+  Per-round breakdown:
+    Round 0: src→ver 6972148 B, ver→src 350756 B
+    Round 1: src→ver 38620399 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

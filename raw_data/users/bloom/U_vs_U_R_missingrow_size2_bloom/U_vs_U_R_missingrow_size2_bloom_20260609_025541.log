@@ -1,0 +1,57 @@
+Dataset: U_vs_U_R_missingrow_size2 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 13421.6 ms
+  Heap growth   : 781882000 B
+  RSS growth    : 775708672 B
+
+=== VERIFIER COST ===
+  CPU time      : 13302.6 ms
+  Heap growth   : 765951200 B
+  RSS growth    : 747798528 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 9643028 B
+  Per-round breakdown:
+    Round 0: src→ver 2459445 B, ver→src 2434851 B
+    Round 1: src→ver 4748732 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16342
+  False negatives : 0
+  False positives : 54
+  Negative predictive value       : 100.0%
+  Specificity          : 99.7%
+
+  Differing rows (16342)
+    aboutme=|accountid=13581447|creationdate=2019-10-01 13:17:51.227|displayname=user9797291|downvotes=0|id=620601|lastaccessdate=2020-04-27 05:04:02.607|location=Rydalmere NSW, Australia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16803925|creationdate=2019-10-01 13:20:26.833|displayname=William  Micheal|downvotes=0|id=620605|lastaccessdate=2019-10-01 13:20:26.833|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=8523804|creationdate=2019-10-01 14:09:54.83|displayname=Thijs|downvotes=0|id=620636|lastaccessdate=2024-11-23 15:53:53.757|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=18909657|creationdate=2020-06-23 02:34:59.367|displayname=kkrgzz|downvotes=0|id=798936|lastaccessdate=2024-02-07 19:09:52.827|location=Turkey|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=17454318|creationdate=2020-04-08 09:59:14.35|displayname=norvijs|downvotes=0|id=742334|lastaccessdate=2020-04-08 09:59:14.35|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16804742|creationdate=2019-10-01 14:53:56.783|displayname=Ian Wilson|downvotes=0|id=620666|lastaccessdate=2019-10-01 14:53:56.783|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15329876|creationdate=2019-12-08 21:34:28.857|displayname=sneeze_shiny|downvotes=0|id=664899|lastaccessdate=2022-03-24 18:20:28.167|location=USA|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=16804905|creationdate=2019-10-01 15:20:28.703|displayname=favour2000|downvotes=0|id=620684|lastaccessdate=2019-10-01 15:20:28.703|location=New York, NY, USA|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Philosophy
+- “Ideas are elusive. Just when you think you’ll never find one, that’s when it shows up”
+- “Work hard, Play hard!”
+Summary
+Over 6 years of experience in Information Technology, experience in the analysis, design, development, implementation and maintenance of mobile applications using Objective-C, Swift, Kotlin, Java and React Native, and Shopify.
+Passionate to secure a challenging position in a reputable organization to expand my learning, knowledge, and skills.
+Good collaboration and communication with team members and clients.
+Now I have a team with one smart designer, two senior mobile developers and one senior web developer.&lt;/p&gt;
+|accountid=18908628|creationdate=2020-06-23 05:04:13.967|displayname=GuangZhe Li|downvotes=0|id=799008|lastaccessdate=2020-06-23 05:04:13.967|location=China|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17263644|creationdate=2019-12-09 04:38:36.743|displayname=brahmaiah|downvotes=0|id=665017|lastaccessdate=2019-12-09 04:38:36.743|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=18057327|creationdate=2020-03-25 22:51:06.647|displayname=Alexcia Reynolds|downvotes=0|id=729974|lastaccessdate=2020-03-27 20:08:22.233|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=7087889|creationdate=2020-06-23 07:43:18.13|displayname=Paradigm|downvotes=0|id=799089|lastaccessdate=2020-06-23 07:43:18.13|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=16806371|creationdate=2019-10-01 19:38:04.807|displayname=Furkan Arı|downvotes=0|id=620836|lastaccessdate=2019-10-26 08:13:22.983|location=İstanbul, Türkiye|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=252100|creationdate=2019-12-09 08:43:17.077|displayname=MaDMaD Mad|downvotes=0|id=665137|lastaccessdate=2019-12-09 08:43:17.077|location=|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=7853747|creationdate=2020-03-26 02:25:48.303|displayname=TheHoff|downvotes=0|id=730041|lastaccessdate=2020-03-26 02:25:48.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12513839|creationdate=2020-01-18 18:06:03.417|displayname=prateikjena|downvotes=0|id=688297|lastaccessdate=2020-03-26 10:26:10.627|location=Bhubaneswar, Odisha, India|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=3470404|creationdate=2019-10-02 00:04:12.53|displayname=metatoaster|downvotes=7|id=620941|lastaccessdate=2026-01-21 13:41:57.217|location=|reputation=100|upvotes=25|views=0|
+    aboutme=|accountid=18218732|creationdate=2020-04-08 15:00:10.067|displayname=cra74ig|downvotes=0|id=742581|lastaccessdate=2022-08-06 12:03:48.17|location=United Kingdom|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;C++, Python and my New Found Love Golang!&lt;/p&gt;
+|accountid=17355154|creationdate=2020-04-30 04:49:01.25|displayname=UtkarshBhattHere|downvotes=0|id=760996|lastaccessdate=2020-04-30 04:49:01.25|location=New Delhi, Delhi, India|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17560350|creationdate=2020-01-18 19:36:41.707|displayname=red hat small|downvotes=0|id=688339|lastaccessdate=2020-01-18 19:55:53.413|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17859717|creationdate=2020-03-26 05:01:40.407|displayname=Pragash Sangaran|downvotes=0|id=730105|lastaccessdate=2021-01-24 03:22:58.283|location=|reputation=1|upvotes=0|views=1|

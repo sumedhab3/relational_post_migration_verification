@@ -1,0 +1,53 @@
+Dataset: U_vs_U_R_wrongval_size0
+
+=== SOURCE COST ===
+  CPU time      : 13921.5 ms
+  Heap growth   : 736371328 B
+  RSS growth    : 739782656 B
+
+=== VERIFIER COST ===
+  CPU time      : 14696.3 ms
+  Heap growth   : 701844144 B
+  RSS growth    : 750256128 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 19721622 B
+  Per-round breakdown:
+    Round 0: src→ver 19675468 B, ver→src 1308 B
+    Round 1: src→ver 44846 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;Dragon Dealz is a powerful platform, formed by FBA Sellers, for FBA sellers (and e-commerce experts). Our clients and friends have already enjoyed tremendous success, with results that speak for themselves.&lt;/p&gt;
+|accountid=35158205|creationdate=2024-08-26 07:15:54.473|displayname=blah blah blah|downvotes=0|id=1581369|lastaccessdate=2024-08-28 09:02:09.833|location=Los Angeles, California,USA|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=32798394|creationdate=2024-08-22 12:45:31.99|displayname=blah blah blah|downvotes=0|id=1578876|lastaccessdate=2024-08-22 12:45:31.99|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=34502318|creationdate=2024-08-01 17:12:15.023|displayname=blah blah blah|downvotes=0|id=1564573|lastaccessdate=2024-08-01 17:12:15.023|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Plumbing installations are categorized into underground rough-in, aboveground rough-in phases, and the finishing phase. &lt;a href="https://profixersdubai.com/plumbing-repair/" rel="nofollow noreferrer"&gt;Professional Plumbers Dubai&lt;/a&gt; The underground rough-in phase requires the plumbing company to locate the plumbing systems that connect the building systems to the public systems. The majority of the plumbing installations are done at the aboveground rough-in phase. These installations include showers, bathtubs, and water line installation. &lt;a href="https://profixersdubai.com/water-heater-repair/" rel="nofollow noreferrer"&gt;Water Heater Repair Dubai&lt;/a&gt; The finishing phase involves checking leakages on appliances and fixtures. Replacement is done for damaged pipes.&lt;/p&gt;
+|accountid=25560601|creationdate=2024-07-11 08:04:02.813|displayname=blah blah blah|downvotes=0|id=1549007|lastaccessdate=2024-07-11 08:04:02.813|location=Dubai|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=39626343|creationdate=2025-01-26 09:46:03.047|displayname=blah blah blah|downvotes=0|id=1686246|lastaccessdate=2025-01-26 09:46:03.047|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41319216|creationdate=2025-09-07 18:45:41.46|displayname=blah blah blah|downvotes=0|id=1806768|lastaccessdate=2025-09-07 18:45:41.46|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=19896793|creationdate=2026-01-29 10:03:45.237|displayname=blah blah blah|downvotes=0|id=1869590|lastaccessdate=2026-01-29 10:03:45.237|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43801354|creationdate=2025-09-05 02:31:10.4|displayname=blah blah blah|downvotes=0|id=1805758|lastaccessdate=2025-09-05 02:31:10.4|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Web developer. Always learning.&lt;/p&gt;
+|accountid=4079813|creationdate=2025-01-03 14:39:04.77|displayname=blah blah blah|downvotes=0|id=1670629|lastaccessdate=2025-01-03 15:08:04.587|location=Madrid, España|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=41715274|creationdate=2025-05-01 01:32:39.853|displayname=blah blah blah|downvotes=0|id=1741454|lastaccessdate=2025-05-01 01:32:39.853|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;hi arman&lt;em&gt;&lt;strong&gt;তৌহিদ ইসলাম লিটন শাহনারা 2604 text&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+|accountid=45265575|creationdate=2026-01-11 12:12:22.883|displayname=blah blah blah|downvotes=0|id=1861935|lastaccessdate=2026-01-11 12:31:38.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=41575542|creationdate=2025-04-23 17:27:57.38|displayname=blah blah blah|downvotes=0|id=1737977|lastaccessdate=2025-04-23 17:27:57.38|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=12273085|creationdate=2024-12-23 12:20:55.34|displayname=blah blah blah|downvotes=0|id=1663709|lastaccessdate=2024-12-23 12:20:55.34|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43208170|creationdate=2025-08-03 10:59:19.83|displayname=blah blah blah|downvotes=0|id=1791354|lastaccessdate=2025-08-03 10:59:19.83|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=24842726|creationdate=2026-03-05 11:44:03.263|displayname=blah blah blah|downvotes=0|id=1882516|lastaccessdate=2026-03-06 03:34:29.043|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=23031775|creationdate=2024-12-12 10:36:44.017|displayname=blah blah blah|downvotes=0|id=1656400|lastaccessdate=2025-08-20 22:57:39.357|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=30205397|creationdate=2023-12-23 18:50:21.553|displayname=blah blah blah|downvotes=0|id=1449828|lastaccessdate=2023-12-24 11:38:31.627|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Elite Proteins brings you the best protein powders and bodybuilding supplements to support muscle growth, and powerful performance—naturally.&lt;/p&gt;
+|accountid=44900817|creationdate=2025-12-05 04:56:54.603|displayname=blah blah blah|downvotes=0|id=1845477|lastaccessdate=2025-12-05 05:12:13.493|location=Delhi|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=30056588|creationdate=2023-12-09 12:44:11.533|displayname=blah blah blah|downvotes=0|id=1443765|lastaccessdate=2023-12-09 12:44:11.533|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=38025702|creationdate=2024-11-30 05:47:32.653|displayname=blah blah blah|downvotes=0|id=1648104|lastaccessdate=2024-11-30 06:39:01.533|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=28943505|creationdate=2023-07-05 08:22:49.297|displayname=blah blah blah|downvotes=0|id=1385659|lastaccessdate=2023-07-26 04:41:22.837|location=|reputation=1|upvotes=0|views=0|

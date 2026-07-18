@@ -1,0 +1,89 @@
+Dataset: U_vs_U_C_trunc_size4 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 15122.8 ms
+  Heap growth   : 1312641504 B
+  RSS growth    : 1227333632 B
+
+=== VERIFIER COST ===
+  CPU time      : 13886.9 ms
+  Heap growth   : 893562096 B
+  RSS growth    : 889495552 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 440270737 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 476744 B
+    Round 1: src→ver 437696841 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 314950
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (314950)
+    aboutme=|accountid=1467738|creationdate=2012-10-08 13:34:47.993|displayname=e.p|downvotes=0|id=197851|lastaccessdate=2016-06-28 09:21:19.607|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=470176|creationdate=2014-03-19 17:03:50.25|displayname=Mad|downvotes=0|id=255829|lastaccessdate=2019-07-26 21:09:30.087|location=|reputation=41|upvotes=1|views=55|
+    aboutme=&lt;p&gt;&lt;a href="https://meta.stackexchange.com/questions/333965/firing-mods-and-forced-relicensing-is-stack-exchange-still-interested-in-cooper?noredirect=1&amp;amp;lq=1"&gt;Firing mods and forced relicensing: is Stack Exchange still interested in cooperating with the community?&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://meta.stackexchange.com/questions/336024/how-can-we-put-pressure-on-stack-exchange-inc-without-damaging-the-community#comment1110223_336024"&gt;How can we put pressure on Stack Exchange Inc. without damaging the community?&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://meta.stackexchange.com/questions/336526/stack-overflow-is-doing-me-ongoing-harm-its-time-to-fix-it"&gt;Stack Overflow is doing me ongoing harm; it&amp;#39;s time to fix it!&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://bit.ly/2YD6Gb7" rel="nofollow noreferrer"&gt;Please help in saving StackOverflow!&lt;/a&gt;&lt;/p&gt;
+|accountid=1370050|creationdate=2013-06-06 20:05:49.793|displayname=Dav|downvotes=93|id=224667|lastaccessdate=2023-05-19 05:16:11.017|location=|reputation=6904|upvotes=454|views=718|
+    aboutme=&lt;p&gt;DevRel @ Circle&lt;/p&gt;
+&lt;p&gt;I also run a &lt;a href="http://www.placona.co.uk" rel="nofollow noreferrer"&gt;technical blog&lt;/a&gt; where I mainly talk about diverse technologies and these &amp;quot;geekalicious&amp;quot; stuff we all love.&lt;/p&gt;
+&lt;a href="http://stackoverflow.com/users/279395/marcos-placona"&gt;
+&lt;img src="https://stackoverflow.com/users/flair/279395.png" width="208" height="58" alt="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers" title="Stack Overflow profile for Marcos Placona at Stack Overflow, Q&amp;amp;A for professional and enthusiast programmers"&gt;
+&lt;/a&gt;
+|accountid=104520|creationdate=2010-03-28 00:08:30.327|displayname=Marcos Placona|downvotes=0|id=145316|lastaccessdate=2024-05-22 12:54:21.907|location=London, United Kingdom|reputation=101|upvotes=0|views=1|
+    aboutme=|accountid=219684|creationdate=2011-01-12 22:19:52.557|displayname=OrangeDog|downvotes=60|id=155659|lastaccessdate=2026-03-07 19:49:53.25|location=Cambridge, UK|reputation=4553|upvotes=896|views=638|
+    aboutme=|accountid=4555640|creationdate=2014-06-07 11:01:25.87|displayname=Zamis Gurrela|downvotes=0|id=261720|lastaccessdate=2014-06-07 11:01:25.87|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Masajes Eroticos Barcelona.pro es un centro de masajes tántricos y orientales donde se ofrecen servicios relax sin sexo. Contamos con expertas masajistas con amplios conocimiento en el mundo del &lt;a href="http://masajeseroticosbarcelona.pro" rel="nofollow"&gt;Tantra Barcelona&lt;/a&gt; para la empresa &lt;a href="http://www.emasajesbarcelona.com" rel="nofollow" title="masajes eroticos barcelona"&gt;eMasajesBarcelona&lt;/a&gt;. Todos nuestros servicios son de alta calidad y están enfocados a la relajación y disfrute de los clientes. No encontrarás mejor centro de masajes que toda la ciudad contal que eMasajes&lt;/p&gt;
+|accountid=4703290|creationdate=2014-07-04 18:17:23.97|displayname=masajeseroticos|downvotes=0|id=263245|lastaccessdate=2014-07-04 18:17:23.97|location=Barcelona, Spain|reputation=1|upvotes=0|views=39|
+    aboutme=|accountid=133443|creationdate=2015-09-14 11:40:09.7|displayname=Renato K. Araujo|downvotes=0|id=305396|lastaccessdate=2015-09-14 11:40:09.7|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=3598762|creationdate=2013-12-04 21:34:10.89|displayname=user3002625|downvotes=0|id=243691|lastaccessdate=2013-12-04 22:09:33.63|location=|reputation=1|upvotes=0|views=4|
+    aboutme=|accountid=434011|creationdate=2012-02-27 06:06:22.887|displayname=Sim|downvotes=0|id=179693|lastaccessdate=2022-03-31 14:37:14.733|location=|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;&lt;a href="https://www.ohadsoft.com" rel="nofollow noreferrer"&gt;https://www.ohadsoft.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;B.A. in Math from The Open University (magna cum laude)&lt;/li&gt;
+&lt;li&gt;M.Sc. in Math from Tel-Aviv University (summa cum laude)&lt;/li&gt;
+&lt;li&gt;Published thesis: &lt;a href="http://www.sciencedirect.com/science/article/pii/S1572528613000492" rel="nofollow noreferrer"&gt;A local search algorithm for 2-path partitioning&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Projects&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.howlongtobeatsteam.com" rel="nofollow noreferrer"&gt;HowLongToBeatSteam&lt;/a&gt; - outlive your Steam library&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sourceforge.net/p/tvgamelauncher/" rel="nofollow noreferrer"&gt;TvGameLauncher&lt;/a&gt; - launch games on your secondary display&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ohadschn/letsencrypt-webapp-renewer" rel="nofollow noreferrer"&gt;letsencrypt-webapp-renewer&lt;/a&gt; - renew Azure Web App SSL certs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ohadschn/ET4W" rel="nofollow noreferrer"&gt;ET4W&lt;/a&gt; - generate C# ETW classes from JSON using T4&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sourceforge.net/projects/streamrecnet" rel="nofollow noreferrer"&gt;StreamRecorder.NET&lt;/a&gt; - schedule recordings of online streams&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sourceforge.net/projects/clipcycler" rel="nofollow noreferrer"&gt;ClipCycler&lt;/a&gt; - multiple copy/cut/paste with configurable hotkeys&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sourceforge.net/p/taggersharp/" rel="nofollow noreferrer"&gt;Tagger#&lt;/a&gt; - command-line media (audio/video/photo) tagger&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sourceforge.net/p/winrabcdasm/" rel="nofollow noreferrer"&gt;WinRABCDAsm&lt;/a&gt; - GUI front-end for RABCDasm &lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sourceforge.net/p/mcelauncher/" rel="nofollow noreferrer"&gt;MCE Launcher&lt;/a&gt; - map MCE remote buttons to custom programs&lt;/li&gt;
+&lt;/ul&gt;
+|accountid=26160|creationdate=2016-04-29 15:22:16.68|displayname=Oha|downvotes=0|id=326057|lastaccessdate=2024-07-09 16:16:07.94|location=Israel|reputation=101|upvotes=7|views=6|
+    aboutme=&lt;p&gt;I am running my own taxi and cabs business at Detroit. Detroit Metro Taxi Service is a big name at Detroit airport.&lt;/p&gt;
+|accountid=7377671|creationdate=2015-11-28 16:36:02.713|displayname=Sofia Alissa|downvotes=0|id=310332|lastaccessdate=2015-11-28 16:53:07.7|location=Detroit, MI|reputation=1|upvotes=0|views=8|
+    aboutme=|accountid=1113460|creationdate=2013-09-10 05:08:38.57|displayname=use|downvotes=0|id=233738|lastaccessdate=2013-09-10 05:08:38.57|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2834354|creationdate=2013-05-31 01:06:24.253|displayname=cuish|downvotes=0|id=223953|lastaccessdate=2013-05-31 01:06:24.253|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I'm a Chef from England, currently trying my best to learn as much as I can in order to create and run my own website to get me out of the hell of a career I've currently landed myself in. &lt;/p&gt;
+|accountid=2560294|creationdate=2014-11-29 11:05:58.03|displayname=Dou|downvotes=0|id=276150|lastaccessdate=2021-05-04 11:35:56.833|location=England, Chesterfield|reputation=101|upvotes=1|views=0|
+    aboutme=&lt;p&gt;IT Specialist located in Dublin, Éire. During the day I develop on Microsoft platforms for a large semi-state organisation, and by night I develop on open-source platforms for bedroom projects. &lt;/p&gt;
+|accountid=22924|creationdate=2009-09-01 11:13:43.487|displayname=Bar|downvotes=0|id=135199|lastaccessdate=2020-02-05 15:59:28.56|location=Ireland|reputation=101|upvotes=1|views=3|
+    aboutme=&lt;p&gt;Kunal's (definitely) not Unix&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://twitter.com/kunalkrishna85" rel="nofollow noreferrer"&gt;@kunalkrishna85&lt;/a&gt;&lt;/p&gt;
+|accountid=2078676|creationdate=2013-08-01 19:57:49.27|displayname=Kunal Krishna|downvotes=0|id=230106|lastaccessdate=2023-09-17 07:01:52.887|location=India|reputation=109|upvotes=0|views=20|
+    aboutme=|accountid=6993422|creationdate=2016-04-22 17:31:59.367|displayname=Mark Romano|downvotes=0|id=324594|lastaccessdate=2016-04-22 17:31:59.367|location=BasedGod|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;The postings on this site are my own and do not necessarily represent my employer's positions, strategies or opinions.&lt;/p&gt;
+|accountid=513905|creationdate=2015-07-24 08:47:10.223|displayname=Alexander Pozdneev|downvotes=0|id=299948|lastaccessdate=2023-03-05 16:07:25.3|location=|reputation=101|upvotes=14|views=0|
+    aboutme=|accountid=5795700|creationdate=2016-07-24 10:38:59.933|displayname=Josip Rodin|downvotes=0|id=335792|lastaccessdate=2025-12-16 23:43:37.597|location=Zagreb, Croatia|reputation=101|upvotes=7|views=0|
+    aboutme=|accountid=925976|creationdate=2014-02-10 15:51:02.403|displayname=dam|downvotes=0|id=251456|lastaccessdate=2021-02-24 04:35:22.877|location=Paris, FR | London, UK|reputation=101|upvotes=1|views=0|

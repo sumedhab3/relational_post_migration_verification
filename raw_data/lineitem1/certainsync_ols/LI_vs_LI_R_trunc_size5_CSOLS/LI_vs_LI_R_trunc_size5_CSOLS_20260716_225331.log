@@ -1,0 +1,28 @@
+Dataset: LI_vs_LI_R_trunc_size5 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 59345.5 ms
+  Heap growth   : 12103793568 B
+  RSS growth    : 11625648128 B
+
+=== VERIFIER COST ===
+  CPU time      : 69595.1 ms
+  Heap growth   : 10061628144 B
+  RSS growth    : 9881632768 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 2202721607 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 10804949 B
+    Round 2: src→ver 458311631 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

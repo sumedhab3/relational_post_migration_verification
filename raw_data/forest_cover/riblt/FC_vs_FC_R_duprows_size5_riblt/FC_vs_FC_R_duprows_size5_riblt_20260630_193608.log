@@ -1,0 +1,31 @@
+Dataset: FC_vs_FC_R_duprows_size5 [RIBLT chunkSize=45000 maxSymbols=2700000]
+
+=== SOURCE COST ===
+  CPU time      : 10757.2 ms
+  Heap growth   : 638201600 B
+  RSS growth    : 613695488 B
+
+=== VERIFIER COST ===
+  CPU time      : 14454.7 ms
+  Heap growth   : 795386880 B
+  RSS growth    : 776208384 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 6480035 B
+  Per-round breakdown:
+    Round 0: src→ver 1080005 B, ver→src 1 B
+    Round 1: src→ver 1080005 B, ver→src 1 B
+    Round 2: src→ver 1080005 B, ver→src 1 B
+    Round 3: src→ver 1080005 B, ver→src 1 B
+    Round 4: src→ver 1080005 B, ver→src 1 B
+    Round 5: src→ver 1080005 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

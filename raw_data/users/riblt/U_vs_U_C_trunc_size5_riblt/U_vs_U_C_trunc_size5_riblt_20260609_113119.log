@@ -1,0 +1,76 @@
+Dataset: U_vs_U_C_trunc_size5 [RIBLT chunkSize=250000 maxSymbols=15000000]
+
+=== SOURCE COST ===
+  CPU time      : 17940.4 ms
+  Heap growth   : 1135965824 B
+  RSS growth    : 1081348096 B
+
+=== VERIFIER COST ===
+  CPU time      : 19701.3 ms
+  Heap growth   : 1229125824 B
+  RSS growth    : 1101733888 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 182142713 B
+  Per-round breakdown:
+    Round 0: src→ver 6000005 B, ver→src 1 B
+    Round 1: src→ver 6000005 B, ver→src 1 B
+    Round 2: src→ver 6000005 B, ver→src 1 B
+    Round 3: src→ver 6000005 B, ver→src 1 B
+    Round 4: src→ver 6000005 B, ver→src 1 B
+    Round 5: src→ver 6000005 B, ver→src 3803661 B
+    Round 6: src→ver 142339017 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 950914
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (950914)
+    aboutme=|accountid=17222435|creationdate=2019-12-02 14:40:30.277|displayname=Vet|downvotes=0|id=661102|lastaccessdate=2020-02-23 12:31:45.437|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16663866|creationdate=2019-09-12 19:19:46.153|displayname=May|downvotes=0|id=609075|lastaccessdate=2019-09-12 19:19:46.153|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9819663|creationdate=2016-12-09 23:41:11.717|displayname=use|downvotes=0|id=345947|lastaccessdate=2016-12-10 00:55:21.56|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=449695|creationdate=2014-04-15 12:01:36.567|displayname=joa|downvotes=0|id=258832|lastaccessdate=2014-07-25 13:02:15.723|location=|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;Senior Software Engineer who's generally proficient in dotnet &lt;/p&gt;
+|accountid=14130876|creationdate=2019-06-04 16:27:47.8|displayname=emp|downvotes=0|id=545931|lastaccessdate=2020-08-11 21:31:05.79|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=2669740|creationdate=2013-04-22 12:29:19.787|displayname=RAM|downvotes=0|id=219980|lastaccessdate=2013-09-25 12:08:08.077|location=|reputation=1|upvotes=0|views=4|
+    aboutme=&lt;p&gt;IT Studient at Bordeaux's MIAGE&lt;/p&gt;
+|accountid=3782852|creationdate=2014-06-28 00:48:33.253|displayname=Cro|downvotes=0|id=262853|lastaccessdate=2017-10-04 08:07:11.543|location=Bordeaux, France|reputation=1|upvotes=0|views=1|
+    aboutme=JEE,JSP,JSR-168 Portlets,Spring Batch,JPA|accountid=57024|creationdate=2010-09-07 13:50:03.883|displayname=ser|downvotes=4|id=150975|lastaccessdate=2021-09-28 09:08:37.627|location=Dnipropetrovsk, Ukraine|reputation=333|upvotes=12|views=50|
+    aboutme=Folow me on &lt;a href="http://twitter.com/mkmccarty" rel="nofollow"&gt;Twitter&lt;/a&gt; or &lt;a href="http://www.flickr.com/photos/k6mmc/" rel="nofollow"&gt;Flickr!&lt;/a&gt;&#x0d;
+&lt;hr&gt;&#x0d;
+I write embedded systems resident application software for cable set-top boxes.  In the past I've written and published software for Pioneer, Disney, Electronic Arts, Interplay and myself.&#x0d;
+&lt;hr&gt;In my spare time I program for OSX, iPhone &amp; the web.  &#x0d;
+&lt;hr&gt;Photography, Hiking and my FJ take me outdoors.&#x0d;
+&lt;hr&gt;&#x0d;
+OpenSource: &lt;a href="http://sourceforge.net/projects/raceintospace" rel="nofollow"&gt;Race Into Space&lt;/a&gt;&#x0d;
+|accountid=12638|creationdate=2010-06-07 15:48:53.273|displayname=Mic|downvotes=0|id=147735|lastaccessdate=2022-02-07 18:47:49.533|location=Agoura Hills, CA|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=15255793|creationdate=2019-02-03 05:59:24.767|displayname=How|downvotes=0|id=468447|lastaccessdate=2019-02-03 05:59:24.767|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16246932|creationdate=2019-07-03 01:06:09.02|displayname=the|downvotes=0|id=563209|lastaccessdate=2019-07-03 01:06:09.02|location=Ontario, Canada|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=10272023|creationdate=2018-09-12 15:21:55.403|displayname=A L|downvotes=0|id=401889|lastaccessdate=2024-10-11 15:28:24.923|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=6806609|creationdate=2019-10-25 04:17:06.183|displayname=Fly|downvotes=0|id=637657|lastaccessdate=2022-05-25 06:59:56.95|location=|reputation=101|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Problem Solving,  Web Programming Skills, Understanding Browser Capabilities and Helping Beginner to come up with their problem.&lt;/p&gt;
+
+&lt;p&gt;I have been developing websites with mobile friendly for almost 5 year.
+Strong Experience in developing and designing high performance, scalable, standards compliant, rich content web apps using Javascript, HTML5, CSS3, SCSS, D3.js and Angular 2,3,4 ..so on.&lt;/p&gt;
+|accountid=13306406|creationdate=2019-04-18 05:40:11.63|displayname=Raj|downvotes=0|id=516865|lastaccessdate=2019-10-03 07:47:02.8|location=|reputation=101|upvotes=0|views=19|
+    aboutme=|accountid=15450462|creationdate=2019-03-04 03:03:26.21|displayname=Jay|downvotes=0|id=487180|lastaccessdate=2019-03-04 03:03:26.21|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=6169533|creationdate=2015-12-02 21:19:02.453|displayname=Ale|downvotes=0|id=310587|lastaccessdate=2016-07-12 23:52:53.947|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=9796901|creationdate=2018-02-20 20:57:30.487|displayname=Dil|downvotes=0|id=383063|lastaccessdate=2018-04-16 17:50:22.123|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Hệ thống phân phối Sim số đẹp lớn nhất Việt Nam. Trên 19 triệu sim số đẹp Viettel, Vinaphone, Mobifone. Đăng ký chính chủ người mua. Giao sim toàn quốc. &lt;a href="https://simdephopmenh.com" rel="nofollow noreferrer"&gt;https://simdephopmenh.com&lt;/a&gt;&lt;/p&gt;
+|accountid=15072777|creationdate=2019-01-07 06:59:22.643|displayname=dep|downvotes=0|id=450905|lastaccessdate=2019-01-07 06:59:22.643|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Love music laughing and having a good time. Very honest and just looking for fun friends&lt;/p&gt;
+|accountid=16143490|creationdate=2019-06-16 04:30:46.597|displayname=Lil|downvotes=0|id=552753|lastaccessdate=2019-06-16 04:46:01.44|location=Jonesboro, GA, USA|reputation=1|upvotes=0|views=1|
+    aboutme=&lt;p&gt;&lt;strong&gt;Student&lt;/strong&gt; 
+Developer : PHP, C, Java, Python, C#, JS, Jquery, Android(intermediate)&lt;/p&gt;
+
+&lt;p&gt;Database : SQL, Ms Sql server&lt;/p&gt;
+
+&lt;p&gt;software architects : UML&lt;/p&gt;
+|accountid=12259692|creationdate=2020-01-14 21:59:50.683|displayname=Che|downvotes=0|id=685879|lastaccessdate=2021-02-14 20:04:28.143|location=Saïda, Algeria|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;I love my jobs and my life. Every people will see me as happy people, and actually i do that as well as i want. I have a many skills on programming, that contain database administrator and software analytic.
+Enjoy to meet me guys...&lt;/p&gt;
+|accountid=8245760|creationdate=2018-11-06 10:47:37.547|displayname=mau|downvotes=0|id=411876|lastaccessdate=2021-12-30 18:07:36.593|location=Pringsewu, Pringsewu Regency, Lampung, Indonesia|reputation=1|upvotes=0|views=0|

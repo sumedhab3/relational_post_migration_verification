@@ -1,0 +1,53 @@
+Dataset: U_vs_U_R_wrongval_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 16847.7 ms
+  Heap growth   : 4567263248 B
+  RSS growth    : 4348264448 B
+
+=== VERIFIER COST ===
+  CPU time      : 19592.8 ms
+  Heap growth   : 3492576864 B
+  RSS growth    : 3477667840 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866848669 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1309 B
+    Round 1: src→ver 44847 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 326
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (326)
+    aboutme=&lt;p&gt;Android Programmer @ Amex&lt;/p&gt;
+|accountid=1059|creationdate=2009-06-27 00:00:00|displayname=blah blah blah|downvotes=0|id=1406|lastaccessdate=2024-08-15 17:25:13.303|location=Montreal, Canada|reputation=123|upvotes=3|views=40|
+    aboutme=&lt;p&gt;Elite Proteins brings you the best protein powders and bodybuilding supplements to support muscle growth, and powerful performance—naturally.&lt;/p&gt;
+|accountid=44900817|creationdate=2025-12-05 04:56:54.603|displayname=blah blah blah|downvotes=0|id=1845477|lastaccessdate=2025-12-05 05:12:13.493|location=Delhi|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14225458|creationdate=2021-02-24 22:19:39.433|displayname=blah blah blah|downvotes=0|id=948547|lastaccessdate=2021-02-24 22:19:39.433|location=Egypt|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16211861|creationdate=2019-06-26 22:58:38.72|displayname=blah blah blah|downvotes=0|id=559510|lastaccessdate=2019-06-26 22:58:38.72|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22815658|creationdate=2022-03-29 20:45:41.03|displayname=blah blah blah|downvotes=0|id=1171651|lastaccessdate=2022-03-29 20:45:41.03|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=25328461|creationdate=2022-05-18 21:43:34.62|displayname=blah blah blah|downvotes=0|id=1196437|lastaccessdate=2022-05-18 21:43:34.62|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;&lt;a href="http://www.linkedin.com/in/mmihaljevic" rel="nofollow"&gt;http://www.linkedin.com/in/mmihaljevic&lt;/a&gt;&lt;/p&gt;
+|accountid=210238|creationdate=2012-07-20 10:27:00.353|displayname=blah blah blah|downvotes=0|id=191177|lastaccessdate=2012-09-09 09:16:09.707|location=Zagreb, Croatia|reputation=229|upvotes=0|views=32|
+    aboutme=|accountid=16787500|creationdate=2019-09-28 18:52:32.263|displayname=blah blah blah|downvotes=0|id=618782|lastaccessdate=2019-09-28 18:52:32.263|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=19266588|creationdate=2020-08-10 14:48:57.553|displayname=blah blah blah|downvotes=0|id=829587|lastaccessdate=2020-08-10 14:48:57.553|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=22560242|creationdate=2021-08-25 10:24:01.27|displayname=blah blah blah|downvotes=0|id=1059178|lastaccessdate=2021-08-25 10:24:01.27|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=18049041|creationdate=2020-03-24 23:35:02.33|displayname=blah blah blah|downvotes=0|id=729315|lastaccessdate=2020-03-24 23:35:02.33|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=43208170|creationdate=2025-08-03 10:59:19.83|displayname=blah blah blah|downvotes=0|id=1791354|lastaccessdate=2025-08-03 10:59:19.83|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14797291|creationdate=2018-11-21 15:14:51.473|displayname=blah blah blah|downvotes=0|id=420997|lastaccessdate=2018-11-21 15:14:51.473|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=14977902|creationdate=2018-12-19 19:12:17.16|displayname=blah blah blah|downvotes=0|id=442002|lastaccessdate=2018-12-19 19:12:17.16|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=391160|creationdate=2014-01-12 15:49:34.6|displayname=blah blah blah|downvotes=1|id=247733|lastaccessdate=2025-03-18 10:39:51.32|location=|reputation=121|upvotes=0|views=54|
+    aboutme=|accountid=27759195|creationdate=2023-02-11 08:32:05.953|displayname=blah blah blah|downvotes=0|id=1325224|lastaccessdate=2023-02-11 08:32:05.953|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;It all started with programmable calculators and a seat at the back of the classroom.&lt;/p&gt;
+&lt;p&gt;I have worked as a computer software engineer several years in my native France, several years in Spain and again several years in UK where I now live, in an eclectic array of businesses where I have seen the good and the bad mixing up with the ugly without tampering my love for the international language of logic...&lt;/p&gt;
+|accountid=225603|creationdate=2011-07-29 10:45:19.457|displayname=blah blah blah|downvotes=0|id=166710|lastaccessdate=2025-07-21 08:48:20.393|location=London, United Kingdom|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=22040004|creationdate=2021-06-24 10:11:36.117|displayname=blah blah blah|downvotes=0|id=1024527|lastaccessdate=2021-06-24 10:11:36.117|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=1315174|creationdate=2012-03-11 12:17:34.99|displayname=blah blah blah|downvotes=0|id=181006|lastaccessdate=2012-03-11 16:10:57.16|location=|reputation=1|upvotes=0|views=25|
+    aboutme=|accountid=2534715|creationdate=2013-03-25 17:27:07.663|displayname=blah blah blah|downvotes=0|id=216788|lastaccessdate=2013-04-09 21:23:39.637|location=|reputation=1|upvotes=0|views=95|
+    aboutme=|accountid=28785165|creationdate=2023-10-04 07:46:28.113|displayname=blah blah blah|downvotes=0|id=1418872|lastaccessdate=2023-10-04 07:46:28.113|location=|reputation=1|upvotes=0|views=0|

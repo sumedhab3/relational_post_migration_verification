@@ -1,0 +1,30 @@
+Dataset: TR_vs_TR_R_missingrow_size5 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 2156.16 ms
+  Heap growth   : 0 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 1531.46 ms
+  Heap growth   : 240 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 227 B
+  Per-round breakdown:
+    Round 0: src→ver 227 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 4
+  False positives : 503153
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (4)
+    ROW_COUNT
+    COL:average_rating:SUM
+    COL:num_votes:MAX
+    COL:num_votes:SUM

@@ -1,0 +1,27 @@
+Dataset: FC_vs_FC_R_wrongval_size4 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 10716.2 ms
+  Heap growth   : 720674864 B
+  RSS growth    : 693710848 B
+
+=== VERIFIER COST ===
+  CPU time      : 10514.9 ms
+  Heap growth   : 709646576 B
+  RSS growth    : 692453376 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 52720552 B
+  Per-round breakdown:
+    Round 0: src→ver 871530 B, ver→src 871530 B
+    Round 1: src→ver 50977492 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

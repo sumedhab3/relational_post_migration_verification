@@ -1,0 +1,27 @@
+Dataset: U_vs_U_R_missingrow_size5 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 11120.2 ms
+  Heap growth   : 1176624992 B
+  RSS growth    : 1054101504 B
+
+=== VERIFIER COST ===
+  CPU time      : 7691.9 ms
+  Heap growth   : 721348176 B
+  RSS growth    : 712253440 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 145043755 B
+  Per-round breakdown:
+    Round 0: src→ver 2016789 B, ver→src 1411770 B
+    Round 1: src→ver 141615196 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

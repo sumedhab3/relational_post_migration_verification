@@ -1,0 +1,51 @@
+Dataset: U_vs_U_C_missingrow_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 21269 ms
+  Heap growth   : 786984640 B
+  RSS growth    : 791302144 B
+
+=== VERIFIER COST ===
+  CPU time      : 18768.3 ms
+  Heap growth   : 538847472 B
+  RSS growth    : 538005504 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 393000008 B
+  Per-round breakdown:
+    Round 0: src→ver 393000008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 449205
+  False negatives : 42513
+  False positives : 42681
+  Negative predictive value       : 91.4%
+  Specificity          : 91.3%
+
+  Differing rows (491718)
+    aboutme=|accountid=16514346|creationdate=2019-08-29 14:24:59.35|displayname=user11932241|downvotes=0|id=599534|lastaccessdate=2019-08-29 14:24:59.35|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Raymond Afara&lt;/p&gt;
+|accountid=428347|creationdate=2011-07-05 14:32:37.957|displayname=Ray|downvotes=0|id=165113|lastaccessdate=2016-04-19 15:24:29.477|location=New York, NY, USA|reputation=129|upvotes=0|views=12|
+    aboutme=|accountid=14572228|creationdate=2019-07-18 19:42:29.217|displayname=Ivan Acosta|downvotes=0|id=573470|lastaccessdate=2020-09-28 02:04:48.157|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=13815658|creationdate=2019-09-19 09:57:04.293|displayname=zetorycz|downvotes=0|id=612983|lastaccessdate=2019-09-19 09:57:04.293|location=South Bohemian Region, Czechia|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15174243|creationdate=2019-01-22 12:45:00.48|displayname=Shubham Tiwari|downvotes=0|id=460517|lastaccessdate=2021-09-08 11:22:37.12|location=|reputation=101|upvotes=0|views=83|
+    aboutme=|accountid=16827|creationdate=2010-05-19 20:03:12.73|displayname=user147246|downvotes=0|id=147246|lastaccessdate=2024-03-03 13:02:27.113|location=|reputation=101|upvotes=0|views=0|
+    aboutme=|accountid=8548415|creationdate=2016-05-31 18:52:43.753|displayname=Ed Ryan|downvotes=0|id=330210|lastaccessdate=2017-07-11 18:46:47.887|location=|reputation=1|upvotes=0|views=2|
+    aboutme=|accountid=15223699|creationdate=2019-01-30 19:29:05.433|displayname=Leon Jakobs|downvotes=0|id=466315|lastaccessdate=2019-02-03 13:38:26.92|location=Switzerland|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;System Engineer&lt;/p&gt;
+|accountid=15983422|creationdate=2019-05-21 14:56:56.917|displayname=Mando|downvotes=0|id=537271|lastaccessdate=2019-05-21 14:56:56.917|location=Qro., México|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=16133974|creationdate=2019-06-17 12:20:20.117|displayname=Resolv12|downvotes=0|id=553487|lastaccessdate=2019-06-17 12:20:20.117|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15020823|creationdate=2019-05-28 05:01:21.26|displayname=Ihsan Rehman|downvotes=0|id=541240|lastaccessdate=2019-06-01 15:40:39.673|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17088678|creationdate=2019-11-13 07:32:29.28|displayname=izkda|downvotes=0|id=649033|lastaccessdate=2019-11-13 07:32:29.28|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17198849|creationdate=2019-12-05 11:52:00.707|displayname=vijitha|downvotes=0|id=663092|lastaccessdate=2020-01-21 04:13:35.163|location=|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Front end Guy, love to architect, code and set up build tools for web apps. Here at Practo, I am doing what I love!!&lt;/p&gt;
+|accountid=1111082|creationdate=2012-05-13 20:29:17.787|displayname=Shreedhar|downvotes=0|id=185732|lastaccessdate=2012-12-28 10:28:03.533|location=Bangalore, India|reputation=101|upvotes=1|views=0|
+    aboutme=|accountid=14628387|creationdate=2018-10-26 20:27:33.323|displayname=Nondiny555|downvotes=0|id=405747|lastaccessdate=2018-10-26 20:27:33.323|location=Dhaka, Bangladesh|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=15570246|creationdate=2019-03-20 15:25:34.77|displayname=drak01|downvotes=0|id=498130|lastaccessdate=2019-03-20 15:25:34.77|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17407541|creationdate=2019-12-28 18:51:47.303|displayname=user312320|downvotes=0|id=676207|lastaccessdate=2019-12-28 18:51:47.303|location=|reputation=1|upvotes=0|views=0|
+    aboutme=|accountid=17146548|creationdate=2019-12-23 18:09:28.533|displayname=yogansh sharma|downvotes=0|id=673728|lastaccessdate=2019-12-23 18:09:28.533|location=Jaopur|reputation=1|upvotes=0|views=0|
+    aboutme=&lt;p&gt;Mobile Developer | Android iOS | SwiftUI, Swift, Kotlin, Java&lt;/p&gt;
+|accountid=8118190|creationdate=2018-12-19 20:03:46.26|displayname=Vasyl-b|downvotes=0|id=442026|lastaccessdate=2019-05-16 08:23:39.437|location=|reputation=1|upvotes=0|views=1|
+    aboutme=|accountid=65919|creationdate=2009-10-27 11:12:49.533|displayname=ty812|downvotes=0|id=137904|lastaccessdate=2017-03-07 11:41:24.757|location=Baden-Wurttemberg, Germany|reputation=101|upvotes=0|views=2|
+    aboutme=|accountid=8057049|creationdate=2016-09-13 15:05:03.503|displayname=PesaThe|downvotes=0|id=340070|lastaccessdate=2022-05-06 07:16:03.57|location=|reputation=100|upvotes=0|views=0|

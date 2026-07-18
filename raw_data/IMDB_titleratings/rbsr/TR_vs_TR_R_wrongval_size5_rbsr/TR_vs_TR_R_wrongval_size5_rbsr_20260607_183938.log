@@ -1,0 +1,52 @@
+Dataset: TR_vs_TR_R_wrongval_size5 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 4687.79 ms
+  Heap growth   : 409065424 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 4540.53 ms
+  Heap growth   : 469277904 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 205882752 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2019 B
+    Round 1: src→ver 2022 B, ver→src 35128 B
+    Round 2: src→ver 33186 B, ver→src 511852 B
+    Round 3: src→ver 473578 B, ver→src 6573333 B
+    Round 4: src→ver 6216241 B, ver→src 101372327 B
+    Round 5: src→ver 90663029 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 1006306
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (1006306)
+    average_rating=6.2|num_votes=-1|tconst=tt0282847|
+    average_rating=6.2|num_votes=-1|tconst=tt0283075|
+    average_rating=6.2|num_votes=-1|tconst=tt0283104|
+    average_rating=6.2|num_votes=-1|tconst=tt0283128|
+    average_rating=6.2|num_votes=-1|tconst=tt0283249|
+    average_rating=6.2|num_votes=-1|tconst=tt0283274|
+    average_rating=6.2|num_votes=-1|tconst=tt0283546|
+    average_rating=6.2|num_votes=-1|tconst=tt0283638|
+    average_rating=6.2|num_votes=-1|tconst=tt0284372|
+    average_rating=6.2|num_votes=-1|tconst=tt0284837|
+    average_rating=6.2|num_votes=-1|tconst=tt0284881|
+    average_rating=6.2|num_votes=-1|tconst=tt0284921|
+    average_rating=6.2|num_votes=-1|tconst=tt0285009|
+    average_rating=6.2|num_votes=-1|tconst=tt0285155|
+    average_rating=6.2|num_votes=-1|tconst=tt0285690|
+    average_rating=6.2|num_votes=-1|tconst=tt0285772|
+    average_rating=6.2|num_votes=-1|tconst=tt0285981|
+    average_rating=6.2|num_votes=-1|tconst=tt0286132|
+    average_rating=6.2|num_votes=-1|tconst=tt0286560|
+    average_rating=6.2|num_votes=-1|tconst=tt0286655|
+    average_rating=6.2|num_votes=-1|tconst=tt0286952|
