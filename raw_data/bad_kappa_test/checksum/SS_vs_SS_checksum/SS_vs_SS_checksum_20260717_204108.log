@@ -1,0 +1,37 @@
+Dataset: SS_vs_SS [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 15768.3 ms
+  Heap growth   : 896032 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 28585.4 ms
+  Heap growth   : 11296 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 600 B
+  Per-round breakdown:
+    Round 0: src→ver 600 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 11
+  False negatives : 0
+  Precision       : 0.0%
+  Recall          : 100.0%
+
+  Differing rows (11)
+    __CHECKSUM_MISMATCH__:ss_ext_discount_amt
+    __CHECKSUM_MISMATCH__:ss_ext_list_price
+    __CHECKSUM_MISMATCH__:ss_ext_sales_price
+    __CHECKSUM_MISMATCH__:ss_ext_tax
+    __CHECKSUM_MISMATCH__:ss_ext_wholesale_cost
+    __CHECKSUM_MISMATCH__:ss_list_price
+    __CHECKSUM_MISMATCH__:ss_net_paid
+    __CHECKSUM_MISMATCH__:ss_net_paid_inc_tax
+    __CHECKSUM_MISMATCH__:ss_net_profit
+    __CHECKSUM_MISMATCH__:ss_sales_price
+    __CHECKSUM_MISMATCH__:ss_wholesale_cost

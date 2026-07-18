@@ -1,0 +1,47 @@
+Dataset: SS_vs_SS_R_missingrow_size5 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 16145 ms
+  Heap growth   : 896176 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 19666.5 ms
+  Heap growth   : 11152 B
+  RSS growth    : 393216 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 600 B
+  Per-round breakdown:
+    Round 0: src→ver 600 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 23
+  False negatives : 864121
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (23)
+    __CHECKSUM_MISMATCH__:ss_addr_sk
+    __CHECKSUM_MISMATCH__:ss_cdemo_sk
+    __CHECKSUM_MISMATCH__:ss_coupon_amt
+    __CHECKSUM_MISMATCH__:ss_customer_sk
+    __CHECKSUM_MISMATCH__:ss_ext_discount_amt
+    __CHECKSUM_MISMATCH__:ss_ext_list_price
+    __CHECKSUM_MISMATCH__:ss_ext_sales_price
+    __CHECKSUM_MISMATCH__:ss_ext_tax
+    __CHECKSUM_MISMATCH__:ss_ext_wholesale_cost
+    __CHECKSUM_MISMATCH__:ss_hdemo_sk
+    __CHECKSUM_MISMATCH__:ss_item_sk
+    __CHECKSUM_MISMATCH__:ss_list_price
+    __CHECKSUM_MISMATCH__:ss_net_paid
+    __CHECKSUM_MISMATCH__:ss_net_paid_inc_tax
+    __CHECKSUM_MISMATCH__:ss_net_profit
+    __CHECKSUM_MISMATCH__:ss_promo_sk
+    __CHECKSUM_MISMATCH__:ss_quantity
+    __CHECKSUM_MISMATCH__:ss_sales_price
+    __CHECKSUM_MISMATCH__:ss_sold_date_sk
+    __CHECKSUM_MISMATCH__:ss_sold_time_sk
+    __CHECKSUM_MISMATCH__:ss_store_sk

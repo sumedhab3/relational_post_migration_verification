@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_missingrow_size4 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 32080.7 ms
+  Heap growth   : 629699328 B
+  RSS growth    : 634216448 B
+
+=== VERIFIER COST ===
+  CPU time      : 37654.6 ms
+  Heap growth   : 314412448 B
+  RSS growth    : 314359808 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 314400008 B
+  Per-round breakdown:
+    Round 0: src→ver 314400008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 1
+  False negatives : 288040
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (1)
+    __IBLT_PEELING_FAILED__

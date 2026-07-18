@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 30827.6 ms
+  Heap growth   : 1319888 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 38912.9 ms
+  Heap growth   : 221296 B
+  RSS growth    : 393216 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 209608 B
+  Per-round breakdown:
+    Round 0: src→ver 209608 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 1
+  False negatives : 0
+  Precision       : 0.0%
+  Recall          : 100.0%
+
+  Differing rows (1)
+    __IBLT_PEELING_FAILED__

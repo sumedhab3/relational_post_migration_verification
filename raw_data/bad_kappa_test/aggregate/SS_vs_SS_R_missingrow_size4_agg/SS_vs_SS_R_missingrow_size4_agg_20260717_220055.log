@@ -1,0 +1,47 @@
+Dataset: SS_vs_SS_R_missingrow_size4 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 24705 ms
+  Heap growth   : 899568 B
+  RSS growth    : 4718592 B
+
+=== VERIFIER COST ===
+  CPU time      : 30189.5 ms
+  Heap growth   : 16016 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1905 B
+  Per-round breakdown:
+    Round 0: src→ver 1905 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 47
+  False negatives : 288040
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (47)
+    ROW_COUNT
+    COL:ss_addr_sk:NULLS
+    COL:ss_addr_sk:SUM
+    COL:ss_cdemo_sk:NULLS
+    COL:ss_cdemo_sk:SUM
+    COL:ss_coupon_amt:NULLS
+    COL:ss_coupon_amt:SUM
+    COL:ss_customer_sk:NULLS
+    COL:ss_customer_sk:SUM
+    COL:ss_ext_discount_amt:NULLS
+    COL:ss_ext_discount_amt:SUM
+    COL:ss_ext_list_price:NULLS
+    COL:ss_ext_list_price:SUM
+    COL:ss_ext_sales_price:NULLS
+    COL:ss_ext_sales_price:SUM
+    COL:ss_ext_tax:NULLS
+    COL:ss_ext_tax:SUM
+    COL:ss_ext_wholesale_cost:NULLS
+    COL:ss_ext_wholesale_cost:SUM
+    COL:ss_hdemo_sk:NULLS
+    COL:ss_hdemo_sk:SUM

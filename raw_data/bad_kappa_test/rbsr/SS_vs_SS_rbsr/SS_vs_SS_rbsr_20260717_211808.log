@@ -1,0 +1,52 @@
+Dataset: SS_vs_SS [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 40891.6 ms
+  Heap growth   : 6839677312 B
+  RSS growth    : 5938348032 B
+
+=== VERIFIER COST ===
+  CPU time      : 49188 ms
+  Heap growth   : 8037139488 B
+  RSS growth    : 5760081920 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 3655195295 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 15169 B
+    Round 1: src→ver 15172 B, ver→src 268328 B
+    Round 2: src→ver 253736 B, ver→src 4317008 B
+    Round 3: src→ver 4072472 B, ver→src 69117248 B
+    Round 4: src→ver 65198230 B, ver→src 1105336280 B
+    Round 5: src→ver 2406601615 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 5760498
+  False negatives : 0
+  Precision       : 0.0%
+  Recall          : 100.0%
+
+  Differing rows (5760498)
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5282.20|ss_ext_sales_price=|ss_ext_tax=0.00|ss_ext_wholesale_cost=|ss_hdemo_sk=6341|ss_item_sk=352|ss_list_price=|ss_net_paid=3538.92|ss_net_paid_inc_tax=|ss_net_profit=|ss_promo_sk=|ss_quantity=44|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=63229|ss_store_sk=10|ss_ticket_number=148035|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5286.16|ss_ext_sales_price=|ss_ext_tax=|ss_ext_wholesale_cost=3204.08|ss_hdemo_sk=|ss_item_sk=8540|ss_list_price=|ss_net_paid=4122.80|ss_net_paid_inc_tax=|ss_net_profit=918.72|ss_promo_sk=|ss_quantity=88|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=63450|ss_store_sk=|ss_ticket_number=208582|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5287.20|ss_ext_sales_price=|ss_ext_tax=12.67|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=187|ss_list_price=|ss_net_paid=|ss_net_paid_inc_tax=171.07|ss_net_profit=|ss_promo_sk=|ss_quantity=60|ss_sales_price=|ss_sold_date_sk=2451832|ss_sold_time_sk=51062|ss_store_sk=|ss_ticket_number=49684|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5289.84|ss_ext_sales_price=4496.24|ss_ext_tax=269.77|ss_ext_wholesale_cost=4266.22|ss_hdemo_sk=|ss_item_sk=8937|ss_list_price=|ss_net_paid=4496.24|ss_net_paid_inc_tax=|ss_net_profit=230.02|ss_promo_sk=|ss_quantity=|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=|ss_store_sk=4|ss_ticket_number=131108|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=529.12|ss_ext_sales_price=|ss_ext_tax=0.00|ss_ext_wholesale_cost=332.80|ss_hdemo_sk=|ss_item_sk=16422|ss_list_price=|ss_net_paid=280.32|ss_net_paid_inc_tax=|ss_net_profit=-52.48|ss_promo_sk=|ss_quantity=|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=64366|ss_store_sk=8|ss_ticket_number=198880|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5310.24|ss_ext_sales_price=|ss_ext_tax=114.70|ss_ext_wholesale_cost=|ss_hdemo_sk=2697|ss_item_sk=1525|ss_list_price=|ss_net_paid=2867.50|ss_net_paid_inc_tax=2982.20|ss_net_profit=|ss_promo_sk=|ss_quantity=|ss_sales_price=|ss_sold_date_sk=2452631|ss_sold_time_sk=|ss_store_sk=1|ss_ticket_number=115944|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=532.76|ss_ext_sales_price=261.04|ss_ext_tax=15.66|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=4167|ss_list_price=|ss_net_paid=261.04|ss_net_paid_inc_tax=|ss_net_profit=-101.40|ss_promo_sk=149|ss_quantity=4|ss_sales_price=|ss_sold_date_sk=2452602|ss_sold_time_sk=|ss_store_sk=|ss_ticket_number=1128|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5359.89|ss_ext_sales_price=|ss_ext_tax=322.65|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=9727|ss_list_price=|ss_net_paid=|ss_net_paid_inc_tax=|ss_net_profit=|ss_promo_sk=172|ss_quantity=|ss_sales_price=|ss_sold_date_sk=2452623|ss_sold_time_sk=|ss_store_sk=8|ss_ticket_number=224176|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=536.50|ss_ext_sales_price=|ss_ext_tax=3.85|ss_ext_wholesale_cost=298.12|ss_hdemo_sk=|ss_item_sk=17394|ss_list_price=|ss_net_paid=|ss_net_paid_inc_tax=|ss_net_profit=-249.98|ss_promo_sk=|ss_quantity=58|ss_sales_price=|ss_sold_date_sk=2452637|ss_sold_time_sk=|ss_store_sk=|ss_ticket_number=35655|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=537.42|ss_ext_sales_price=354.12|ss_ext_tax=|ss_ext_wholesale_cost=329.94|ss_hdemo_sk=|ss_item_sk=10674|ss_list_price=|ss_net_paid=354.12|ss_net_paid_inc_tax=|ss_net_profit=24.18|ss_promo_sk=|ss_quantity=|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=65287|ss_store_sk=|ss_ticket_number=94587|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=54.48|ss_ext_sales_price=40.80|ss_ext_tax=|ss_ext_wholesale_cost=40.68|ss_hdemo_sk=194|ss_item_sk=14407|ss_list_price=|ss_net_paid=40.80|ss_net_paid_inc_tax=41.20|ss_net_profit=|ss_promo_sk=|ss_quantity=12|ss_sales_price=|ss_sold_date_sk=2451559|ss_sold_time_sk=|ss_store_sk=1|ss_ticket_number=5757|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5446.92|ss_ext_sales_price=544.35|ss_ext_tax=16.33|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=13407|ss_list_price=|ss_net_paid=544.35|ss_net_paid_inc_tax=560.68|ss_net_profit=-3161.22|ss_promo_sk=267|ss_quantity=|ss_sales_price=|ss_sold_date_sk=2452227|ss_sold_time_sk=|ss_store_sk=|ss_ticket_number=160090|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5450.76|ss_ext_sales_price=981.12|ss_ext_tax=|ss_ext_wholesale_cost=|ss_hdemo_sk=455|ss_item_sk=5620|ss_list_price=|ss_net_paid=981.12|ss_net_paid_inc_tax=|ss_net_profit=|ss_promo_sk=|ss_quantity=28|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=|ss_store_sk=4|ss_ticket_number=177668|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5498.51|ss_ext_sales_price=4673.59|ss_ext_tax=|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=15589|ss_list_price=|ss_net_paid=|ss_net_paid_inc_tax=4813.79|ss_net_profit=|ss_promo_sk=143|ss_quantity=|ss_sales_price=|ss_sold_date_sk=2451056|ss_sold_time_sk=64863|ss_store_sk=2|ss_ticket_number=238872|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5501.72|ss_ext_sales_price=1429.82|ss_ext_tax=|ss_ext_wholesale_cost=3504.48|ss_hdemo_sk=4483|ss_item_sk=2966|ss_list_price=|ss_net_paid=1429.82|ss_net_paid_inc_tax=|ss_net_profit=|ss_promo_sk=112|ss_quantity=|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=|ss_store_sk=|ss_ticket_number=5818|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5506.38|ss_ext_sales_price=|ss_ext_tax=|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=1594|ss_list_price=|ss_net_paid=385.44|ss_net_paid_inc_tax=|ss_net_profit=-2834.70|ss_promo_sk=279|ss_quantity=33|ss_sales_price=|ss_sold_date_sk=2451423|ss_sold_time_sk=43737|ss_store_sk=7|ss_ticket_number=204853|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5529.08|ss_ext_sales_price=|ss_ext_tax=0.00|ss_ext_wholesale_cost=3252.44|ss_hdemo_sk=7138|ss_item_sk=3470|ss_list_price=|ss_net_paid=663.00|ss_net_paid_inc_tax=663.00|ss_net_profit=-2589.44|ss_promo_sk=|ss_quantity=68|ss_sales_price=|ss_sold_date_sk=|ss_sold_time_sk=|ss_store_sk=|ss_ticket_number=62910|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5535.98|ss_ext_sales_price=|ss_ext_tax=|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=13183|ss_list_price=|ss_net_paid=3100.00|ss_net_paid_inc_tax=3348.00|ss_net_profit=-1714.30|ss_promo_sk=148|ss_quantity=62|ss_sales_price=|ss_sold_date_sk=2452369|ss_sold_time_sk=|ss_store_sk=7|ss_ticket_number=148770|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5553.73|ss_ext_sales_price=|ss_ext_tax=299.86|ss_ext_wholesale_cost=|ss_hdemo_sk=|ss_item_sk=9422|ss_list_price=|ss_net_paid=4997.72|ss_net_paid_inc_tax=5297.58|ss_net_profit=554.19|ss_promo_sk=|ss_quantity=91|ss_sales_price=|ss_sold_date_sk=2451476|ss_sold_time_sk=|ss_store_sk=1|ss_ticket_number=239861|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=557.04|ss_ext_sales_price=278.52|ss_ext_tax=|ss_ext_wholesale_cost=|ss_hdemo_sk=7018|ss_item_sk=6941|ss_list_price=|ss_net_paid=|ss_net_paid_inc_tax=303.58|ss_net_profit=|ss_promo_sk=|ss_quantity=|ss_sales_price=|ss_sold_date_sk=2451875|ss_sold_time_sk=|ss_store_sk=|ss_ticket_number=208787|ss_wholesale_cost=|
+    ss_addr_sk=|ss_cdemo_sk=|ss_coupon_amt=0.00|ss_customer_sk=|ss_ext_discount_amt=0.000000|ss_ext_list_price=5572.80|ss_ext_sales_price=3622.32|ss_ext_tax=|ss_ext_wholesale_cost=2887.65|ss_hdemo_sk=6121|ss_item_sk=14845|ss_list_price=|ss_net_paid=3622.32|ss_net_paid_inc_tax=|ss_net_profit=|ss_promo_sk=259|ss_quantity=81|ss_sales_price=|ss_sold_date_sk=2450868|ss_sold_time_sk=|ss_store_sk=|ss_ticket_number=180874|ss_wholesale_cost=|
