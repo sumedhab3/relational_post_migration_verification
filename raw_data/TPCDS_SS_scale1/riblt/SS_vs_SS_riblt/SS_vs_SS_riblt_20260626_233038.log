@@ -1,0 +1,26 @@
+Dataset: SS_vs_SS [RIBLT chunkSize=50 maxSymbols=3000]
+
+=== SOURCE COST ===
+  CPU time      : 33777.2 ms
+  Heap growth   : 1862621456 B
+  RSS growth    : 1802141696 B
+
+=== VERIFIER COST ===
+  CPU time      : 33678 ms
+  Heap growth   : 1861728736 B
+  RSS growth    : 1801674752 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1205 B
+  Per-round breakdown:
+    Round 0: src→ver 1205 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

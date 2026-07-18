@@ -1,0 +1,26 @@
+Dataset: SS_vs_SS_R_trunc_size0 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 32007.6 ms
+  Heap growth   : 2156400 B
+  RSS growth    : 5894144 B
+
+=== VERIFIER COST ===
+  CPU time      : 32804.1 ms
+  Heap growth   : 934576 B
+  RSS growth    : 2359296 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 628808 B
+  Per-round breakdown:
+    Round 0: src→ver 628808 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_trunc_size2 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 33446.9 ms
+  Heap growth   : 2389959536 B
+  RSS growth    : 2359619584 B
+
+=== VERIFIER COST ===
+  CPU time      : 33000.3 ms
+  Heap growth   : 2383338512 B
+  RSS growth    : 2330992640 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 21887806 B
+  Per-round breakdown:
+    Round 0: src→ver 4320618 B, ver→src 4320618 B
+    Round 1: src→ver 13246570 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

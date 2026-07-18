@@ -1,0 +1,26 @@
+Dataset: SS_vs_SS [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 31360 ms
+  Heap growth   : 2397613024 B
+  RSS growth    : 2355245056 B
+
+=== VERIFIER COST ===
+  CPU time      : 31312.4 ms
+  Heap growth   : 2396729984 B
+  RSS growth    : 2354466816 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 37 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

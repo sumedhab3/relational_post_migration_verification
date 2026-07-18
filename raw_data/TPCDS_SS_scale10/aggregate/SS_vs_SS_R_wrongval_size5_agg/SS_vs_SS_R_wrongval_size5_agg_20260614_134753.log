@@ -1,0 +1,29 @@
+Dataset: SS_vs_SS_R_wrongval_size5 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 257348 ms
+  Heap growth   : 898512 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 254796 ms
+  Heap growth   : 12304 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1952 B
+  Per-round breakdown:
+    Round 0: src→ver 1952 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 3
+  False positives : 17280594
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (3)
+    COL:ss_sold_date_sk:NULLS
+    COL:ss_sold_date_sk:MAX
+    COL:ss_sold_date_sk:SUM

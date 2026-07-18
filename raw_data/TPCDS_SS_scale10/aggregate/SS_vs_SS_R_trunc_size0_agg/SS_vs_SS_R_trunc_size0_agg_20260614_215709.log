@@ -1,0 +1,28 @@
+Dataset: SS_vs_SS_R_trunc_size0 [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 252832 ms
+  Heap growth   : 898512 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 252991 ms
+  Heap growth   : 12304 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1952 B
+  Per-round breakdown:
+    Round 0: src→ver 1952 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 2
+  False positives : 5516
+  Negative predictive value       : 0.0%
+  Specificity          : 0.0%
+
+  Differing rows (2)
+    COL:ss_sold_date_sk:MIN
+    COL:ss_sold_date_sk:SUM

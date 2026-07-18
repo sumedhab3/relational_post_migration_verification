@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_missingrow_size2 [MerkleBucketTree b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 36723.9 ms
+  Heap growth   : 2889234928 B
+  RSS growth    : 2753204224 B
+
+=== VERIFIER COST ===
+  CPU time      : 36450.2 ms
+  Heap growth   : 2341610448 B
+  RSS growth    : 2430156800 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 286034640 B
+  Per-round breakdown:
+    Round 0: src→ver 2097152 B, ver→src 103224 B
+    Round 1: src→ver 283834264 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

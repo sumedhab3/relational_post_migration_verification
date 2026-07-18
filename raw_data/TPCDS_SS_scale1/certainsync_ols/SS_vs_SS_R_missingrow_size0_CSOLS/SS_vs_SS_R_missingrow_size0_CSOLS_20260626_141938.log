@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_missingrow_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 33759.4 ms
+  Heap growth   : 6233941632 B
+  RSS growth    : 5983965184 B
+
+=== VERIFIER COST ===
+  CPU time      : 37397.9 ms
+  Heap growth   : 5158822848 B
+  RSS growth    : 5116108800 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866943217 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 2309 B
+    Round 1: src→ver 138395 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

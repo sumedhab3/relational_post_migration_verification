@@ -1,0 +1,26 @@
+Dataset: SS_vs_SS_R_missingrow_size5 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 369703 ms
+  Heap growth   : 18864901712 B
+  RSS growth    : 18868822016 B
+
+=== VERIFIER COST ===
+  CPU time      : 310372 ms
+  Heap growth   : 14269903296 B
+  RSS growth    : 14045614080 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 9432000008 B
+  Per-round breakdown:
+    Round 0: src→ver 9432000008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.
