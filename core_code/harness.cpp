@@ -9,7 +9,7 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
     BenchmarkResult result;
 
     // ── Phase 1: Init ─────────────────────────────────────────────────────
-    // Each agent opens its own RowStream internally.
+    // Each agent opens its own row stream internally (see makeRowStream()).
     // The harness just wraps the call in a MeasureScope and records cost.
     // It has no visibility into what the agent does with the rows.
     {
@@ -119,8 +119,8 @@ BenchmarkResult Harness::run(SourceAgent& src, VerifierAgent& ver,
 
 std::unordered_map<std::string, int> Harness::loadKeyCounts(const DbConfig& cfg) {
     std::unordered_map<std::string, int> counts;
-    RowStream stream(cfg.connStr, cfg.query);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         counts[rowKey(row)]++;
     });
     return counts;

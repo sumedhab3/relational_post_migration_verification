@@ -20,12 +20,19 @@
 /// A serialized message exchanged between source and verifier.
 using Message = std::vector<std::byte>;
 
-/// PostgreSQL connection + query for one agent's dataset.
+/// Connection + query for one agent's dataset. `kind` selects which backend
+/// `connStr`/`query` are interpreted for — see makeRowStream() in datasource.hpp.
 struct DbConfig {
-    std::string connStr;  ///< libpq connection string, e.g. "host=localhost dbname=mydb …"
-    std::string query;    ///< SQL query — must return the same columns on both sides
-    bool bad = false;     ///< when true, RowStream corrupts values to simulate migration errors
+    std::string connStr;  ///< e.g. "host=localhost dbname=mydb user=… password=…" (Postgres/MySQL) or a file path (Csv)
+    std::string query;    ///< SQL query — must return the same columns on both sides; ignored for Csv
+    bool bad = false;     ///< when true, the row stream corrupts values to simulate migration errors
+    SourceKind kind = SourceKind::Postgres;
 };
+
+/// Convenience overload: builds the right IRowStream for a DbConfig's `kind`.
+inline std::unique_ptr<IRowStream> makeRowStream(const DbConfig& cfg) {
+    return makeRowStream(cfg.connStr, cfg.query, cfg.bad, cfg.kind);
+}
 
 /// Returned by VerifierAgent::result() after the protocol completes.
 struct ReconciliationResult {
@@ -51,7 +58,7 @@ public:
     virtual ~SourceAgent() = default;
 
     /// Load the dataset and build whatever internal structure the method needs.
-    /// Open a RowStream here — its construction cost will be included in the
+    /// Open a row stream here (makeRowStream(cfg)) — its construction cost will be included in the
     /// measured init time.
     virtual void init(const DbConfig& cfg) = 0;
 

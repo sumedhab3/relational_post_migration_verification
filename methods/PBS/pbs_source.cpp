@@ -107,8 +107,8 @@ PBSSource::PBSSource(uint32_t logn, uint32_t t,
     : logn_(logn), t_(t), groupNum_(groupNum), splitNum_(splitNum), seed_(seed) {}
 
 void PBSSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h      = itemHash(key);
         hashToKey_[h]   = key;
@@ -250,8 +250,8 @@ PBSVerifier::PBSVerifier(uint32_t logn, uint32_t t,
     : logn_(logn), t_(t), groupNum_(groupNum), splitNum_(splitNum), seed_(seed) {}
 
 void PBSVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h      = itemHash(key);
         hashToKey_[h]   = key;

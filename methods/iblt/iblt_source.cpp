@@ -243,8 +243,8 @@ IBLTSource::IBLTSource(size_t numCells, int numHashes)
 
 void IBLTSource::init(const DbConfig& cfg) {
     IBLT iblt(numCells_, numHashes_);
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) { iblt.insert(rowKey(row)); });
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) { iblt.insert(rowKey(row)); });
     msg_ = iblt.serialize();
 }
 
@@ -262,8 +262,8 @@ IBLTVerifier::IBLTVerifier(size_t numCells, int numHashes)
 
 void IBLTVerifier::init(const DbConfig& cfg) {
     IBLT iblt(numCells_, numHashes_);
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) { iblt.insert(rowKey(row)); });
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) { iblt.insert(rowKey(row)); });
     localIBLT_ = iblt.serialize();
 }
 

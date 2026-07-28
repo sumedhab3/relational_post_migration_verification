@@ -93,6 +93,63 @@ To input data, you need a postgres database. Then, create a ```config.json``` fi
 }
 ```
 
+### Comparing across backends (Postgres, MySQL, CSV)
+
+`"connection"` above is always registered as the default connection, used by
+any dataset role that doesn't say otherwise. Each of the four roles per
+dataset — `source`, `verifier`, `ground_truth_source`, `ground_truth_verifier`
+— can independently be pointed elsewhere with two optional fields:
+
+- **`<role>_connection`**: the name of an entry in a top-level `"connections"`
+  map (instead of the default). Each entry needs a `"type"` of `"postgres"` or
+  `"mysql"`, plus `host`/`dbname`/`user`/`password`/`port`.
+- **`<role>_path`**: a path to a CSV file (first line = header row). When
+  present, the corresponding `<role>_query` field is ignored — CSV has no
+  query engine, it's just streamed line by line.
+
+This is the actual "post-migration" case: verify a table against wherever it
+landed, whether that's the same Postgres instance, a different engine, or a
+flat-file export.
+
+```json
+{
+    "connection": {
+        "host": "old-host", "dbname": "olddb", "user": "user", "password": "pw", "port": "5432"
+    },
+    "connections": {
+        "migrated_mysql": {
+            "type": "mysql",
+            "host": "new-host", "dbname": "newdb", "user": "user", "password": "pw", "port": "3306"
+        }
+    },
+    "datasets": [
+        {
+            "name":                        "orders_pg_to_mysql",
+            "d":                           1000,
+            "source_query":                "SELECT * FROM orders",
+            "verifier_connection":         "migrated_mysql",
+            "verifier_query":              "SELECT * FROM orders",
+            "ground_truth_source_query":   "SELECT * FROM orders",
+            "ground_truth_verifier_query": "SELECT * FROM orders"
+        },
+        {
+            "name":                        "orders_pg_to_csv_export",
+            "d":                           1000,
+            "source_query":                "SELECT * FROM orders",
+            "verifier_path":               "/data/orders_export.csv",
+            "ground_truth_source_query":   "SELECT * FROM orders",
+            "ground_truth_verifier_path":  "/data/orders_export.csv"
+        }
+    ]
+}
+```
+
+MySQL support is optional at build time — CMake looks for `libmysqlclient`
+and, if it isn't found, the build still succeeds with Postgres + CSV support;
+a dataset referencing a `"type": "mysql"` connection will fail at run time
+with a clear message instead. Install `libmysqlclient-dev` (Ubuntu/Debian) or
+`mysql-client` (macOS/Homebrew) and reconfigure with `cmake` to enable it.
+
 ## Generating test datasets with `set_db.py`
 
 If you don't already have a source/verifier table pair with known discrepancies,

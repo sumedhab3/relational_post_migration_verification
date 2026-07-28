@@ -31,7 +31,7 @@ covers what the script does, and documents every underlying `bench` parameter
 
    ```
    aggregate  checksum  iblt  bloom  riblt  xor
-   rlh  merkle  mbt  hashtable  rbsr  certainsync
+   rlh  merkle  mbt_rlh  hashtable  rbsr  certainsync
    ```
 
    Three methods are present in `main.cpp` but commented out in the script —
@@ -72,7 +72,7 @@ Any unrecognized argument causes `bench` to print usage and exit with status `1`
 
 ```
 iblt  rbsr  bloom  riblt  xor  pinsketch  aggregate  checksum
-rlh  certainsync  merkle  mbt  pbs  hashtable  cpi  cuckoo  old_riblt  psr
+rlh  certainsync  merkle  mbt_rlh  mbt  pbs  hashtable  cpi  cuckoo  old_riblt  psr
 ```
 
 ### Config path resolution

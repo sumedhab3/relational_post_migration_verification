@@ -85,8 +85,8 @@ static std::vector<std::string> deserializeRows(const Message& buf) {
 // ── Source ────────────────────────────────────────────────────────────────
 
 void HashTableSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
         hashToRow_.try_emplace(h, key);
@@ -119,8 +119,8 @@ bool HashTableSource::done() const { return done_; }
 // ── Verifier ──────────────────────────────────────────────────────────────
 
 void HashTableVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
         hashToRow_.try_emplace(h, key);

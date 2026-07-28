@@ -92,8 +92,8 @@ OldRIBLTSource::OldRIBLTSource(size_t chunkSize, size_t maxSymbols)
     : chunkSize_(chunkSize), maxSymbols_(maxSymbols) {}
 
 void OldRIBLTSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         riblt_.add(old_RIBLT::CodedSymbol(rowKey(row)));
     });
     // Expand for the first round; keep doneExpanding=false so we can grow later.
@@ -132,8 +132,8 @@ OldRIBLTVerifier::OldRIBLTVerifier(size_t chunkSize, size_t maxSymbols)
     : chunkSize_(chunkSize), maxSymbols_(maxSymbols) {}
 
 void OldRIBLTVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         old_RIBLT::CodedSymbol sym(rowKey(row));
         sym.negate();
         // IndexGenerator uses only hash (unchanged by negate), so it mirrors

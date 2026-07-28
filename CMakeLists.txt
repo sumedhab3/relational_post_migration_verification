@@ -22,6 +22,25 @@ find_package(PostgreSQL REQUIRED)
 # Install on macOS:          brew install openssl
 find_package(OpenSSL REQUIRED)
 
+# ── Find MySQL client (optional) ─────────────────────────────────────────
+# Used by MySQLRowStream (core_code/datasource.hpp) so datasets can be
+# reconciled against a MySQL source/verifier instead of Postgres. Unlike
+# libpq, this is optional — if libmysqlclient isn't installed, the build
+# still succeeds with Postgres + CSV support only, and requesting
+# SourceKind::MySQL at runtime throws instead of failing to compile.
+# Install on Ubuntu/Debian:  sudo apt install libmysqlclient-dev
+# Install on macOS:          brew install mysql-client
+find_path(MYSQL_INCLUDE_DIR NAMES mysql.h PATH_SUFFIXES mysql)
+find_library(MYSQL_LIBRARY NAMES mysqlclient)
+
+if(MYSQL_INCLUDE_DIR AND MYSQL_LIBRARY)
+  message(STATUS "Found libmysqlclient — MySQL datasource enabled")
+  set(PMDIV_HAVE_MYSQL TRUE)
+else()
+  message(WARNING "libmysqlclient not found — building without MySQL datasource support "
+                  "(SourceKind::MySQL will throw at runtime). Install libmysqlclient-dev to enable it.")
+endif()
+
 # ── Source files ──────────────────────────────────────────────────────────
 
 add_executable(bench
@@ -41,6 +60,7 @@ add_executable(bench
     methods/old_RIBLT/old_riblt_source.cpp
     methods/XOR/xor_source.cpp
     methods/cuckoo/cuckoo_source.cpp
+    methods/mbt_rlh/mbt_rlh_source.cpp
     methods/mbt/mbt_source.cpp
     methods/aggregates/aggregate_source.cpp
     methods/checksum/checksum_source.cpp
@@ -68,6 +88,12 @@ target_link_libraries(bench PRIVATE
     xxhash
     OpenSSL::Crypto
 )
+
+if(PMDIV_HAVE_MYSQL)
+  target_include_directories(bench PRIVATE ${MYSQL_INCLUDE_DIR})
+  target_link_libraries(bench PRIVATE ${MYSQL_LIBRARY})
+  target_compile_definitions(bench PRIVATE PMDIV_HAVE_MYSQL)
+endif()
 
 # ── Compiler flags ────────────────────────────────────────────────────────
 # -O2          : optimize (important for meaningful timing benchmarks)

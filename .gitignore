@@ -9,6 +9,7 @@ bench
 .DS_Store
 logs
 config.json
+data/
 docker_logs
 docker_logs_2
 docker_logs_32M

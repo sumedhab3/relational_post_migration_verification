@@ -3,6 +3,7 @@
 #include <cmath>
 #include <fstream>
 #include <iostream>
+#include <unordered_map>
 #include <unordered_set>
 #include <json.hpp>
 #include "harness.hpp"
@@ -19,6 +20,7 @@
 #include "../methods/old_RIBLT/old_riblt_agents.hpp"
 #include "../methods/XOR/xor_agents.hpp"
 #include "../methods/cuckoo/cuckoo_agents.hpp"
+#include "../methods/mbt_rlh/mbt_rlh_agents.hpp"
 #include "../methods/mbt/mbt_agents.hpp"
 #include "../methods/aggregates/aggregate_agents.hpp"
 #include "../methods/checksum/checksum_agents.hpp"
@@ -29,7 +31,7 @@
 static const std::unordered_set<std::string> kValidMethods = {
     "iblt", "rbsr", "bloom", "riblt", "xor",
     "pinsketch", "aggregate", "checksum", "rlh",
-    "certainsync", "merkle", "mbt",
+    "certainsync", "merkle", "mbt_rlh", "mbt",
     "pbs", "hashtable", "cpi", "cuckoo", "old_riblt", "psr"
 };
 
@@ -55,7 +57,7 @@ int main(int argc, char* argv[]) {
             if (!kValidMethods.count(method)) {
                 std::cerr << "Unknown method: " << method << "\n"
                           << "Valid methods: iblt rbsr bloom riblt xor pinsketch aggregate"
-                             " checksum rlh certainsync merkle mbt pbs hashtable cpi cuckoo old_riblt psr\n";
+                             " checksum rlh certainsync merkle mbt_rlh mbt pbs hashtable cpi cuckoo old_riblt psr\n";
                 return 1;
             }
         } else if ((arg == "--dataset" || arg == "-d") && i + 1 < argc) {
@@ -68,7 +70,7 @@ int main(int argc, char* argv[]) {
             std::cerr << "Usage: " << argv[0]
                       << " [--config <path>] [--method <name>] [--dataset <name>] [--skip-correctness] [--bad-kappa]\n"
                       << "Methods: iblt rbsr bloom riblt xor pinsketch aggregate"
-                         " checksum rlh certainsync merkle mbt pbs hashtable cpi cuckoo old_riblt psr\n";
+                         " checksum rlh certainsync merkle mbt_rlh pbs hashtable cpi cuckoo old_riblt psr\n";
             return 1;
         }
     }
@@ -106,18 +108,74 @@ int main(int argc, char* argv[]) {
         " password=" + envOr("PGPASSWORD", cc.at("password").get<std::string>()) +
         " port="     + envOr("PGPORT",     cc.at("port").get<std::string>());
 
+    // ── Named connections ─────────────────────────────────────────────────
+    // "connection" (above) is always registered as "default" — a dataset's
+    // source/verifier/ground-truth roles use it unless they name a different
+    // entry from the optional top-level "connections" map. This is what lets
+    // a dataset compare a Postgres table against a MySQL table (post-migration
+    // verification across engines), not just two tables in the same database.
+    struct ConnInfo { std::string connStr; SourceKind kind; };
+    std::unordered_map<std::string, ConnInfo> namedConnections;
+    namedConnections["default"] = { conn, SourceKind::Postgres };
+
+    if (cfg.contains("connections")) {
+        for (const auto& [name, c] : cfg.at("connections").items()) {
+            std::string type = c.value("type", std::string("postgres"));
+            SourceKind kind;
+            if (type == "postgres") kind = SourceKind::Postgres;
+            else if (type == "mysql") kind = SourceKind::MySQL;
+            else {
+                std::cerr << "Error: connections." << name << ": unsupported type '"
+                          << type << "' (use \"postgres\" or \"mysql\")\n";
+                return 1;
+            }
+            const std::string cstr =
+                "host="      + c.at("host").get<std::string>() +
+                " dbname="   + c.at("dbname").get<std::string>() +
+                " user="     + c.at("user").get<std::string>() +
+                " password=" + c.at("password").get<std::string>() +
+                " port="     + c.at("port").get<std::string>();
+            namedConnections[name] = { cstr, kind };
+        }
+    }
+
+    // Resolves one role (source/verifier/ground_truth_source/ground_truth_verifier)
+    // of a dataset entry to a DbConfig.
+    //   "<prefix>_path"       → CSV file, queryKey is ignored
+    //   "<prefix>_connection" → name from "connections" (or "default")
+    // Both are optional — omitting them reproduces the old Postgres-only behavior.
+    auto resolveRole = [&](const nlohmann::json& ds, const std::string& prefix,
+                           const std::string& queryKey, bool bad) -> DbConfig {
+        const std::string pathKey = prefix + "_path";
+        if (ds.contains(pathKey))
+            return DbConfig{ ds.at(pathKey).get<std::string>(), "", bad, SourceKind::Csv };
+
+        const std::string connName = ds.value(prefix + "_connection", std::string("default"));
+        auto it = namedConnections.find(connName);
+        if (it == namedConnections.end())
+            throw std::runtime_error("dataset '" + ds.value("name", std::string("?")) +
+                "': unknown connection '" + connName + "' (from " + prefix + "_connection)");
+
+        return DbConfig{ it->second.connStr, ds.at(queryKey).get<std::string>(), bad, it->second.kind };
+    };
+
     // ── Build dataset list ────────────────────────────────────────────────
     // To add a new dataset: add an entry to config.json.  See DEVELOPING.md.
     std::vector<DatasetConfig> datasets;
-    for (const auto& ds : cfg.at("datasets")) {
-        datasets.push_back({
-            .name             = ds.at("name").get<std::string>(),
-            .source           = { conn, ds.at("source_query").get<std::string>() },
-            .verifier         = { conn, ds.at("verifier_query").get<std::string>(), badKappa },
-            .d                = ds.at("d").get<int>(),
-            .groundTruthSource   = { conn, ds.at("ground_truth_source_query").get<std::string>() },
-            .groundTruthVerifier = { conn, ds.at("ground_truth_verifier_query").get<std::string>() },
-        });
+    try {
+        for (const auto& ds : cfg.at("datasets")) {
+            datasets.push_back({
+                .name             = ds.at("name").get<std::string>(),
+                .source           = resolveRole(ds, "source",   "source_query",   false),
+                .verifier         = resolveRole(ds, "verifier", "verifier_query", badKappa),
+                .d                = ds.at("d").get<int>(),
+                .groundTruthSource   = resolveRole(ds, "ground_truth_source",   "ground_truth_source_query",   false),
+                .groundTruthVerifier = resolveRole(ds, "ground_truth_verifier", "ground_truth_verifier_query", false),
+            });
+        }
+    } catch (const std::exception& e) {
+        std::cerr << "Error building dataset list: " << e.what() << "\n";
+        return 1;
     }
 
     // ── Filter datasets ───────────────────────────────────────────────────
@@ -543,7 +601,7 @@ int main(int argc, char* argv[]) {
     // Tune b to trade granularity vs. message size: larger b localizes diffs
     // to smaller buckets but grows the serialized node array.
 
-    if (run("mbt")) for (const auto& ds : datasets) {
+    if (run("mbt_rlh")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [MerkleBucketTree b=1024]: " << ds.name << " ...\n";
 
         uint32_t size = 32768 * 4;
@@ -553,8 +611,35 @@ int main(int argc, char* argv[]) {
 
         BenchmarkResult r = harness.run(mbtSrc, mbtVer, ds);
 
-        Logger mbtLogger(ds.name + "_mbt", "mbt");
+        Logger mbtLogger(ds.name + "_mbt_rlh", "mbt_rlh");
         mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree b=" + std::to_string(size) + "]");
+        mbtLogger.logResult(r);
+
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
+
+    // ── MBT (naive leaf reporting) runs ───────────────────────────────────────
+    // Same descent protocol as mbt_rlh, but flagged buckets report every key
+    // the source holds instead of merging against the local bucket — cheaper,
+    // but expected to have worse accuracy (false positives from bucket
+    // collisions that don't actually differ).
+
+    if (run("mbt")) for (const auto& ds : datasets) {
+        std::cout << "Running dataset [MBT b=" << std::to_string(size) <<"]: " << ds.name << " ...\n";
+
+        uint32_t size = 32768 * 64;
+
+        MBTSource   mbtSrc(size);
+        MBTVerifier mbtVer(size);
+
+        BenchmarkResult r = harness.run(mbtSrc, mbtVer, ds);
+
+        Logger mbtLogger(ds.name + "_mbt", "mbt");
+        mbtLogger.log("Dataset: " + ds.name + " [MBT b=" + std::to_string(size) + "]");
         mbtLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives

@@ -125,8 +125,8 @@ CertainSyncOLSSource::CertainSyncOLSSource(uint64_t order, uint64_t maxIter)
            std::make_shared<OLSMapping>(order)) {}
 
 void CertainSyncOLSSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint256_t   sym = keyToSymbol(key, order_);
         uint64_t    sv  = sym.to_uint64();
@@ -206,8 +206,8 @@ CertainSyncOLSVerifier::CertainSyncOLSVerifier(uint64_t order, uint64_t maxIter)
     : order_(order), maxIter_(maxIter), mapping_(order) {}
 
 void CertainSyncOLSVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint256_t   sym = keyToSymbol(key, order_);
         uint64_t    sv  = sym.to_uint64();

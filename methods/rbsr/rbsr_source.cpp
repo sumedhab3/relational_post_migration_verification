@@ -188,8 +188,8 @@ RBSRSource::RBSRSource(int splitFactor, int leafThreshold)
     : leafThreshold_(leafThreshold) { (void)splitFactor; }
 
 void RBSRSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) { elements_.push_back(rowKey(row)); });
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) { elements_.push_back(rowKey(row)); });
     std::sort(elements_.begin(), elements_.end());
     elements_.erase(std::unique(elements_.begin(), elements_.end()), elements_.end());
 
@@ -285,8 +285,8 @@ RBSRVerifier::RBSRVerifier(int splitFactor, int leafThreshold)
     : splitFactor_(splitFactor), leafThreshold_(leafThreshold) {}
 
 void RBSRVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) { elements_.push_back(rowKey(row)); });
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) { elements_.push_back(rowKey(row)); });
     std::sort(elements_.begin(), elements_.end());
     elements_.erase(std::unique(elements_.begin(), elements_.end()), elements_.end());
 

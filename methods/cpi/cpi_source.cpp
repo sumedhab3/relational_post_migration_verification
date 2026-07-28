@@ -30,13 +30,14 @@
 #include <vector>
 #include <utility>
 
+#include <xxhash.h>
+
 // ── Row-key hashing → Z_P element ────────────────────────────────────────
 
 static constexpr uint64_t CPI_HASH_SEED = 0xdeadbeef13579aceULL;
 
 static uint64_t hashKey(const std::string& s) {
-    uint64_t h = CPI_HASH_SEED ^ (static_cast<uint64_t>(s.size()) * 2654435761ULL);
-    for (unsigned char c : s) { h ^= c; h *= 1099511628211ULL; }
+    uint64_t h = XXH64(s.data(), s.size(), CPI_HASH_SEED);
     h %= P;
     return (h == 0) ? (P - 1) : h;
 }
@@ -48,8 +49,8 @@ static uint64_t hashKey(const std::string& s) {
 CPISource::CPISource(int maxDiff) : maxDiff_(maxDiff) {}
 
 void CPISource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string k = rowKey(row);
         uint64_t    h = hashKey(k);
         elements_.push_back(h);
@@ -103,8 +104,8 @@ bool CPISource::done() const { return round_ >= 2; }
 CPIVerifier::CPIVerifier() {}
 
 void CPIVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string k = rowKey(row);
         uint64_t    h = hashKey(k);
         elements_.push_back(h);

@@ -146,8 +146,8 @@ RIBLTSource::RIBLTSource(size_t chunkSize, size_t maxSymbols)
     : chunkSize_(chunkSize), maxSymbols_(maxSymbols) {}
 
 void RIBLTSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         riblet::Hash h(key);
         hashMap_[h] = key;
@@ -198,8 +198,8 @@ RIBLTVerifier::RIBLTVerifier(size_t maxSymbols)
     : maxSymbols_(maxSymbols) {}
 
 void RIBLTVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         riblet::Hash h(key);
         hashMap_[h] = key;

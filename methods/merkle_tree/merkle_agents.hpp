@@ -8,6 +8,8 @@
 #include <vector>
 #include "../../core_code/agent.hpp"
 
+#include <xxhash.h>
+
 // ── MerkleTree ────────────────────────────────────────────────────────────
 //
 // Complete binary tree stored in BFS order (0-indexed, root = 0).
@@ -48,18 +50,14 @@ public:
     }
 
     static uint64_t hashKey(const std::string& s) {
-        uint64_t h = 14695981039346656037ULL;
-        for (unsigned char c : s) { h ^= c; h *= 1099511628211ULL; }
-        return h;
+        return XXH64(s.data(), s.size(), 0);
     }
 
     static uint64_t hashPair(uint64_t a, uint64_t b) {
         uint8_t buf[16];
         std::memcpy(buf,     &a, 8);
         std::memcpy(buf + 8, &b, 8);
-        uint64_t h = 14695981039346656037ULL;
-        for (int i = 0; i < 16; i++) { h ^= buf[i]; h *= 1099511628211ULL; }
-        return h;
+        return XXH64(buf, sizeof(buf), 0);
     }
 
 private:

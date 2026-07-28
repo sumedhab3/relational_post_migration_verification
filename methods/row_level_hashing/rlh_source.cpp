@@ -61,8 +61,8 @@ static std::vector<std::string> deserializeRows(const Message& msg) {
 // ── RLHSource ─────────────────────────────────────────────────────────────
 
 void RLHSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
         hashToRow_.try_emplace(h, key);
@@ -96,8 +96,8 @@ bool RLHSource::done() const { return done_; }
 // ── RLHVerifier ───────────────────────────────────────────────────────────
 
 void RLHVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = XXH64(key.data(), key.size(), 0);
         hashToRow_.try_emplace(h, key);

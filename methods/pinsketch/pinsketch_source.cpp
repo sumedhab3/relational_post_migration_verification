@@ -46,8 +46,8 @@ PinsketchSource::PinsketchSource(uint32_t bits, size_t capacity)
 
 void PinsketchSource::init(const DbConfig& cfg) {
     Minisketch sketch(bits_, 0, capacity_);
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = toFieldElement(key, bits_);
         hashToKey_[h] = key;
@@ -101,8 +101,8 @@ PinsketchVerifier::PinsketchVerifier(uint32_t bits, size_t capacity)
     : bits_(bits), capacity_(capacity), localSketch_(bits, 0, capacity) {}
 
 void PinsketchVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         uint64_t h = toFieldElement(key, bits_);
         hashToKey_[h] = key;

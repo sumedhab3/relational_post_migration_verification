@@ -1,4 +1,4 @@
-// methods/mbt/mbt_agents.hpp
+// methods/mbt_rlh/mbt_rlh_agents.hpp
 #pragma once
 #include <algorithm>
 #include <cstdint>
@@ -6,6 +6,7 @@
 #include <optional>
 #include <string>
 #include <vector>
+#include <xxhash.h>
 #include "../../core_code/agent.hpp"
 
 // ── MerkleBucketTree ──────────────────────────────────────────────────────
@@ -49,18 +50,14 @@ public:
     const std::vector<std::vector<std::string>>& buckets() const { return buckets_; }
 
     static uint64_t hashKey(const std::string& s) {
-        uint64_t h = 14695981039346656037ULL;
-        for (unsigned char c : s) { h ^= c; h *= 1099511628211ULL; }
-        return h;
+        return XXH64(s.data(), s.size(), 0);
     }
 
     static uint64_t hashPair(uint64_t a, uint64_t b) {
         uint8_t buf[16];
         std::memcpy(buf,     &a, 8);
         std::memcpy(buf + 8, &b, 8);
-        uint64_t h = 14695981039346656037ULL;
-        for (int i = 0; i < 16; i++) { h ^= buf[i]; h *= 1099511628211ULL; }
-        return h;
+        return XXH64(buf, sizeof(buf), 0);
     }
 
 private:
@@ -82,9 +79,13 @@ public:
 
 private:
     MerkleBucketTree         tree_;
+    // Node indices whose hashes should be sent in the next message. Starts
+    // at the root and descends one tree level per round, following the
+    // verifier's requests for the children of mismatching nodes.
+    std::vector<uint32_t>    frontier_ = {0};
     std::vector<uint32_t>    pending_buckets_;
-    bool round1_done_ = false;
-    bool done_        = false;
+    bool sending_keys_ = false;  // true once the verifier has requested leaf keys
+    bool done_         = false;
 };
 
 class MerkleBucketTreeVerifier : public VerifierAgent {
@@ -99,6 +100,7 @@ public:
 private:
     MerkleBucketTree         tree_;
     std::vector<std::string> differences_;
-    int  round_ = 0;
-    bool done_  = false;
+    std::vector<uint32_t>    diff_buckets_;  // leaf buckets found to differ so far
+    bool awaiting_keys_ = false;             // true once leaf keys were requested
+    bool done_          = false;
 };

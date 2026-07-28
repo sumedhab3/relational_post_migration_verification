@@ -116,8 +116,8 @@ BloomSource::BloomSource(size_t bitsPerEntry, int numHashes)
     : bitsPerEntry_(bitsPerEntry), numHashes_(numHashes) {}
 
 void BloomSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) { keys_.push_back(rowKey(row)); });
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) { keys_.push_back(rowKey(row)); });
 }
 
 Message BloomSource::nextMessage() {
@@ -149,8 +149,8 @@ BloomVerifier::BloomVerifier(size_t bitsPerEntry, int numHashes)
     : bitsPerEntry_(bitsPerEntry), numHashes_(numHashes) {}
 
 void BloomVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) { localKeys_.push_back(rowKey(row)); });
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) { localKeys_.push_back(rowKey(row)); });
 }
 
 std::optional<Message> BloomVerifier::process(const Message& msg) {

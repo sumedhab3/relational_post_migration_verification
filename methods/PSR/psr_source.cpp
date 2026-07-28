@@ -33,13 +33,14 @@
 #include <unordered_set>
 #include <vector>
 
+#include <xxhash.h>
+
 // ── Row-key hashing → Z_P element ────────────────────────────────────────
 
 static constexpr uint64_t PSR_HASH_SEED = 0xbeef5a1ad1ffc5a1ULL;
 
 static uint64_t hashKey(const std::string& s) {
-    uint64_t h = PSR_HASH_SEED ^ (static_cast<uint64_t>(s.size()) * 2654435761ULL);
-    for (unsigned char c : s) { h ^= c; h *= 1099511628211ULL; }
+    uint64_t h = XXH64(s.data(), s.size(), PSR_HASH_SEED);
     h %= P;
     return (h == 0) ? (P - 1) : h;
 }
@@ -58,8 +59,8 @@ PSRSource::PSRSource(int maxDiff, int mbar)
     : maxDiff_(maxDiff), mbar_(mbar) {}
 
 void PSRSource::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string k = rowKey(row);
         uint64_t    h = hashKey(k);
         if (hashToKey_.emplace(h, std::move(k)).second)
@@ -133,8 +134,8 @@ bool PSRSource::done() const { return round_ >= 2; }
 PSRVerifier::PSRVerifier() {}
 
 void PSRVerifier::init(const DbConfig& cfg) {
-    RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) {
         std::string k = rowKey(row);
         if (localKeySet_.insert(k).second) {
             uint64_t h = hashKey(k);

@@ -12,16 +12,12 @@
 #include <stdexcept>
 #include <vector>
 
+#include <xxhash.h>
+
 // ─── Hash ─────────────────────────────────────────────────────────────────────
 
-// FNV-1a 64-bit with an explicit starting seed.
 static uint64_t cfHash(const char* data, size_t len, uint64_t seed) {
-    uint64_t h = seed ^ 14695981039346656037ULL;
-    for (size_t i = 0; i < len; i++) {
-        h ^= static_cast<uint8_t>(data[i]);
-        h *= 1099511628211ULL;
-    }
-    return h;
+    return XXH64(data, len, seed);
 }
 
 static uint64_t cfHashStr(const std::string& s, uint64_t seed) {
@@ -216,8 +212,8 @@ static CuckooFilter buildFilter(const DbConfig& cfg, int bitsPerFP, int bucketSi
     // Collect keys to count them (needed for filter sizing).
     std::vector<std::string> keys;
     {
-        RowStream stream(cfg.connStr, cfg.query, cfg.bad);
-        stream.forEach([&](const Row& row) { keys.push_back(rowKey(row)); });
+        auto stream = makeRowStream(cfg);
+        stream->forEach([&](const Row& row) { keys.push_back(rowKey(row)); });
     }
 
     size_t numBuckets = bucketsForCapacity(keys.size(), bucketSize);
@@ -312,8 +308,8 @@ Message CuckooFilterSource::nextMessage() {
 
     std::vector<std::string> sMinusV;
     {
-        RowStream stream(cfg_.connStr, cfg_.query, cfg_.bad);
-        stream.forEach([&](const Row& row) {
+        auto stream = makeRowStream(cfg_);
+        stream->forEach([&](const Row& row) {
             std::string key = rowKey(row);
             if (!cfv.lookup(key))
                 sMinusV.push_back(std::move(key));
@@ -350,8 +346,8 @@ std::optional<Message> CuckooFilterVerifier::process(const Message& msg) {
         CuckooFilter cfs = CuckooFilter::deserialize(msg);
 
         {
-            RowStream stream(cfg_.connStr, cfg_.query, cfg_.bad);
-            stream.forEach([&](const Row& row) {
+            auto stream = makeRowStream(cfg_);
+            stream->forEach([&](const Row& row) {
                 std::string key = rowKey(row);
                 if (!cfs.lookup(key))
                     differences_.push_back(std::move(key));  // V \ S, zero FN
