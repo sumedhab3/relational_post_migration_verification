@@ -32,6 +32,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "merkle_agents.hpp"
+#include "wire_format.h"
 
 // ── Helpers ───────────────────────────────────────────────────────────────
 
@@ -74,48 +75,29 @@ Message MerkleTreeSource::nextMessage() {
     if (!round1_done_) {
         round1_done_ = true;
         Message buf;
-        auto appendU32 = [&](uint32_t v) {
-            for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-        };
-        auto appendU64 = [&](uint64_t v) {
-            for (int i = 0; i < 8; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-        };
-        appendU32(tree_.n());
-        appendU32(tree_.cap());
-        for (uint64_t h : tree_.leafHashes()) appendU64(h);
+        w32(buf, tree_.n());
+        w32(buf, tree_.cap());
+        for (uint64_t h : tree_.leafHashes()) w64(buf, h);
         return buf;
     }
 
     // Round 2: send key (or empty) for each requested leaf index.
     done_ = true;
     Message buf;
-    auto appendU32 = [&](uint32_t v) {
-        for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-    };
     const auto& keys = tree_.keys();
-    appendU32(static_cast<uint32_t>(pending_leaves_.size()));
+    w32(buf, static_cast<uint32_t>(pending_leaves_.size()));
     for (uint32_t idx : pending_leaves_) {
-        appendU32(idx);
-        if (idx < tree_.n()) {
-            appendU32(static_cast<uint32_t>(keys[idx].size()));
-            for (char c : keys[idx]) buf.push_back(std::byte(c));
-        } else {
-            appendU32(0);
-        }
+        w32(buf, idx);
+        wStr(buf, idx < tree_.n() ? keys[idx] : std::string());
     }
     return buf;
 }
 
 void MerkleTreeSource::handleResponse(const Message& msg) {
     size_t pos = 0;
-    auto readU32 = [&]() -> uint32_t {
-        uint32_t v = 0;
-        for (int i = 0; i < 4; i++) v |= uint32_t(msg[pos++]) << (8*i);
-        return v;
-    };
-    uint32_t count = readU32();
+    uint32_t count = r32(msg, pos);
     pending_leaves_.resize(count);
-    for (auto& idx : pending_leaves_) idx = readU32();
+    for (auto& idx : pending_leaves_) idx = r32(msg, pos);
 }
 
 bool MerkleTreeSource::done() const { return done_; }
@@ -132,21 +114,10 @@ std::optional<Message> MerkleTreeVerifier::process(const Message& msg) {
     if (round_++ == 0) {
         // Round 1: deserialize source leaf hashes and DFS both trees.
         size_t pos = 0;
-        auto readU32 = [&]() -> uint32_t {
-            uint32_t v = 0;
-            for (int i = 0; i < 4; i++) v |= uint32_t(msg[pos++]) << (8*i);
-            return v;
-        };
-        auto readU64 = [&]() -> uint64_t {
-            uint64_t v = 0;
-            for (int i = 0; i < 8; i++) v |= uint64_t(msg[pos++]) << (8*i);
-            return v;
-        };
-
-        uint32_t n_src   = readU32();
-        uint32_t cap_src = readU32();
+        uint32_t n_src   = r32(msg, pos);
+        uint32_t cap_src = r32(msg, pos);
         std::vector<uint64_t> src_leaves(cap_src);
-        for (auto& h : src_leaves) h = readU64();
+        for (auto& h : src_leaves) h = r64(msg, pos);
 
         // Build source's full node array from its leaf hashes.
         auto src_nodes = buildNodes(src_leaves, cap_src);
@@ -187,36 +158,24 @@ std::optional<Message> MerkleTreeVerifier::process(const Message& msg) {
 
         // Request source keys for all candidate leaf indices.
         Message reply;
-        auto appendU32 = [&](uint32_t v) {
-            for (int i = 0; i < 4; i++) reply.push_back(std::byte((v >> (8*i)) & 0xFF));
-        };
-        appendU32(static_cast<uint32_t>(candidates_.size()));
-        for (uint32_t idx : candidates_) appendU32(idx);
+        w32(reply, static_cast<uint32_t>(candidates_.size()));
+        for (uint32_t idx : candidates_) w32(reply, idx);
         return reply;
     }
 
     // Round 2: receive source keys at candidate positions; find symmetric difference.
     size_t pos = 0;
-    auto readU32 = [&]() -> uint32_t {
-        uint32_t v = 0;
-        for (int i = 0; i < 4; i++) v |= uint32_t(msg[pos++]) << (8*i);
-        return v;
-    };
 
     const auto& tgt_keys = tree_.keys();
     uint32_t n_tgt = tree_.n();
 
     // Build sorted key arrays: A = source keys, B = verifier keys at candidates.
     std::vector<std::string> src_cands, tgt_cands;
-    uint32_t count = readU32();
+    uint32_t count = r32(msg, pos);
     for (uint32_t e = 0; e < count; e++) {
-        uint32_t idx     = readU32();
-        uint32_t key_len = readU32();
-        if (key_len > 0) {
-            std::string key(key_len, '\0');
-            for (char& c : key) c = static_cast<char>(msg[pos++]);
-            src_cands.push_back(std::move(key));
-        }
+        uint32_t idx = r32(msg, pos);
+        std::string key = rStr(msg, pos);
+        if (!key.empty()) src_cands.push_back(std::move(key));
         if (idx < n_tgt)
             tgt_cands.push_back(tgt_keys[idx]);
     }

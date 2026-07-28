@@ -24,6 +24,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "rbsr_agents.hpp"
+#include "wire_format.h"
 
 #include "xxhash.h"
 
@@ -55,46 +56,17 @@ struct Fingerprint {
 };
 
 // ── Wire encoding helpers (little-endian) ─────────────────────────────────────
+//
+// Scalar/string encoding is handled by wire_format.h; only the Fingerprint
+// wrapper is specific to this method.
 
-static void wU8(Message& b, uint8_t v) {
-    b.push_back(std::byte(v));
-}
-static void wU32(Message& b, uint32_t v) {
-    for (int i = 0; i < 4; i++) b.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-static void wU64(Message& b, uint64_t v) {
-    for (int i = 0; i < 8; i++) b.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-static void wStr(Message& b, const std::string& s) {
-    wU32(b, static_cast<uint32_t>(s.size()));
-    for (unsigned char c : s) b.push_back(std::byte(c));
-}
 static void wFP(Message& b, const Fingerprint& fp) {
-    wU64(b, fp.lo); wU64(b, fp.hi); wU64(b, fp.count);
+    w64(b, fp.lo); w64(b, fp.hi); w64(b, fp.count);
 }
 
-static uint8_t rU8(const Message& b, size_t& p) {
-    return static_cast<uint8_t>(b[p++]);
-}
-static uint32_t rU32(const Message& b, size_t& p) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++) v |= (static_cast<uint32_t>(b[p++]) << (8*i));
-    return v;
-}
-static uint64_t rU64(const Message& b, size_t& p) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++) v |= (static_cast<uint64_t>(b[p++]) << (8*i));
-    return v;
-}
-static std::string rStr(const Message& b, size_t& p) {
-    uint32_t len = rU32(b, p);
-    std::string s(reinterpret_cast<const char*>(&b[p]), len);
-    p += len;
-    return s;
-}
 static Fingerprint rFP(const Message& b, size_t& p) {
     Fingerprint fp;
-    fp.lo = rU64(b, p); fp.hi = rU64(b, p); fp.count = rU64(b, p);
+    fp.lo = r64(b, p); fp.hi = r64(b, p); fp.count = r64(b, p);
     return fp;
 }
 
@@ -209,26 +181,26 @@ Message RBSRSource::nextMessage() {
 
     if (pending_.empty()) {
         done_ = true;
-        wU32(msg, 0);   // 0-item message signals protocol complete
+        w32(msg, 0);   // 0-item message signals protocol complete
         return msg;
     }
 
-    wU32(msg, static_cast<uint32_t>(pending_.size()));
+    w32(msg, static_cast<uint32_t>(pending_.size()));
 
     for (const auto& pr : pending_) {
         size_t lo = loIdx(elements_, pr.lo);
         size_t hi = hiIdx(elements_, pr.hi);
 
         if (!pr.sendElements) {
-            wU8(msg, T_FINGERPRINT);
+            w8(msg, T_FINGERPRINT);
             wStr(msg, pr.lo);
             wStr(msg, pr.hi);
             wFP(msg, fingerprint(prefix_lo_, prefix_hi_, lo, hi));
         } else {
-            wU8(msg, T_ELEMENTS);
+            w8(msg, T_ELEMENTS);
             wStr(msg, pr.lo);
             wStr(msg, pr.hi);
-            wU32(msg, static_cast<uint32_t>(hi - lo));
+            w32(msg, static_cast<uint32_t>(hi - lo));
             for (size_t i = lo; i < hi; i++) wStr(msg, elements_[i]);
         }
     }
@@ -239,10 +211,10 @@ Message RBSRSource::nextMessage() {
 
 void RBSRSource::handleResponse(const Message& feedback) {
     size_t pos = 0;
-    uint32_t n = rU32(feedback, pos);
+    uint32_t n = r32(feedback, pos);
 
     for (uint32_t i = 0; i < n; i++) {
-        uint8_t type    = rU8(feedback, pos);
+        uint8_t type    = r8(feedback, pos);
         std::string lo  = rStr(feedback, pos);
         std::string hi  = rStr(feedback, pos);
 
@@ -256,7 +228,7 @@ void RBSRSource::handleResponse(const Message& feedback) {
         } else if (type == T_SPLIT) {
             // Verifier split this range.  Compare each sub-fingerprint against ours;
             // queue only the sub-ranges where we disagree.
-            uint32_t nsub = rU32(feedback, pos);
+            uint32_t nsub = r32(feedback, pos);
             for (uint32_t j = 0; j < nsub; j++) {
                 std::string sub_lo  = rStr(feedback, pos);
                 std::string sub_hi  = rStr(feedback, pos);
@@ -301,7 +273,7 @@ void RBSRVerifier::init(const DbConfig& cfg) {
 
 std::optional<Message> RBSRVerifier::process(const Message& msg) {
     size_t pos = 0;
-    uint32_t n = rU32(msg, pos);
+    uint32_t n = r32(msg, pos);
 
     if (n == 0) {
         // Source has exhausted its pending queue — protocol complete.
@@ -310,12 +282,12 @@ std::optional<Message> RBSRVerifier::process(const Message& msg) {
     }
 
     Message resp;
-    wU32(resp, n);   // one response item per input item
+    w32(resp, n);   // one response item per input item
 
     int needs_more = 0;
 
     for (uint32_t i = 0; i < n; i++) {
-        uint8_t type   = rU8(msg, pos);
+        uint8_t type   = r8(msg, pos);
         std::string lo = rStr(msg, pos);
         std::string hi = rStr(msg, pos);
 
@@ -326,24 +298,24 @@ std::optional<Message> RBSRVerifier::process(const Message& msg) {
             Fingerprint my_fp    = fingerprint(prefix_lo_, prefix_hi_, vlo, vhi);
 
             if (my_fp == their_fp) {
-                wU8(resp, T_SKIP);
+                w8(resp, T_SKIP);
                 wStr(resp, lo);
                 wStr(resp, hi);
             } else {
                 size_t cnt = vhi - vlo;
                 if (cnt <= static_cast<size_t>(leafThreshold_)) {
                     // Small range: ask source for its elements so we can diff.
-                    wU8(resp, T_WANT_ELEMENTS);
+                    w8(resp, T_WANT_ELEMENTS);
                     wStr(resp, lo);
                     wStr(resp, hi);
                     needs_more++;
                 } else {
                     // Large range: split on our side and send sub-fingerprints.
                     auto subs = splitRange(elements_, prefix_lo_, prefix_hi_, lo, hi, splitFactor_);
-                    wU8(resp, T_SPLIT);
+                    w8(resp, T_SPLIT);
                     wStr(resp, lo);
                     wStr(resp, hi);
-                    wU32(resp, static_cast<uint32_t>(subs.size()));
+                    w32(resp, static_cast<uint32_t>(subs.size()));
                     for (const auto& sub : subs) {
                         wStr(resp, sub.lo);
                         wStr(resp, sub.hi);
@@ -356,7 +328,7 @@ std::optional<Message> RBSRVerifier::process(const Message& msg) {
         } else if (type == T_ELEMENTS) {
             // Source sent its element list for this range.
             // Merge-compare against our own sorted elements to find the diff.
-            uint32_t nsrc = rU32(msg, pos);
+            uint32_t nsrc = r32(msg, pos);
             std::vector<std::string> src_elems;
             src_elems.reserve(nsrc);
             for (uint32_t j = 0; j < nsrc; j++) src_elems.push_back(rStr(msg, pos));
@@ -374,7 +346,7 @@ std::optional<Message> RBSRVerifier::process(const Message& msg) {
             while (si < src_elems.size()) differences_.push_back(src_elems[si++]);
             while (vi < vhi)              differences_.push_back(elements_[vi++]);
 
-            wU8(resp, T_SKIP);
+            w8(resp, T_SKIP);
             wStr(resp, lo);
             wStr(resp, hi);
         }

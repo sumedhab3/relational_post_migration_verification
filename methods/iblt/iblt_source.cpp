@@ -14,6 +14,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "iblt_agents.hpp"
+#include "wire_format.h"
 
 #include <xxhash.h>
 
@@ -147,21 +148,12 @@ public:
         std::vector<std::byte> buf;
         buf.reserve(8 + n_ * (4 + MAX_KEY_BYTES + 8));
 
-        auto w32 = [&](uint32_t v) {
-            for (int i = 0; i < 4; i++)
-                buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-        };
-        auto w64 = [&](uint64_t v) {
-            for (int i = 0; i < 8; i++)
-                buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-        };
-
-        w32(static_cast<uint32_t>(n_));
-        w32(static_cast<uint32_t>(k_));
+        w32(buf, static_cast<uint32_t>(n_));
+        w32(buf, static_cast<uint32_t>(k_));
         for (const auto& c : cells_) {
-            w32(static_cast<uint32_t>(c.count));  // int32 reinterpreted as uint32
-            for (uint8_t b : c.keySum) buf.push_back(std::byte(b));
-            w64(c.hashSum);
+            w32(buf, static_cast<uint32_t>(c.count));  // int32 reinterpreted as uint32
+            wRaw(buf, c.keySum.data(), c.keySum.size());
+            w64(buf, c.hashSum);
         }
         return buf;
     }
@@ -172,20 +164,7 @@ public:
             throw std::runtime_error("IBLT deserialize: message too short for header");
 
         size_t pos = 0;
-        auto r32 = [&]() -> uint32_t {
-            uint32_t v = 0;
-            for (int i = 0; i < 4; i++)
-                v |= (static_cast<uint32_t>(buf[pos++]) << (8*i));
-            return v;
-        };
-        auto r64 = [&]() -> uint64_t {
-            uint64_t v = 0;
-            for (int i = 0; i < 8; i++)
-                v |= (static_cast<uint64_t>(buf[pos++]) << (8*i));
-            return v;
-        };
-
-        uint32_t n = r32(), k = r32();
+        uint32_t n = r32(buf, pos), k = r32(buf, pos);
 
         // Each cell occupies 4 (count) + MAX_KEY_BYTES (keySum) + 8 (hashSum) bytes.
         static constexpr size_t CELL_BYTES = 4 + MAX_KEY_BYTES + 8;
@@ -197,9 +176,9 @@ public:
 
         IBLT iblt(n, static_cast<int>(k));
         for (auto& c : iblt.cells_) {
-            c.count = static_cast<int32_t>(r32());
-            for (auto& b : c.keySum) b = static_cast<uint8_t>(buf[pos++]);
-            c.hashSum = r64();
+            c.count = static_cast<int32_t>(r32(buf, pos));
+            for (auto& b : c.keySum) b = r8(buf, pos);
+            c.hashSum = r64(buf, pos);
         }
         return iblt;
     }

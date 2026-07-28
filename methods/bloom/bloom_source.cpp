@@ -2,6 +2,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "bloom_agents.hpp"
+#include "wire_format.h"
 #include <xxhash.h>
 #include <vector>
 #include <cstdint>
@@ -45,68 +46,36 @@ struct BloomFilter {
 
 static Message serializeFilter(const BloomFilter& bf) {
     Message buf;
-    auto pushU64 = [&](uint64_t v) {
-        for (int i = 0; i < 8; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-    };
-    auto pushU32 = [&](uint32_t v) {
-        for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-    };
-    pushU64(bf.m);
-    pushU32(static_cast<uint32_t>(bf.k));
-    for (uint8_t b : bf.bits) buf.push_back(std::byte(b));
+    w64(buf, bf.m);
+    w32(buf, static_cast<uint32_t>(bf.k));
+    wRaw(buf, bf.bits.data(), bf.bits.size());
     return buf;
 }
 
 static BloomFilter deserializeFilter(const Message& msg) {
     BloomFilter bf;
     size_t pos = 0;
-    auto readU64 = [&]() -> uint64_t {
-        uint64_t v = 0;
-        for (int i = 0; i < 8; i++) v |= static_cast<uint64_t>(msg[pos++]) << (8*i);
-        return v;
-    };
-    auto readU32 = [&]() -> uint32_t {
-        uint32_t v = 0;
-        for (int i = 0; i < 4; i++) v |= static_cast<uint32_t>(msg[pos++]) << (8*i);
-        return v;
-    };
-    bf.m = readU64();
-    bf.k = static_cast<int>(readU32());
+    bf.m = r64(msg, pos);
+    bf.k = static_cast<int>(r32(msg, pos));
     size_t numBytes = (bf.m + 7) / 8;
     bf.bits.resize(numBytes);
-    for (size_t i = 0; i < numBytes; i++) bf.bits[i] = static_cast<uint8_t>(msg[pos++]);
+    for (size_t i = 0; i < numBytes; i++) bf.bits[i] = r8(msg, pos);
     return bf;
 }
 
 static Message serializeKeys(const std::vector<std::string>& keys) {
     Message buf;
-    auto pushU32 = [&](uint32_t v) {
-        for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-    };
-    pushU32(static_cast<uint32_t>(keys.size()));
-    for (const auto& key : keys) {
-        pushU32(static_cast<uint32_t>(key.size()));
-        for (char c : key) buf.push_back(std::byte(c));
-    }
+    w32(buf, static_cast<uint32_t>(keys.size()));
+    for (const auto& key : keys) wStr(buf, key);
     return buf;
 }
 
 static std::vector<std::string> deserializeKeys(const Message& msg) {
     std::vector<std::string> keys;
     size_t pos = 0;
-    auto readU32 = [&]() -> uint32_t {
-        uint32_t v = 0;
-        for (int i = 0; i < 4; i++) v |= static_cast<uint32_t>(msg[pos++]) << (8*i);
-        return v;
-    };
-    uint32_t count = readU32();
+    uint32_t count = r32(msg, pos);
     keys.reserve(count);
-    for (uint32_t i = 0; i < count; i++) {
-        uint32_t len = readU32();
-        std::string key(len, '\0');
-        for (char& c : key) c = static_cast<char>(msg[pos++]);
-        keys.push_back(std::move(key));
-    }
+    for (uint32_t i = 0; i < count; i++) keys.push_back(rStr(msg, pos));
     return keys;
 }
 

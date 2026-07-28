@@ -2,6 +2,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "xor_agents.hpp"
+#include "wire_format.h"
 #include <xxhash.h>
 #include <xorfilter.h>
 #include <vector>
@@ -15,50 +16,34 @@
 
 static Message serializeXorFilter(const xor8_t* filter) {
     size_t bytes = xor8_serialization_bytes(filter);
-    Message buf(8 + bytes);
+    Message buf;
+    w64(buf, static_cast<uint64_t>(bytes));
 
-    uint64_t sz = static_cast<uint64_t>(bytes);
-    std::memcpy(buf.data(), &sz, 8);
-
-    char* dst = reinterpret_cast<char*>(buf.data() + 8);
-    xor8_serialize(filter, dst);
+    size_t header = buf.size();
+    buf.resize(header + bytes);
+    xor8_serialize(filter, reinterpret_cast<char*>(buf.data() + header));
     return buf;
 }
 
 static void deserializeXorFilter(const Message& msg, xor8_t* filter) {
-    const char* src = reinterpret_cast<const char*>(msg.data() + 8);
-    xor8_deserialize(filter, src);
+    size_t pos = 0;
+    r64(msg, pos);  // serialized-filter-size; xor8_deserialize reads its own header
+    xor8_deserialize(filter, reinterpret_cast<const char*>(msg.data() + pos));
 }
 
 static Message serializeKeys(const std::vector<std::string>& keys) {
     Message buf;
-    auto pushU32 = [&](uint32_t v) {
-        for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-    };
-    pushU32(static_cast<uint32_t>(keys.size()));
-    for (const auto& key : keys) {
-        pushU32(static_cast<uint32_t>(key.size()));
-        for (char c : key) buf.push_back(std::byte(c));
-    }
+    w32(buf, static_cast<uint32_t>(keys.size()));
+    for (const auto& key : keys) wStr(buf, key);
     return buf;
 }
 
 static std::vector<std::string> deserializeKeys(const Message& msg) {
     std::vector<std::string> keys;
     size_t pos = 0;
-    auto readU32 = [&]() -> uint32_t {
-        uint32_t v = 0;
-        for (int i = 0; i < 4; i++) v |= static_cast<uint32_t>(msg[pos++]) << (8*i);
-        return v;
-    };
-    uint32_t count = readU32();
+    uint32_t count = r32(msg, pos);
     keys.reserve(count);
-    for (uint32_t i = 0; i < count; i++) {
-        uint32_t len = readU32();
-        std::string key(len, '\0');
-        for (char& c : key) c = static_cast<char>(msg[pos++]);
-        keys.push_back(std::move(key));
-    }
+    for (uint32_t i = 0; i < count; i++) keys.push_back(rStr(msg, pos));
     return keys;
 }
 

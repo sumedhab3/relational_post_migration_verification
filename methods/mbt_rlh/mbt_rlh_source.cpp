@@ -46,6 +46,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "mbt_rlh_agents.hpp"
+#include "wire_format.h"
 
 namespace {
 
@@ -54,26 +55,6 @@ constexpr uint8_t kMsgBucketKeys  = 1;
 constexpr uint8_t kReqNodeHashes  = 0;
 constexpr uint8_t kReqBucketKeys  = 1;
 
-void appendU32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-void appendU64(Message& buf, uint64_t v) {
-    for (int i = 0; i < 8; i++) buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-uint32_t readU32(const Message& buf, size_t& pos) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++) v |= uint32_t(buf[pos++]) << (8*i);
-    return v;
-}
-
-uint64_t readU64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++) v |= uint64_t(buf[pos++]) << (8*i);
-    return v;
-}
-
 } // namespace
 
 // ── Serialization helpers ─────────────────────────────────────────────────
@@ -81,36 +62,33 @@ uint64_t readU64(const Message& buf, size_t& pos) {
 static Message serializeNodeHashes(const MerkleBucketTree& t,
                                     const std::vector<uint32_t>& indices) {
     Message buf;
-    buf.push_back(std::byte(kMsgNodeHashes));
-    appendU32(buf, static_cast<uint32_t>(indices.size()));
+    w8(buf, kMsgNodeHashes);
+    w32(buf, static_cast<uint32_t>(indices.size()));
     for (uint32_t idx : indices) {
-        appendU32(buf, idx);
-        appendU64(buf, t.nodes()[idx]);
+        w32(buf, idx);
+        w64(buf, t.nodes()[idx]);
     }
     return buf;
 }
 
 static Message serializeIndexRequest(uint8_t type, const std::vector<uint32_t>& indices) {
     Message buf;
-    buf.push_back(std::byte(type));
-    appendU32(buf, static_cast<uint32_t>(indices.size()));
-    for (uint32_t idx : indices) appendU32(buf, idx);
+    w8(buf, type);
+    w32(buf, static_cast<uint32_t>(indices.size()));
+    for (uint32_t idx : indices) w32(buf, idx);
     return buf;
 }
 
 static Message serializeBucketKeys(const MerkleBucketTree& t,
                                     const std::vector<uint32_t>& indices) {
     Message buf;
-    buf.push_back(std::byte(kMsgBucketKeys));
-    appendU32(buf, static_cast<uint32_t>(indices.size()));
+    w8(buf, kMsgBucketKeys);
+    w32(buf, static_cast<uint32_t>(indices.size()));
     for (uint32_t idx : indices) {
         const auto& bkt = t.buckets()[idx];
-        appendU32(buf, idx);
-        appendU32(buf, static_cast<uint32_t>(bkt.size()));
-        for (const auto& key : bkt) {
-            appendU32(buf, static_cast<uint32_t>(key.size()));
-            for (char c : key) buf.push_back(std::byte(c));
-        }
+        w32(buf, idx);
+        w32(buf, static_cast<uint32_t>(bkt.size()));
+        for (const auto& key : bkt) wStr(buf, key);
     }
     return buf;
 }
@@ -123,21 +101,21 @@ struct ParsedNodeHashes {
 static ParsedNodeHashes deserializeNodeHashes(const Message& buf) {
     size_t pos = 1;  // skip message-type byte
     ParsedNodeHashes p;
-    uint32_t count = readU32(buf, pos);
+    uint32_t count = r32(buf, pos);
     p.idx.resize(count);
     p.hash.resize(count);
     for (uint32_t i = 0; i < count; i++) {
-        p.idx[i]  = readU32(buf, pos);
-        p.hash[i] = readU64(buf, pos);
+        p.idx[i]  = r32(buf, pos);
+        p.hash[i] = r64(buf, pos);
     }
     return p;
 }
 
 static std::vector<uint32_t> deserializeIndexRequest(const Message& buf) {
     size_t pos = 1;  // skip request-type byte
-    uint32_t count = readU32(buf, pos);
+    uint32_t count = r32(buf, pos);
     std::vector<uint32_t> indices(count);
-    for (auto& idx : indices) idx = readU32(buf, pos);
+    for (auto& idx : indices) idx = r32(buf, pos);
     return indices;
 }
 
@@ -188,17 +166,13 @@ std::optional<Message> MerkleBucketTreeVerifier::process(const Message& msg) {
         size_t pos = 1;  // skip message-type byte
         const auto& local_buckets = tree_.buckets();
 
-        uint32_t count = readU32(msg, pos);
+        uint32_t count = r32(msg, pos);
         for (uint32_t b = 0; b < count; b++) {
-            uint32_t idx       = readU32(msg, pos);
-            uint32_t key_count = readU32(msg, pos);
+            uint32_t idx       = r32(msg, pos);
+            uint32_t key_count = r32(msg, pos);
 
             std::vector<std::string> sv(key_count);
-            for (auto& key : sv) {
-                uint32_t len = readU32(msg, pos);
-                key.resize(len);
-                for (char& c : key) c = static_cast<char>(msg[pos++]);
-            }
+            for (auto& key : sv) key = rStr(msg, pos);
 
             const auto& lv = local_buckets[idx];
             size_t si = 0, li = 0;

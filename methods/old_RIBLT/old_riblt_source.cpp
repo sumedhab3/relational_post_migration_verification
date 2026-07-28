@@ -11,6 +11,7 @@
 #include "agent.hpp"
 #include "datasource.hpp"
 #include "old_riblt_agents.hpp"
+#include "wire_format.h"
 
 #include <riblt/old_RIBLT.h>
 
@@ -30,39 +31,13 @@
 //
 // Verifier → source feedback: single byte 0x01 ("send more").
 
-static void writeU32(Message& buf, uint32_t v) {
-    for (int i = 0; i < 4; i++)
-        buf.push_back(std::byte((v >> (8*i)) & 0xFF));
-}
-
-static void writeI64(Message& buf, int64_t v) {
-    uint64_t u = static_cast<uint64_t>(v);
-    for (int i = 0; i < 8; i++)
-        buf.push_back(std::byte((u >> (8*i)) & 0xFF));
-}
-
-static uint32_t readU32(const Message& buf, size_t& pos) {
-    uint32_t v = 0;
-    for (int i = 0; i < 4; i++)
-        v |= static_cast<uint32_t>(buf[pos++]) << (8*i);
-    return v;
-}
-
-static int64_t readI64(const Message& buf, size_t& pos) {
-    uint64_t v = 0;
-    for (int i = 0; i < 8; i++)
-        v |= static_cast<uint64_t>(buf[pos++]) << (8*i);
-    return static_cast<int64_t>(v);
-}
-
 static Message serializeSymbols(const std::vector<old_RIBLT::CodedSymbol>& syms) {
     Message buf;
-    writeU32(buf, static_cast<uint32_t>(syms.size()));
+    w32(buf, static_cast<uint32_t>(syms.size()));
     for (const auto& s : syms) {
-        for (uint8_t b : s.hash.h) buf.push_back(std::byte(b));
-        writeI64(buf, s.count);
-        writeU32(buf, static_cast<uint32_t>(s.val.size()));
-        for (char c : s.val) buf.push_back(std::byte(static_cast<uint8_t>(c)));
+        wRaw(buf, s.hash.h, sizeof(s.hash.h));
+        wI64(buf, s.count);
+        wStr(buf, s.val);
     }
     return buf;
 }
@@ -70,18 +45,16 @@ static Message serializeSymbols(const std::vector<old_RIBLT::CodedSymbol>& syms)
 static std::vector<old_RIBLT::CodedSymbol> deserializeSymbols(const Message& msg) {
     if (msg.size() < 4) throw std::runtime_error("RIBLT deserialize: message too short");
     size_t pos = 0;
-    uint32_t n = readU32(msg, pos);
+    uint32_t n = r32(msg, pos);
     std::vector<old_RIBLT::CodedSymbol> syms(n);
     for (auto& s : syms) {
         if (pos + sizeof(s.hash.h) + 8 + 4 > msg.size())
             throw std::runtime_error("RIBLT deserialize: truncated symbol header");
-        for (auto& b : s.hash.h) b = static_cast<uint8_t>(msg[pos++]);
-        s.count = readI64(msg, pos);
-        uint32_t vsz = readU32(msg, pos);
-        if (pos + vsz > msg.size())
+        for (auto& b : s.hash.h) b = r8(msg, pos);
+        s.count = rI64(msg, pos);
+        if (pos + 4 > msg.size())
             throw std::runtime_error("RIBLT deserialize: truncated val");
-        s.val.resize(vsz);
-        for (char& c : s.val) c = static_cast<char>(static_cast<uint8_t>(msg[pos++]));
+        s.val = rStr(msg, pos);
     }
     return syms;
 }
