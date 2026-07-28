@@ -1,0 +1,60 @@
+// datasource/row.hpp
+#pragma once
+#include <algorithm>
+#include <string>
+#include <vector>
+
+// A single database row: column name → value (as string).
+// Using strings keeps things simple and type-agnostic across methods.
+// If a method needs typed columns (int, float), it parses from string itself.
+using Row = std::vector<std::pair<std::string, std::string>>;
+
+// Which backend a DbConfig's connStr/query should be interpreted for.
+// See makeRowStream() in datasource/make_row_stream.hpp.
+enum class SourceKind { Postgres, MySQL, Csv };
+
+// A canonical string key for a row — used for hashing and comparison.
+// Concatenates all column values in a deterministic order.
+// This is essentially your κ (canonicalization function) from the paper.
+// Sorts columns by name before concatenating so the key is independent of
+// the order columns appear in the SELECT clause.  This means a source query
+// with "SELECT a, b" and a verifier query with "SELECT b, a" still produce
+// matching keys for identical rows.
+inline std::string corruptVal(const std::string& val) {
+    try {
+        size_t pos;
+        long long i = std::stoll(val, &pos);
+        if (pos == val.size())
+            return std::to_string(static_cast<int>(i));
+    } catch (...) {}
+
+    try {
+        size_t pos;
+        double d = std::stod(val, &pos);
+        if (pos == val.size())
+            return std::to_string(static_cast<float>(d));
+    } catch (...) {}
+
+    return val;
+}
+
+inline std::string rowKey(const Row& row) {
+    auto sorted = row;
+    std::sort(sorted.begin(), sorted.end(),
+              [](const auto& x, const auto& y){ return x.first < y.first; });
+    std::string key;
+    for (auto& [col, val] : sorted)
+        key += col + "=" + val + "|";
+    return key;
+}
+
+// Applies the same "corrupt one column of this row" logic every backend
+// uses to simulate migration errors when bad=true. Shared so PostgresRowStream,
+// MySQLRowStream and CsvRowStream stay in sync.
+inline void maybeCorrupt(Row& row, bool bad) {
+    if (!bad) return;
+    for (auto& [col, val] : row) {
+        std::string c = corruptVal(val);
+        if (c != val) { val = c; break; }
+    }
+}

@@ -3,7 +3,6 @@
 #include <cmath>
 #include <fstream>
 #include <iostream>
-#include <unordered_map>
 #include <unordered_set>
 #include <json.hpp>
 #include "harness.hpp"
@@ -41,8 +40,6 @@ int main(int argc, char* argv[]) {
     // --method / -m  run only the named method (omit to run all active methods)
     //
     // Priority for config path: --config arg > PMDIV_CONFIG env var > config.json
-    // Connection fields in the JSON can be further overridden by the standard
-    // PG* env vars (PGHOST, PGDATABASE, PGUSER, PGPASSWORD, PGPORT).
     std::string configPath = "config.json";
     std::string method;   // empty = run all active methods
     std::string dataset;  // empty = run all datasets
@@ -93,70 +90,52 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    // ── Build connection string ───────────────────────────────────────────
-    // PG* env vars take precedence over config.json values.
-    auto envOr = [](const char* var, const std::string& fallback) -> std::string {
-        const char* v = std::getenv(var);
-        return v ? v : fallback;
-    };
-
-    const auto& cc = cfg.at("connection");
-    const std::string conn =
-        "host="      + envOr("PGHOST",     cc.at("host").get<std::string>()) +
-        " dbname="   + envOr("PGDATABASE", cc.at("dbname").get<std::string>()) +
-        " user="     + envOr("PGUSER",     cc.at("user").get<std::string>()) +
-        " password=" + envOr("PGPASSWORD", cc.at("password").get<std::string>()) +
-        " port="     + envOr("PGPORT",     cc.at("port").get<std::string>());
-
-    // ── Named connections ─────────────────────────────────────────────────
-    // "connection" (above) is always registered as "default" — a dataset's
-    // source/verifier/ground-truth roles use it unless they name a different
-    // entry from the optional top-level "connections" map. This is what lets
-    // a dataset compare a Postgres table against a MySQL table (post-migration
-    // verification across engines), not just two tables in the same database.
+    // ── Connections ────────────────────────────────────────────────────────
+    // Exactly two named connections: "source_connection" and "target_connection".
+    // Every dataset's source/ground_truth_source role reads through the former,
+    // and its verifier/ground_truth_verifier role through the latter — this is
+    // what lets a dataset compare a Postgres table against a MySQL table
+    // (post-migration verification across engines).
     struct ConnInfo { std::string connStr; SourceKind kind; };
-    std::unordered_map<std::string, ConnInfo> namedConnections;
-    namedConnections["default"] = { conn, SourceKind::Postgres };
 
-    if (cfg.contains("connections")) {
-        for (const auto& [name, c] : cfg.at("connections").items()) {
-            std::string type = c.value("type", std::string("postgres"));
-            SourceKind kind;
-            if (type == "postgres") kind = SourceKind::Postgres;
-            else if (type == "mysql") kind = SourceKind::MySQL;
-            else {
-                std::cerr << "Error: connections." << name << ": unsupported type '"
-                          << type << "' (use \"postgres\" or \"mysql\")\n";
-                return 1;
-            }
+    // Builds a ConnInfo from a "source_connection"/"target_connection" object.
+    //   type: "postgres" | "mysql" → host/dbname/user/password/port required
+    //   type: "csv"                → "path" required, query is ignored
+    auto buildConn = [](const nlohmann::json& c, const std::string& label) -> ConnInfo {
+        std::string type = c.value("type", std::string("postgres"));
+        if (type == "postgres" || type == "mysql") {
             const std::string cstr =
                 "host="      + c.at("host").get<std::string>() +
                 " dbname="   + c.at("dbname").get<std::string>() +
                 " user="     + c.at("user").get<std::string>() +
                 " password=" + c.at("password").get<std::string>() +
                 " port="     + c.at("port").get<std::string>();
-            namedConnections[name] = { cstr, kind };
+            return { cstr, type == "postgres" ? SourceKind::Postgres : SourceKind::MySQL };
         }
+        if (type == "csv")
+            return { c.at("path").get<std::string>(), SourceKind::Csv };
+
+        throw std::runtime_error(label + ": unsupported type '" + type +
+            "' (use \"postgres\", \"mysql\", or \"csv\")");
+    };
+
+    ConnInfo sourceConn, targetConn;
+    try {
+        sourceConn = buildConn(cfg.at("source_connection"), "source_connection");
+        targetConn = buildConn(cfg.at("target_connection"), "target_connection");
+    } catch (const std::exception& e) {
+        std::cerr << "Error building connections: " << e.what() << "\n";
+        return 1;
     }
 
-    // Resolves one role (source/verifier/ground_truth_source/ground_truth_verifier)
-    // of a dataset entry to a DbConfig.
-    //   "<prefix>_path"       → CSV file, queryKey is ignored
-    //   "<prefix>_connection" → name from "connections" (or "default")
-    // Both are optional — omitting them reproduces the old Postgres-only behavior.
-    auto resolveRole = [&](const nlohmann::json& ds, const std::string& prefix,
-                           const std::string& queryKey, bool bad) -> DbConfig {
-        const std::string pathKey = prefix + "_path";
-        if (ds.contains(pathKey))
-            return DbConfig{ ds.at(pathKey).get<std::string>(), "", bad, SourceKind::Csv };
-
-        const std::string connName = ds.value(prefix + "_connection", std::string("default"));
-        auto it = namedConnections.find(connName);
-        if (it == namedConnections.end())
-            throw std::runtime_error("dataset '" + ds.value("name", std::string("?")) +
-                "': unknown connection '" + connName + "' (from " + prefix + "_connection)");
-
-        return DbConfig{ it->second.connStr, ds.at(queryKey).get<std::string>(), bad, it->second.kind };
+    // Resolves one role of a dataset entry to a DbConfig against a fixed
+    // connection. For CSV connections queryKey is ignored (CsvRowStream
+    // doesn't consume a query — see datasource.hpp).
+    auto resolveRole = [](const nlohmann::json& ds, const ConnInfo& conn,
+                          const std::string& queryKey, bool bad) -> DbConfig {
+        if (conn.kind == SourceKind::Csv)
+            return DbConfig{ conn.connStr, "", bad, SourceKind::Csv };
+        return DbConfig{ conn.connStr, ds.at(queryKey).get<std::string>(), bad, conn.kind };
     };
 
     // ── Build dataset list ────────────────────────────────────────────────
@@ -166,11 +145,11 @@ int main(int argc, char* argv[]) {
         for (const auto& ds : cfg.at("datasets")) {
             datasets.push_back({
                 .name             = ds.at("name").get<std::string>(),
-                .source           = resolveRole(ds, "source",   "source_query",   false),
-                .verifier         = resolveRole(ds, "verifier", "verifier_query", badKappa),
+                .source           = resolveRole(ds, sourceConn, "source_query",   false),
+                .verifier         = resolveRole(ds, targetConn, "verifier_query", badKappa),
                 .d                = ds.at("d").get<int>(),
-                .groundTruthSource   = resolveRole(ds, "ground_truth_source",   "ground_truth_source_query",   false),
-                .groundTruthVerifier = resolveRole(ds, "ground_truth_verifier", "ground_truth_verifier_query", false),
+                .groundTruthSource   = resolveRole(ds, sourceConn, "ground_truth_source_query",   false),
+                .groundTruthVerifier = resolveRole(ds, targetConn, "ground_truth_verifier_query", false),
             });
         }
     } catch (const std::exception& e) {
@@ -629,9 +608,9 @@ int main(int argc, char* argv[]) {
     // collisions that don't actually differ).
 
     if (run("mbt")) for (const auto& ds : datasets) {
-        std::cout << "Running dataset [MBT b=" << std::to_string(size) <<"]: " << ds.name << " ...\n";
-
         uint32_t size = 32768 * 64;
+
+        std::cout << "Running dataset [MBT b=" << std::to_string(size) <<"]: " << ds.name << " ...\n";
 
         MBTSource   mbtSrc(size);
         MBTVerifier mbtVer(size);

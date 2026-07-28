@@ -91,16 +91,6 @@ before running it:
 PMDIV_CONFIG=/path/to/other_config.json ./list_datasets.sh
 ```
 
-### Connection overrides
-
-Fields under `"connection"` in `config.json` (`host`, `dbname`, `user`,
-`password`, `port`) can each be overridden at runtime by the standard
-PostgreSQL environment variables, which take precedence over the JSON values:
-
-```bash
-export PGHOST=localhost PGDATABASE=databasename PGUSER=myuser PGPASSWORD=secret PGPORT=5432
-./list_datasets.sh
-```
 
 ---
 

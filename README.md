@@ -60,11 +60,20 @@ docker run --rm \
 > **Note:** If you are building for a fixed host and want maximum performance, remove `-DCMAKE_CXX_FLAGS="-march=x86-64-v2"` from the Dockerfile `RUN cmake` line. The native build already uses `-march=native`.
 
 ## Input Data
-To input data, you need a postgres database. Then, create a ```config.json``` file of the following format:
+To input data, create a ```config.json``` file of the following format:
 
-```
+```json
 {
-    "connection": {
+    "source_connection": {
+        "type":     "postgres",
+        "host":     "hostname",
+        "dbname":   "dbname",
+        "user":     "user",
+        "password": "pw",
+        "port":     "5432"
+    },
+    "target_connection": {
+        "type":     "postgres",
         "host":     "hostname",
         "dbname":   "dbname",
         "user":     "user",
@@ -93,52 +102,48 @@ To input data, you need a postgres database. Then, create a ```config.json``` fi
 }
 ```
 
+Every dataset's `source_query`/`ground_truth_source_query` runs against
+`source_connection`, and its `verifier_query`/`ground_truth_verifier_query`
+runs against `target_connection`.
+
 ### Comparing across backends (Postgres, MySQL, CSV)
 
-`"connection"` above is always registered as the default connection, used by
-any dataset role that doesn't say otherwise. Each of the four roles per
-dataset — `source`, `verifier`, `ground_truth_source`, `ground_truth_verifier`
-— can independently be pointed elsewhere with two optional fields:
+`source_connection` and `target_connection` don't have to be the same engine
+— this is the actual "post-migration" case: verify a table against wherever
+it landed, whether that's a different Postgres instance, a different engine
+entirely, or a flat-file export. Each connection has a `"type"`:
 
-- **`<role>_connection`**: the name of an entry in a top-level `"connections"`
-  map (instead of the default). Each entry needs a `"type"` of `"postgres"` or
-  `"mysql"`, plus `host`/`dbname`/`user`/`password`/`port`.
-- **`<role>_path`**: a path to a CSV file (first line = header row). When
-  present, the corresponding `<role>_query` field is ignored — CSV has no
-  query engine, it's just streamed line by line.
-
-This is the actual "post-migration" case: verify a table against wherever it
-landed, whether that's the same Postgres instance, a different engine, or a
-flat-file export.
+- **`"postgres"` / `"mysql"`**: needs `host`/`dbname`/`user`/`password`/`port`.
+- **`"csv"`**: needs a `"path"` to a CSV file (first line = header row) instead
+  of connection fields. The corresponding `*_query` fields are ignored for
+  that side — CSV has no query engine, it's just streamed line by line.
 
 ```json
 {
-    "connection": {
-        "host": "old-host", "dbname": "olddb", "user": "user", "password": "pw", "port": "5432"
+    "source_connection": {
+        "type": "postgres",
+        "host": "old-host", 
+        "dbname": "olddb", 
+        "user": "user", 
+        "password": "pw", 
+        "port": "5432"
     },
-    "connections": {
-        "migrated_mysql": {
-            "type": "mysql",
-            "host": "new-host", "dbname": "newdb", "user": "user", "password": "pw", "port": "3306"
-        }
+    "target_connection": {
+        "type": "mysql",
+        "host": "new-host", 
+        "dbname": "newdb", 
+        "user": "user", 
+        "password": "pw", 
+        "port": "3306"
     },
     "datasets": [
         {
             "name":                        "orders_pg_to_mysql",
             "d":                           1000,
             "source_query":                "SELECT * FROM orders",
-            "verifier_connection":         "migrated_mysql",
             "verifier_query":              "SELECT * FROM orders",
             "ground_truth_source_query":   "SELECT * FROM orders",
             "ground_truth_verifier_query": "SELECT * FROM orders"
-        },
-        {
-            "name":                        "orders_pg_to_csv_export",
-            "d":                           1000,
-            "source_query":                "SELECT * FROM orders",
-            "verifier_path":               "/data/orders_export.csv",
-            "ground_truth_source_query":   "SELECT * FROM orders",
-            "ground_truth_verifier_path":  "/data/orders_export.csv"
         }
     ]
 }
