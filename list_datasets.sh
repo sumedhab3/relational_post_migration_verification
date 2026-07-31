@@ -21,7 +21,7 @@ for name in "${datasets[@]}"; do
     # run_bench rlh          $name
     # run_bench merkle       $name
     run_bench mbt          $name
-    run_bench mbt_rlh      $name
+    # run_bench mbt_rlh      $name
     # run_bench hashtable    $name
     # run_bench rbsr         $name
     # run_bench certainsync  $name

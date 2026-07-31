@@ -10,7 +10,5 @@ bench
 logs
 config.json
 data/
-docker_logs
-docker_logs_2
-docker_logs_32M
-docker_logs_50M
+log_tables
+graphs
