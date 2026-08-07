@@ -27,6 +27,15 @@ struct DbConfig {
     std::string query;    ///< SQL query — must return the same columns on both sides; ignored for Csv
     bool bad = false;     ///< when true, the row stream corrupts values to simulate migration errors
     SourceKind kind = SourceKind::Postgres;
+
+    /// Primary-key column name(s), if known. Empty (the default) means "no
+    /// primary key configured" — methods that can bucket rows by primary key
+    /// instead of full row content fall back to full-row hashing when this
+    /// is empty. When set, the row stream is queried ordered by these
+    /// columns (see makeRowStream()/ordered query construction in the
+    /// methods that use this), so rows arrive in primary-key order and can
+    /// be bucketed by position instead of by hash.
+    std::vector<std::string> pkCols;
 };
 
 /// Convenience overload: builds the right IRowStream for a DbConfig's `kind`.

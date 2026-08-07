@@ -30,6 +30,16 @@ public:
         buckets_[bkt].push_back(std::move(key));
     }
 
+    // Places key directly into bucket bkt, bypassing hashing. Used for
+    // primary-key bucketing: rows are read in primary-key order (see
+    // DbConfig::pkCols) and chunked into b fixed-size ranges by position, so
+    // the bucket index is already known by the time insertAt() is called —
+    // adjacent primary keys land in the same or a neighboring bucket instead
+    // of being scattered by a hash.
+    void insertAt(std::string key, uint32_t bkt) {
+        buckets_[bkt].push_back(std::move(key));
+    }
+
     void build() {
         for (auto& bkt : buckets_) std::sort(bkt.begin(), bkt.end());
 

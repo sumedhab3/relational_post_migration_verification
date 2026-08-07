@@ -18,6 +18,7 @@
 #include "../methods/RIBLT/riblt_agents.hpp"
 #include "../methods/old_RIBLT/old_riblt_agents.hpp"
 #include "../methods/XOR/xor_agents.hpp"
+#include "../methods/BFUSE/bfuse_agents.hpp"
 #include "../methods/cuckoo/cuckoo_agents.hpp"
 #include "../methods/mbt_rlh/mbt_rlh_agents.hpp"
 #include "../methods/mbt/mbt_agents.hpp"
@@ -28,7 +29,7 @@
 #include "../methods/PSR/psr_agents.hpp"
 
 static const std::unordered_set<std::string> kValidMethods = {
-    "iblt", "rbsr", "bloom", "riblt", "xor",
+    "iblt", "rbsr", "bloom", "riblt", "xor", "bfuse",
     "pinsketch", "aggregate", "checksum", "rlh",
     "certainsync", "merkle", "mbt_rlh", "mbt",
     "pbs", "hashtable", "cpi", "cuckoo", "old_riblt", "psr"
@@ -53,7 +54,7 @@ int main(int argc, char* argv[]) {
             method = argv[++i];
             if (!kValidMethods.count(method)) {
                 std::cerr << "Unknown method: " << method << "\n"
-                          << "Valid methods: iblt rbsr bloom riblt xor pinsketch aggregate"
+                          << "Valid methods: iblt rbsr bloom riblt xor bfuse pinsketch aggregate"
                              " checksum rlh certainsync merkle mbt_rlh mbt pbs hashtable cpi cuckoo old_riblt psr\n";
                 return 1;
             }
@@ -66,7 +67,7 @@ int main(int argc, char* argv[]) {
         } else {
             std::cerr << "Usage: " << argv[0]
                       << " [--config <path>] [--method <name>] [--dataset <name>] [--skip-correctness] [--bad-kappa]\n"
-                      << "Methods: iblt rbsr bloom riblt xor pinsketch aggregate"
+                      << "Methods: iblt rbsr bloom riblt xor bfuse pinsketch aggregate"
                          " checksum rlh certainsync merkle mbt_rlh pbs hashtable cpi cuckoo old_riblt psr\n";
             return 1;
         }
@@ -132,24 +133,31 @@ int main(int argc, char* argv[]) {
     // connection. For CSV connections queryKey is ignored (CsvRowStream
     // doesn't consume a query — see datasource.hpp).
     auto resolveRole = [](const nlohmann::json& ds, const ConnInfo& conn,
-                          const std::string& queryKey, bool bad) -> DbConfig {
+                          const std::string& queryKey, bool bad,
+                          const std::vector<std::string>& pkCols) -> DbConfig {
         if (conn.kind == SourceKind::Csv)
-            return DbConfig{ conn.connStr, "", bad, SourceKind::Csv };
-        return DbConfig{ conn.connStr, ds.at(queryKey).get<std::string>(), bad, conn.kind };
+            return DbConfig{ conn.connStr, "", bad, SourceKind::Csv, pkCols };
+        return DbConfig{ conn.connStr, ds.at(queryKey).get<std::string>(), bad, conn.kind, pkCols };
     };
 
     // ── Build dataset list ────────────────────────────────────────────────
     // To add a new dataset: add an entry to config.json.  See DEVELOPING.md.
+    // "pk" is optional per dataset — an array of primary-key column names.
+    // When present, methods that support it (currently mbt, mbt_rlh) query
+    // rows ordered by these columns and bucket them by position (fixed-size
+    // chunks of the ordered stream) instead of by hashing full row content;
+    // omit it to keep the default hash-based behavior.
     std::vector<DatasetConfig> datasets;
     try {
         for (const auto& ds : cfg.at("datasets")) {
+            auto pkCols = ds.value("pk", std::vector<std::string>{});
             datasets.push_back({
                 .name             = ds.at("name").get<std::string>(),
-                .source           = resolveRole(ds, sourceConn, "source_query",   false),
-                .verifier         = resolveRole(ds, targetConn, "verifier_query", badKappa),
+                .source           = resolveRole(ds, sourceConn, "source_query",   false,    pkCols),
+                .verifier         = resolveRole(ds, targetConn, "verifier_query", badKappa, pkCols),
                 .d                = ds.at("d").get<int>(),
-                .groundTruthSource   = resolveRole(ds, sourceConn, "ground_truth_source_query",   false),
-                .groundTruthVerifier = resolveRole(ds, targetConn, "ground_truth_verifier_query", false),
+                .groundTruthSource   = resolveRole(ds, sourceConn, "ground_truth_source_query",   false, pkCols),
+                .groundTruthVerifier = resolveRole(ds, targetConn, "ground_truth_verifier_query", false, pkCols),
             });
         }
     } catch (const std::exception& e) {
@@ -404,6 +412,30 @@ int main(int argc, char* argv[]) {
                   << "\n";
     }
 
+    // ── Binary Fuse filter runs ────────────────────────────────────────────────
+    // Two-round protocol identical in structure to XOR but using binary_fuse8
+    // (~0.4% FP rate, ~9-9.9 bits/key with lower static overhead than xor8
+    // for larger key counts) instead of xor8.
+
+    if (run("bfuse")) for (const auto& ds : datasets) {
+        std::cout << "Running dataset [BFuseFilter]: " << ds.name << " ...\n";
+
+        BFuseSource   bfuseSrc;
+        BFuseVerifier bfuseVer;
+
+        BenchmarkResult r = harness.run(bfuseSrc, bfuseVer, ds);
+
+        Logger bfuseLogger(ds.name + "_bfuse", "bfuse");
+        bfuseLogger.log("Dataset: " + ds.name + " [BFuseFilter binary_fuse8 ~0.4% FP]");
+        bfuseLogger.logResult(r);
+
+        std::cout << "  Done. TP=" << r.truePositives
+                  << " FP=" << r.falsePositives
+                  << " FN=" << r.falseNegatives
+                  << "  Differing rows: " << r.differingKeys.size()
+                  << "\n";
+    }
+
     // ── Cuckoo Filter runs ────────────────────────────────────────────────────
     // bitsPerFP=16 → FPR ≈ 2*4/65536 ≈ 0.006 % during the intermediate round.
     // The final result is exact (FP correction performed by the source).
@@ -583,7 +615,8 @@ int main(int argc, char* argv[]) {
     if (run("mbt_rlh")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [MerkleBucketTree b=1024]: " << ds.name << " ...\n";
 
-        uint32_t size = 32768 * 4;
+        // uint32_t size = 32768 * 4;
+        uint32_t size = static_cast<int>(std::ceil(std::sqrt(ds.d)));
 
         MerkleBucketTreeSource   mbtSrc(size);
         MerkleBucketTreeVerifier mbtVer(size);
@@ -608,7 +641,8 @@ int main(int argc, char* argv[]) {
     // collisions that don't actually differ).
 
     if (run("mbt")) for (const auto& ds : datasets) {
-        uint32_t size = 32768 * 64;
+        // uint32_t size = 32768 * 64;
+        uint32_t size = static_cast<int>(std::ceil(std::sqrt(ds.d)));
 
         std::cout << "Running dataset [MBT b=" << std::to_string(size) <<"]: " << ds.name << " ...\n";
 

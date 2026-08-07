@@ -59,6 +59,7 @@ add_executable(bench
     methods/RIBLT/riblt_source.cpp
     methods/old_RIBLT/old_riblt_source.cpp
     methods/XOR/xor_source.cpp
+    methods/BFUSE/bfuse_source.cpp
     methods/cuckoo/cuckoo_source.cpp
     methods/mbt_rlh/mbt_rlh_source.cpp
     methods/mbt/mbt_source.cpp

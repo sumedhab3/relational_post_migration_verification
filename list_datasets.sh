@@ -20,11 +20,13 @@ for name in "${datasets[@]}"; do
     # run_bench xor          $name
     # run_bench rlh          $name
     # run_bench merkle       $name
-    run_bench mbt          $name
+    # run_bench mbt          $name
     # run_bench mbt_rlh      $name
     # run_bench hashtable    $name
     # run_bench rbsr         $name
     # run_bench certainsync  $name
+    run_bench bfuse          $name
+    run_bench bfuse          $name
     # run_bench pinsketch    $name
     # run_bench pbs    $name
     # run_bench psr    $name

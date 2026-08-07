@@ -55,6 +55,18 @@
 // The verifier reports every key received for each flagged bucket, plus
 // every key already in its own copy of that bucket, with no comparison
 // between the two lists.
+//
+// Bucket assignment: by default a row's bucket is hashKey(rowKey(row)) % b,
+// i.e. derived from the row's full content — order-scrambling, since two
+// adjacent primary keys can land in unrelated buckets. If DbConfig::pkCols
+// is set, the row stream is instead queried with an added "ORDER BY
+// <pkCols>" clause (skipped for Csv, which ignores the query entirely — the
+// file itself must already be in primary-key order), and rows are chunked
+// into b fixed-size ranges by their position in that ordered stream: row i
+// of n goes to bucket floor(i*b/n). Since both sides query the same table
+// ordered the same way, a row whose non-key columns changed still lands in
+// the same bucket on both sides — only that bucket's hash then mismatches,
+// instead of the row scattering to an unrelated bucket on just one side.
 
 #include "agent.hpp"
 #include "datasource.hpp"
@@ -132,14 +144,49 @@ static std::vector<uint32_t> deserializeIndexRequest(const Message& buf) {
     return indices;
 }
 
+// Populates tree from cfg's row stream and builds it. With cfg.pkCols empty,
+// this is the original single-pass hash bucketing. With cfg.pkCols set, rows
+// are read in primary-key order and chunked by position into tree.b() fixed-
+// size ranges instead — see the bucket-assignment note above.
+static void buildTree(MBTTree& tree, const DbConfig& cfg) {
+    if (cfg.pkCols.empty()) {
+        auto stream = makeRowStream(cfg);
+        stream->forEach([&](const Row& row) {
+            tree.insert(rowKey(row));
+        });
+        tree.build();
+        return;
+    }
+
+    DbConfig ordered = cfg;
+    if (cfg.kind != SourceKind::Csv) {
+        ordered.query += " ORDER BY ";
+        for (size_t i = 0; i < cfg.pkCols.size(); i++) {
+            if (i) ordered.query += ", ";
+            ordered.query += cfg.pkCols[i];
+        }
+    }
+
+    std::vector<std::string> keys;
+    auto stream = makeRowStream(ordered);
+    stream->forEach([&](const Row& row) {
+        keys.push_back(rowKey(row));
+    });
+
+    const uint32_t b = tree.b();
+    const size_t   n = keys.size();
+    for (size_t i = 0; i < n; i++) {
+        uint32_t bkt = static_cast<uint32_t>((static_cast<uint64_t>(i) * b) / n);
+        if (bkt >= b) bkt = b - 1;  // guard the i == n-1 rounding edge case
+        tree.insertAt(std::move(keys[i]), bkt);
+    }
+    tree.build();
+}
+
 // ── Source ────────────────────────────────────────────────────────────────
 
 void MBTSource::init(const DbConfig& cfg) {
-    auto stream = makeRowStream(cfg);
-    stream->forEach([&](const Row& row) {
-        tree_.insert(rowKey(row));
-    });
-    tree_.build();
+    buildTree(tree_, cfg);
 }
 
 Message MBTSource::nextMessage() {
@@ -166,11 +213,7 @@ bool MBTSource::done() const { return done_; }
 // ── Verifier ──────────────────────────────────────────────────────────────
 
 void MBTVerifier::init(const DbConfig& cfg) {
-    auto stream = makeRowStream(cfg);
-    stream->forEach([&](const Row& row) {
-        tree_.insert(rowKey(row));
-    });
-    tree_.build();
+    buildTree(tree_, cfg);
 }
 
 std::optional<Message> MBTVerifier::process(const Message& msg) {
