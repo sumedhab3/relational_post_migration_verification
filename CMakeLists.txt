@@ -79,3 +79,41 @@ target_compile_options(bench PRIVATE -O3 -march=native -Wall -Wextra)
 set_target_properties(bench PROPERTIES
     LINK_FLAGS "-Wl,-rpath,\$ORIGIN/lib"
 )
+
+# ── Detect-and-repair experiment (repair/README.md) ───────────────────────
+# Separate binary: runs methods through the unchanged Harness, then applies
+# the reported differences to a scratch copy of the target table.
+
+add_executable(repair_bench
+    repair/repair_main.cpp
+    repair/repair.cpp
+    core_code/harness.cpp
+    core_code/measure.cpp
+    core_code/logger.cpp
+    methods/row_level_hashing/rlh_source.cpp
+    methods/RIBLT/riblt_source.cpp
+    methods/mbt/mbt_source.cpp
+    methods/bloom/bloom_source.cpp
+    methods/aggregates/aggregate_source.cpp
+)
+
+target_include_directories(repair_bench PRIVATE
+    core_code/
+    ${PostgreSQL_INCLUDE_DIRS}
+)
+
+target_include_directories(repair_bench PUBLIC ./include)
+
+target_link_directories(repair_bench PUBLIC ./lib ./include)
+
+target_link_libraries(repair_bench PRIVATE
+    ${PostgreSQL_LIBRARIES}
+    xxhash
+    OpenSSL::Crypto
+)
+
+target_compile_options(repair_bench PRIVATE -O3 -march=native -Wall -Wextra)
+
+set_target_properties(repair_bench PROPERTIES
+    LINK_FLAGS "-Wl,-rpath,\$ORIGIN/lib"
+)
