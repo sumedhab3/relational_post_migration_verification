@@ -48,6 +48,22 @@ inline std::string rowKey(const Row& row) {
     return key;
 }
 
+// Like rowKey(), but restricted to the given columns (e.g. DbConfig::pkCols)
+// instead of every column in the row. Used where a row needs to be
+// identified or bucketed by its primary key alone, independent of the
+// values of its other columns — the result is unaffected by non-key column
+// changes, unlike rowKey().  Columns are looked up by name so the source and
+// verifier queries can list columns in different orders and still agree.
+inline std::string pkKey(const Row& row, const std::vector<std::string>& pkCols) {
+    std::string key;
+    for (const auto& col : pkCols) {
+        for (const auto& [c, val] : row) {
+            if (c == col) { key += c + "=" + val + "|"; break; }
+        }
+    }
+    return key;
+}
+
 // Applies the same "corrupt one column of this row" logic every backend
 // uses to simulate migration errors when bad=true. Shared so PostgresRowStream,
 // MySQLRowStream and CsvRowStream stay in sync.

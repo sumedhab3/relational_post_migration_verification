@@ -311,7 +311,7 @@ def columnShiftError(dbName, tableName, colName, numOfCells: int,
         query +=     f'FROM ({errorRows}) AS errorRows) AS shiftTable '
         query += f'WHERE ({", ".join(f"{tableName}.{pk}" for pk in PKName)})=({", ".join(f"shiftTable.{pk}" for pk in PKName)});'
         
-        print(query)
+        # print(query)
 
         cursor.execute(query)
         conn.commit()

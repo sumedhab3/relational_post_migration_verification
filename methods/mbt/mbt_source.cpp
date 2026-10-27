@@ -58,15 +58,47 @@
 //
 // Bucket assignment: by default a row's bucket is hashKey(rowKey(row)) % b,
 // i.e. derived from the row's full content — order-scrambling, since two
-// adjacent primary keys can land in unrelated buckets. If DbConfig::pkCols
-// is set, the row stream is instead queried with an added "ORDER BY
-// <pkCols>" clause (skipped for Csv, which ignores the query entirely — the
-// file itself must already be in primary-key order), and rows are chunked
-// into b fixed-size ranges by their position in that ordered stream: row i
-// of n goes to bucket floor(i*b/n). Since both sides query the same table
-// ordered the same way, a row whose non-key columns changed still lands in
-// the same bucket on both sides — only that bucket's hash then mismatches,
-// instead of the row scattering to an unrelated bucket on just one side.
+// adjacent primary keys can land in unrelated buckets, AND unstable under
+// non-key edits, since corrupting one column changes rowKey(row) and can
+// move the row to a different bucket on just one side.
+//
+// If DbConfig::pkCols is set, a row's bucket is instead computed straight
+// from its primary key's own bytes, with no hashing: pkKey(row, pkCols) —
+// see row.hpp — formats each column as "col=val|", and keyToOrderedU64
+// below strips every "col=" prefix and "|" delimiter, keeping just the
+// concatenated value bytes (so a long or multi-column pkCols name never
+// eats into the budget below), then reads the last 8 of those value bytes
+// as a big-endian integer. That's divided by a fixed width = 2^64/b, so
+// bucket boundaries are the b-1 evenly spaced cut points i*width, a pure
+// function of b alone. Skipping the hash means byte order is preserved, so
+// unlike hashing, keys whose values are lexicographically close near the
+// end usually land in the same or a neighboring bucket. Three properties
+// fall out of this:
+//   - Per-row invariance: a row's bucket depends only on its own primary
+//     key. Inserting or deleting any other row never moves it — unlike the
+//     position-based chunking this replaced (row i of n -> bucket
+//     floor(i*b/n)), where every row after an insert/delete shifts by one
+//     position and can cross into a different bucket even though its own
+//     key was untouched.
+//   - Content-change stability: a row whose non-key columns changed still
+//     lands in the same bucket on both sides (only pkCols feed the bucket
+//     computation), so only that bucket's hash mismatches — the row never
+//     scatters to an unrelated bucket on just one side.
+//   - No coordination needed: both sides derive identical boundaries from
+//     b alone, so this needs no new DbConfig field, no query change (the
+//     "ORDER BY <pkCols>" this replaced, and the Csv must-be-presorted
+//     requirement that came with it, are both gone — buildTree is now a
+//     single streaming pass), and no data-dependent setup like sampling
+//     the actual min/max primary key.
+// Caveat: keyToOrderedU64 only looks at a key's last 8 value bytes (column
+// names and delimiters stripped first, but not counted against that
+// budget), so two keys whose values share an 8-byte suffix collapse to the
+// same value, and — since the tail holds the least-significant end of a
+// numeric value — ordering runs by trailing digits first, not overall
+// magnitude (e.g. id=101 and id=201 compare by "101" vs "201", not by the
+// numeric value).
+
+#include <limits>
 
 #include "agent.hpp"
 #include "datasource.hpp"
@@ -144,13 +176,39 @@ static std::vector<uint32_t> deserializeIndexRequest(const Message& buf) {
     return indices;
 }
 
+// Reads a pkKey()-formatted key's trailing value bytes as a big-endian
+// magnitude, so that byte-wise (lexicographic) suffix order of the values
+// matches numeric order of the result — unlike a hash, which scrambles it.
+// pkKey() formats each column as "col=val|"; only the "val" between each
+// '=' and '|' feeds v, so column names and delimiters never displace actual
+// value bytes out of the window. Shifting every value byte through v and
+// keeping only the low 64 bits both zero-pads short values (on the left, so
+// the last byte always lands in v's lowest-order position) and truncates
+// long ones to their last 8 bytes (see caveat above) — no length checks
+// needed.
+static uint64_t keyToOrderedU64(const std::string& key) {
+    uint64_t v = 0;
+    size_t pos = 0;
+    while (true) {
+        size_t eq = key.find('=', pos);
+        if (eq == std::string::npos) break;
+        size_t bar = key.find('|', eq + 1);
+        if (bar == std::string::npos) break;
+        for (size_t i = eq + 1; i < bar; i++)
+            v = (v << 8) | static_cast<unsigned char>(key[i]);
+        pos = bar + 1;
+    }
+    return v;
+}
+
 // Populates tree from cfg's row stream and builds it. With cfg.pkCols empty,
-// this is the original single-pass hash bucketing. With cfg.pkCols set, rows
-// are read in primary-key order and chunked by position into tree.b() fixed-
-// size ranges instead — see the bucket-assignment note above.
+// this is the original hash bucketing. With cfg.pkCols set, each row's
+// bucket is a fixed range partition over its primary key's own byte order
+// instead — see the bucket-assignment note above.
 static void buildTree(MBTTree& tree, const DbConfig& cfg) {
+    auto stream = makeRowStream(cfg);
+
     if (cfg.pkCols.empty()) {
-        auto stream = makeRowStream(cfg);
         stream->forEach([&](const Row& row) {
             tree.insert(rowKey(row));
         });
@@ -158,28 +216,13 @@ static void buildTree(MBTTree& tree, const DbConfig& cfg) {
         return;
     }
 
-    DbConfig ordered = cfg;
-    if (cfg.kind != SourceKind::Csv) {
-        ordered.query += " ORDER BY ";
-        for (size_t i = 0; i < cfg.pkCols.size(); i++) {
-            if (i) ordered.query += ", ";
-            ordered.query += cfg.pkCols[i];
-        }
-    }
-
-    std::vector<std::string> keys;
-    auto stream = makeRowStream(ordered);
+    const uint32_t b     = tree.b();
+    const uint64_t width = (std::numeric_limits<uint64_t>::max() / b) + 1;
     stream->forEach([&](const Row& row) {
-        keys.push_back(rowKey(row));
+        uint32_t bkt = static_cast<uint32_t>(keyToOrderedU64(pkKey(row, cfg.pkCols)) / width);
+        if (bkt >= b) bkt = b - 1;  // guard the top edge, since width was rounded up
+        tree.insertAt(rowKey(row), bkt);
     });
-
-    const uint32_t b = tree.b();
-    const size_t   n = keys.size();
-    for (size_t i = 0; i < n; i++) {
-        uint32_t bkt = static_cast<uint32_t>((static_cast<uint64_t>(i) * b) / n);
-        if (bkt >= b) bkt = b - 1;  // guard the i == n-1 rounding edge case
-        tree.insertAt(std::move(keys[i]), bkt);
-    }
     tree.build();
 }
 

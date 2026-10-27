@@ -12,3 +12,8 @@ config.json
 data/
 log_tables
 graphs
+extra_logs
+docker_logs_1G
+docker_logs_4G
+docker_logs_7G
+__pycache__/

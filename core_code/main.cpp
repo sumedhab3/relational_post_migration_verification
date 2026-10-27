@@ -315,19 +315,24 @@ int main(int argc, char* argv[]) {
     // ── Bloom filter runs ─────────────────────────────────────────────────────
     // Two-round protocol: source sends BF, verifier finds verifier-only diffs
     // and replies with its own BF; source sends source-only keys in round 2.
-    // bitsPerEntry=12 / numHashes=8 → ~0.31% false-positive rate per lookup.
+    // numHashes is derived from bitsPerEntry as k = round(bitsPerEntry * ln 2),
+    // the value that minimizes the false-positive rate for a Bloom filter.
     // False positives suppress true diffs, so expect some FN at high d.
 
     if (run("bloom")) for (const auto& ds : datasets) {
         std::cout << "Running dataset [Bloom]: " << ds.name << " ...\n";
 
-        BloomSource   bloomSrc(12, 8);
-        BloomVerifier bloomVer(12, 8);
+        uint32_t bitsPerEntry = 12;
+        uint32_t numHashes = static_cast<uint32_t>(std::round(bitsPerEntry * std::log(2)));
+
+        BloomSource   bloomSrc(bitsPerEntry, numHashes);
+        BloomVerifier bloomVer(bitsPerEntry, numHashes);
 
         BenchmarkResult r = harness.run(bloomSrc, bloomVer, ds);
 
         Logger bloomLogger(ds.name + "_bloom", "bloom");
-        bloomLogger.log("Dataset: " + ds.name + " [Bloom bitsPerEntry=12 numHashes=8]");
+        bloomLogger.log("Dataset: " + ds.name + " [Bloom bitsPerEntry=" + std::to_string(bitsPerEntry) +
+                         " numHashes=" + std::to_string(numHashes) + "]");
         bloomLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
@@ -613,10 +618,11 @@ int main(int argc, char* argv[]) {
     // to smaller buckets but grows the serialized node array.
 
     if (run("mbt_rlh")) for (const auto& ds : datasets) {
-        std::cout << "Running dataset [MerkleBucketTree b=1024]: " << ds.name << " ...\n";
+        std::cout << "Running dataset [MerkleBucketTree_RLH]: " << ds.name << " ...\n";
 
-        // uint32_t size = 32768 * 4;
-        uint32_t size = static_cast<int>(std::ceil(std::sqrt(ds.d)));
+        uint32_t size = 32768 * 4;
+        // uint32_t size = ds.d;
+        // uint32_t size = static_cast<int>(std::ceil(std::sqrt(ds.d)));
 
         MerkleBucketTreeSource   mbtSrc(size);
         MerkleBucketTreeVerifier mbtVer(size);
@@ -624,7 +630,7 @@ int main(int argc, char* argv[]) {
         BenchmarkResult r = harness.run(mbtSrc, mbtVer, ds);
 
         Logger mbtLogger(ds.name + "_mbt_rlh", "mbt_rlh");
-        mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree b=" + std::to_string(size) + "]");
+        mbtLogger.log("Dataset: " + ds.name + " [MerkleBucketTree_RLH b=" + std::to_string(size) + "]");
         mbtLogger.logResult(r);
 
         std::cout << "  Done. TP=" << r.truePositives
@@ -641,8 +647,9 @@ int main(int argc, char* argv[]) {
     // collisions that don't actually differ).
 
     if (run("mbt")) for (const auto& ds : datasets) {
-        // uint32_t size = 32768 * 64;
-        uint32_t size = static_cast<int>(std::ceil(std::sqrt(ds.d)));
+        uint32_t size = 32768 * 4;
+        // uint32_t size = ds.d;
+        // uint32_t size = static_cast<int>(std::ceil(std::sqrt(ds.d)));
 
         std::cout << "Running dataset [MBT b=" << std::to_string(size) <<"]: " << ds.name << " ...\n";
 

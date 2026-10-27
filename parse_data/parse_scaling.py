@@ -18,9 +18,9 @@ COMM_COST = 7
 # ----------------------------------------------------------------
 
 dir_paths = [
-    ['./log_archive/scaling/tpch_LI_scaling_1', 6_001_215],
-    ['./log_archive/scaling/tpch_LI_scaling_10', 59_986_052],
-    ['./log_archive/scaling/tpch_LI_scaling_25', 149_996_355]
+    ['./raw_data/scaling/tpch_LI_scaling_1', 6_001_215],
+    ['./raw_data/scaling/tpch_LI_scaling_10', 59_986_052],
+    ['./raw_data/scaling/tpch_LI_scaling_25', 149_996_355]
 ]
 dataset = 'line_item'
 errorType = 'wrongval'

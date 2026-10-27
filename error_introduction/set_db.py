@@ -7,20 +7,26 @@ def timeString():
     t = time.localtime(time.time())
     return f'{t.tm_hour}:{t.tm_min}'
 
-db_name = 'dbname'
-source_name = 'source_table'
-pk_col = ('id', )
-db_size = 2_000_000
-replace_val = 'bad value'
+db_name = 'tpch_scale10'
+source_name = 'lineitem'
+pk_col = ('l_orderkey', 'l_linenumber', )
+db_size = 59_986_052
 
-sizes = [1E-4, 1E-3, 1E-2, 0.05, 0.1, 0.3]
+# since we only used size 0, 2, 4, 5
+# remove 1E-3 and 0.05
+# add 1E-6 and 1E-5 as new size0 and size1 respectively
+
+# Thus, size0 -> size2 and size2-> size3
+
+sizes = [1E-6, 1E-5, 1E-4, 1E-2, 0.1, 0.3]
 sizes = [int(db_size * i) for i in sizes]
 
 print(sizes)
 
-error_col = 'error_col'
-length = 4
+error_col = 'l_comment'
+length = 6
 isErrorColNumeric = False
+replace_val = 'bad comment'
 
 # -- Truncate --
 error_type = 'trunc'
