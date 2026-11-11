@@ -267,9 +267,17 @@ RepairStats applyReplace(PgConn& c, const TableSchema& s,
     createStage(c, s, "pmdiv_del", targetRows);
     createStage(c, s, "pmdiv_ins", sourceRows);
 
+    // Copies of each given T row, numbered so exactly r_k of them are deleted.
+    // With hash bucketing r_k is every copy at T (all copies share a bucket);
+    // with primary-key position bucketing, copies of one row can straddle a
+    // flagged and an unflagged bucket, and only the flagged ones may go.
+    c.exec("CREATE TEMP TABLE pmdiv_match ON COMMIT DROP AS "
+           "SELECT m.tid, s.pmdiv_r AS r, "
+           "row_number() OVER (PARTITION BY s.pmdiv_id ORDER BY m.tid) AS rn" +
+           stageMatches(s, "pmdiv_del"));
     st.rowsDeleted = c.execCount(
         "DELETE FROM " + s.table +
-        " WHERE ctid = ANY(ARRAY(SELECT m.tid" + stageMatches(s, "pmdiv_del") + "))");
+        " WHERE ctid = ANY(ARRAY(SELECT tid FROM pmdiv_match WHERE rn <= r))");
     st.rowsInserted = c.execCount(
         "INSERT INTO " + s.table + " (" + colList(s.sortedCols) + ") "
         "SELECT " + colList(s.sortedCols, "s.") + " FROM pmdiv_ins s "
@@ -306,8 +314,8 @@ Message buildResendMessage(const DbConfig& source) {
     Message buf;
     w32(buf, 0);   // row count, patched below
     uint32_t n = 0;
-    RowStream stream(source.connStr, source.query, source.bad);
-    stream.forEach([&](const Row& row) {
+    auto stream = makeRowStream(source);
+    stream->forEach([&](const Row& row) {
         std::string key = rowKey(row);
         w32(buf, static_cast<uint32_t>(key.size()));
         const auto* kp = reinterpret_cast<const std::byte*>(key.data());
@@ -321,9 +329,10 @@ Message buildResendMessage(const DbConfig& source) {
 // ── Ground truth ──────────────────────────────────────────────────────────
 
 KeyCounts loadKeyCounts(const DbConfig& cfg) {
+    // Same stream as Harness::loadKeyCounts: makeRowStream(cfg).
     KeyCounts counts;
-    RowStream stream(cfg.connStr, cfg.query);
-    stream.forEach([&](const Row& row) { counts[rowKey(row)]++; });
+    auto stream = makeRowStream(cfg);
+    stream->forEach([&](const Row& row) { counts[rowKey(row)]++; });
     return counts;
 }
 

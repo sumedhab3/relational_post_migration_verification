@@ -119,7 +119,7 @@ add_executable(repair_bench
     core_code/logger.cpp
     methods/row_level_hashing/rlh_source.cpp
     methods/RIBLT/riblt_source.cpp
-    methods/mbt/mbt_source.cpp
+    methods/mbt_rlh/mbt_rlh_source.cpp
     methods/bloom/bloom_source.cpp
     methods/aggregates/aggregate_source.cpp
 )

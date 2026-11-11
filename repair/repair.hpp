@@ -14,8 +14,8 @@
 //                 copies (an S-only row).  Sends no messages: every S-only
 //                 row already reached T as a rowKey string during detection.
 //                 Requires S to hold no duplicate rows (checked by the driver).
-//   applyReplace  T2a — delete every copy of the given T rows, then insert the
-//                 given S rows with their multiplicities.
+//   applyReplace  T2a — delete the given T rows and insert the given S rows,
+//                 each with its multiplicity.
 //   applyReload   T1  — TRUNCATE T and load every row of a resend message.
 //
 // rowKey() strings are turned back into column values by splitting on '|'.
@@ -63,7 +63,7 @@ struct TableSchema {
 void prepareWorkTable(PgConn& c, const std::string& work, const std::string& target,
                       const std::vector<std::string>& keyCols);
 
-/// Reads the column names of `table` exactly as RowStream reports them.
+/// Reads the column names of `table` exactly as the Postgres row stream reports them.
 TableSchema loadSchema(PgConn& c, const std::string& table,
                        const std::vector<std::string>& keyCols);
 
@@ -98,7 +98,8 @@ KeyCounts loadKeyCounts(const DbConfig& cfg);
 /// |S Δ T| as a multiset: sum over keys of |count_S(k) - count_T(k)|.
 long symmetricDifference(const KeyCounts& src, const KeyCounts& tgt);
 
-/// SQL cross-check of symmetricDifference() using EXCEPT ALL.
+/// SQL cross-check of symmetricDifference() using EXCEPT ALL.  Needs the source
+/// query and `table` in one database (the driver skips it otherwise).
 long exceptAllCount(PgConn& c, const std::string& sourceQuery, const std::string& table);
 
 struct Correctness {
