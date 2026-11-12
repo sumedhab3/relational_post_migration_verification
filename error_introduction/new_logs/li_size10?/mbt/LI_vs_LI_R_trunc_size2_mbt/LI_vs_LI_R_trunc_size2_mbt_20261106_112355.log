@@ -1,0 +1,44 @@
+Dataset: LI_vs_LI_R_trunc_size2 [MBT b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 48844.1 ms
+  Heap growth   : 3282403792 B
+  RSS growth    : 3324641280 B
+
+=== VERIFIER COST ===
+  CPU time      : 48161.5 ms
+  Heap growth   : 3281695888 B
+  RSS growth    : 3296329728 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 195115 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 53 B
+    Round 4: src→ver 149 B, ver→src 77 B
+    Round 5: src→ver 221 B, ver→src 77 B
+    Round 6: src→ver 221 B, ver→src 93 B
+    Round 7: src→ver 269 B, ver→src 101 B
+    Round 8: src→ver 293 B, ver→src 101 B
+    Round 9: src→ver 293 B, ver→src 101 B
+    Round 10: src→ver 293 B, ver→src 101 B
+    Round 11: src→ver 293 B, ver→src 101 B
+    Round 12: src→ver 293 B, ver→src 101 B
+    Round 13: src→ver 293 B, ver→src 101 B
+    Round 14: src→ver 293 B, ver→src 101 B
+    Round 15: src→ver 293 B, ver→src 101 B
+    Round 16: src→ver 293 B, ver→src 101 B
+    Round 17: src→ver 293 B, ver→src 53 B
+    Round 18: src→ver 189691 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,48 @@
+Dataset: LI_vs_LI_R_wrongval_size4 [Bloom bitsPerEntry=10 numHashes=7]
+
+=== SOURCE COST ===
+  CPU time      : 52100.7 ms
+  Heap growth   : 3766531760 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 52634.2 ms
+  Heap growth   : 3783226080 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 221007723 B
+  Per-round breakdown:
+    Round 0: src→ver 9001835 B, ver→src 9001835 B
+    Round 1: src→ver 203004053 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 1196529
+  False negatives : 0
+  False positives : 3725
+  Negative predictive value       : 100.0%
+  Specificity          : 99.7%
+
+  Differing rows (1196529)
+    l_comment=ess accounts|l_commitdate=1995-10-22|l_discount=0.01|l_extendedprice=49866.66|l_linenumber=2|l_linestatus=O|l_orderkey=1370695|l_partkey=48268|l_quantity=41.00|l_receiptdate=1995-11-08|l_returnflag=N|l_shipdate=1995-10-26|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=5781|l_tax=0.00|
+    l_comment=iously special ide|l_commitdate=1998-08-21|l_discount=0.04|l_extendedprice=27964.98|l_linenumber=2|l_linestatus=O|l_orderkey=1371298|l_partkey=40613|l_quantity=18.00|l_receiptdate=1998-09-16|l_returnflag=N|l_shipdate=1998-08-18|l_shipinstruct=ERROR!                   |l_shipmode=SHIP      |l_suppkey=5622|l_tax=0.03|
+    l_comment= asymptotes wake quickly after|l_commitdate=1995-08-13|l_discount=0.03|l_extendedprice=19208.40|l_linenumber=3|l_linestatus=O|l_orderkey=1373473|l_partkey=179841|l_quantity=10.00|l_receiptdate=1995-06-27|l_returnflag=N|l_shipdate=1995-06-21|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=7393|l_tax=0.02|
+    l_comment=telets. slyly r|l_commitdate=1997-05-26|l_discount=0.10|l_extendedprice=5982.20|l_linenumber=4|l_linestatus=O|l_orderkey=1374630|l_partkey=39556|l_quantity=4.00|l_receiptdate=1997-08-02|l_returnflag=N|l_shipdate=1997-07-09|l_shipinstruct=ERROR!                   |l_shipmode=SHIP      |l_suppkey=2060|l_tax=0.01|
+    l_comment=. furiously|l_commitdate=1992-07-15|l_discount=0.03|l_extendedprice=57812.13|l_linenumber=2|l_linestatus=F|l_orderkey=1374692|l_partkey=163499|l_quantity=37.00|l_receiptdate=1992-08-02|l_returnflag=R|l_shipdate=1992-07-05|l_shipinstruct=ERROR!                   |l_shipmode=TRUCK     |l_suppkey=6016|l_tax=0.08|
+    l_comment=icingly sp|l_commitdate=1992-04-09|l_discount=0.04|l_extendedprice=44962.74|l_linenumber=1|l_linestatus=F|l_orderkey=1374790|l_partkey=46237|l_quantity=38.00|l_receiptdate=1992-03-20|l_returnflag=A|l_shipdate=1992-03-08|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=3750|l_tax=0.00|
+    l_comment=ly against |l_commitdate=1995-08-03|l_discount=0.09|l_extendedprice=47971.57|l_linenumber=3|l_linestatus=O|l_orderkey=1374980|l_partkey=168479|l_quantity=31.00|l_receiptdate=1995-07-31|l_returnflag=N|l_shipdate=1995-07-13|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=8480|l_tax=0.06|
+    l_comment=osits was furiously. brav|l_commitdate=1992-05-01|l_discount=0.00|l_extendedprice=32330.55|l_linenumber=4|l_linestatus=F|l_orderkey=1375204|l_partkey=89550|l_quantity=21.00|l_receiptdate=1992-04-21|l_returnflag=R|l_shipdate=1992-03-30|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=4567|l_tax=0.08|
+    l_comment=bold packa|l_commitdate=1993-03-23|l_discount=0.05|l_extendedprice=9129.45|l_linenumber=3|l_linestatus=F|l_orderkey=1375779|l_partkey=35890|l_quantity=5.00|l_receiptdate=1993-05-09|l_returnflag=A|l_shipdate=1993-04-14|l_shipinstruct=ERROR!                   |l_shipmode=REG AIR   |l_suppkey=5891|l_tax=0.05|
+    l_comment= nag packages. sly|l_commitdate=1997-08-04|l_discount=0.04|l_extendedprice=47442.51|l_linenumber=6|l_linestatus=O|l_orderkey=1376866|l_partkey=151231|l_quantity=37.00|l_receiptdate=1997-08-25|l_returnflag=N|l_shipdate=1997-08-01|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=3747|l_tax=0.01|
+    l_comment=tes integrate. ca|l_commitdate=1996-01-06|l_discount=0.03|l_extendedprice=20468.64|l_linenumber=5|l_linestatus=O|l_orderkey=1376992|l_partkey=85720|l_quantity=12.00|l_receiptdate=1996-02-21|l_returnflag=N|l_shipdate=1996-01-26|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=5721|l_tax=0.07|
+    l_comment=lithely across the packages. pe|l_commitdate=1994-01-04|l_discount=0.07|l_extendedprice=35077.20|l_linenumber=5|l_linestatus=F|l_orderkey=1377477|l_partkey=10551|l_quantity=24.00|l_receiptdate=1994-02-23|l_returnflag=R|l_shipdate=1994-02-05|l_shipinstruct=ERROR!                   |l_shipmode=REG AIR   |l_suppkey=3053|l_tax=0.08|
+    l_comment=kages dete|l_commitdate=1995-03-14|l_discount=0.08|l_extendedprice=45347.40|l_linenumber=1|l_linestatus=F|l_orderkey=1378661|l_partkey=162557|l_quantity=28.00|l_receiptdate=1995-03-29|l_returnflag=R|l_shipdate=1995-03-15|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=7590|l_tax=0.02|
+    l_comment=e the finally s|l_commitdate=1996-10-21|l_discount=0.02|l_extendedprice=33154.80|l_linenumber=6|l_linestatus=O|l_orderkey=1379044|l_partkey=11746|l_quantity=20.00|l_receiptdate=1996-09-16|l_returnflag=N|l_shipdate=1996-09-04|l_shipinstruct=ERROR!                   |l_shipmode=TRUCK     |l_suppkey=6749|l_tax=0.02|
+    l_comment=sily regular asym|l_commitdate=1993-01-06|l_discount=0.00|l_extendedprice=61376.59|l_linenumber=1|l_linestatus=F|l_orderkey=1379747|l_partkey=188891|l_quantity=31.00|l_receiptdate=1993-01-29|l_returnflag=R|l_shipdate=1993-01-03|l_shipinstruct=ERROR!                   |l_shipmode=TRUCK     |l_suppkey=6446|l_tax=0.06|
+    l_comment=slyly unusual depos|l_commitdate=1994-01-24|l_discount=0.10|l_extendedprice=21296.40|l_linenumber=6|l_linestatus=F|l_orderkey=1380707|l_partkey=168706|l_quantity=12.00|l_receiptdate=1994-02-07|l_returnflag=A|l_shipdate=1994-01-27|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=3739|l_tax=0.07|
+    l_comment=nts haggle |l_commitdate=1996-10-24|l_discount=0.02|l_extendedprice=38231.82|l_linenumber=4|l_linestatus=O|l_orderkey=1380770|l_partkey=26811|l_quantity=22.00|l_receiptdate=1996-11-27|l_returnflag=N|l_shipdate=1996-10-31|l_shipinstruct=ERROR!                   |l_shipmode=TRUCK     |l_suppkey=4318|l_tax=0.01|
+    l_comment=counts may are furiou|l_commitdate=1996-02-16|l_discount=0.00|l_extendedprice=65480.45|l_linenumber=5|l_linestatus=O|l_orderkey=1380870|l_partkey=93877|l_quantity=35.00|l_receiptdate=1996-01-16|l_returnflag=N|l_shipdate=1995-12-18|l_shipinstruct=ERROR!                   |l_shipmode=REG AIR   |l_suppkey=6387|l_tax=0.06|
+    l_comment=pending ideas hinde|l_commitdate=1993-01-26|l_discount=0.10|l_extendedprice=61466.52|l_linenumber=5|l_linestatus=F|l_orderkey=1381825|l_partkey=171546|l_quantity=38.00|l_receiptdate=1993-02-26|l_returnflag=R|l_shipdate=1993-02-16|l_shipinstruct=ERROR!                   |l_shipmode=REG AIR   |l_suppkey=6581|l_tax=0.01|
+    l_comment=. carefull|l_commitdate=1992-03-05|l_discount=0.07|l_extendedprice=52058.16|l_linenumber=1|l_linestatus=F|l_orderkey=1382209|l_partkey=155522|l_quantity=33.00|l_receiptdate=1992-02-07|l_returnflag=A|l_shipdate=1992-01-31|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=8038|l_tax=0.08|
+    l_comment=ven packages. pack|l_commitdate=1996-08-09|l_discount=0.06|l_extendedprice=101447.50|l_linenumber=3|l_linestatus=O|l_orderkey=1382403|l_partkey=177951|l_quantity=50.00|l_receiptdate=1996-07-10|l_returnflag=N|l_shipdate=1996-06-16|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=7952|l_tax=0.03|

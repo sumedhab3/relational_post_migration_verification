@@ -1,0 +1,26 @@
+Dataset: lineitem_vs_lineitem [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 52697 ms
+  Heap growth   : 3546284032 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 51832.9 ms
+  Heap growth   : 3412066304 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 67108864 B
+  Per-round breakdown:
+    Round 0: src→ver 67108864 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

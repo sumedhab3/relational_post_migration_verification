@@ -1,0 +1,32 @@
+Dataset: LI_vs_LI_C_trunc_size5 [RIBLT chunkSize=700000 maxSymbols=42000000]
+
+=== SOURCE COST ===
+  CPU time      : 60157.7 ms
+  Heap growth   : 4324880896 B
+  RSS growth    : 4049911808 B
+
+=== VERIFIER COST ===
+  CPU time      : 65494 ms
+  Heap growth   : 4776976576 B
+  RSS growth    : 4202708992 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 579848523 B
+  Per-round breakdown:
+    Round 0: src→ver 16800005 B, ver→src 1 B
+    Round 1: src→ver 16800005 B, ver→src 1 B
+    Round 2: src→ver 16800005 B, ver→src 1 B
+    Round 3: src→ver 16800005 B, ver→src 1 B
+    Round 4: src→ver 16800005 B, ver→src 1 B
+    Round 5: src→ver 16800005 B, ver→src 10798205 B
+    Round 6: src→ver 468250283 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

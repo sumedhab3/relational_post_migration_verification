@@ -1,0 +1,48 @@
+Dataset: LI_vs_LI_R_trunc_size2 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 577882 ms
+  Heap growth   : 51911042144 B
+  RSS growth    : 47847665664 B
+
+=== VERIFIER COST ===
+  CPU time      : 631439 ms
+  Heap growth   : 34037584000 B
+  RSS growth    : 62023766016 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 14581169448 B
+  Per-round breakdown:
+    Round 0: src→ver 536870920 B, ver→src 160464768 B
+    Round 1: src→ver 13883833760 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 11996
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (11996)
+    l_comment= Tiresias! carefully unusual depo|l_commitdate=1998-07-16|l_discount=0.05|l_extendedprice=29548.00|l_linenumber=3|l_linestatus=O|l_orderkey=19554307|l_partkey=949797|l_quantity=16.00|l_receiptdate=1998-08-11|l_returnflag=N|l_shipdate=1998-08-08|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=TRUCK     |l_suppkey=49798|l_tax=0.08|
+    l_comment= Tires|l_commitdate=1998-07-16|l_discount=0.05|l_extendedprice=29548.00|l_linenumber=3|l_linestatus=O|l_orderkey=19554307|l_partkey=949797|l_quantity=16.00|l_receiptdate=1998-08-11|l_returnflag=N|l_shipdate=1998-08-08|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=TRUCK     |l_suppkey=49798|l_tax=0.08|
+    l_comment= about the carefully regular|l_commitdate=1998-07-18|l_discount=0.06|l_extendedprice=69364.00|l_linenumber=3|l_linestatus=O|l_orderkey=14792449|l_partkey=584303|l_quantity=50.00|l_receiptdate=1998-08-20|l_returnflag=N|l_shipdate=1998-08-04|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=84304|l_tax=0.05|
+    l_comment= about the deposits. theodolites acco|l_commitdate=1994-03-30|l_discount=0.07|l_extendedprice=72740.01|l_linenumber=6|l_linestatus=F|l_orderkey=28635492|l_partkey=1232552|l_quantity=49.00|l_receiptdate=1994-02-09|l_returnflag=A|l_shipdate=1994-02-07|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=57565|l_tax=0.07|
+    l_comment= about the slyly regular excuses wake flu|l_commitdate=1993-03-03|l_discount=0.00|l_extendedprice=45264.84|l_linenumber=2|l_linestatus=F|l_orderkey=23097383|l_partkey=104187|l_quantity=38.00|l_receiptdate=1993-04-22|l_returnflag=R|l_shipdate=1993-04-14|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=54190|l_tax=0.08|
+    l_comment= about|l_commitdate=1993-03-03|l_discount=0.00|l_extendedprice=45264.84|l_linenumber=2|l_linestatus=F|l_orderkey=23097383|l_partkey=104187|l_quantity=38.00|l_receiptdate=1993-04-22|l_returnflag=R|l_shipdate=1993-04-14|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=54190|l_tax=0.08|
+    l_comment= about|l_commitdate=1994-03-30|l_discount=0.07|l_extendedprice=72740.01|l_linenumber=6|l_linestatus=F|l_orderkey=28635492|l_partkey=1232552|l_quantity=49.00|l_receiptdate=1994-02-09|l_returnflag=A|l_shipdate=1994-02-07|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=57565|l_tax=0.07|
+    l_comment= about|l_commitdate=1998-07-18|l_discount=0.06|l_extendedprice=69364.00|l_linenumber=3|l_linestatus=O|l_orderkey=14792449|l_partkey=584303|l_quantity=50.00|l_receiptdate=1998-08-20|l_returnflag=N|l_shipdate=1998-08-04|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=84304|l_tax=0.05|
+    l_comment= above the e|l_commitdate=1996-12-14|l_discount=0.10|l_extendedprice=58898.99|l_linenumber=3|l_linestatus=O|l_orderkey=57800231|l_partkey=1701252|l_quantity=47.00|l_receiptdate=1997-01-24|l_returnflag=N|l_shipdate=1996-12-26|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=26270|l_tax=0.06|
+    l_comment= above the furiously|l_commitdate=1996-10-20|l_discount=0.04|l_extendedprice=30729.00|l_linenumber=1|l_linestatus=O|l_orderkey=81190|l_partkey=178458|l_quantity=20.00|l_receiptdate=1996-09-24|l_returnflag=N|l_shipdate=1996-08-28|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=53462|l_tax=0.05|
+    l_comment= above the quickly ironic excuses: unusual|l_commitdate=1997-12-22|l_discount=0.08|l_extendedprice=73443.72|l_linenumber=4|l_linestatus=O|l_orderkey=46447398|l_partkey=1707741|l_quantity=42.00|l_receiptdate=1997-12-13|l_returnflag=N|l_shipdate=1997-12-05|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=7742|l_tax=0.06|
+    l_comment= above|l_commitdate=1996-10-20|l_discount=0.04|l_extendedprice=30729.00|l_linenumber=1|l_linestatus=O|l_orderkey=81190|l_partkey=178458|l_quantity=20.00|l_receiptdate=1996-09-24|l_returnflag=N|l_shipdate=1996-08-28|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=53462|l_tax=0.05|
+    l_comment= above|l_commitdate=1996-12-14|l_discount=0.10|l_extendedprice=58898.99|l_linenumber=3|l_linestatus=O|l_orderkey=57800231|l_partkey=1701252|l_quantity=47.00|l_receiptdate=1997-01-24|l_returnflag=N|l_shipdate=1996-12-26|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=26270|l_tax=0.06|
+    l_comment= above|l_commitdate=1997-12-22|l_discount=0.08|l_extendedprice=73443.72|l_linenumber=4|l_linestatus=O|l_orderkey=46447398|l_partkey=1707741|l_quantity=42.00|l_receiptdate=1997-12-13|l_returnflag=N|l_shipdate=1997-12-05|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=7742|l_tax=0.06|
+    l_comment= according to the blithely speci|l_commitdate=1997-11-25|l_discount=0.09|l_extendedprice=35005.32|l_linenumber=1|l_linestatus=O|l_orderkey=48367265|l_partkey=344206|l_quantity=28.00|l_receiptdate=1997-12-04|l_returnflag=N|l_shipdate=1997-11-22|l_shipinstruct=NONE                     |l_shipmode=RAIL      |l_suppkey=44207|l_tax=0.02|
+    l_comment= according to the daringly re|l_commitdate=1992-03-25|l_discount=0.00|l_extendedprice=5885.79|l_linenumber=2|l_linestatus=F|l_orderkey=37580485|l_partkey=125936|l_quantity=3.00|l_receiptdate=1992-02-27|l_returnflag=R|l_shipdate=1992-02-07|l_shipinstruct=NONE                     |l_shipmode=REG AIR   |l_suppkey=940|l_tax=0.07|
+    l_comment= according to the final packages.|l_commitdate=1992-11-25|l_discount=0.05|l_extendedprice=64592.10|l_linenumber=1|l_linestatus=F|l_orderkey=23115106|l_partkey=1882392|l_quantity=47.00|l_receiptdate=1992-12-03|l_returnflag=R|l_shipdate=1992-11-29|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=7411|l_tax=0.07|
+    l_comment= according to the regular accounts; |l_commitdate=1994-01-07|l_discount=0.04|l_extendedprice=34759.00|l_linenumber=1|l_linestatus=F|l_orderkey=48417221|l_partkey=885405|l_quantity=25.00|l_receiptdate=1994-01-09|l_returnflag=R|l_shipdate=1993-12-14|l_shipinstruct=NONE                     |l_shipmode=RAIL      |l_suppkey=35422|l_tax=0.01|
+    l_comment= according to the regular, silent ideas. b|l_commitdate=1997-04-08|l_discount=0.01|l_extendedprice=20138.70|l_linenumber=5|l_linestatus=O|l_orderkey=41557606|l_partkey=1188925|l_quantity=10.00|l_receiptdate=1997-04-29|l_returnflag=N|l_shipdate=1997-04-04|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=MAIL      |l_suppkey=38948|l_tax=0.06|
+    l_comment= according to the slyly final platelets mai|l_commitdate=1998-08-09|l_discount=0.08|l_extendedprice=65270.79|l_linenumber=1|l_linestatus=O|l_orderkey=31637383|l_partkey=1872701|l_quantity=39.00|l_receiptdate=1998-11-23|l_returnflag=N|l_shipdate=1998-10-26|l_shipinstruct=COLLECT COD              |l_shipmode=TRUCK     |l_suppkey=47756|l_tax=0.00|
+    l_comment= according to th|l_commitdate=1993-06-02|l_discount=0.08|l_extendedprice=48052.88|l_linenumber=4|l_linestatus=F|l_orderkey=45614944|l_partkey=1329384|l_quantity=34.00|l_receiptdate=1993-08-01|l_returnflag=R|l_shipdate=1993-07-07|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=FOB       |l_suppkey=54398|l_tax=0.05|

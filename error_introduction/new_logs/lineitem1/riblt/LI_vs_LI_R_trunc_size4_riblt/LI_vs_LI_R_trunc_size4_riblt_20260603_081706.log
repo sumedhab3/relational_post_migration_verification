@@ -1,0 +1,50 @@
+Dataset: LI_vs_LI_R_dup_size4 [RIBLT chunkSize=350000 maxSymbols=14000000]
+
+=== SOURCE COST ===
+  CPU time      : 110911 ms
+  Heap growth   : 4332716032 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 123964 ms
+  Heap growth   : 4515168256 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 4
+  Total bytes   : 524288000 B
+  Per-round breakdown:
+    Round 0: src→ver 131072000 B, ver→src 1 B
+    Round 1: src→ver 131072000 B, ver→src 1 B
+    Round 2: src→ver 130023424 B, ver→src 1 B
+    Round 3: src→ver 130023424 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 900764
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (900764)
+    l_comment=. regular accounts integrate slyly. qui|l_commitdate=1998-01-14|l_discount=0.04|l_extendedprice=1362.33|l_linenumber=1|l_linestatus=O|l_orderkey=489159|l_partkey=125337|l_quantity=1.00|l_receiptdate=1998-04-02|l_returnflag=N|l_shipdate=1998-03-10|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=7850|l_tax=0.06|
+    l_comment=ily final theodolites are furiously am|l_commitdate=1995-08-10|l_discount=0.03|l_extendedprice=36788.75|l_linenumber=3|l_linestatus=O|l_orderkey=1993574|l_partkey=13558|l_quantity=25.00|l_receiptdate=1995-10-25|l_returnflag=N|l_shipdate=1995-10-04|l_shipinstruct=COLLE                    |l_shipmode=REG AIR   |l_suppkey=1062|l_tax=0.00|
+    l_comment=e special pinto beans. fluf|l_commitdate=1992-03-24|l_discount=0.05|l_extendedprice=33387.83|l_linenumber=2|l_linestatus=F|l_orderkey=4847174|l_partkey=68995|l_quantity=17.00|l_receiptdate=1992-06-13|l_returnflag=R|l_shipdate=1992-05-25|l_shipinstruct=TAKE                     |l_shipmode=SHIP      |l_suppkey=4008|l_tax=0.06|
+    l_comment=ckages according to the deposits poach car|l_commitdate=1996-01-01|l_discount=0.03|l_extendedprice=72194.44|l_linenumber=3|l_linestatus=O|l_orderkey=2711558|l_partkey=15845|l_quantity=41.00|l_receiptdate=1995-12-22|l_returnflag=N|l_shipdate=1995-12-05|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=FOB       |l_suppkey=848|l_tax=0.06|
+    l_comment=e carefully above the regular asymptotes. c|l_commitdate=1992-10-04|l_discount=0.01|l_extendedprice=7206.66|l_linenumber=3|l_linestatus=F|l_orderkey=4791170|l_partkey=190111|l_quantity=6.00|l_receiptdate=1992-12-10|l_returnflag=A|l_shipdate=1992-11-29|l_shipinstruct=TAKE                     |l_shipmode=MAIL      |l_suppkey=7669|l_tax=0.07|
+    l_comment=blithely even foxes run a|l_commitdate=1994-03-26|l_discount=0.01|l_extendedprice=24224.00|l_linenumber=4|l_linestatus=F|l_orderkey=4507461|l_partkey=106205|l_quantity=20.00|l_receiptdate=1994-01-25|l_returnflag=A|l_shipdate=1994-01-20|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=TRUCK     |l_suppkey=3736|l_tax=0.03|
+    l_comment= multipliers. carefully stealthy th|l_commitdate=1994-04-04|l_discount=0.07|l_extendedprice=27507.60|l_linenumber=2|l_linestatus=F|l_orderkey=2991172|l_partkey=87846|l_quantity=15.00|l_receiptdate=1994-04-17|l_returnflag=A|l_shipdate=1994-03-23|l_shipinstruct=COLLECT COD              |l_shipmode=AIR       |l_suppkey=5371|l_tax=0.01|
+    l_comment=carefully pend|l_commitdate=1993-07-25|l_discount=0.04|l_extendedprice=36399.80|l_linenumber=1|l_linestatus=F|l_orderkey=2602211|l_partkey=76606|l_quantity=23.00|l_receiptdate=1993-07-02|l_returnflag=R|l_shipdate=1993-06-28|l_shipinstruct=TAKE                     |l_shipmode=FOB       |l_suppkey=9114|l_tax=0.08|
+    l_comment=lly according to |l_commitdate=1996-08-13|l_discount=0.02|l_extendedprice=27866.43|l_linenumber=7|l_linestatus=O|l_orderkey=5443332|l_partkey=36096|l_quantity=27.00|l_receiptdate=1996-07-31|l_returnflag=N|l_shipdate=1996-07-22|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=TRUCK     |l_suppkey=6097|l_tax=0.03|
+    l_comment= accounts after the platel|l_commitdate=1996-02-03|l_discount=0.07|l_extendedprice=58753.96|l_linenumber=5|l_linestatus=O|l_orderkey=287041|l_partkey=114263|l_quantity=46.00|l_receiptdate=1996-01-12|l_returnflag=N|l_shipdate=1995-12-25|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=1797|l_tax=0.02|
+    l_comment=iments. express dolphins |l_commitdate=1995-11-01|l_discount=0.03|l_extendedprice=30476.96|l_linenumber=3|l_linestatus=O|l_orderkey=2600165|l_partkey=186818|l_quantity=16.00|l_receiptdate=1995-11-01|l_returnflag=N|l_shipdate=1995-10-21|l_shipinstruct=COLLE                    |l_shipmode=REG AIR   |l_suppkey=6819|l_tax=0.03|
+    l_comment=c asymptotes above the courts x-ray |l_commitdate=1998-02-17|l_discount=0.01|l_extendedprice=29867.40|l_linenumber=7|l_linestatus=O|l_orderkey=5218144|l_partkey=3203|l_quantity=27.00|l_receiptdate=1998-03-06|l_returnflag=N|l_shipdate=1998-02-17|l_shipinstruct=COLLECT COD              |l_shipmode=FOB       |l_suppkey=3204|l_tax=0.08|
+    l_comment=gular accounts. finally unusual dependen|l_commitdate=1995-11-09|l_discount=0.09|l_extendedprice=89860.95|l_linenumber=4|l_linestatus=O|l_orderkey=5875424|l_partkey=178918|l_quantity=45.00|l_receiptdate=1996-01-16|l_returnflag=N|l_shipdate=1995-12-17|l_shipinstruct=COLLE                    |l_shipmode=REG AIR   |l_suppkey=8919|l_tax=0.01|
+    l_comment=s. slyly final platele|l_commitdate=1998-05-30|l_discount=0.10|l_extendedprice=42040.00|l_linenumber=2|l_linestatus=O|l_orderkey=1188646|l_partkey=173608|l_quantity=25.00|l_receiptdate=1998-08-02|l_returnflag=N|l_shipdate=1998-07-03|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=6126|l_tax=0.03|
+    l_comment=uickly regular foxes. carefully ironic dep|l_commitdate=1993-01-24|l_discount=0.06|l_extendedprice=8849.82|l_linenumber=1|l_linestatus=F|l_orderkey=175972|l_partkey=95269|l_quantity=7.00|l_receiptdate=1993-02-14|l_returnflag=A|l_shipdate=1993-01-24|l_shipinstruct=DELIV                    |l_shipmode=TRUCK     |l_suppkey=7779|l_tax=0.00|
+    l_comment=st blithely carefully bold sheaves. foxes a|l_commitdate=1997-09-08|l_discount=0.01|l_extendedprice=7457.90|l_linenumber=4|l_linestatus=O|l_orderkey=232869|l_partkey=3588|l_quantity=5.00|l_receiptdate=1997-11-17|l_returnflag=N|l_shipdate=1997-11-08|l_shipinstruct=COLLE                    |l_shipmode=AIR       |l_suppkey=6089|l_tax=0.05|
+    l_comment=ously against the silent, even |l_commitdate=1995-07-03|l_discount=0.05|l_extendedprice=9249.50|l_linenumber=4|l_linestatus=O|l_orderkey=1372294|l_partkey=40909|l_quantity=5.00|l_receiptdate=1995-07-29|l_returnflag=N|l_shipdate=1995-07-17|l_shipinstruct=TAKE                     |l_shipmode=AIR       |l_suppkey=910|l_tax=0.02|
+    l_comment=lyly carefully unusual p|l_commitdate=1994-11-24|l_discount=0.09|l_extendedprice=62408.48|l_linenumber=1|l_linestatus=F|l_orderkey=4059232|l_partkey=184367|l_quantity=43.00|l_receiptdate=1994-11-18|l_returnflag=A|l_shipdate=1994-11-04|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=REG AIR   |l_suppkey=4368|l_tax=0.05|
+    l_comment=s boost. finally regular platelets |l_commitdate=1994-12-06|l_discount=0.04|l_extendedprice=67743.74|l_linenumber=1|l_linestatus=F|l_orderkey=4197249|l_partkey=145737|l_quantity=38.00|l_receiptdate=1995-02-05|l_returnflag=A|l_shipdate=1995-01-23|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=AIR       |l_suppkey=8252|l_tax=0.01|
+    l_comment=ckages boost carefully|l_commitdate=1993-03-29|l_discount=0.07|l_extendedprice=43363.80|l_linenumber=5|l_linestatus=F|l_orderkey=4806597|l_partkey=84461|l_quantity=30.00|l_receiptdate=1993-04-21|l_returnflag=R|l_shipdate=1993-04-03|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=1986|l_tax=0.08|
+    l_comment=pending, s|l_commitdate=1994-12-28|l_discount=0.08|l_extendedprice=62151.66|l_linenumber=1|l_linestatus=F|l_orderkey=2212032|l_partkey=163572|l_quantity=38.00|l_receiptdate=1995-02-28|l_returnflag=R|l_shipdate=1995-02-01|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=RAIL      |l_suppkey=1121|l_tax=0.06|

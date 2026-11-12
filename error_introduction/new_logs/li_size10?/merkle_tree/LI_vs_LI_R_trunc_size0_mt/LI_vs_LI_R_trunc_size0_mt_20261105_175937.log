@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_R_trunc_size0 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 52911.1 ms
+  Heap growth   : 3564644240 B
+  RSS growth    : 3430092800 B
+
+=== VERIFIER COST ===
+  CPU time      : 52187.2 ms
+  Heap growth   : 3413145600 B
+  RSS growth    : 3349024768 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 80301453 B
+  Per-round breakdown:
+    Round 0: src→ver 67108872 B, ver→src 151980 B
+    Round 1: src→ver 13040601 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

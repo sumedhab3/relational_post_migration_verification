@@ -1,0 +1,65 @@
+Dataset: LI_vs_LI_R_trunc_size3 [MerkleBucketTree_RLH b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 578169 ms
+  Heap growth   : 66806011360 B
+  RSS growth    : 53067386880 B
+
+=== VERIFIER COST ===
+  CPU time      : 533708 ms
+  Heap growth   : 32919612384 B
+  RSS growth    : 32931627008 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 20539089162 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 261 B
+    Round 6: src→ver 773 B, ver→src 517 B
+    Round 7: src→ver 1541 B, ver→src 1029 B
+    Round 8: src→ver 3077 B, ver→src 2053 B
+    Round 9: src→ver 6149 B, ver→src 4101 B
+    Round 10: src→ver 12293 B, ver→src 8197 B
+    Round 11: src→ver 24581 B, ver→src 16389 B
+    Round 12: src→ver 49157 B, ver→src 32773 B
+    Round 13: src→ver 98309 B, ver→src 65541 B
+    Round 14: src→ver 196613 B, ver→src 131077 B
+    Round 15: src→ver 393221 B, ver→src 262149 B
+    Round 16: src→ver 786437 B, ver→src 524293 B
+    Round 17: src→ver 1572869 B, ver→src 524233 B
+    Round 18: src→ver 20534370470 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 1199720
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (1199720)
+    l_comment= about the courts; foxes sleep f|l_commitdate=1995-02-21|l_discount=0.06|l_extendedprice=8053.38|l_linenumber=5|l_linestatus=F|l_orderkey=58903296|l_partkey=773269|l_quantity=6.00|l_receiptdate=1995-03-07|l_returnflag=A|l_shipdate=1995-02-07|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=MAIL      |l_suppkey=23284|l_tax=0.08|
+    l_comment= haggle furiously|l_commitdate=1994-07-26|l_discount=0.07|l_extendedprice=55676.52|l_linenumber=5|l_linestatus=F|l_orderkey=30883202|l_partkey=833613|l_quantity=36.00|l_receiptdate=1994-07-31|l_returnflag=R|l_shipdate=1994-07-30|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=RAIL      |l_suppkey=33614|l_tax=0.08|
+    l_comment=ges. silent packages use |l_commitdate=1994-04-20|l_discount=0.04|l_extendedprice=40360.60|l_linenumber=2|l_linestatus=F|l_orderkey=47218881|l_partkey=283170|l_quantity=35.00|l_receiptdate=1994-05-05|l_returnflag=A|l_shipdate=1994-04-11|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=33175|l_tax=0.07|
+    l_comment=ording to |l_commitdate=1995-11-18|l_discount=0.06|l_extendedprice=15022.32|l_linenumber=2|l_linestatus=O|l_orderkey=36786564|l_partkey=1132845|l_quantity=8.00|l_receiptdate=1995-10-07|l_returnflag=N|l_shipdate=1995-10-02|l_shipinstruct=NONE                     |l_shipmode=SHIP      |l_suppkey=82868|l_tax=0.05|
+    l_comment=the ironic pinto beans sleep carefu|l_commitdate=1995-03-14|l_discount=0.01|l_extendedprice=37668.68|l_linenumber=2|l_linestatus=F|l_orderkey=9473728|l_partkey=1465380|l_quantity=28.00|l_receiptdate=1995-01-22|l_returnflag=R|l_shipdate=1995-01-16|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=REG AIR   |l_suppkey=15409|l_tax=0.03|
+    l_comment=uffily|l_commitdate=1997-12-13|l_discount=0.10|l_extendedprice=61173.00|l_linenumber=4|l_linestatus=O|l_orderkey=8846214|l_partkey=42805|l_quantity=35.00|l_receiptdate=1998-03-03|l_returnflag=N|l_shipdate=1998-02-14|l_shipinstruct=NONE                     |l_shipmode=REG AIR   |l_suppkey=92806|l_tax=0.04|
+    l_comment=. fluf|l_commitdate=1994-12-04|l_discount=0.04|l_extendedprice=59814.60|l_linenumber=1|l_linestatus=F|l_orderkey=5820931|l_partkey=1974919|l_quantity=30.00|l_receiptdate=1994-11-07|l_returnflag=R|l_shipdate=1994-10-09|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=99939|l_tax=0.00|
+    l_comment=bout the express theodolite|l_commitdate=1997-02-15|l_discount=0.07|l_extendedprice=53780.40|l_linenumber=1|l_linestatus=O|l_orderkey=20310053|l_partkey=779713|l_quantity=30.00|l_receiptdate=1997-05-29|l_returnflag=N|l_shipdate=1997-05-01|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=REG AIR   |l_suppkey=54735|l_tax=0.00|
+    l_comment=ding instructions.|l_commitdate=1997-03-30|l_discount=0.02|l_extendedprice=15304.96|l_linenumber=1|l_linestatus=O|l_orderkey=42088768|l_partkey=1833458|l_quantity=11.00|l_receiptdate=1997-03-03|l_returnflag=N|l_shipdate=1997-02-03|l_shipinstruct=COLLECT COD              |l_shipmode=REG AIR   |l_suppkey=33459|l_tax=0.08|
+    l_comment=eans: |l_commitdate=1993-04-24|l_discount=0.07|l_extendedprice=55938.48|l_linenumber=5|l_linestatus=F|l_orderkey=46766534|l_partkey=780354|l_quantity=39.00|l_receiptdate=1993-03-17|l_returnflag=A|l_shipdate=1993-03-07|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=80355|l_tax=0.03|
+    l_comment= even asym|l_commitdate=1997-10-26|l_discount=0.10|l_extendedprice=24455.52|l_linenumber=5|l_linestatus=O|l_orderkey=2234021|l_partkey=1275044|l_quantity=24.00|l_receiptdate=1997-11-15|l_returnflag=N|l_shipdate=1997-11-13|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=MAIL      |l_suppkey=57|l_tax=0.02|
+    l_comment= reque|l_commitdate=1995-12-09|l_discount=0.01|l_extendedprice=38919.60|l_linenumber=4|l_linestatus=O|l_orderkey=3117541|l_partkey=69652|l_quantity=24.00|l_receiptdate=1995-12-06|l_returnflag=N|l_shipdate=1995-12-02|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=19653|l_tax=0.04|
+    l_comment= theod|l_commitdate=1992-03-02|l_discount=0.06|l_extendedprice=80186.88|l_linenumber=5|l_linestatus=F|l_orderkey=14011909|l_partkey=778592|l_quantity=48.00|l_receiptdate=1992-02-20|l_returnflag=A|l_shipdate=1992-02-19|l_shipinstruct=NONE                     |l_shipmode=FOB       |l_suppkey=3600|l_tax=0.08|
+    l_comment=equest|l_commitdate=1993-07-30|l_discount=0.08|l_extendedprice=44529.28|l_linenumber=2|l_linestatus=F|l_orderkey=10355493|l_partkey=1429157|l_quantity=41.00|l_receiptdate=1993-10-15|l_returnflag=A|l_shipdate=1993-10-04|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=REG AIR   |l_suppkey=54172|l_tax=0.02|
+    l_comment=f the |l_commitdate=1993-11-23|l_discount=0.09|l_extendedprice=19448.70|l_linenumber=1|l_linestatus=F|l_orderkey=59790375|l_partkey=739905|l_quantity=10.00|l_receiptdate=1993-11-10|l_returnflag=A|l_shipdate=1993-11-04|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=REG AIR   |l_suppkey=89920|l_tax=0.05|
+    l_comment=gainst the quickly even exc|l_commitdate=1994-12-24|l_discount=0.01|l_extendedprice=29945.43|l_linenumber=2|l_linestatus=F|l_orderkey=52559906|l_partkey=1065144|l_quantity=27.00|l_receiptdate=1994-11-25|l_returnflag=A|l_shipdate=1994-11-22|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=65145|l_tax=0.02|
+    l_comment=lar frays slee|l_commitdate=1992-11-22|l_discount=0.08|l_extendedprice=26979.23|l_linenumber=7|l_linestatus=F|l_orderkey=4904994|l_partkey=1782091|l_quantity=23.00|l_receiptdate=1992-11-24|l_returnflag=R|l_shipdate=1992-10-29|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=REG AIR   |l_suppkey=32126|l_tax=0.06|
+    l_comment=ly iro|l_commitdate=1996-02-13|l_discount=0.09|l_extendedprice=28635.20|l_linenumber=7|l_linestatus=O|l_orderkey=41569670|l_partkey=947742|l_quantity=16.00|l_receiptdate=1996-04-09|l_returnflag=N|l_shipdate=1996-03-30|l_shipinstruct=COLLECT COD              |l_shipmode=MAIL      |l_suppkey=97761|l_tax=0.00|
+    l_comment=ously bold depende|l_commitdate=1994-01-02|l_discount=0.01|l_extendedprice=26626.18|l_linenumber=1|l_linestatus=F|l_orderkey=4805575|l_partkey=1456945|l_quantity=14.00|l_receiptdate=1993-11-29|l_returnflag=A|l_shipdate=1993-11-08|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=6974|l_tax=0.02|
+    l_comment=ptotes caj|l_commitdate=1998-05-19|l_discount=0.01|l_extendedprice=56025.48|l_linenumber=3|l_linestatus=O|l_orderkey=21011527|l_partkey=374926|l_quantity=28.00|l_receiptdate=1998-05-29|l_returnflag=N|l_shipdate=1998-05-07|l_shipinstruct=COLLECT COD              |l_shipmode=SHIP      |l_suppkey=24933|l_tax=0.06|
+    l_comment=y ironic packages cajole care|l_commitdate=1997-05-26|l_discount=0.09|l_extendedprice=77213.30|l_linenumber=1|l_linestatus=O|l_orderkey=19578080|l_partkey=986592|l_quantity=46.00|l_receiptdate=1997-07-25|l_returnflag=N|l_shipdate=1997-07-01|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=AIR       |l_suppkey=36611|l_tax=0.05|

@@ -1,0 +1,26 @@
+Dataset: lineitem_vs_lineitem
+
+=== SOURCE COST ===
+  CPU time      : 51702.3 ms
+  Heap growth   : 7698644992 B
+  RSS growth    : 4119855104 B
+
+=== VERIFIER COST ===
+  CPU time      : 57490.4 ms
+  Heap growth   : 3490709504 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 2059403264 B
+  Per-round breakdown:
+    Round 0: src→ver 2059403264 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

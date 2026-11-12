@@ -62,11 +62,11 @@ table_folders = 'log_tables'
 # network bandwidth (bits per second) used to turn comm cost into transfer time
 # for the total time figure: source_time + target_time + comm_cost_bits / B + rounds * round_cost
 bandwidth_bps = 1e9
-round_cost = 64 # time cost per round (ms)
+round_cost = 12 # time cost per round (ms)
 
 s_dollar_cost = 0.252 # dollars per hour
 t_dollar_cost = 0.252 # dollars per hour
-c_dollar_cost = 0.02 # dollar per gigabit
+c_dollar_cost = 0.01 # dollar per gigabit
 
 
 # datasets to graph; empty list for all
@@ -186,7 +186,7 @@ for dataset in datasets:
                 round_time = rounds_df[algo] * round_cost / 1000 # ms to s
                 total_df[algo] = dfs['source_time'][algo] + dfs['target_time'][algo] + comm_bits / bandwidth_bps + round_time
 
-            # print(total_df)
+            print(total_df)
 
             # dollar cost: source/target time are in s (rates are per hour),
             # comm_cost is in MB (rate is per gigabit)
@@ -197,7 +197,7 @@ for dataset in datasets:
                                    + dfs['target_time'][algo] / 3600 * t_dollar_cost
                                    + comm_gbits * c_dollar_cost) * 1e3
 
-            print(dollar_df)
+            # print(dollar_df)
 
             total_fig, total_ax = plt.subplots(figsize=(5, 4))
             plot_metric(total_ax, total_df, 'total_time', show_variance=False)
