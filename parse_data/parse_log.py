@@ -20,7 +20,7 @@ COMM_COST = 7
 
 #---------------------------------------------------------------------
 
-dir_path = "./raw_data/lineitem1"
+dir_path = "./lineitem1"
 dataset_name = 'lineitem1'
 
 error_types = ['trunc', ]

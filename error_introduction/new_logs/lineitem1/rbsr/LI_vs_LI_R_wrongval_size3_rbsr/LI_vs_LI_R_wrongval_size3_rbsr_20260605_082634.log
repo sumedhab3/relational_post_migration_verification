@@ -1,0 +1,52 @@
+Dataset: LI_vs_LI_R_wrongval_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 56260.1 ms
+  Heap growth   : 3685509936 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 55942 ms
+  Heap growth   : 4029295456 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 722828047 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 10509 B
+    Round 1: src→ver 10512 B, ver→src 189362 B
+    Round 2: src→ver 179430 B, ver→src 3051280 B
+    Round 3: src→ver 2881070 B, ver→src 48847604 B
+    Round 4: src→ver 27879032 B, ver→src 472547944 B
+    Round 5: src→ver 167231267 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 120026
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (120026)
+    l_comment= Tiresias after the never regular depo|l_commitdate=1993-05-08|l_discount=0.03|l_extendedprice=5225.16|l_linenumber=1|l_linestatus=F|l_orderkey=2637285|l_partkey=115291|l_quantity=4.00|l_receiptdate=1993-07-28|l_returnflag=R|l_shipdate=1993-07-20|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=314|l_tax=0.01|
+    l_comment= Tiresias after the never regular depo|l_commitdate=1993-05-08|l_discount=0.03|l_extendedprice=5225.16|l_linenumber=1|l_linestatus=F|l_orderkey=2637285|l_partkey=115291|l_quantity=4.00|l_receiptdate=1993-07-28|l_returnflag=R|l_shipdate=1993-07-20|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=314|l_tax=0.01|
+    l_comment= Tiresias nag. carefully regular requests|l_commitdate=1994-01-15|l_discount=0.05|l_extendedprice=37164.96|l_linenumber=3|l_linestatus=F|l_orderkey=5561317|l_partkey=107320|l_quantity=28.00|l_receiptdate=1994-01-03|l_returnflag=R|l_shipdate=1993-12-31|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=2341|l_tax=0.00|
+    l_comment= Tiresias nag. carefully regular requests|l_commitdate=1994-01-15|l_discount=0.05|l_extendedprice=37164.96|l_linenumber=3|l_linestatus=F|l_orderkey=5561317|l_partkey=107320|l_quantity=28.00|l_receiptdate=1994-01-03|l_returnflag=R|l_shipdate=1993-12-31|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=2341|l_tax=0.00|
+    l_comment= Tiresias. furiousl|l_commitdate=1993-09-24|l_discount=0.07|l_extendedprice=43174.95|l_linenumber=5|l_linestatus=F|l_orderkey=5053030|l_partkey=197958|l_quantity=21.00|l_receiptdate=1993-09-20|l_returnflag=A|l_shipdate=1993-09-11|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=7959|l_tax=0.02|
+    l_comment= Tiresias. furiousl|l_commitdate=1993-09-24|l_discount=0.07|l_extendedprice=43174.95|l_linenumber=5|l_linestatus=F|l_orderkey=5053030|l_partkey=197958|l_quantity=21.00|l_receiptdate=1993-09-20|l_returnflag=A|l_shipdate=1993-09-11|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=7959|l_tax=0.02|
+    l_comment= about the accounts. bl|l_commitdate=1993-09-05|l_discount=0.02|l_extendedprice=27724.16|l_linenumber=2|l_linestatus=F|l_orderkey=1653892|l_partkey=71761|l_quantity=16.00|l_receiptdate=1993-10-08|l_returnflag=A|l_shipdate=1993-09-26|l_shipinstruct=ERROR!                   |l_shipmode=FOB       |l_suppkey=1762|l_tax=0.01|
+    l_comment= about the accounts. bl|l_commitdate=1993-09-05|l_discount=0.02|l_extendedprice=27724.16|l_linenumber=2|l_linestatus=F|l_orderkey=1653892|l_partkey=71761|l_quantity=16.00|l_receiptdate=1993-10-08|l_returnflag=A|l_shipdate=1993-09-26|l_shipinstruct=NONE                     |l_shipmode=FOB       |l_suppkey=1762|l_tax=0.01|
+    l_comment= about the accou|l_commitdate=1993-06-20|l_discount=0.01|l_extendedprice=13477.42|l_linenumber=7|l_linestatus=F|l_orderkey=4952740|l_partkey=100225|l_quantity=11.00|l_receiptdate=1993-06-22|l_returnflag=R|l_shipdate=1993-06-04|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=226|l_tax=0.04|
+    l_comment= about the accou|l_commitdate=1993-06-20|l_discount=0.01|l_extendedprice=13477.42|l_linenumber=7|l_linestatus=F|l_orderkey=4952740|l_partkey=100225|l_quantity=11.00|l_receiptdate=1993-06-22|l_returnflag=R|l_shipdate=1993-06-04|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=226|l_tax=0.04|
+    l_comment= about the blithely eve|l_commitdate=1995-02-16|l_discount=0.04|l_extendedprice=39015.84|l_linenumber=3|l_linestatus=F|l_orderkey=271110|l_partkey=62663|l_quantity=24.00|l_receiptdate=1995-01-04|l_returnflag=A|l_shipdate=1994-12-11|l_shipinstruct=ERROR!                   |l_shipmode=REG AIR   |l_suppkey=182|l_tax=0.00|
+    l_comment= about the blithely eve|l_commitdate=1995-02-16|l_discount=0.04|l_extendedprice=39015.84|l_linenumber=3|l_linestatus=F|l_orderkey=271110|l_partkey=62663|l_quantity=24.00|l_receiptdate=1995-01-04|l_returnflag=A|l_shipdate=1994-12-11|l_shipinstruct=NONE                     |l_shipmode=REG AIR   |l_suppkey=182|l_tax=0.00|
+    l_comment= about the blithely final accounts hang f|l_commitdate=1997-07-02|l_discount=0.09|l_extendedprice=51835.96|l_linenumber=1|l_linestatus=O|l_orderkey=1992034|l_partkey=182096|l_quantity=44.00|l_receiptdate=1997-08-06|l_returnflag=N|l_shipdate=1997-07-26|l_shipinstruct=ERROR!                   |l_shipmode=MAIL      |l_suppkey=9651|l_tax=0.06|
+    l_comment= about the blithely final accounts hang f|l_commitdate=1997-07-02|l_discount=0.09|l_extendedprice=51835.96|l_linenumber=1|l_linestatus=O|l_orderkey=1992034|l_partkey=182096|l_quantity=44.00|l_receiptdate=1997-08-06|l_returnflag=N|l_shipdate=1997-07-26|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=9651|l_tax=0.06|
+    l_comment= about the blithely ironic|l_commitdate=1997-08-23|l_discount=0.10|l_extendedprice=67197.13|l_linenumber=5|l_linestatus=O|l_orderkey=1936450|l_partkey=92379|l_quantity=49.00|l_receiptdate=1997-09-02|l_returnflag=N|l_shipdate=1997-08-05|l_shipinstruct=COLLECT COD              |l_shipmode=REG AIR   |l_suppkey=4889|l_tax=0.04|
+    l_comment= about the blithely ironic|l_commitdate=1997-08-23|l_discount=0.10|l_extendedprice=67197.13|l_linenumber=5|l_linestatus=O|l_orderkey=1936450|l_partkey=92379|l_quantity=49.00|l_receiptdate=1997-09-02|l_returnflag=N|l_shipdate=1997-08-05|l_shipinstruct=ERROR!                   |l_shipmode=REG AIR   |l_suppkey=4889|l_tax=0.04|
+    l_comment= about the blithely pending pinto beans ar|l_commitdate=1993-12-30|l_discount=0.04|l_extendedprice=10629.08|l_linenumber=2|l_linestatus=F|l_orderkey=4254052|l_partkey=177441|l_quantity=7.00|l_receiptdate=1993-12-24|l_returnflag=R|l_shipdate=1993-12-14|l_shipinstruct=ERROR!                   |l_shipmode=AIR       |l_suppkey=7442|l_tax=0.06|
+    l_comment= about the blithely pending pinto beans ar|l_commitdate=1993-12-30|l_discount=0.04|l_extendedprice=10629.08|l_linenumber=2|l_linestatus=F|l_orderkey=4254052|l_partkey=177441|l_quantity=7.00|l_receiptdate=1993-12-24|l_returnflag=R|l_shipdate=1993-12-14|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=AIR       |l_suppkey=7442|l_tax=0.06|
+    l_comment= about the blithely regul|l_commitdate=1996-03-04|l_discount=0.03|l_extendedprice=59677.12|l_linenumber=1|l_linestatus=O|l_orderkey=2092258|l_partkey=50914|l_quantity=32.00|l_receiptdate=1996-05-23|l_returnflag=N|l_shipdate=1996-05-21|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=RAIL      |l_suppkey=3420|l_tax=0.08|
+    l_comment= about the blithely regul|l_commitdate=1996-03-04|l_discount=0.03|l_extendedprice=59677.12|l_linenumber=1|l_linestatus=O|l_orderkey=2092258|l_partkey=50914|l_quantity=32.00|l_receiptdate=1996-05-23|l_returnflag=N|l_shipdate=1996-05-21|l_shipinstruct=ERROR!                   |l_shipmode=RAIL      |l_suppkey=3420|l_tax=0.08|
+    l_comment= about the bli|l_commitdate=1996-12-13|l_discount=0.09|l_extendedprice=23045.44|l_linenumber=4|l_linestatus=O|l_orderkey=254980|l_partkey=191349|l_quantity=16.00|l_receiptdate=1996-12-05|l_returnflag=N|l_shipdate=1996-11-13|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=FOB       |l_suppkey=1350|l_tax=0.01|

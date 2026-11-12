@@ -1,0 +1,26 @@
+Dataset: lineitem_vs_lineitem [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 65107.8 ms
+  Heap growth   : 155648 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 65101.7 ms
+  Heap growth   : 77824 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 77824 B
+  Per-round breakdown:
+    Round 0: src→ver 77824 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 0
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  No differing rows reported.

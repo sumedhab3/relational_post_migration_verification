@@ -1,0 +1,47 @@
+Dataset: LI_vs_LI_C_dup_size0
+
+=== SOURCE COST ===
+  CPU time      : 49556.3 ms
+  Heap growth   : 7698644992 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 57345.7 ms
+  Heap growth   : 3490709504 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 2059403264 B
+  Per-round breakdown:
+    Round 0: src→ver 2059403264 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 886
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (886)
+    l_comment=theodolite|l_commitdate=1992-11-25|l_discount=0.00|l_extendedprice=53710.37|l_linenumber=3|l_linestatus=F|l_orderkey=612|l_partkey=66130|l_quantity=49.00|l_receiptdate=1993-01-17|l_returnflag=A|l_shipdate=1993-01-08|l_shipinstruct=TAKE                     |l_shipmode=REG AIR   |l_suppkey=1143|l_tax=0.08|
+    l_comment=regular instructions affix bl|l_commitdate=1992-12-11|l_discount=0.07|l_extendedprice=54848.08|l_linenumber=2|l_linestatus=F|l_orderkey=612|l_partkey=194864|l_quantity=28.00|l_receiptdate=1993-01-30|l_returnflag=R|l_shipdate=1993-01-02|l_shipinstruct=DELIV                    |l_shipmode=TRUCK     |l_suppkey=7384|l_tax=0.06|
+    l_comment=structions. q|l_commitdate=1992-11-20|l_discount=0.07|l_extendedprice=10219.75|l_linenumber=1|l_linestatus=F|l_orderkey=612|l_partkey=184959|l_quantity=5.00|l_receiptdate=1992-12-03|l_returnflag=R|l_shipdate=1992-11-08|l_shipinstruct=TAKE                     |l_shipmode=RAIL      |l_suppkey=9996|l_tax=0.00|
+    l_comment=the evenly bold requests. furious|l_commitdate=1993-03-10|l_discount=0.09|l_extendedprice=61017.06|l_linenumber=3|l_linestatus=F|l_orderkey=611|l_partkey=119545|l_quantity=39.00|l_receiptdate=1993-03-17|l_returnflag=A|l_shipdate=1993-03-10|l_shipinstruct=TAKE                     |l_shipmode=TRUCK     |l_suppkey=2057|l_tax=0.02|
+    l_comment=nto beans |l_commitdate=1993-04-09|l_discount=0.05|l_extendedprice=69102.15|l_linenumber=1|l_linestatus=F|l_orderkey=611|l_partkey=16855|l_quantity=39.00|l_receiptdate=1993-05-22|l_returnflag=R|l_shipdate=1993-05-06|l_shipinstruct=TAKE                     |l_shipmode=SHIP      |l_suppkey=4359|l_tax=0.06|
+    l_comment=cross the furiously even theodolites sl|l_commitdate=1995-09-09|l_discount=0.09|l_extendedprice=42499.86|l_linenumber=3|l_linestatus=O|l_orderkey=610|l_partkey=117617|l_quantity=26.00|l_receiptdate=1995-12-04|l_returnflag=N|l_shipdate=1995-11-22|l_shipinstruct=TAKE                     |l_shipmode=AIR       |l_suppkey=7618|l_tax=0.04|
+    l_comment=ular instruc|l_commitdate=1995-10-26|l_discount=0.10|l_extendedprice=88336.71|l_linenumber=1|l_linestatus=O|l_orderkey=610|l_partkey=110792|l_quantity=49.00|l_receiptdate=1995-09-12|l_returnflag=N|l_shipdate=1995-08-29|l_shipinstruct=TAKE                     |l_shipmode=SHIP      |l_suppkey=5815|l_tax=0.07|
+    l_comment=de of the special warthogs. excu|l_commitdate=1994-08-23|l_discount=0.01|l_extendedprice=31469.13|l_linenumber=1|l_linestatus=F|l_orderkey=609|l_partkey=65533|l_quantity=21.00|l_receiptdate=1994-08-27|l_returnflag=R|l_shipdate=1994-08-24|l_shipinstruct=DELIV                    |l_shipmode=FOB       |l_suppkey=8040|l_tax=0.05|
+    l_comment=express req|l_commitdate=1997-04-24|l_discount=0.01|l_extendedprice=49654.62|l_linenumber=3|l_linestatus=O|l_orderkey=583|l_partkey=129431|l_quantity=34.00|l_receiptdate=1997-06-03|l_returnflag=N|l_shipdate=1997-05-11|l_shipinstruct=DELIV                    |l_shipmode=MAIL      |l_suppkey=1944|l_tax=0.02|
+    l_comment=nts are fluffily. furiously even re|l_commitdate=1997-05-12|l_discount=0.10|l_extendedprice=77297.14|l_linenumber=2|l_linestatus=O|l_orderkey=583|l_partkey=119625|l_quantity=47.00|l_receiptdate=1997-08-11|l_returnflag=N|l_shipdate=1997-07-14|l_shipinstruct=DELIV                    |l_shipmode=AIR       |l_suppkey=2137|l_tax=0.06|
+    l_comment=lar requests. quickly |l_commitdate=1997-11-27|l_discount=0.06|l_extendedprice=65439.00|l_linenumber=4|l_linestatus=O|l_orderkey=582|l_partkey=167750|l_quantity=36.00|l_receiptdate=1997-12-26|l_returnflag=N|l_shipdate=1997-12-09|l_shipinstruct=TAKE                     |l_shipmode=SHIP      |l_suppkey=7751|l_tax=0.01|
+    l_comment=iously beside the silent de|l_commitdate=1997-12-21|l_discount=0.07|l_extendedprice=56670.60|l_linenumber=3|l_linestatus=O|l_orderkey=582|l_partkey=140309|l_quantity=42.00|l_receiptdate=1997-12-03|l_returnflag=N|l_shipdate=1997-11-15|l_shipinstruct=COLLE                    |l_shipmode=SHIP      |l_suppkey=5338|l_tax=0.00|
+    l_comment=nts according to the furiously regular pin|l_commitdate=1998-01-12|l_discount=0.05|l_extendedprice=59400.74|l_linenumber=2|l_linestatus=O|l_orderkey=582|l_partkey=50262|l_quantity=49.00|l_receiptdate=1997-12-31|l_returnflag=N|l_shipdate=1997-12-17|l_shipinstruct=COLLE                    |l_shipmode=REG AIR   |l_suppkey=263|l_tax=0.03|
+    l_comment=ithely unusual t|l_commitdate=1997-11-29|l_discount=0.07|l_extendedprice=9557.80|l_linenumber=1|l_linestatus=O|l_orderkey=582|l_partkey=56409|l_quantity=7.00|l_receiptdate=1997-12-10|l_returnflag=N|l_shipdate=1997-11-16|l_shipinstruct=TAKE                     |l_shipmode=FOB       |l_suppkey=3925|l_tax=0.00|
+    l_comment= regular ideas grow furio|l_commitdate=1997-05-21|l_discount=0.10|l_extendedprice=56997.60|l_linenumber=4|l_linestatus=O|l_orderkey=581|l_partkey=74925|l_quantity=30.00|l_receiptdate=1997-06-22|l_returnflag=N|l_shipdate=1997-06-19|l_shipinstruct=TAKE                     |l_shipmode=TRUCK     |l_suppkey=9940|l_tax=0.08|
+    l_comment=nts. quickly|l_commitdate=1997-04-06|l_discount=0.09|l_extendedprice=55242.58|l_linenumber=1|l_linestatus=O|l_orderkey=581|l_partkey=63384|l_quantity=41.00|l_receiptdate=1997-06-10|l_returnflag=N|l_shipdate=1997-05-26|l_shipinstruct=TAKE                     |l_shipmode=MAIL      |l_suppkey=8397|l_tax=0.07|
+    l_comment=ickly final requests-- bold accou|l_commitdate=1998-05-03|l_discount=0.03|l_extendedprice=6042.24|l_linenumber=3|l_linestatus=O|l_orderkey=579|l_partkey=59048|l_quantity=6.00|l_receiptdate=1998-05-08|l_returnflag=N|l_shipdate=1998-04-24|l_shipinstruct=TAKE                     |l_shipmode=TRUCK     |l_suppkey=4059|l_tax=0.00|
+    l_comment=e ironic, express deposits are furiously|l_commitdate=1998-04-28|l_discount=0.00|l_extendedprice=15017.49|l_linenumber=1|l_linestatus=O|l_orderkey=579|l_partkey=150618|l_quantity=9.00|l_receiptdate=1998-07-19|l_returnflag=N|l_shipdate=1998-06-20|l_shipinstruct=DELIV                    |l_shipmode=RAIL      |l_suppkey=5649|l_tax=0.05|
+    l_comment=nstructions. ironic deposits|l_commitdate=1997-03-03|l_discount=0.05|l_extendedprice=25576.46|l_linenumber=2|l_linestatus=O|l_orderkey=578|l_partkey=187025|l_quantity=23.00|l_receiptdate=1997-03-20|l_returnflag=N|l_shipdate=1997-03-06|l_shipinstruct=TAKE                     |l_shipmode=FOB       |l_suppkey=2062|l_tax=0.08|
+    l_comment=ve slyly of the frets. careful|l_commitdate=1995-02-20|l_discount=0.06|l_extendedprice=45297.00|l_linenumber=1|l_linestatus=F|l_orderkey=577|l_partkey=25886|l_quantity=25.00|l_receiptdate=1995-05-09|l_returnflag=A|l_shipdate=1995-04-09|l_shipinstruct=TAKE                     |l_shipmode=AIR       |l_suppkey=891|l_tax=0.01|
+    l_comment=ts. ironic multipliers |l_commitdate=1997-06-16|l_discount=0.08|l_extendedprice=9009.36|l_linenumber=3|l_linestatus=O|l_orderkey=576|l_partkey=36565|l_quantity=6.00|l_receiptdate=1997-09-25|l_returnflag=N|l_shipdate=1997-08-28|l_shipinstruct=DELIV                    |l_shipmode=FOB       |l_suppkey=9069|l_tax=0.07|

@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 468614 ms
+  Heap growth   : 32496996720 B
+  RSS growth    : 32267915264 B
+
+=== VERIFIER COST ===
+  CPU time      : 463333 ms
+  Heap growth   : 32496116752 B
+  RSS growth    : 32266715136 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 147565798 B
+  Per-round breakdown:
+    Round 0: src→ver 73782897 B, ver→src 73782897 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

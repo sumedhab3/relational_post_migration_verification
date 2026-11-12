@@ -1,0 +1,48 @@
+Dataset: LI_vs_LI_R_duprows_size2 [MerkleBucketTree b=32768]
+
+=== SOURCE COST ===
+  CPU time      : 51873.1 ms
+  Heap growth   : 5427429376 B
+  RSS growth    : 1714421760 B
+
+=== VERIFIER COST ===
+  CPU time      : 48315 ms
+  Heap growth   : 3332374528 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 1715470336 B
+  Per-round breakdown:
+    Round 0: src→ver 524288 B, ver→src 109568 B
+    Round 1: src→ver 1714421760 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 60016
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (60016)
+    l_comment=t the bold packages. ideas print bli|l_commitdate=1997-08-29|l_discount=0.04|l_extendedprice=57842.73|l_linenumber=3|l_linestatus=O|l_orderkey=4685826|l_partkey=39813|l_quantity=33.00|l_receiptdate=1997-08-30|l_returnflag=N|l_shipdate=1997-08-08|l_shipinstruct=NONE                     |l_shipmode=FOB       |l_suppkey=9814|l_tax=0.07|
+    l_comment=ual ideas-- blithely |l_commitdate=1997-12-20|l_discount=0.10|l_extendedprice=22822.50|l_linenumber=1|l_linestatus=O|l_orderkey=4854407|l_partkey=119502|l_quantity=15.00|l_receiptdate=1998-03-09|l_returnflag=N|l_shipdate=1998-02-26|l_shipinstruct=NONE                     |l_shipmode=TRUCK     |l_suppkey=4525|l_tax=0.03|
+    l_comment=al theodolites. slyly expres|l_commitdate=1994-01-21|l_discount=0.09|l_extendedprice=29151.50|l_linenumber=2|l_linestatus=F|l_orderkey=5092833|l_partkey=197069|l_quantity=25.00|l_receiptdate=1994-01-17|l_returnflag=A|l_shipdate=1993-12-21|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=MAIL      |l_suppkey=2108|l_tax=0.04|
+    l_comment=never ironic accounts.|l_commitdate=1992-05-18|l_discount=0.00|l_extendedprice=86798.19|l_linenumber=3|l_linestatus=F|l_orderkey=1405282|l_partkey=173773|l_quantity=47.00|l_receiptdate=1992-05-28|l_returnflag=R|l_shipdate=1992-04-29|l_shipinstruct=NONE                     |l_shipmode=SHIP      |l_suppkey=6291|l_tax=0.00|
+    l_comment=s. special, express|l_commitdate=1996-09-22|l_discount=0.04|l_extendedprice=3937.84|l_linenumber=1|l_linestatus=O|l_orderkey=786305|l_partkey=147921|l_quantity=2.00|l_receiptdate=1996-10-10|l_returnflag=N|l_shipdate=1996-10-02|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=436|l_tax=0.00|
+    l_comment=sts. blithely final de|l_commitdate=1997-10-04|l_discount=0.07|l_extendedprice=76848.63|l_linenumber=5|l_linestatus=O|l_orderkey=4004293|l_partkey=179997|l_quantity=37.00|l_receiptdate=1997-09-07|l_returnflag=N|l_shipdate=1997-09-01|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=FOB       |l_suppkey=9998|l_tax=0.06|
+    l_comment=ular, ironic requests. f|l_commitdate=1997-04-08|l_discount=0.07|l_extendedprice=34093.80|l_linenumber=4|l_linestatus=O|l_orderkey=2837699|l_partkey=104307|l_quantity=26.00|l_receiptdate=1997-04-14|l_returnflag=N|l_shipdate=1997-04-10|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=6818|l_tax=0.01|
+    l_comment=ual accounts kindle carefu|l_commitdate=1993-07-16|l_discount=0.03|l_extendedprice=67499.94|l_linenumber=1|l_linestatus=F|l_orderkey=5915010|l_partkey=174393|l_quantity=46.00|l_receiptdate=1993-08-14|l_returnflag=A|l_shipdate=1993-08-04|l_shipinstruct=COLLECT COD              |l_shipmode=MAIL      |l_suppkey=4394|l_tax=0.08|
+    l_comment= to nag carefully. ideas wake slyly final p|l_commitdate=1993-09-22|l_discount=0.01|l_extendedprice=63916.00|l_linenumber=5|l_linestatus=F|l_orderkey=1959362|l_partkey=56322|l_quantity=50.00|l_receiptdate=1993-11-22|l_returnflag=A|l_shipdate=1993-10-23|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=RAIL      |l_suppkey=6323|l_tax=0.03|
+    l_comment=bold packages breach dogged|l_commitdate=1996-02-02|l_discount=0.04|l_extendedprice=37763.80|l_linenumber=5|l_linestatus=O|l_orderkey=5510339|l_partkey=195207|l_quantity=29.00|l_receiptdate=1996-05-01|l_returnflag=N|l_shipdate=1996-04-12|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=FOB       |l_suppkey=7727|l_tax=0.00|
+    l_comment= slyly expr|l_commitdate=1993-02-18|l_discount=0.05|l_extendedprice=1768.75|l_linenumber=2|l_linestatus=F|l_orderkey=5759269|l_partkey=112756|l_quantity=1.00|l_receiptdate=1993-04-28|l_returnflag=A|l_shipdate=1993-04-01|l_shipinstruct=COLLECT COD              |l_shipmode=REG AIR   |l_suppkey=2757|l_tax=0.05|
+    l_comment=yly above the blithely unusual deposits|l_commitdate=1997-07-01|l_discount=0.08|l_extendedprice=60045.63|l_linenumber=3|l_linestatus=O|l_orderkey=5904836|l_partkey=85411|l_quantity=43.00|l_receiptdate=1997-09-24|l_returnflag=N|l_shipdate=1997-09-03|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=2936|l_tax=0.02|
+    l_comment=gular ideas sleep furiously. ironic t|l_commitdate=1994-07-12|l_discount=0.00|l_extendedprice=29699.55|l_linenumber=6|l_linestatus=F|l_orderkey=2694886|l_partkey=2056|l_quantity=31.00|l_receiptdate=1994-08-21|l_returnflag=R|l_shipdate=1994-07-31|l_shipinstruct=NONE                     |l_shipmode=TRUCK     |l_suppkey=2057|l_tax=0.00|
+    l_comment= theodolites alongside of the excuses u|l_commitdate=1992-04-19|l_discount=0.03|l_extendedprice=85847.16|l_linenumber=5|l_linestatus=F|l_orderkey=5958629|l_partkey=159984|l_quantity=42.00|l_receiptdate=1992-07-03|l_returnflag=A|l_shipdate=1992-06-09|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=5015|l_tax=0.00|
+    l_comment= have to cajol|l_commitdate=1993-01-20|l_discount=0.09|l_extendedprice=43852.90|l_linenumber=3|l_linestatus=F|l_orderkey=2121377|l_partkey=134652|l_quantity=26.00|l_receiptdate=1993-03-31|l_returnflag=R|l_shipdate=1993-03-29|l_shipinstruct=COLLECT COD              |l_shipmode=AIR       |l_suppkey=4653|l_tax=0.03|
+    l_comment=ts are. ironic, blithe deposit|l_commitdate=1994-04-04|l_discount=0.01|l_extendedprice=16649.37|l_linenumber=2|l_linestatus=F|l_orderkey=3315909|l_partkey=14935|l_quantity=9.00|l_receiptdate=1994-04-19|l_returnflag=A|l_shipdate=1994-03-29|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=RAIL      |l_suppkey=2439|l_tax=0.08|
+    l_comment=usual deposits. fluffily express requests |l_commitdate=1995-04-12|l_discount=0.09|l_extendedprice=54874.81|l_linenumber=5|l_linestatus=F|l_orderkey=1833095|l_partkey=26412|l_quantity=41.00|l_receiptdate=1995-04-10|l_returnflag=R|l_shipdate=1995-03-15|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=3919|l_tax=0.06|
+    l_comment=carefully regular asymptotes c|l_commitdate=1997-10-19|l_discount=0.08|l_extendedprice=47551.66|l_linenumber=2|l_linestatus=O|l_orderkey=1808772|l_partkey=197188|l_quantity=37.00|l_receiptdate=1997-12-05|l_returnflag=N|l_shipdate=1997-11-25|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=7189|l_tax=0.02|
+    l_comment=ctions. slyly express accounts hag|l_commitdate=1992-12-29|l_discount=0.09|l_extendedprice=8800.12|l_linenumber=1|l_linestatus=F|l_orderkey=3606371|l_partkey=196161|l_quantity=7.00|l_receiptdate=1992-11-22|l_returnflag=A|l_shipdate=1992-11-02|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=FOB       |l_suppkey=1200|l_tax=0.06|
+    l_comment= packages. si|l_commitdate=1992-05-14|l_discount=0.01|l_extendedprice=7627.96|l_linenumber=2|l_linestatus=F|l_orderkey=3558915|l_partkey=9997|l_quantity=4.00|l_receiptdate=1992-07-09|l_returnflag=A|l_shipdate=1992-06-13|l_shipinstruct=COLLECT COD              |l_shipmode=SHIP      |l_suppkey=7498|l_tax=0.06|
+    l_comment=g to the carefully final pinto |l_commitdate=1994-07-12|l_discount=0.02|l_extendedprice=63297.01|l_linenumber=4|l_linestatus=F|l_orderkey=3893921|l_partkey=80730|l_quantity=37.00|l_receiptdate=1994-08-17|l_returnflag=A|l_shipdate=1994-07-21|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=8255|l_tax=0.05|

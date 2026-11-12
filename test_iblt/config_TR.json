@@ -1,0 +1,124 @@
+{
+    "source_connection": {
+        "type":     "postgres",
+        "host":     "130.63.92.140",
+        "dbname":   "realdb2",
+        "user":     "postgresdv",
+        "password": "postgresdv",
+        "port":     "5432"
+    },
+    "target_connection": {
+        "type":     "postgres",
+        "host":     "130.63.92.140",
+        "dbname":   "realdb2",
+        "user":     "postgresdv",
+        "password": "postgresdv",
+        "port":     "5432"
+    },
+    "datasets": [
+        {
+            "name":                        "TR_vs_TR",
+            "d":                           100,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings"
+        },
+        {
+            "name":                        "TR_vs_TR_R_trunc_size0",
+            "d":                           400,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_trunc_size0",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_trunc_size0"
+        },
+        {
+            "name":                        "TR_vs_TR_R_trunc_size2",
+            "d":                           40000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_trunc_size2",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_trunc_size2"
+        },
+        {
+            "name":                        "TR_vs_TR_R_trunc_size4",
+            "d":                           400000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_trunc_size4",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_trunc_size4"
+        },
+        {
+            "name":                        "TR_vs_TR_R_trunc_size5",
+            "d":                           1100000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_trunc_size5",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_trunc_size5"
+        },
+        {
+            "name":                        "TR_vs_TR_R_missingrow_size0",
+            "d":                           200,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_missingrow_size0",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_missingrow_size0"
+        },
+        {
+            "name":                        "TR_vs_TR_R_missingrow_size2",
+            "d":                           20000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_missingrow_size2",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_missingrow_size2"
+        },
+        {
+            "name":                        "TR_vs_TR_R_missingrow_size4",
+            "d":                           200000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_missingrow_size4",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_missingrow_size4"
+        },
+        {
+            "name":                        "TR_vs_TR_R_missingrow_size5",
+            "d":                           600000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_missingrow_size5",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_missingrow_size5"
+        },
+        {
+            "name":                        "TR_vs_TR_R_duprows_size0",
+            "d":                           200,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_duprows_size0",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_duprows_size0"
+        },
+        {
+            "name":                        "TR_vs_TR_R_duprows_size2",
+            "d":                           20000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_duprows_size2",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_duprows_size2"
+        },
+        {
+            "name":                        "TR_vs_TR_R_duprows_size4",
+            "d":                           200000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_duprows_size4",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_duprows_size4"
+        },
+        {
+            "name":                        "TR_vs_TR_R_duprows_size5",
+            "d":                           600000,
+            "source_query":                "SELECT * FROM title_ratings",
+            "verifier_query":              "SELECT * FROM title_ratings_rand_duprows_size5",
+            "ground_truth_source_query":   "SELECT * FROM title_ratings",
+            "ground_truth_verifier_query": "SELECT * FROM title_ratings_rand_duprows_size5"
+        }
+    ]
+}

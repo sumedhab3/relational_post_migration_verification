@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_R_trunc_size5 [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 268630 ms
+  Heap growth   : 896336 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 264550 ms
+  Heap growth   : 12064 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 368 B
+  Per-round breakdown:
+    Round 0: src→ver 368 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 1
+  False negatives : 35991630
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (1)
+    __CHECKSUM_MISMATCH__:l_comment

@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_C_trunc_size0 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 43447 ms
+  Heap growth   : 3287069792 B
+  RSS growth    : 3217055744 B
+
+=== VERIFIER COST ===
+  CPU time      : 42981.2 ms
+  Heap growth   : 3286103008 B
+  RSS growth    : 3208196096 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 14911852 B
+  Per-round breakdown:
+    Round 0: src→ver 7381548 B, ver→src 7381548 B
+    Round 1: src→ver 148756 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

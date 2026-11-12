@@ -1,0 +1,21 @@
+# Example cell-seed file for iblt_peel_test (--cell-seeds-file).
+#
+# One seed per hash function, in order: the first line is the seed for hash
+# function 0, the next for hash function 1, and so on. Up to 8 seeds; with
+# --hashes K only the first K are used. Seeds you leave out keep their
+# CELL_SEEDS defaults from methods/iblt/iblt.hpp.
+#
+# Seeds may be decimal or 0x hex, separated by any whitespace. Lines starting
+# with '#' are ignored (a '#' later in a line is NOT a comment).
+#
+# Usage (from test_iblt/):
+#   ./build/iblt_peel_test --source-file a.txt --verifier-file b.txt \
+#       --cells 1200 --cell-seeds-file example_seeds.txt
+0x243f6a8885a308d3
+0x13198a2e03707344
+0xa4093822299f31d0
+0x082efa98ec4e6c89
+0x452821e638d01377
+0xbe5466cf34e90c6c
+0xc0ac29b7c97c50dd
+0x3f84d5b5b5470917

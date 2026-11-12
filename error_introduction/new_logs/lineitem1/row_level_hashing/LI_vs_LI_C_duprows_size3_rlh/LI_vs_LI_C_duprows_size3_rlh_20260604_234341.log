@@ -1,0 +1,48 @@
+Dataset: LI_vs_LI_C_duprows_size2 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 51000.1 ms
+  Heap growth   : 2726297600 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 52096.7 ms
+  Heap growth   : 2682257408 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 47185920 B
+  Per-round breakdown:
+    Round 0: src→ver 47185920 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 60012
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (60012)
+    l_comment=gular, silent somas sleep|l_commitdate=1993-09-07|l_discount=0.05|l_extendedprice=37160.75|l_linenumber=5|l_linestatus=F|l_orderkey=53057|l_partkey=151435|l_quantity=25.00|l_receiptdate=1993-11-14|l_returnflag=R|l_shipdate=1993-10-21|l_shipinstruct=NONE                     |l_shipmode=MAIL      |l_suppkey=6466|l_tax=0.05|
+    l_comment=the regular packages|l_commitdate=1997-04-04|l_discount=0.07|l_extendedprice=42814.08|l_linenumber=1|l_linestatus=O|l_orderkey=43718|l_partkey=3286|l_quantity=36.00|l_receiptdate=1997-02-20|l_returnflag=N|l_shipdate=1997-02-18|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=REG AIR   |l_suppkey=5787|l_tax=0.04|
+    l_comment= blithely according |l_commitdate=1993-08-02|l_discount=0.00|l_extendedprice=21229.89|l_linenumber=1|l_linestatus=F|l_orderkey=14018|l_partkey=32997|l_quantity=11.00|l_receiptdate=1993-08-25|l_returnflag=R|l_shipdate=1993-08-05|l_shipinstruct=COLLECT COD              |l_shipmode=AIR       |l_suppkey=8004|l_tax=0.03|
+    l_comment=ual requests. final de|l_commitdate=1994-01-20|l_discount=0.08|l_extendedprice=14588.70|l_linenumber=5|l_linestatus=F|l_orderkey=36741|l_partkey=86056|l_quantity=14.00|l_receiptdate=1994-01-26|l_returnflag=R|l_shipdate=1994-01-20|l_shipinstruct=COLLECT COD              |l_shipmode=FOB       |l_suppkey=6057|l_tax=0.04|
+    l_comment=lar requests. quickly |l_commitdate=1997-11-27|l_discount=0.06|l_extendedprice=65439.00|l_linenumber=4|l_linestatus=O|l_orderkey=582|l_partkey=167750|l_quantity=36.00|l_receiptdate=1997-12-26|l_returnflag=N|l_shipdate=1997-12-09|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=7751|l_tax=0.01|
+    l_comment=nent foxes. |l_commitdate=1994-02-13|l_discount=0.03|l_extendedprice=22774.56|l_linenumber=2|l_linestatus=F|l_orderkey=6854|l_partkey=105418|l_quantity=16.00|l_receiptdate=1994-02-27|l_returnflag=A|l_shipdate=1994-02-26|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=2949|l_tax=0.06|
+    l_comment=en foxes. slyly sil|l_commitdate=1997-01-31|l_discount=0.06|l_extendedprice=98927.52|l_linenumber=3|l_linestatus=O|l_orderkey=6817|l_partkey=161999|l_quantity=48.00|l_receiptdate=1997-01-14|l_returnflag=N|l_shipdate=1996-12-24|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=FOB       |l_suppkey=7032|l_tax=0.05|
+    l_comment=gle slyly carefu|l_commitdate=1992-07-03|l_discount=0.08|l_extendedprice=75413.38|l_linenumber=3|l_linestatus=F|l_orderkey=35008|l_partkey=161543|l_quantity=47.00|l_receiptdate=1992-05-25|l_returnflag=A|l_shipdate=1992-05-10|l_shipinstruct=COLLECT COD              |l_shipmode=FOB       |l_suppkey=9092|l_tax=0.02|
+    l_comment=y silent theodo|l_commitdate=1994-07-30|l_discount=0.06|l_extendedprice=70792.40|l_linenumber=2|l_linestatus=F|l_orderkey=40352|l_partkey=53816|l_quantity=40.00|l_receiptdate=1994-08-18|l_returnflag=R|l_shipdate=1994-07-26|l_shipinstruct=NONE                     |l_shipmode=REG AIR   |l_suppkey=8827|l_tax=0.07|
+    l_comment=the blithely silent|l_commitdate=1997-12-26|l_discount=0.07|l_extendedprice=32708.41|l_linenumber=1|l_linestatus=O|l_orderkey=38407|l_partkey=43112|l_quantity=31.00|l_receiptdate=1997-11-26|l_returnflag=N|l_shipdate=1997-11-15|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=8121|l_tax=0.06|
+    l_comment= requests are. special, even packages boos|l_commitdate=1997-06-01|l_discount=0.01|l_extendedprice=29655.51|l_linenumber=2|l_linestatus=O|l_orderkey=23908|l_partkey=17372|l_quantity=23.00|l_receiptdate=1997-08-30|l_returnflag=N|l_shipdate=1997-08-02|l_shipinstruct=NONE                     |l_shipmode=TRUCK     |l_suppkey=2375|l_tax=0.02|
+    l_comment=n requests haggle blithely abo|l_commitdate=1993-05-30|l_discount=0.07|l_extendedprice=33585.84|l_linenumber=3|l_linestatus=F|l_orderkey=22629|l_partkey=81884|l_quantity=18.00|l_receiptdate=1993-06-12|l_returnflag=A|l_shipdate=1993-05-20|l_shipinstruct=COLLECT COD              |l_shipmode=SHIP      |l_suppkey=1885|l_tax=0.00|
+    l_comment=ckly regular asymptotes breach furi|l_commitdate=1997-08-02|l_discount=0.02|l_extendedprice=47519.76|l_linenumber=4|l_linestatus=O|l_orderkey=11046|l_partkey=83996|l_quantity=24.00|l_receiptdate=1997-10-14|l_returnflag=N|l_shipdate=1997-09-21|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=1521|l_tax=0.04|
+    l_comment=ag special, regular pinto beans. bravely |l_commitdate=1996-05-02|l_discount=0.07|l_extendedprice=27437.52|l_linenumber=3|l_linestatus=O|l_orderkey=24641|l_partkey=183164|l_quantity=22.00|l_receiptdate=1996-06-28|l_returnflag=N|l_shipdate=1996-06-05|l_shipinstruct=NONE                     |l_shipmode=AIR       |l_suppkey=719|l_tax=0.08|
+    l_comment=ithely quiet sauternes |l_commitdate=1998-06-19|l_discount=0.01|l_extendedprice=55685.20|l_linenumber=2|l_linestatus=O|l_orderkey=30983|l_partkey=159406|l_quantity=38.00|l_receiptdate=1998-07-09|l_returnflag=N|l_shipdate=1998-06-19|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=1922|l_tax=0.08|
+    l_comment= the final dependencies. regular, pendin|l_commitdate=1996-01-10|l_discount=0.00|l_extendedprice=37688.49|l_linenumber=2|l_linestatus=O|l_orderkey=57121|l_partkey=196698|l_quantity=21.00|l_receiptdate=1996-03-21|l_returnflag=N|l_shipdate=1996-03-07|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=1737|l_tax=0.00|
+    l_comment=packages: final, ironic courts are. special|l_commitdate=1997-11-09|l_discount=0.09|l_extendedprice=66593.34|l_linenumber=2|l_linestatus=O|l_orderkey=53376|l_partkey=134983|l_quantity=33.00|l_receiptdate=1997-12-02|l_returnflag=N|l_shipdate=1997-11-23|l_shipinstruct=COLLECT COD              |l_shipmode=AIR       |l_suppkey=10|l_tax=0.05|
+    l_comment=doubt according to the furiously pendin|l_commitdate=1992-09-07|l_discount=0.10|l_extendedprice=21610.82|l_linenumber=2|l_linestatus=F|l_orderkey=43488|l_partkey=8635|l_quantity=14.00|l_receiptdate=1992-07-27|l_returnflag=A|l_shipdate=1992-07-01|l_shipinstruct=COLLECT COD              |l_shipmode=TRUCK     |l_suppkey=8636|l_tax=0.08|
+    l_comment=ons sleep among the blithely brav|l_commitdate=1992-04-12|l_discount=0.01|l_extendedprice=35481.36|l_linenumber=6|l_linestatus=F|l_orderkey=40132|l_partkey=185393|l_quantity=24.00|l_receiptdate=1992-07-10|l_returnflag=R|l_shipdate=1992-06-19|l_shipinstruct=NONE                     |l_shipmode=TRUCK     |l_suppkey=430|l_tax=0.04|
+    l_comment=ar deposits sleep furiousl|l_commitdate=1994-10-15|l_discount=0.04|l_extendedprice=31832.88|l_linenumber=3|l_linestatus=F|l_orderkey=26279|l_partkey=47379|l_quantity=24.00|l_receiptdate=1994-09-03|l_returnflag=A|l_shipdate=1994-08-30|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=9884|l_tax=0.01|
+    l_comment=ounts wake blithely. bold theodol|l_commitdate=1993-05-03|l_discount=0.03|l_extendedprice=56622.15|l_linenumber=4|l_linestatus=F|l_orderkey=19812|l_partkey=85273|l_quantity=45.00|l_receiptdate=1993-04-06|l_returnflag=A|l_shipdate=1993-04-04|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=AIR       |l_suppkey=7782|l_tax=0.07|

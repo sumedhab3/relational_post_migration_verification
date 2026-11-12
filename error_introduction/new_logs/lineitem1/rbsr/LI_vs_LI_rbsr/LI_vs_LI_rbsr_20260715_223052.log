@@ -1,0 +1,26 @@
+Dataset: LI_vs_LI [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 47337.7 ms
+  Heap growth   : 3375297056 B
+  RSS growth    : 3297411072 B
+
+=== VERIFIER COST ===
+  CPU time      : 46958.6 ms
+  Heap growth   : 3374417312 B
+  RSS growth    : 3296772096 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 37 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.
