@@ -1,0 +1,34 @@
+Dataset: O_vs_O_R_scnC [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 4737.33 ms
+  Heap growth   : 895472 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 4634.33 ms
+  Heap growth   : 11120 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 212 B
+  Per-round breakdown:
+    Round 0: src→ver 212 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 8
+  False negatives : 26200
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (8)
+    __CHECKSUM_MISMATCH__:o_clerk
+    __CHECKSUM_MISMATCH__:o_comment
+    __CHECKSUM_MISMATCH__:o_custkey
+    __CHECKSUM_MISMATCH__:o_orderdate
+    __CHECKSUM_MISMATCH__:o_orderkey
+    __CHECKSUM_MISMATCH__:o_orderpriority
+    __CHECKSUM_MISMATCH__:o_orderstatus
+    __CHECKSUM_MISMATCH__:o_totalprice

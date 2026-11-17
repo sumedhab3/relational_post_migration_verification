@@ -1,0 +1,48 @@
+Dataset: O_vs_O_R_scnC [Bloom bitsPerEntry=12 numHashes=8]
+
+=== SOURCE COST ===
+  CPU time      : 10048.4 ms
+  Heap growth   : 609564608 B
+  RSS growth    : 588124160 B
+
+=== VERIFIER COST ===
+  CPU time      : 9775.26 ms
+  Heap growth   : 606128880 B
+  RSS growth    : 585183232 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 7972387 B
+  Per-round breakdown:
+    Round 0: src→ver 2250012 B, ver→src 2244387 B
+    Round 1: src→ver 3477988 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26109
+  False positives : 0
+  False negatives : 91
+  Precision       : 100.0%
+  Recall          : 99.7%
+
+  Differing rows (26109)
+    o_clerk=Clerk#000000293|o_comment=d theo|o_custkey=47380|o_orderdate=1995-03-05|o_orderkey=450|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=P|o_shippriority=0|o_totalprice=228518.02|
+    o_clerk=Clerk#000000385|o_comment=bad comment|o_custkey=88705|o_orderdate=1995-01-02|o_orderkey=2277|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=132036.50|
+    o_clerk=Clerk#000000835|o_comment=ULAR DEPOSITS. SPEC|o_custkey=88348|o_orderdate=1994-05-21|o_orderkey=2725|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=126227.05|
+    o_clerk=Clerk#000000741|o_comment=bad comment|o_custkey=85948|o_orderdate=1993-11-25|o_orderkey=4675|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=110766.01|
+    o_clerk=Clerk#000000887|o_comment=bad comment|o_custkey=18265|o_orderdate=1998-07-28|o_orderkey=6917|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=90795.92|
+    o_clerk=Clerk#000000308|o_comment=bad comment|o_custkey=33649|o_orderdate=1996-02-19|o_orderkey=9382|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=150451.86|
+    o_clerk=Clerk#000000550|o_comment=Y UNUSUAL DEPOSITS SLEEP FURIOUSLY I|o_custkey=64570|o_orderdate=1995-05-25|o_orderkey=10145|o_orderpriority=5-LOW          |o_orderstatus=P|o_shippriority=0|o_totalprice=348187.69|
+    o_clerk=Clerk#000000620|o_comment=bad comment|o_custkey=64678|o_orderdate=1994-05-17|o_orderkey=12864|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=153672.39|
+    o_clerk=Clerk#000000139|o_comment=bad comment|o_custkey=20375|o_orderdate=1998-03-05|o_orderkey=14244|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=59455.59|
+    o_clerk=Clerk#000000054|o_comment=bad comment|o_custkey=67031|o_orderdate=1996-11-14|o_orderkey=18114|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=78184.76|
+    o_clerk=Clerk#000000569|o_comment=, sile|o_custkey=102277|o_orderdate=1995-09-20|o_orderkey=18852|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=120814.32|
+    o_clerk=Clerk#000000868|o_comment=rts; f|o_custkey=105715|o_orderdate=1996-07-28|o_orderkey=19713|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=53017.37|
+    o_clerk=Clerk#000000530|o_comment=ENDING NOTORNIS NAG BLITHELY. IRONIC, EVEN IDEAS HAGGLE FLUF|o_custkey=21242|o_orderdate=1992-02-24|o_orderkey=19623|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=278186.57|
+    o_clerk=Clerk#000000183|o_comment=bad comment|o_custkey=46324|o_orderdate=1998-02-02|o_orderkey=24835|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=91362.30|
+    o_clerk=Clerk#000000242|o_comment=bad comment|o_custkey=71188|o_orderdate=1994-09-28|o_orderkey=25953|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=132911.94|
+    o_clerk=Clerk#000000707|o_comment=gular,|o_custkey=926|o_orderdate=1995-06-15|o_orderkey=30306|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=51866.24|
+    o_clerk=Clerk#000000963|o_comment=ackage|o_custkey=103318|o_orderdate=1995-05-30|o_orderkey=31843|o_orderpriority=3-MEDIUM       |o_orderstatus=P|o_shippriority=0|o_totalprice=53603.30|
+    o_clerk=Clerk#000000087|o_comment=asympt|o_custkey=51220|o_orderdate=1995-09-21|o_orderkey=33124|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=122913.17|
+    o_clerk=Clerk#000000502|o_comment=specia|o_custkey=25291|o_orderdate=1997-06-13|o_orderkey=34885|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=56866.95|
+    o_clerk=Clerk#000000135|o_comment=bad comment|o_custkey=86014|o_orderdate=1992-07-20|o_orderkey=36100|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=25366.91|
+    o_clerk=Clerk#000000434|o_comment=INSTRUCTIONS AFFIX BLITHELY REGULAR FOXES. SLOWLY |o_custkey=72730|o_orderdate=1995-04-10|o_orderkey=39206|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=27284.41|

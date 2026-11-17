@@ -1,0 +1,48 @@
+Dataset: TB_vs_TB_R_scnA
+
+=== SOURCE COST ===
+  CPU time      : 85430.9 ms
+  Heap growth   : 4395351392 B
+  RSS growth    : 4311384064 B
+
+=== VERIFIER COST ===
+  CPU time      : 93809.1 ms
+  Heap growth   : 4125985328 B
+  RSS growth    : 4506615808 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 155466973 B
+  Per-round breakdown:
+    Round 0: src→ver 155442796 B, ver→src 1028 B
+    Round 1: src→ver 23149 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=|genres=Game-Show|isadult=0|originaltitle=Episode #1.9|primarytitle=bad comment|runtimeminutes=|startyear=2016|tconst=tt6024790|titletype=tvEpisode|
+    endyear=|genres=Talk-Show|isadult=0|originaltitle=Bianca Del Rio & Kori King Make A Drag Family|primarytitle=bad comment|runtimeminutes=|startyear=2026|tconst=tt40933420|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Jolina zeigt Haltung|primarytitle=bad comment|runtimeminutes=49|startyear=2026|tconst=tt39674314|titletype=tvEpisode|
+    endyear=|genres=Adult|isadult=1|originaltitle=Casey Calvert & Whitney Wright|primarytitle=bad comment|runtimeminutes=|startyear=2019|tconst=tt38127442|titletype=tvEpisode|
+    endyear=|genres=Animation|isadult=0|originaltitle=Episode 6|primarytitle=bad comment|runtimeminutes=|startyear=2023|tconst=tt35562319|titletype=tvEpisode|
+    endyear=|genres=Crime,Drama,Thriller|isadult=0|originaltitle=Volver del infierno|primarytitle=bad comment|runtimeminutes=56|startyear=2025|tconst=tt31173185|titletype=tvEpisode|
+    endyear=|genres=Drama,Family,Romance|isadult=0|originaltitle=The Showdown|primarytitle=bad comment|runtimeminutes=24|startyear=2023|tconst=tt27350699|titletype=tvEpisode|
+    endyear=|genres=News|isadult=0|originaltitle=Episode dated 26 August 1966|primarytitle=bad comment|runtimeminutes=|startyear=1966|tconst=tt2686028|titletype=tvEpisode|
+    endyear=|genres=Action,Adventure,Comedy|isadult=0|originaltitle=Woody's Shrimp Addiction|primarytitle=bad comment|runtimeminutes=|startyear=2022|tconst=tt22393914|titletype=tvEpisode|
+    endyear=|genres=News|isadult=0|originaltitle=Episode dated 20 July 2001|primarytitle=bad comment|runtimeminutes=|startyear=2001|tconst=tt2002987|titletype=tvEpisode|
+    endyear=|genres=Comedy,Short|isadult=0|originaltitle=Nun sehen Sie Folgendes|primarytitle=bad comment|runtimeminutes=5|startyear=2011|tconst=tt1927099|titletype=short|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.446|primarytitle=bad comment|runtimeminutes=|startyear=|tconst=tt14270322|titletype=tvEpisode|
+    endyear=|genres=Action,Drama,Romance|isadult=0|originaltitle=Balada Si Roy|primarytitle=bad comment|runtimeminutes=109|startyear=2022|tconst=tt13642366|titletype=movie|
+    endyear=|genres=Comedy|isadult=0|originaltitle=La Saint-Valentin|primarytitle=bad comment|runtimeminutes=|startyear=2008|tconst=tt1216911|titletype=tvEpisode|
+    endyear=1985|genres=Talk-Show|isadult=0|originaltitle=Offen gesagt|primarytitle=bad comment|runtimeminutes=30|startyear=1985|tconst=tt11098948|titletype=tvSeries|
+    endyear=|genres=Crime,Drama,Romance|isadult=0|originaltitle=Episode #1.4292|primarytitle=bad comment|runtimeminutes=22|startyear=1997|tconst=tt0546682|titletype=tvEpisode|
+    endyear=|genres=|isadult=0|originaltitle=Dr. Imbedebilius|primarytitle=bad comment|runtimeminutes=|startyear=1970|tconst=tt0065658|titletype=movie|
+    endyear=|genres=Sport|isadult=0|originaltitle=Week 5|primarytitle=WEEK 5|runtimeminutes=|startyear=2018|tconst=tt9069360|titletype=tvEpisode|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.156|primarytitle=EPISODE #1.156|runtimeminutes=|startyear=2015|tconst=tt7363928|titletype=tvEpisode|
+    endyear=|genres=Action,Crime,Drama|isadult=0|originaltitle=149. Bölüm|primarytitle=149. BÖLÜM|runtimeminutes=|startyear=2012|tconst=tt6594014|titletype=tvEpisode|
+    endyear=|genres=News|isadult=0|originaltitle=What we know about the Madison, Wisconsin, school shooter|primarytitle=WHAT WE KNOW ABOUT THE MADISON, WISCONSIN, SCHOOL SHOOTER|runtimeminutes=|startyear=2024|tconst=tt50244115|titletype=tvEpisode|

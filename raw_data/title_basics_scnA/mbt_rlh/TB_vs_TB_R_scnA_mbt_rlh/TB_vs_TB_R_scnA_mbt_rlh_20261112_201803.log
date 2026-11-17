@@ -1,0 +1,65 @@
+Dataset: TB_vs_TB_R_scnA [MerkleBucketTree_RLH b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 73917.7 ms
+  Heap growth   : 4159085616 B
+  RSS growth    : 4175331328 B
+
+=== VERIFIER COST ===
+  CPU time      : 72114.6 ms
+  Heap growth   : 4153992160 B
+  RSS growth    : 4162584576 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 4028654 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 261 B
+    Round 6: src→ver 773 B, ver→src 509 B
+    Round 7: src→ver 1517 B, ver→src 893 B
+    Round 8: src→ver 2669 B, ver→src 1141 B
+    Round 9: src→ver 3413 B, ver→src 1453 B
+    Round 10: src→ver 4349 B, ver→src 1541 B
+    Round 11: src→ver 4613 B, ver→src 1669 B
+    Round 12: src→ver 4997 B, ver→src 1741 B
+    Round 13: src→ver 5213 B, ver→src 1781 B
+    Round 14: src→ver 5333 B, ver→src 1781 B
+    Round 15: src→ver 5333 B, ver→src 1797 B
+    Round 16: src→ver 5381 B, ver→src 1797 B
+    Round 17: src→ver 5381 B, ver→src 901 B
+    Round 18: src→ver 3961358 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=|genres=Action,Adventure,Comedy|isadult=0|originaltitle=Woody's Shrimp Addiction|primarytitle=Woody's Shrimp Addiction|runtimeminutes=|startyear=2022|tconst=tt22393914|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Aoichan!?|primarytitle=Aoichan!?|runtimeminutes=4|startyear=2020|tconst=tt16447684|titletype=tvEpisode|
+    endyear=|genres=Short|isadult=0|originaltitle=Mr Porter: The Shave|primarytitle=Mr Porter: The Shave|runtimeminutes=3|startyear=2014|tconst=tt14698526|titletype=short|
+    endyear=|genres=Horror,Short|isadult=0|originaltitle=The Thing Under the Bed|primarytitle=The Thing Under the Bed|runtimeminutes=|startyear=2012|tconst=tt4128612|titletype=short|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Når du svetter unormalt mye|primarytitle=NÅR DU SVETTER UNORMALT MYE|runtimeminutes=|startyear=2019|tconst=tt15832440|titletype=tvEpisode|
+    endyear=|genres=Crime,Drama,Mystery|isadult=0|originaltitle=Episode #1.30|primarytitle=EPISODE #1.30|runtimeminutes=|startyear=1995|tconst=tt9839914|titletype=tvEpisode|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.12|primarytitle=Episode #1.12|runtimeminutes=|startyear=2023|tconst=tt31066546|titletype=tvEpisode|
+    endyear=|genres=Biography|isadult=0|originaltitle=29e CHRONIQUE: FAMILY AFFAIR & ARMSTRONG CIRCLE THEATER|primarytitle=29E CHRONIQUE: FAMILY AFFAIR & ARMSTRONG CIRCLE THEATER|runtimeminutes=6|startyear=2020|tconst=tt12217180|titletype=tvEpisode|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Plötzlich ist es Liebe|primarytitle=Plötzlich ist es Liebe|runtimeminutes=89|startyear=2004|tconst=tt0464295|titletype=tvEpisode|
+    endyear=|genres=Game-Show|isadult=0|originaltitle=Episode #5.6|primarytitle=EPISODE #5.6|runtimeminutes=24|startyear=1998|tconst=tt36179846|titletype=tvEpisode|
+    endyear=|genres=Horror,Short,Thriller|isadult=0|originaltitle=The Hidden Cause|primarytitle=The Hidden Cause|runtimeminutes=19|startyear=2013|tconst=tt3225524|titletype=short|
+    endyear=|genres=News,Talk-Show|isadult=0|originaltitle=Episode #1.4524|primarytitle=bad comment|runtimeminutes=60|startyear=|tconst=tt13524754|titletype=tvEpisode|
+    endyear=|genres=Music|isadult=0|originaltitle=Gammaldans i Sigdal|primarytitle=bad comment|runtimeminutes=48|startyear=1978|tconst=tt35890917|titletype=tvSpecial|
+    endyear=|genres=|isadult=0|originaltitle=Episode #1.1378|primarytitle=Episode #1.1378|runtimeminutes=|startyear=|tconst=tt16314960|titletype=tvEpisode|
+    endyear=|genres=Comedy,Talk-Show|isadult=0|originaltitle=YouTube is Finally Getting Rid of Demonetization|primarytitle=YouTube is Finally Getting Rid of Demonetization|runtimeminutes=|startyear=2019|tconst=tt16984794|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Jamaica|primarytitle=Jamaic|runtimeminutes=98|startyear=2017|tconst=tt7752858|titletype=movie|
+    endyear=|genres=|isadult=0|originaltitle=Episode #1.3|primarytitle=Episode #1.3|runtimeminutes=|startyear=|tconst=tt4573358|titletype=tvEpisode|
+    endyear=|genres=|isadult=0|originaltitle=Dr. Imbedebilius|primarytitle=Dr. Imbedebilius|runtimeminutes=|startyear=1970|tconst=tt0065658|titletype=movie|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Når du svetter unormalt mye|primarytitle=Når du svetter unormalt mye|runtimeminutes=|startyear=2019|tconst=tt15832440|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Episode #1.39|primarytitle=bad comment|runtimeminutes=|startyear=2017|tconst=tt9349630|titletype=tvEpisode|
+    endyear=|genres=Comedy,Short|isadult=0|originaltitle=Paranormal Activity 3: Revenge of the Film Crew|primarytitle=Paranormal Activity 3: Revenge of the Film Crew|runtimeminutes=|startyear=2011|tconst=tt7304886|titletype=short|

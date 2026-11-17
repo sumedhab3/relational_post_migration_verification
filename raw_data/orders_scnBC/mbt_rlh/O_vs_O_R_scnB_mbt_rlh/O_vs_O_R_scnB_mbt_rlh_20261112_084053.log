@@ -1,0 +1,65 @@
+Dataset: O_vs_O_R_scnB [MerkleBucketTree_RLH b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 9231.94 ms
+  Heap growth   : 601453936 B
+  RSS growth    : 606732288 B
+
+=== VERIFIER COST ===
+  CPU time      : 9182.79 ms
+  Heap growth   : 599536704 B
+  RSS growth    : 600834048 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 626913 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 261 B
+    Round 6: src→ver 773 B, ver→src 509 B
+    Round 7: src→ver 1517 B, ver→src 829 B
+    Round 8: src→ver 2477 B, ver→src 1149 B
+    Round 9: src→ver 3437 B, ver→src 1333 B
+    Round 10: src→ver 3989 B, ver→src 1477 B
+    Round 11: src→ver 4421 B, ver→src 1525 B
+    Round 12: src→ver 4565 B, ver→src 1565 B
+    Round 13: src→ver 4685 B, ver→src 1597 B
+    Round 14: src→ver 4781 B, ver→src 1605 B
+    Round 15: src→ver 4805 B, ver→src 1605 B
+    Round 16: src→ver 4805 B, ver→src 1605 B
+    Round 17: src→ver 4805 B, ver→src 805 B
+    Round 18: src→ver 564929 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 200
+  False positives : 0
+  False negatives : 50
+  Precision       : 100.0%
+  Recall          : 80.0%
+
+  Differing rows (200)
+    o_clerk=Clerk#000000968|o_comment= platelets across the requests x-ray furiously blithely pendin|o_custkey=10757|o_orderdate=1995-01-06|o_orderkey=4403815|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=330992.81|
+    o_clerk=Clerk#000000496|o_comment= blithely pending foxes boost carefully. bl|o_custkey=71668|o_orderdate=1995-10-07|o_orderkey=5433793|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=156421.74|
+    o_clerk=Clerk#000000257|o_comment=side of the special|o_custkey=110734|o_orderdate=1992-07-09|o_orderkey=5927687|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=158089.41|
+    o_clerk=Clerk#000000496|o_comment= blith|o_custkey=71668|o_orderdate=1995-10-07|o_orderkey=5433793|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=156421.74|
+    o_clerk=Clerk#000000562|o_comment=final, regular deposits are along the regular, even account|o_custkey=31738|o_orderdate=1993-11-12|o_orderkey=4724677|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=197379.83|
+    o_clerk=Clerk#000000355|o_comment=. depo|o_custkey=97717|o_orderdate=1998-01-12|o_orderkey=141957|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=158168.20|
+    o_clerk=Clerk#000000245|o_comment= theod|o_custkey=17410|o_orderdate=1993-03-23|o_orderkey=5209540|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=165542.43|
+    o_clerk=Clerk#000000279|o_comment=uction|o_custkey=144022|o_orderdate=1992-08-14|o_orderkey=2255943|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=149079.48|
+    o_clerk=Clerk#000000600|o_comment=tterns boost slyly. unusual, final cour|o_custkey=141557|o_orderdate=1998-02-07|o_orderkey=5127458|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=131573.08|
+    o_clerk=Clerk#000000559|o_comment=sleep blithely. ironic instructions ca|o_custkey=140296|o_orderdate=1997-10-08|o_orderkey=4311585|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=321736.58|
+    o_clerk=Clerk#000000229|o_comment=its breach furiously bold, special requests. furiously b|o_custkey=26506|o_orderdate=1998-03-01|o_orderkey=699456|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=21693.39|
+    o_clerk=Clerk#000000314|o_comment= the e|o_custkey=52346|o_orderdate=1996-12-30|o_orderkey=4643909|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=242372.68|
+    o_clerk=Clerk#000000608|o_comment=quests-- quickly regular packages along the furio|o_custkey=21917|o_orderdate=1995-06-17|o_orderkey=4010659|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=225614.99|
+    o_clerk=Clerk#000000411|o_comment=onic theodolites sleep alongside of the quic|o_custkey=78209|o_orderdate=1995-02-18|o_orderkey=4367074|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=74310.72|
+    o_clerk=Clerk#000000333|o_comment=ins above the ironic sheaves sleep above th|o_custkey=75076|o_orderdate=1994-05-24|o_orderkey=1334019|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=113123.05|
+    o_clerk=Clerk#000000250|o_comment=ans. dependencies are slyly. slyly express foxes grow fluff|o_custkey=43988|o_orderdate=1998-06-03|o_orderkey=54112|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=216399.38|
+    o_clerk=Clerk#000000378|o_comment=ost. express, final accounts along the final, ironic asymptotes nag carefully|o_custkey=127573|o_orderdate=1992-11-21|o_orderkey=1382467|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=48798.73|
+    o_clerk=Clerk#000000294|o_comment=bad comment|o_custkey=64111|o_orderdate=1992-10-31|o_orderkey=5589926|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=206783.35|
+    o_clerk=Clerk#000000836|o_comment=regular asymptotes after the ironic s|o_custkey=47782|o_orderdate=1997-11-04|o_orderkey=3663687|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=268711.98|
+    o_clerk=Clerk#000000279|o_comment=uctions: quickly even pa|o_custkey=144022|o_orderdate=1992-08-14|o_orderkey=2255943|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=149079.48|
+    o_clerk=Clerk#000000885|o_comment=s nag quickly. carefully careful theodolites sleep alongside of the f|o_custkey=3440|o_orderdate=1997-08-30|o_orderkey=2882179|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=128542.90|

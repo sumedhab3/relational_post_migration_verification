@@ -1,0 +1,65 @@
+Dataset: O_vs_O_R_scnC [MBT b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 9758.38 ms
+  Heap growth   : 669815040 B
+  RSS growth    : 675831808 B
+
+=== VERIFIER COST ===
+  CPU time      : 9417.34 ms
+  Heap growth   : 770711760 B
+  RSS growth    : 761266176 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 68873910 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 261 B
+    Round 6: src→ver 773 B, ver→src 517 B
+    Round 7: src→ver 1541 B, ver→src 1029 B
+    Round 8: src→ver 3077 B, ver→src 2053 B
+    Round 9: src→ver 6149 B, ver→src 4101 B
+    Round 10: src→ver 12293 B, ver→src 8197 B
+    Round 11: src→ver 24581 B, ver→src 16389 B
+    Round 12: src→ver 49157 B, ver→src 32749 B
+    Round 13: src→ver 98237 B, ver→src 63101 B
+    Round 14: src→ver 189293 B, ver→src 104989 B
+    Round 15: src→ver 314957 B, ver→src 145029 B
+    Round 16: src→ver 435077 B, ver→src 173229 B
+    Round 17: src→ver 519677 B, ver→src 95181 B
+    Round 18: src→ver 66571214 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 539246
+  False negatives : 0
+  Precision       : 4.6%
+  Recall          : 100.0%
+
+  Differing rows (565446)
+    o_clerk=Clerk#000000028|o_comment=auternes wake carefully against the bold instructions. express accounts wake p|o_custkey=142756|o_orderdate=1996-08-26|o_orderkey=3791107|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=101159.64|
+    o_clerk=Clerk#000000081|o_comment=riously. ironic packages boost about the final accounts. quickly silent pinto |o_custkey=119122|o_orderdate=1997-04-21|o_orderkey=1782213|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=73968.25|
+    o_clerk=Clerk#000000084|o_comment=y. carefully regular foxes cajole about the |o_custkey=15911|o_orderdate=1995-04-13|o_orderkey=438116|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=92601.31|
+    o_clerk=Clerk#000000115|o_comment= pinto beans haggle slyly according to th|o_custkey=15457|o_orderdate=1992-09-30|o_orderkey=3155812|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=71998.72|
+    o_clerk=Clerk#000000144|o_comment=heodolites. express, regular pinto beans are quickly along the sil|o_custkey=17503|o_orderdate=1993-08-06|o_orderkey=796452|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=91171.77|
+    o_clerk=Clerk#000000378|o_comment=g depths above the regular deposits try to ha|o_custkey=57629|o_orderdate=1992-04-17|o_orderkey=2652164|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=152436.76|
+    o_clerk=Clerk#000000406|o_comment=requests. accounts cajole. fi|o_custkey=11950|o_orderdate=1994-07-02|o_orderkey=3655815|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=131604.72|
+    o_clerk=Clerk#000000482|o_comment=ress requests use slyly against the slyly even requests; car|o_custkey=48502|o_orderdate=1993-03-04|o_orderkey=3971521|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=180813.73|
+    o_clerk=Clerk#000000505|o_comment=ependencies around the bold, quick accounts wake carefully unusual ins|o_custkey=9307|o_orderdate=1997-07-28|o_orderkey=944672|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=48164.49|
+    o_clerk=Clerk#000000636|o_comment=ns haggle slyly bold deposits. slyly final|o_custkey=24029|o_orderdate=1995-04-17|o_orderkey=4213059|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=P|o_shippriority=0|o_totalprice=260975.26|
+    o_clerk=Clerk#000000661|o_comment=y! carefully even instructions detect quickly|o_custkey=37852|o_orderdate=1994-04-02|o_orderkey=2174724|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=132195.13|
+    o_clerk=Clerk#000000712|o_comment=en deposits. furiously unusual reque|o_custkey=103144|o_orderdate=1996-09-20|o_orderkey=1970915|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=317900.37|
+    o_clerk=Clerk#000000771|o_comment=press instructions wake carefully alongside of the quickly even requests. quic|o_custkey=119662|o_orderdate=1997-03-04|o_orderkey=1214533|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=292501.33|
+    o_clerk=Clerk#000000873|o_comment=lithely unusual accounts cajole blit|o_custkey=134041|o_orderdate=1994-09-21|o_orderkey=1069637|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=167430.69|
+    o_clerk=Clerk#000000887|o_comment= carefully express theodolites. even, final deposits across the even deposits |o_custkey=87299|o_orderdate=1998-04-22|o_orderkey=3954500|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=203632.24|
+    o_clerk=Clerk#000000891|o_comment=ully. regular deposits sleep carefully|o_custkey=61642|o_orderdate=1993-11-25|o_orderkey=5660613|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=35316.28|
+    o_clerk=Clerk#000000973|o_comment=ess packages: ideas engage|o_custkey=34831|o_orderdate=1993-01-02|o_orderkey=673511|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=215397.74|
+    o_clerk=Clerk#000000028|o_comment=auternes wake carefully against the bold instructions. express accounts wake p|o_custkey=142756|o_orderdate=1996-08-26|o_orderkey=3791107|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=101159.64|
+    o_clerk=Clerk#000000084|o_comment=y. carefully regular foxes cajole about the |o_custkey=15911|o_orderdate=1995-04-13|o_orderkey=438116|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=92601.31|
+    o_clerk=Clerk#000000115|o_comment= pinto beans haggle slyly according to th|o_custkey=15457|o_orderdate=1992-09-30|o_orderkey=3155812|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=71998.72|
+    o_clerk=Clerk#000000144|o_comment=heodolites. express, regular pinto beans are quickly along the sil|o_custkey=17503|o_orderdate=1993-08-06|o_orderkey=796452|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=91171.77|

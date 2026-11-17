@@ -1,0 +1,65 @@
+Dataset: TB_vs_TB_R_scnA [MBT b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 71250.5 ms
+  Heap growth   : 4159085616 B
+  RSS growth    : 4175015936 B
+
+=== VERIFIER COST ===
+  CPU time      : 71207.9 ms
+  Heap growth   : 4164500176 B
+  RSS growth    : 4170842112 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 4028654 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 261 B
+    Round 6: src→ver 773 B, ver→src 509 B
+    Round 7: src→ver 1517 B, ver→src 893 B
+    Round 8: src→ver 2669 B, ver→src 1141 B
+    Round 9: src→ver 3413 B, ver→src 1453 B
+    Round 10: src→ver 4349 B, ver→src 1541 B
+    Round 11: src→ver 4613 B, ver→src 1669 B
+    Round 12: src→ver 4997 B, ver→src 1741 B
+    Round 13: src→ver 5213 B, ver→src 1781 B
+    Round 14: src→ver 5333 B, ver→src 1781 B
+    Round 15: src→ver 5333 B, ver→src 1797 B
+    Round 16: src→ver 5381 B, ver→src 1797 B
+    Round 17: src→ver 5381 B, ver→src 901 B
+    Round 18: src→ver 3961358 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 43924
+  False negatives : 0
+  Precision       : 0.5%
+  Recall          : 100.0%
+
+  Differing rows (44148)
+    endyear=2022|genres=Drama|isadult=0|originaltitle=Mayflies|primarytitle=Mayflies|runtimeminutes=58|startyear=2022|tconst=tt13431512|titletype=tvSeries|
+    endyear=|genres=Action,Adventure,Animation|isadult=0|originaltitle=Last x Test of x Resolve!|primarytitle=Last x Test of x Resolve!|runtimeminutes=23|startyear=2011|tconst=tt2144725|titletype=tvEpisode|
+    endyear=|genres=Action,Adventure,Comedy|isadult=0|originaltitle=Woody's Shrimp Addiction|primarytitle=Woody's Shrimp Addiction|runtimeminutes=|startyear=2022|tconst=tt22393914|titletype=tvEpisode|
+    endyear=|genres=Action,Drama|isadult=0|originaltitle=Episode #1.56|primarytitle=Episode #1.56|runtimeminutes=|startyear=1997|tconst=tt32743039|titletype=tvEpisode|
+    endyear=|genres=Action,Sport|isadult=0|originaltitle=King Of The Ring 2006 First Round - Part 4|primarytitle=King Of The Ring 2006 First Round - Part 4|runtimeminutes=85|startyear=2006|tconst=tt0812969|titletype=tvEpisode|
+    endyear=|genres=Action|isadult=0|originaltitle=Final Farewell|primarytitle=Final Farewell|runtimeminutes=|startyear=2019|tconst=tt39366023|titletype=tvEpisode|
+    endyear=|genres=Action|isadult=0|originaltitle=Sinclair and Jefferson|primarytitle=Sinclair and Jefferson|runtimeminutes=|startyear=2024|tconst=tt33039083|titletype=tvEpisode|
+    endyear=|genres=Adult|isadult=1|originaltitle=The Perfectionist 3|primarytitle=The Perfectionist 3|runtimeminutes=180|startyear=2008|tconst=tt1929411|titletype=video|
+    endyear=|genres=Adult|isadult=1|originaltitle=Tonight's Girlfriend 23|primarytitle=Tonight's Girlfriend 23|runtimeminutes=|startyear=2014|tconst=tt4225540|titletype=video|
+    endyear=|genres=Adventure,Documentary,History|isadult=0|originaltitle=En Gironde, des vignobles aux grands lacs|primarytitle=En Gironde, des vignobles aux grands lacs|runtimeminutes=110|startyear=2016|tconst=tt6063836|titletype=tvEpisode|
+    endyear=|genres=Adventure,Documentary,Reality-TV|isadult=0|originaltitle=Desks for Success|primarytitle=Desks for Success|runtimeminutes=25|startyear=2020|tconst=tt13273418|titletype=tvEpisode|
+    endyear=|genres=Adventure,Documentary|isadult=0|originaltitle=Episode #1.2|primarytitle=Episode #1.2|runtimeminutes=|startyear=2015|tconst=tt5645120|titletype=tvEpisode|
+    endyear=|genres=Adventure,Drama,History|isadult=0|originaltitle=28|primarytitle=28|runtimeminutes=39|startyear=2017|tconst=tt5722650|titletype=tvEpisode|
+    endyear=|genres=Adventure,Family,Fantasy|isadult=0|originaltitle=Volshebnik Izumrudnogo goroda. Doroga iz zhyoltogo kirpicha|primarytitle=The Wizard of the Emerald City|runtimeminutes=120|startyear=2025|tconst=tt24218194|titletype=movie|
+    endyear=|genres=Animation,Comedy,Drama|isadult=0|originaltitle=Franklin's Swimming Party/Franklin's Soccer Field Folly|primarytitle=Franklin's Swimming Party/Franklin's Soccer Field Folly|runtimeminutes=23|startyear=2004|tconst=tt1507479|titletype=tvEpisode|
+    endyear=|genres=Animation,Comedy,Family|isadult=0|originaltitle=Episode #1.7383|primarytitle=Episode #1.7383|runtimeminutes=|startyear=|tconst=tt18262476|titletype=tvEpisode|
+    endyear=|genres=Animation,Comedy,Family|isadult=0|originaltitle=Pastrytown Wedding|primarytitle=Pastrytown Wedding|runtimeminutes=8|startyear=1934|tconst=tt0025633|titletype=short|
+    endyear=|genres=Animation,Family,Fantasy|isadult=0|originaltitle=Episode #1.297|primarytitle=Episode #1.297|runtimeminutes=|startyear=|tconst=tt14060196|titletype=tvEpisode|
+    endyear=|genres=Animation,Family|isadult=0|originaltitle=Beach Music|primarytitle=Beach Music|runtimeminutes=|startyear=2008|tconst=tt6083514|titletype=tvEpisode|
+    endyear=|genres=Animation,Short|isadult=0|originaltitle=Parea|primarytitle=Parea|runtimeminutes=5|startyear=2024|tconst=tt39298538|titletype=short|
+    endyear=|genres=Animation,Short|isadult=0|originaltitle=The Witch & the Baby|primarytitle=The Witch & the Baby|runtimeminutes=5|startyear=2020|tconst=tt12757058|titletype=short|

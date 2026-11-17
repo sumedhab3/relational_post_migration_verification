@@ -1,0 +1,48 @@
+Dataset: TB_vs_TB_R_scnA [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 81372.7 ms
+  Heap growth   : 8846481168 B
+  RSS growth    : 8544915456 B
+
+=== VERIFIER COST ===
+  CPU time      : 84026.8 ms
+  Heap growth   : 7771833904 B
+  RSS growth    : 7649705984 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866826692 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1029 B
+    Round 1: src→ver 23150 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=|genres=Comedy|isadult=0|originaltitle=La Saint-Valentin|primarytitle=bad comment|runtimeminutes=|startyear=2008|tconst=tt1216911|titletype=tvEpisode|
+    endyear=|genres=Comedy,Drama,Romance|isadult=0|originaltitle=Episode #1.109|primarytitle=bad comment|runtimeminutes=45|startyear=2003|tconst=tt8846146|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Jolina zeigt Haltung|primarytitle=bad comment|runtimeminutes=49|startyear=2026|tconst=tt39674314|titletype=tvEpisode|
+    endyear=|genres=History|isadult=0|originaltitle="One Hundred Brave Companions"|primarytitle="One H|runtimeminutes=|startyear=2024|tconst=tt33478942|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Parellas|primarytitle=PARELLAS|runtimeminutes=|startyear=2005|tconst=tt3001996|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=The Saintcoms: Das (letzte) Abendmahl|primarytitle=The Sa|runtimeminutes=|startyear=2017|tconst=tt7764942|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Episode #1.8|primarytitle=bad comment|runtimeminutes=|startyear=2012|tconst=tt2767636|titletype=tvEpisode|
+    endyear=|genres=Drama,Family|isadult=0|originaltitle=Halali|primarytitle=bad comment|runtimeminutes=|startyear=2023|tconst=tt32843863|titletype=tvEpisode|
+    endyear=|genres=Adventure,Animation,Comedy|isadult=0|originaltitle=Twitchers in Trouble|primarytitle=TWITCHERS IN TROUBLE|runtimeminutes=10|startyear=2005|tconst=tt1659426|titletype=tvEpisode|
+    endyear=|genres=Adventure,Animation|isadult=0|originaltitle=Wet Break|primarytitle=Wet Br|runtimeminutes=|startyear=2026|tconst=tt45200663|titletype=tvEpisode|
+    endyear=|genres=Comedy,Short|isadult=0|originaltitle=Below Zero|primarytitle=BELOW ZERO|runtimeminutes=|startyear=1917|tconst=tt0179671|titletype=short|
+    endyear=|genres=Horror,Short,Thriller|isadult=0|originaltitle=Skeleton Makeup|primarytitle=SKELETON MAKEUP|runtimeminutes=|startyear=2015|tconst=tt13846762|titletype=tvEpisode|
+    endyear=|genres=Comedy,Drama,Fantasy|isadult=0|originaltitle=House of Dracula|primarytitle=House |runtimeminutes=|startyear=2014|tconst=tt31838070|titletype=tvEpisode|
+    endyear=|genres=Sport|isadult=0|originaltitle=1998 - 99 Sir Vivian Richards Trophy: Fourth Test, Day 1|primarytitle=1998 -|runtimeminutes=|startyear=1999|tconst=tt16357226|titletype=tvEpisode|
+    endyear=|genres=Talk-Show|isadult=0|originaltitle=Episode dated 17 December 2011|primarytitle=EPISODE DATED 17 DECEMBER 2011|runtimeminutes=|startyear=2011|tconst=tt10774656|titletype=tvEpisode|
+    endyear=|genres=News|isadult=0|originaltitle=Hurray for the Riff Raff/George & Linda Meyer/Caleb Carr/Keith Lee|primarytitle=Hurray|runtimeminutes=|startyear=2024|tconst=tt31995710|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Jamaica|primarytitle=Jamaic|runtimeminutes=98|startyear=2017|tconst=tt7752858|titletype=movie|
+    endyear=|genres=Adventure,Animation,Comedy|isadult=0|originaltitle=Best Friends|primarytitle=BEST FRIENDS|runtimeminutes=|startyear=2009|tconst=tt4137850|titletype=tvEpisode|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Plötzlich ist es Liebe|primarytitle=PLÖTZLICH IST ES LIEBE|runtimeminutes=89|startyear=2004|tconst=tt0464295|titletype=tvEpisode|
+    endyear=|genres=Animation,Family|isadult=0|originaltitle=Mein Körper|primarytitle=Mein K|runtimeminutes=|startyear=2012|tconst=tt2315065|titletype=tvEpisode|
+    endyear=|genres=Documentary|isadult=0|originaltitle=Arguing God from Morality?|primarytitle=ARGUING GOD FROM MORALITY?|runtimeminutes=27|startyear=2008|tconst=tt1393111|titletype=tvEpisode|

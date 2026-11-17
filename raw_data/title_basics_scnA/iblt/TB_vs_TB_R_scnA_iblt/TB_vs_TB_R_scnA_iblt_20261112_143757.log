@@ -1,0 +1,47 @@
+Dataset: TB_vs_TB_R_scnA [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 86694.8 ms
+  Heap growth   : 1568624 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 87266.2 ms
+  Heap growth   : 364560 B
+  RSS growth    : 786432 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 314408 B
+  Per-round breakdown:
+    Round 0: src→ver 314408 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=|genres=Talk-Show|isadult=0|originaltitle=Bianca Del Rio & Kori King Make A Drag Family|primarytitle=Bianca Del Rio & Kori King Make A Drag Family|runtimeminutes=|startyear=2026|tconst=tt40933420|titletype=tvEpisode|
+    endyear=|genres=Crime,Drama,Romance|isadult=0|originaltitle=Episode #1.4292|primarytitle=Episode #1.4292|runtimeminutes=22|startyear=1997|tconst=tt0546682|titletype=tvEpisode|
+    endyear=|genres=Short|isadult=0|originaltitle=Mr Porter: The Shave|primarytitle=Mr Porter: The Shave|runtimeminutes=3|startyear=2014|tconst=tt14698526|titletype=short|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.156|primarytitle=Episode #1.156|runtimeminutes=|startyear=2015|tconst=tt7363928|titletype=tvEpisode|
+    endyear=1972|genres=Comedy,Family|isadult=0|originaltitle=The Courtship of Eddie's Father|primarytitle=The Courtship of Eddie's Father|runtimeminutes=30|startyear=1969|tconst=tt0063887|titletype=tvSeries|
+    endyear=|genres=Horror,Short|isadult=0|originaltitle=The Thing Under the Bed|primarytitle=The Thing Under the Bed|runtimeminutes=|startyear=2012|tconst=tt4128612|titletype=short|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.1688|primarytitle=Episode #1.1688|runtimeminutes=15|startyear=1958|tconst=tt27850283|titletype=tvEpisode|
+    endyear=|genres=Mystery,Short|isadult=0|originaltitle=The Blow of the Void|primarytitle=The Blow of the Void|runtimeminutes=14|startyear=2013|tconst=tt3077070|titletype=short|
+    endyear=1985|genres=Talk-Show|isadult=0|originaltitle=Offen gesagt|primarytitle=Offen gesagt|runtimeminutes=30|startyear=1985|tconst=tt11098948|titletype=tvSeries|
+    endyear=|genres=Talk-Show|isadult=0|originaltitle=Episode dated 17 December 2011|primarytitle=Episode dated 17 December 2011|runtimeminutes=|startyear=2011|tconst=tt10774656|titletype=tvEpisode|
+    endyear=|genres=Adult|isadult=1|originaltitle=Casey Calvert & Whitney Wright|primarytitle=Casey Calvert & Whitney Wright|runtimeminutes=|startyear=2019|tconst=tt38127442|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Episode #1.39|primarytitle=Episode #1.39|runtimeminutes=|startyear=2017|tconst=tt9349630|titletype=tvEpisode|
+    endyear=|genres=Reality-TV|isadult=0|originaltitle=Our Mom and Dad|primarytitle=Our Mom and Dad|runtimeminutes=|startyear=2008|tconst=tt1272698|titletype=tvEpisode|
+    endyear=|genres=|isadult=0|originaltitle=Episode dated 29 June 2001|primarytitle=Episode dated 29 June 2001|runtimeminutes=|startyear=2001|tconst=tt2002903|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Episode #1.28|primarytitle=Episode #1.28|runtimeminutes=25|startyear=2009|tconst=tt5757456|titletype=tvEpisode|
+    endyear=|genres=Family,News|isadult=0|originaltitle=Ramón García y Anabel Alonso|primarytitle=Ramón García y Anabel Alonso|runtimeminutes=|startyear=2007|tconst=tt35308542|titletype=tvEpisode|
+    endyear=|genres=Adventure,Animation|isadult=0|originaltitle=Wet Break|primarytitle=Wet Break|runtimeminutes=|startyear=2026|tconst=tt45200663|titletype=tvEpisode|
+    endyear=|genres=Animation,Family|isadult=0|originaltitle=Mein Körper|primarytitle=Mein Körper|runtimeminutes=|startyear=2012|tconst=tt2315065|titletype=tvEpisode|
+    endyear=|genres=Comedy,Drama|isadult=0|originaltitle=Director's Cut|primarytitle=Director's Cut|runtimeminutes=|startyear=2017|tconst=tt6786656|titletype=tvEpisode|
+    endyear=|genres=Comedy,Family,Fantasy|isadult=0|originaltitle=Gossip Group|primarytitle=Gossip Group|runtimeminutes=|startyear=2013|tconst=tt3128380|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Episode #1.270|primarytitle=Episode #1.270|runtimeminutes=|startyear=|tconst=tt13119784|titletype=tvEpisode|

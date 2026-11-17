@@ -1,26 +1,3 @@
-// repair/repair.hpp
-//
-// External detect-and-repair step (revision experiment).
-//
-// Runs after a method's protocol has finished, through the unchanged Harness.
-// It never touches agent internals: its only input from a method is
-// ReconciliationResult::reportedKeys, which are full rowKey() strings.  Every
-// change is applied to a scratch copy of the target table, never to the
-// injected table itself and never to the source.
-//
-// Three ways to apply a repair:
-//   applyDiff     T2b — for each reported key k (reported r_k times): if k is
-//                 present at T, delete up to r_k copies; otherwise insert r_k
-//                 copies (an S-only row).  Sends no messages: every S-only
-//                 row already reached T as a rowKey string during detection.
-//                 Requires S to hold no duplicate rows (checked by the driver).
-//   applyReplace  T2a — delete the given T rows and insert the given S rows,
-//                 each with its multiplicity.
-//   applyReload   T1  — TRUNCATE T and load every row of a resend message.
-//
-// rowKey() strings are turned back into column values by splitting on '|'.
-// That is exact only when no value is NULL (rowKey writes NULL as "") and no
-// value contains '|'; checkInvertible() verifies this before any run.
 #pragma once
 #include <string>
 #include <unordered_map>

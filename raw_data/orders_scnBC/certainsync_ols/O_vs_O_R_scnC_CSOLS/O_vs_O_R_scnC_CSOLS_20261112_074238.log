@@ -1,0 +1,49 @@
+Dataset: O_vs_O_R_scnC [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 22388.6 ms
+  Heap growth   : 8073197104 B
+  RSS growth    : 7635984384 B
+
+=== VERIFIER COST ===
+  CPU time      : 31304.7 ms
+  Heap growth   : 5922182016 B
+  RSS growth    : 5901213696 B
+
+=== COMMUNICATION ===
+  Rounds        : 3
+  Total bytes   : 1737214201 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 119805 B
+    Round 2: src→ver 3489369 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (26200)
+    o_clerk=Clerk#000000612|o_comment=OLD DEPOSITS SLEEP ABOVE THE REG|o_custkey=132601|o_orderdate=1994-01-17|o_orderkey=588999|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=164266.56|
+    o_clerk=Clerk#000000469|o_comment=NSTRUCTIONS SLEEP SLYLY EVEN, EVEN PACKAGES. SLYLY EV|o_custkey=85288|o_orderdate=1992-02-05|o_orderkey=5799265|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=196149.85|
+    o_clerk=Clerk#000000614|o_comment=ULLY QUICKLY REGULAR FOXES. QUICKLY SPECIAL FOXES HANG ALWAYS. BLIT|o_custkey=126932|o_orderdate=1998-02-07|o_orderkey=2128320|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=139348.66|
+    o_clerk=Clerk#000000932|o_comment=onic a|o_custkey=148153|o_orderdate=1993-01-02|o_orderkey=3199362|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=226424.20|
+    o_clerk=Clerk#000000159|o_comment=ENDING DEPOSITS. BLITHEL|o_custkey=82645|o_orderdate=1995-11-17|o_orderkey=1648134|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=352463.77|
+    o_clerk=Clerk#000000484|o_comment=unwind|o_custkey=63926|o_orderdate=1998-02-17|o_orderkey=1356131|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=112768.67|
+    o_clerk=Clerk#000000761|o_comment=ecial |o_custkey=101731|o_orderdate=1995-02-11|o_orderkey=4812421|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=60547.02|
+    o_clerk=Clerk#000000057|o_comment=ar gro|o_custkey=84458|o_orderdate=1992-04-29|o_orderkey=4769958|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=437432.06|
+    o_clerk=Clerk#000000853|o_comment=PINTO BEANS IMPRESS FLUFFILY ACCORDING TO THE FURIOUSLY SLOW PI|o_custkey=128872|o_orderdate=1996-07-04|o_orderkey=3493314|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=43769.05|
+    o_clerk=Clerk#000000990|o_comment=THELY. FURIOUSLY EVEN WATERS ARE QUICKLY BLITHELY REGULAR REQUESTS|o_custkey=64027|o_orderdate=1997-03-26|o_orderkey=5378311|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=186561.73|
+    o_clerk=Clerk#000000646|o_comment=YLY UNUSUAL FOXES PRINT EVEN PACKAGES: FOXES SERVE AM|o_custkey=69295|o_orderdate=1992-04-28|o_orderkey=1929570|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=84886.66|
+    o_clerk=Clerk#000000857|o_comment=bad comment|o_custkey=83438|o_orderdate=1993-01-14|o_orderkey=3675587|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=4438.88|
+    o_clerk=Clerk#000000679|o_comment=Y EVEN THEODOLITES HAGGLE EXPRESS, UNUSUAL DEPOSITS. QUICKLY ENTICING ACC|o_custkey=17272|o_orderdate=1995-08-14|o_orderkey=213793|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=200024.77|
+    o_clerk=Clerk#000000362|o_comment=ENDENCIES HAGGLE SLYLY SPECIAL THEODOLIT|o_custkey=23644|o_orderdate=1993-08-07|o_orderkey=5462753|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=110824.10|
+    o_clerk=Clerk#000000569|o_comment=bad comment|o_custkey=16108|o_orderdate=1995-11-24|o_orderkey=314112|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=166406.73|
+    o_clerk=Clerk#000000751|o_comment=bad comment|o_custkey=49000|o_orderdate=1993-12-30|o_orderkey=4883840|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=19966.36|
+    o_clerk=Clerk#000000400|o_comment= THE BLITHELY UNUSUAL REQUESTS. CLOSELY UNUSUAL P|o_custkey=114739|o_orderdate=1997-01-18|o_orderkey=4898405|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=210629.68|
+    o_clerk=Clerk#000000970|o_comment=lar pi|o_custkey=24241|o_orderdate=1992-12-11|o_orderkey=5222564|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=380960.75|
+    o_clerk=Clerk#000000377|o_comment=ESS PLATELETS WAKE CAREFULLY FINAL PLATELETS. BLITHELY FINAL DEPOSITS ACROSS|o_custkey=102298|o_orderdate=1997-11-14|o_orderkey=4575460|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=79414.33|
+    o_clerk=Clerk#000000473|o_comment=HE FLUFFILY REGULAR WARHORSES. FLUFFILY PENDING DEPOSITS WAKE B|o_custkey=75053|o_orderdate=1995-01-11|o_orderkey=2185829|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=186364.22|
+    o_clerk=Clerk#000000241|o_comment=Y REGULAR REQUESTS CAJOLE SLYLY ACCORDING |o_custkey=47447|o_orderdate=1992-01-24|o_orderkey=2188164|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=62698.14|
