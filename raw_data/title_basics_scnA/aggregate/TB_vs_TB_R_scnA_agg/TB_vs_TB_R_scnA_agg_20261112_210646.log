@@ -1,0 +1,35 @@
+Dataset: TB_vs_TB_R_scnA [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 40067.2 ms
+  Heap growth   : 905840 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 41086.9 ms
+  Heap growth   : 11984 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 655 B
+  Per-round breakdown:
+    Round 0: src→ver 655 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 9
+  False negatives : 224
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (9)
+    ROW_COUNT
+    COL:endyear:NULLS
+    COL:endyear:SUM
+    COL:genres:NULLS
+    COL:isadult:SUM
+    COL:runtimeminutes:NULLS
+    COL:runtimeminutes:SUM
+    COL:startyear:NULLS
+    COL:startyear:SUM

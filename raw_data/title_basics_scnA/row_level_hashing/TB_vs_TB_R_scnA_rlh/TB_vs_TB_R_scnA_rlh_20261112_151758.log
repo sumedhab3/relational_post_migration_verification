@@ -1,0 +1,48 @@
+Dataset: TB_vs_TB_R_scnA [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 74820 ms
+  Heap growth   : 3783977792 B
+  RSS growth    : 3749707776 B
+
+=== VERIFIER COST ===
+  CPU time      : 73476 ms
+  Heap growth   : 3648817104 B
+  RSS growth    : 3619131392 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 103652709 B
+  Per-round breakdown:
+    Round 0: src→ver 103628532 B, ver→src 1028 B
+    Round 1: src→ver 23149 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=1985|genres=Talk-Show|isadult=0|originaltitle=Offen gesagt|primarytitle=bad comment|runtimeminutes=30|startyear=1985|tconst=tt11098948|titletype=tvSeries|
+    endyear=|genres=Comedy,Short|isadult=0|originaltitle=Below Zero|primarytitle=BELOW ZERO|runtimeminutes=|startyear=1917|tconst=tt0179671|titletype=short|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.37|primarytitle=Episod|runtimeminutes=|startyear=2018|tconst=tt12027336|titletype=tvEpisode|
+    endyear=|genres=Comedy,Game-Show|isadult=0|originaltitle=Episode #3.176|primarytitle=Episod|runtimeminutes=|startyear=1975|tconst=tt6176896|titletype=tvEpisode|
+    endyear=|genres=Comedy,Drama,Fantasy|isadult=0|originaltitle=House of Dracula|primarytitle=House |runtimeminutes=|startyear=2014|tconst=tt31838070|titletype=tvEpisode|
+    endyear=|genres=Horror,Short,Thriller|isadult=0|originaltitle=Skeleton Makeup|primarytitle=SKELETON MAKEUP|runtimeminutes=|startyear=2015|tconst=tt13846762|titletype=tvEpisode|
+    endyear=|genres=Comedy,Drama,Family|isadult=0|originaltitle=Episode #5.31|primarytitle=Episod|runtimeminutes=60|startyear=1999|tconst=tt1376945|titletype=tvEpisode|
+    endyear=|genres=Action,Drama,Romance|isadult=0|originaltitle=Balada Si Roy|primarytitle=bad comment|runtimeminutes=109|startyear=2022|tconst=tt13642366|titletype=movie|
+    endyear=|genres=Sport,Talk-Show|isadult=0|originaltitle=Manchester United 1-0 Kristiansund! McTominay Squad Player At Best!|primarytitle=Manche|runtimeminutes=60|startyear=2019|tconst=tt39228158|titletype=tvEpisode|
+    endyear=|genres=Horror,Short,Thriller|isadult=0|originaltitle=The Hidden Cause|primarytitle=THE HIDDEN CAUSE|runtimeminutes=19|startyear=2013|tconst=tt3225524|titletype=short|
+    endyear=|genres=Comedy,Short|isadult=0|originaltitle=Nun sehen Sie Folgendes|primarytitle=bad comment|runtimeminutes=5|startyear=2011|tconst=tt1927099|titletype=short|
+    endyear=|genres=Drama|isadult=0|originaltitle=Episode #1.169|primarytitle=Episod|runtimeminutes=15|startyear=1955|tconst=tt34071283|titletype=tvEpisode|
+    endyear=|genres=Reality-TV|isadult=0|originaltitle=Fall Bianca Langenbach mit Feedback/Fall Magdalinski mit Simba|primarytitle=Fall B|runtimeminutes=45|startyear=2015|tconst=tt21280196|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=La Saint-Valentin|primarytitle=bad comment|runtimeminutes=|startyear=2008|tconst=tt1216911|titletype=tvEpisode|
+    endyear=|genres=Documentary|isadult=0|originaltitle=Dampfende Schwedenhappen|primarytitle=Dampfe|runtimeminutes=30|startyear=2004|tconst=tt4923624|titletype=tvEpisode|
+    endyear=|genres=Action,Adventure,Comedy|isadult=0|originaltitle=Woody's Shrimp Addiction|primarytitle=bad comment|runtimeminutes=|startyear=2022|tconst=tt22393914|titletype=tvEpisode|
+    endyear=|genres=Family|isadult=0|originaltitle=Episode #1.1213|primarytitle=Episod|runtimeminutes=|startyear=|tconst=tt15537960|titletype=tvEpisode|
+    endyear=|genres=News|isadult=0|originaltitle=Episode dated 26 August 1966|primarytitle=bad comment|runtimeminutes=|startyear=1966|tconst=tt2686028|titletype=tvEpisode|
+    endyear=|genres=Mystery,Short|isadult=0|originaltitle=The Blow of the Void|primarytitle=THE BLOW OF THE VOID|runtimeminutes=14|startyear=2013|tconst=tt3077070|titletype=short|
+    endyear=|genres=|isadult=0|originaltitle=Episode #1.12|primarytitle=Episod|runtimeminutes=|startyear=|tconst=tt4948718|titletype=tvEpisode|
+    endyear=|genres=Adult|isadult=1|originaltitle=Casey Calvert & Whitney Wright|primarytitle=bad comment|runtimeminutes=|startyear=2019|tconst=tt38127442|titletype=tvEpisode|

@@ -1,0 +1,53 @@
+Dataset: O_vs_O_R_scnC [RIBLT chunkSize=6575 maxSymbols=394500]
+
+=== SOURCE COST ===
+  CPU time      : 12338.4 ms
+  Heap growth   : 617106816 B
+  RSS growth    : 578637824 B
+
+=== VERIFIER COST ===
+  CPU time      : 12055.1 ms
+  Heap growth   : 613331968 B
+  RSS growth    : 579108864 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 4675809 B
+  Per-round breakdown:
+    Round 0: src→ver 157805 B, ver→src 1 B
+    Round 1: src→ver 157805 B, ver→src 1 B
+    Round 2: src→ver 157805 B, ver→src 1 B
+    Round 3: src→ver 157805 B, ver→src 1 B
+    Round 4: src→ver 157805 B, ver→src 1 B
+    Round 5: src→ver 157805 B, ver→src 119805 B
+    Round 6: src→ver 3609169 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (26200)
+    o_clerk=Clerk#000000142|o_comment=bad comment|o_custkey=3967|o_orderdate=1996-09-24|o_orderkey=670054|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=203310.82|
+    o_clerk=Clerk#000000742|o_comment=eposit|o_custkey=10028|o_orderdate=1996-10-11|o_orderkey=4199141|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=66873.12|
+    o_clerk=Clerk#000000717|o_comment=carefu|o_custkey=110296|o_orderdate=1993-09-18|o_orderkey=1316967|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=193032.80|
+    o_clerk=Clerk#000000891|o_comment=EAT FURIOUSLY! ENTICINGLY PENDING HOCKEY PLAYERS BOOST AFTER THE SLYLY PEND|o_custkey=829|o_orderdate=1998-07-27|o_orderkey=4635749|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=312093.45|
+    o_clerk=Clerk#000000764|o_comment=bad comment|o_custkey=15349|o_orderdate=1997-07-03|o_orderkey=4128614|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=205126.25|
+    o_clerk=Clerk#000000773|o_comment=st the|o_custkey=131872|o_orderdate=1998-04-24|o_orderkey=5360740|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=154458.11|
+    o_clerk=Clerk#000000067|o_comment=oldly |o_custkey=78505|o_orderdate=1998-04-27|o_orderkey=3956323|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=145279.20|
+    o_clerk=Clerk#000000618|o_comment=LY IRONIC ACCOUNTS SLEEP CAREFULLY. EVEN |o_custkey=31355|o_orderdate=1994-05-12|o_orderkey=2220068|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=223643.14|
+    o_clerk=Clerk#000000117|o_comment=LY. SPECIAL, THIN HOCKEY PLAYERS ARE QUICKLY A|o_custkey=113186|o_orderdate=1993-08-19|o_orderkey=3294599|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=105986.42|
+    o_clerk=Clerk#000000730|o_comment=bad comment|o_custkey=96985|o_orderdate=1998-03-18|o_orderkey=4107009|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=146417.02|
+    o_clerk=Clerk#000000878|o_comment=s. reg|o_custkey=83633|o_orderdate=1993-12-04|o_orderkey=700421|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=379704.45|
+    o_clerk=Clerk#000000147|o_comment=hely a|o_custkey=104639|o_orderdate=1994-12-14|o_orderkey=397056|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=278242.15|
+    o_clerk=Clerk#000000932|o_comment=PACKAGES LOSE ACCORDING TO THE BLITHELY IRONIC REALMS. QUICKLY|o_custkey=46561|o_orderdate=1998-07-08|o_orderkey=2074434|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=34510.84|
+    o_clerk=Clerk#000000396|o_comment=le. sl|o_custkey=47005|o_orderdate=1992-02-19|o_orderkey=37445|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=172808.53|
+    o_clerk=Clerk#000000245|o_comment=bad comment|o_custkey=98461|o_orderdate=1996-12-14|o_orderkey=5317476|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=207456.51|
+    o_clerk=Clerk#000000090|o_comment=bad comment|o_custkey=85399|o_orderdate=1992-03-28|o_orderkey=2224610|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=366412.26|
+    o_clerk=Clerk#000000429|o_comment=EODOLITES BOOST CAREFULLY SLYLY EXPRESS DEPEN|o_custkey=12334|o_orderdate=1994-11-11|o_orderkey=5666117|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=176252.26|
+    o_clerk=Clerk#000000737|o_comment=bad comment|o_custkey=104123|o_orderdate=1998-04-27|o_orderkey=4657927|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=52423.80|
+    o_clerk=Clerk#000000869|o_comment=specia|o_custkey=78221|o_orderdate=1996-02-02|o_orderkey=5498593|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=152657.05|
+    o_clerk=Clerk#000000515|o_comment=bad comment|o_custkey=1897|o_orderdate=1994-09-29|o_orderkey=4127650|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=158082.91|
+    o_clerk=Clerk#000000597|o_comment=bad comment|o_custkey=122416|o_orderdate=1996-03-02|o_orderkey=838531|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=198576.44|

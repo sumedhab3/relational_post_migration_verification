@@ -1,0 +1,52 @@
+Dataset: O_vs_O_R_scnB [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 9535.61 ms
+  Heap growth   : 622307360 B
+  RSS growth    : 597647360 B
+
+=== VERIFIER COST ===
+  CPU time      : 9570.51 ms
+  Heap growth   : 626372608 B
+  RSS growth    : 605392896 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 3603593 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 7461 B
+    Round 1: src→ver 7464 B, ver→src 131618 B
+    Round 2: src→ver 43407 B, ver→src 740083 B
+    Round 3: src→ver 66771 B, ver→src 1128768 B
+    Round 4: src→ver 74453 B, ver→src 1255255 B
+    Round 5: src→ver 148276 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 175
+  False positives : 0
+  False negatives : 75
+  Precision       : 100.0%
+  Recall          : 70.0%
+
+  Differing rows (175)
+    o_clerk=Clerk#000000005|o_comment=bad comment|o_custkey=95050|o_orderdate=1994-07-02|o_orderkey=2040229|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=272979.12|
+    o_clerk=Clerk#000000005|o_comment=es sleep slyly express, even frays. f|o_custkey=95050|o_orderdate=1994-07-02|o_orderkey=2040229|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=272979.12|
+    o_clerk=Clerk#000000020|o_comment=STS. EVEN PINTO BEANS SERVE FLUFFILY ABOUT THE IRONICALL|o_custkey=87728|o_orderdate=1998-03-06|o_orderkey=4728678|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=252050.75|
+    o_clerk=Clerk#000000020|o_comment=sts. even pinto beans serve fluffily about the ironicall|o_custkey=87728|o_orderdate=1998-03-06|o_orderkey=4728678|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=252050.75|
+    o_clerk=Clerk#000000027|o_comment=SLEEP CAREFULLY STEALTHILY FINAL DEPOSITS. CAREFULLY IRONIC DEPOS|o_custkey=121855|o_orderdate=1994-02-20|o_orderkey=1475910|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=179808.25|
+    o_clerk=Clerk#000000027|o_comment=sleep carefully stealthily final deposits. carefully ironic depos|o_custkey=121855|o_orderdate=1994-02-20|o_orderkey=1475910|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=179808.25|
+    o_clerk=Clerk#000000037|o_comment=bad comment|o_custkey=37624|o_orderdate=1994-02-20|o_orderkey=2068225|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=163994.58|
+    o_clerk=Clerk#000000037|o_comment=uriously carefully silent ideas. always express deposits wake furiously a|o_custkey=37624|o_orderdate=1994-02-20|o_orderkey=2068225|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=163994.58|
+    o_clerk=Clerk#000000043|o_comment=bad comment|o_custkey=71566|o_orderdate=1995-09-22|o_orderkey=3769479|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=286975.58|
+    o_clerk=Clerk#000000043|o_comment=lithely pending deposits are blithely abou|o_custkey=71566|o_orderdate=1995-09-22|o_orderkey=3769479|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=286975.58|
+    o_clerk=Clerk#000000045|o_comment=cording to the furiously special plate|o_custkey=2650|o_orderdate=1996-01-05|o_orderkey=444005|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=260600.62|
+    o_clerk=Clerk#000000052|o_comment=ound the slyly even theodolites. furiously unusual |o_custkey=125123|o_orderdate=1994-05-23|o_orderkey=3172679|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=181318.80|
+    o_clerk=Clerk#000000073|o_comment=bad comment|o_custkey=64162|o_orderdate=1997-04-20|o_orderkey=1693092|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=208873.39|
+    o_clerk=Clerk#000000073|o_comment=ests. even, express accounts haggle carefully. even packages|o_custkey=64162|o_orderdate=1997-04-20|o_orderkey=1693092|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=208873.39|
+    o_clerk=Clerk#000000077|o_comment=r the blithely silent theodolites. even instructions|o_custkey=93077|o_orderdate=1997-06-19|o_orderkey=2079044|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=134159.06|
+    o_clerk=Clerk#000000077|o_comment=r the |o_custkey=93077|o_orderdate=1997-06-19|o_orderkey=2079044|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=134159.06|
+    o_clerk=Clerk#000000117|o_comment=unusual ideas are qu|o_custkey=57127|o_orderdate=1994-02-04|o_orderkey=3546977|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=62357.58|
+    o_clerk=Clerk#000000117|o_comment=unusua|o_custkey=57127|o_orderdate=1994-02-04|o_orderkey=3546977|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=62357.58|
+    o_clerk=Clerk#000000171|o_comment= slow accounts. fina|o_custkey=96118|o_orderdate=1994-08-22|o_orderkey=5873991|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=224404.24|
+    o_clerk=Clerk#000000171|o_comment=bad comment|o_custkey=96118|o_orderdate=1994-08-22|o_orderkey=5873991|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=224404.24|
+    o_clerk=Clerk#000000198|o_comment= blithely special in|o_custkey=77453|o_orderdate=1992-12-08|o_orderkey=363810|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=191521.54|

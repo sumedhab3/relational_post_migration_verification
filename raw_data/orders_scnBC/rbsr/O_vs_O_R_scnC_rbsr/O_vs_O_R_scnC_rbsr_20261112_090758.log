@@ -1,0 +1,52 @@
+Dataset: O_vs_O_R_scnC [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 10224.6 ms
+  Heap growth   : 668235712 B
+  RSS growth    : 615845888 B
+
+=== VERIFIER COST ===
+  CPU time      : 10404.6 ms
+  Heap growth   : 831709024 B
+  RSS growth    : 832086016 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 195066760 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 7367 B
+    Round 1: src→ver 7370 B, ver→src 132126 B
+    Round 2: src→ver 125336 B, ver→src 2126748 B
+    Round 3: src→ver 1981349 B, ver→src 33562345 B
+    Round 4: src→ver 8082019 B, ver→src 128947794 B
+    Round 5: src→ver 20094269 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (26200)
+    o_clerk=Clerk#000000002|o_comment=AL FOXES. BLITHELY REGULAR DEPOS|o_custkey=40084|o_orderdate=1997-03-02|o_orderkey=5879590|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=151827.76|
+    o_clerk=Clerk#000000002|o_comment=ASYMPTOTES CAJOLE CAREFUL|o_custkey=140677|o_orderdate=1995-08-16|o_orderkey=4587651|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=39603.72|
+    o_clerk=Clerk#000000002|o_comment=ESS PACKAGES BOOST QUICKLY BLITHELY REGULAR REQUESTS. GROUCHES ACROSS |o_custkey=103831|o_orderdate=1998-07-02|o_orderkey=3814915|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=60995.23|
+    o_clerk=Clerk#000000002|o_comment=FLUFFILY FINAL THEODOLITES NAG SLYLY. QUICKLY BOLD |o_custkey=130960|o_orderdate=1995-05-18|o_orderkey=854214|o_orderpriority=3-MEDIUM       |o_orderstatus=P|o_shippriority=0|o_totalprice=198631.59|
+    o_clerk=Clerk#000000002|o_comment=LY EXPRESS DEPOSITS? BLITHELY FINAL ACCOUNTS BOOST BLIT|o_custkey=89318|o_orderdate=1995-09-15|o_orderkey=4996771|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=143755.81|
+    o_clerk=Clerk#000000002|o_comment=QUICKLY BOLD ACCOUNTS. CAREFULLY |o_custkey=147842|o_orderdate=1997-08-17|o_orderkey=4144325|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=77217.20|
+    o_clerk=Clerk#000000002|o_comment=THELY. REGULAR ACCOUNTS |o_custkey=71215|o_orderdate=1993-08-06|o_orderkey=5759424|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=173204.47|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=107281|o_orderdate=1997-09-08|o_orderkey=2101312|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=108178.28|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=23041|o_orderdate=1997-02-06|o_orderkey=5738149|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=67346.09|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=25877|o_orderdate=1997-07-25|o_orderkey=3361063|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=46963.58|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=32830|o_orderdate=1998-07-08|o_orderkey=1047168|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=150542.11|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=34691|o_orderdate=1992-11-29|o_orderkey=2625379|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=248672.95|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=53252|o_orderdate=1996-02-29|o_orderkey=5717895|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=149213.93|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=58816|o_orderdate=1998-01-16|o_orderkey=5800771|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=218467.11|
+    o_clerk=Clerk#000000007|o_comment=bad comment|o_custkey=75064|o_orderdate=1997-10-03|o_orderkey=5713924|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=241381.28|
+    o_clerk=Clerk#000000008|o_comment=bad comment|o_custkey=120877|o_orderdate=1995-07-29|o_orderkey=1547490|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=113703.91|
+    o_clerk=Clerk#000000008|o_comment=bad comment|o_custkey=131939|o_orderdate=1998-06-20|o_orderkey=4047650|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=180347.56|
+    o_clerk=Clerk#000000008|o_comment=bad comment|o_custkey=137708|o_orderdate=1998-07-25|o_orderkey=4847782|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=75701.78|
+    o_clerk=Clerk#000000008|o_comment=bad comment|o_custkey=144097|o_orderdate=1994-04-13|o_orderkey=5931526|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=111692.68|
+    o_clerk=Clerk#000000008|o_comment=bad comment|o_custkey=41482|o_orderdate=1998-02-21|o_orderkey=1544229|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=5821.67|
+    o_clerk=Clerk#000000008|o_comment=bad comment|o_custkey=82621|o_orderdate=1995-05-17|o_orderkey=5188768|o_orderpriority=2-HIGH         |o_orderstatus=P|o_shippriority=0|o_totalprice=182083.67|

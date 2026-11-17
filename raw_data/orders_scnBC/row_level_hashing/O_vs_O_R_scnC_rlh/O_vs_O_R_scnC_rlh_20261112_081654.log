@@ -1,0 +1,48 @@
+Dataset: O_vs_O_R_scnC [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 9466.43 ms
+  Heap growth   : 530756976 B
+  RSS growth    : 528322560 B
+
+=== VERIFIER COST ===
+  CPU time      : 9241.48 ms
+  Heap growth   : 511274512 B
+  RSS growth    : 498204672 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 15609176 B
+  Per-round breakdown:
+    Round 0: src→ver 12000004 B, ver→src 119804 B
+    Round 1: src→ver 3489368 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (26200)
+    o_clerk=Clerk#000000210|o_comment= depen|o_custkey=125467|o_orderdate=1996-06-14|o_orderkey=5970119|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=48040.45|
+    o_clerk=Clerk#000000513|o_comment= saute|o_custkey=43417|o_orderdate=1996-10-04|o_orderkey=5706658|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=182230.42|
+    o_clerk=Clerk#000000849|o_comment=AG BLITHELY ABOVE THE IRONIC ACCOUNTS. STEALTHILY FINAL REQUESTS|o_custkey=71698|o_orderdate=1993-07-29|o_orderkey=5770407|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=58316.16|
+    o_clerk=Clerk#000000790|o_comment=ies ca|o_custkey=91270|o_orderdate=1994-07-10|o_orderkey=3083494|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=214967.54|
+    o_clerk=Clerk#000000930|o_comment=bad comment|o_custkey=133513|o_orderdate=1992-05-03|o_orderkey=575557|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=44086.47|
+    o_clerk=Clerk#000000131|o_comment=LY BLITHELY IRONIC FOXES. FURIOU|o_custkey=12454|o_orderdate=1992-02-06|o_orderkey=2952837|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=122997.90|
+    o_clerk=Clerk#000000555|o_comment=lithel|o_custkey=59440|o_orderdate=1995-10-15|o_orderkey=3715808|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=125751.12|
+    o_clerk=Clerk#000000886|o_comment=bad comment|o_custkey=17693|o_orderdate=1997-03-25|o_orderkey=2721189|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=72007.19|
+    o_clerk=Clerk#000000259|o_comment=bad comment|o_custkey=65966|o_orderdate=1993-05-01|o_orderkey=1901218|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=136307.38|
+    o_clerk=Clerk#000000891|o_comment=bad comment|o_custkey=145978|o_orderdate=1993-04-19|o_orderkey=2837474|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=76115.05|
+    o_clerk=Clerk#000000813|o_comment= BEANS ACCORDING TO THE SLYLY SPECIAL ACCOUNTS SLEEP DESPITE THE BOLD REQUES|o_custkey=26554|o_orderdate=1994-10-14|o_orderkey=5634916|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=94391.09|
+    o_clerk=Clerk#000000369|o_comment=LY BOLD REQUESTS NAG REGULAR P|o_custkey=11479|o_orderdate=1998-07-10|o_orderkey=2745152|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=82708.15|
+    o_clerk=Clerk#000000991|o_comment=ronic |o_custkey=66205|o_orderdate=1996-02-12|o_orderkey=2693541|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=35566.36|
+    o_clerk=Clerk#000000096|o_comment=integr|o_custkey=28081|o_orderdate=1998-02-23|o_orderkey=1499108|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=299809.83|
+    o_clerk=Clerk#000000042|o_comment=odolit|o_custkey=3005|o_orderdate=1994-09-16|o_orderkey=2145824|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=31715.60|
+    o_clerk=Clerk#000000339|o_comment=bad comment|o_custkey=123010|o_orderdate=1992-05-26|o_orderkey=1234082|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=94525.45|
+    o_clerk=Clerk#000000414|o_comment=ove th|o_custkey=50239|o_orderdate=1994-02-21|o_orderkey=5536804|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=180522.16|
+    o_clerk=Clerk#000000084|o_comment=ITES SLEEP FLUFFILY AROUND THE EVEN MULTIPLIERS. UNUSUAL ACCOUNTS ABOVE T|o_custkey=33593|o_orderdate=1997-08-12|o_orderkey=4812519|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=237340.06|
+    o_clerk=Clerk#000000741|o_comment=es. fi|o_custkey=16429|o_orderdate=1997-01-19|o_orderkey=3055942|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=91724.53|
+    o_clerk=Clerk#000000503|o_comment=bad comment|o_custkey=89347|o_orderdate=1993-08-30|o_orderkey=1776327|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=133076.87|
+    o_clerk=Clerk#000000331|o_comment=bad comment|o_custkey=63406|o_orderdate=1993-08-20|o_orderkey=2441506|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=226832.81|

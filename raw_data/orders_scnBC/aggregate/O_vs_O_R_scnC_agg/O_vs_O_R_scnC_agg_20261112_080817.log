@@ -1,0 +1,33 @@
+Dataset: O_vs_O_R_scnC [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 5841.63 ms
+  Heap growth   : 897328 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 5800.25 ms
+  Heap growth   : 13456 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 780 B
+  Per-round breakdown:
+    Round 0: src→ver 780 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 7
+  False negatives : 26200
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (7)
+    ROW_COUNT
+    COL:o_comment:MIN
+    COL:o_custkey:SUM
+    COL:o_orderdate:SUM
+    COL:o_orderkey:SUM
+    COL:o_orderpriority:SUM
+    COL:o_totalprice:SUM

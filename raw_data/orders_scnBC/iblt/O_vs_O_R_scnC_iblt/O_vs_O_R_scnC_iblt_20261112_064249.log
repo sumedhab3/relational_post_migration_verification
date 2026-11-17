@@ -1,0 +1,47 @@
+Dataset: O_vs_O_R_scnC [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 11495.7 ms
+  Heap growth   : 56027664 B
+  RSS growth    : 31662080 B
+
+=== VERIFIER COST ===
+  CPU time      : 11573.1 ms
+  Heap growth   : 34778240 B
+  RSS growth    : 118751232 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 27562408 B
+  Per-round breakdown:
+    Round 0: src→ver 27562408 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (26200)
+    o_clerk=Clerk#000000530|o_comment=rts are; slyly express waters boost permanently special pl|o_custkey=126634|o_orderdate=1995-03-26|o_orderkey=1748455|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=P|o_shippriority=0|o_totalprice=180025.53|
+    o_clerk=Clerk#000000239|o_comment=x furiously across the car|o_custkey=114296|o_orderdate=1996-01-17|o_orderkey=2990214|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=142805.40|
+    o_clerk=Clerk#000000421|o_comment=across the ironic foxes integrate about the so|o_custkey=96464|o_orderdate=1994-05-01|o_orderkey=2764481|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=142592.46|
+    o_clerk=Clerk#000000350|o_comment= sleep quickly bold packages. q|o_custkey=57935|o_orderdate=1992-10-12|o_orderkey=4130949|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=178164.21|
+    o_clerk=Clerk#000000056|o_comment=ial theodolites. blithely express courts nag blithely ab|o_custkey=5084|o_orderdate=1993-06-28|o_orderkey=903232|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=145427.45|
+    o_clerk=Clerk#000000055|o_comment=refully special foxes across the pen|o_custkey=121408|o_orderdate=1992-12-05|o_orderkey=1398626|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=306557.14|
+    o_clerk=Clerk#000000580|o_comment=anent ideas boost. |o_custkey=146854|o_orderdate=1998-05-27|o_orderkey=5132902|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=224666.61|
+    o_clerk=Clerk#000000148|o_comment= carefully. express foxes wake slyly pend|o_custkey=143630|o_orderdate=1993-02-27|o_orderkey=3246721|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=286501.56|
+    o_clerk=Clerk#000000505|o_comment=ackages. unusual accounts are. pending courts serve fluffily along the spec|o_custkey=5341|o_orderdate=1996-06-17|o_orderkey=3070565|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=201556.74|
+    o_clerk=Clerk#000000779|o_comment=iously regular instructions. blithely even pinto beans haggle ab|o_custkey=92729|o_orderdate=1997-04-09|o_orderkey=4694117|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=144921.79|
+    o_clerk=Clerk#000000600|o_comment=ly unusual accounts use blithely unusual t|o_custkey=114064|o_orderdate=1997-05-14|o_orderkey=2694919|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=11955.24|
+    o_clerk=Clerk#000000572|o_comment=quests. slyly special |o_custkey=96166|o_orderdate=1997-09-10|o_orderkey=1134916|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=198317.13|
+    o_clerk=Clerk#000000689|o_comment=bold accounts are. blithe|o_custkey=56225|o_orderdate=1994-12-20|o_orderkey=214272|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=170684.96|
+    o_clerk=Clerk#000000349|o_comment=nding requests-- busily|o_custkey=5140|o_orderdate=1997-04-23|o_orderkey=4942914|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=36139.74|
+    o_clerk=Clerk#000000517|o_comment=e to detect. even, final deposits haggle furiously. unusu|o_custkey=117176|o_orderdate=1997-12-07|o_orderkey=1164833|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=102900.04|
+    o_clerk=Clerk#000000852|o_comment=ickly dogged deposits play! fluffily unusual instructions integrate carefully|o_custkey=132155|o_orderdate=1994-10-31|o_orderkey=1476836|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=213174.08|
+    o_clerk=Clerk#000000100|o_comment=onic deposits use c|o_custkey=105865|o_orderdate=1997-04-30|o_orderkey=5261926|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=146370.26|
+    o_clerk=Clerk#000000229|o_comment=ckly regular packages. pending|o_custkey=45961|o_orderdate=1996-08-19|o_orderkey=2641383|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=98997.34|
+    o_clerk=Clerk#000000620|o_comment=ing, special ideas. even requests by the blithely i|o_custkey=104282|o_orderdate=1993-12-26|o_orderkey=2107105|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=240531.03|
+    o_clerk=Clerk#000000982|o_comment=ic pinto beans are blithel|o_custkey=115666|o_orderdate=1997-10-03|o_orderkey=3612418|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=163699.83|
+    o_clerk=Clerk#000000678|o_comment=iously ironic excuse|o_custkey=30556|o_orderdate=1992-06-09|o_orderkey=1171297|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=97891.02|

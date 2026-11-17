@@ -1,0 +1,35 @@
+Dataset: TB_vs_TB_R_scnA [Column Checksum XOR-XXH64]
+
+=== SOURCE COST ===
+  CPU time      : 36878 ms
+  Heap growth   : 903872 B
+  RSS growth    : 4718592 B
+
+=== VERIFIER COST ===
+  CPU time      : 36378.3 ms
+  Heap growth   : 10336 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 195 B
+  Per-round breakdown:
+    Round 0: src→ver 195 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 9
+  False negatives : 224
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (9)
+    __CHECKSUM_MISMATCH__:endyear
+    __CHECKSUM_MISMATCH__:genres
+    __CHECKSUM_MISMATCH__:isadult
+    __CHECKSUM_MISMATCH__:originaltitle
+    __CHECKSUM_MISMATCH__:primarytitle
+    __CHECKSUM_MISMATCH__:runtimeminutes
+    __CHECKSUM_MISMATCH__:startyear
+    __CHECKSUM_MISMATCH__:tconst
+    __CHECKSUM_MISMATCH__:titletype

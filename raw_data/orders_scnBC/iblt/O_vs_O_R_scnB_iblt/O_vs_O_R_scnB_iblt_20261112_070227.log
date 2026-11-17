@@ -1,0 +1,47 @@
+Dataset: O_vs_O_R_scnB [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 10473.8 ms
+  Heap growth   : 1528976 B
+  RSS growth    : 5505024 B
+
+=== VERIFIER COST ===
+  CPU time      : 10249.1 ms
+  Heap growth   : 378816 B
+  RSS growth    : 786432 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 314408 B
+  Per-round breakdown:
+    Round 0: src→ver 314408 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 200
+  False positives : 1
+  False negatives : 50
+  Precision       : 99.5%
+  Recall          : 80.0%
+
+  Differing rows (201)
+    o_clerk=Clerk#000000351|o_comment=ly. fluffily special deposits|o_custkey=12028|o_orderdate=1993-11-06|o_orderkey=4761344|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=260221.46|
+    o_clerk=Clerk#000000245|o_comment= theodolites wake fluffily. bol|o_custkey=17410|o_orderdate=1993-03-23|o_orderkey=5209540|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=165542.43|
+    o_clerk=Clerk#000000473|o_comment=oss the blithely regular accounts! regular realms sleep furiously acc|o_custkey=82751|o_orderdate=1994-05-11|o_orderkey=2102339|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=78976.16|
+    o_clerk=Clerk#000000927|o_comment=e. slyly unusual deposits are slyly special theodolites. ideas above|o_custkey=125033|o_orderdate=1995-09-06|o_orderkey=1161826|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=14556.86|
+    o_clerk=Clerk#000000077|o_comment=r the blithely silent theodolites. even instructions|o_custkey=93077|o_orderdate=1997-06-19|o_orderkey=2079044|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=134159.06|
+    o_clerk=Clerk#000000248|o_comment= regular deposits boost along the b|o_custkey=111139|o_orderdate=1994-11-02|o_orderkey=5809029|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=61034.46|
+    o_clerk=Clerk#000000968|o_comment=gainst the express packages. furiousl|o_custkey=62318|o_orderdate=1995-07-30|o_orderkey=968352|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=37173.00|
+    o_clerk=Clerk#000000818|o_comment=ajole slyly. pending ideas haggle fu|o_custkey=24820|o_orderdate=1993-05-29|o_orderkey=692102|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=37136.42|
+    o_clerk=Clerk#000000934|o_comment=nag furiously final requests. accounts wake about t|o_custkey=103708|o_orderdate=1992-04-08|o_orderkey=1290242|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=286346.42|
+    o_clerk=Clerk#000000288|o_comment=uternes. furiously even account|o_custkey=33071|o_orderdate=1998-03-06|o_orderkey=1224928|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=103001.15|
+    o_clerk=Clerk#000000968|o_comment= platelets across the requests x-ray furiously blithely pendin|o_custkey=10757|o_orderdate=1995-01-06|o_orderkey=4403815|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=330992.81|
+    o_clerk=Clerk#000000806|o_comment= packages. furiously final packages according to|o_custkey=88756|o_orderdate=1997-10-19|o_orderkey=2899494|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=117119.22|
+    o_clerk=Clerk#000000627|o_comment=e carefully according to the ca|o_custkey=3269|o_orderdate=1997-01-27|o_orderkey=1755648|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=220944.11|
+    o_clerk=Clerk#000000449|o_comment=ly packages. regular ideas doze slyly |o_custkey=140110|o_orderdate=1998-01-27|o_orderkey=5007456|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=37822.73|
+    o_clerk=Clerk#000000203|o_comment=ructions detect. regular reque|o_custkey=133120|o_orderdate=1995-02-17|o_orderkey=939940|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=150399.42|
+    o_clerk=Clerk#000000988|o_comment=ndencies impress fluffily bold courts. regular accounts nag quickl|o_custkey=101803|o_orderdate=1995-01-19|o_orderkey=4752866|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=299645.70|
+    o_clerk=Clerk#000000250|o_comment=ans. dependencies are slyly. slyly express foxes grow fluff|o_custkey=43988|o_orderdate=1998-06-03|o_orderkey=54112|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=216399.38|
+    o_clerk=Clerk#000000020|o_comment=sts. even pinto beans serve fluffily about the ironicall|o_custkey=87728|o_orderdate=1998-03-06|o_orderkey=4728678|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=252050.75|
+    o_clerk=Clerk#000000355|o_comment=. deposits above the carefully pendin|o_custkey=97717|o_orderdate=1998-01-12|o_orderkey=141957|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=158168.20|
+    o_clerk=Clerk#000000411|o_comment=onic theodolites sleep alongside of the quic|o_custkey=78209|o_orderdate=1995-02-18|o_orderkey=4367074|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=74310.72|
+    o_clerk=Clerk#000000037|o_comment=uriously carefully silent ideas. always express deposits wake furiously a|o_custkey=37624|o_orderdate=1994-02-20|o_orderkey=2068225|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=163994.58|

@@ -1,0 +1,52 @@
+Dataset: TB_vs_TB_R_scnA [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 79878.8 ms
+  Heap growth   : 4354384768 B
+  RSS growth    : 4226375680 B
+
+=== VERIFIER COST ===
+  CPU time      : 78586.7 ms
+  Heap growth   : 4356102736 B
+  RSS growth    : 4231950336 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 3096433 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 5829 B
+    Round 1: src→ver 5832 B, ver→src 102400 B
+    Round 2: src→ver 39349 B, ver→src 667577 B
+    Round 3: src→ver 49968 B, ver→src 835393 B
+    Round 4: src→ver 55124 B, ver→src 933813 B
+    Round 5: src→ver 401111 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=1972|genres=Comedy,Family|isadult=0|originaltitle=The Courtship of Eddie's Father|primarytitle=The Courtship of Eddie's Father|runtimeminutes=30|startyear=1969|tconst=tt0063887|titletype=tvSeries|
+    endyear=1985|genres=Talk-Show|isadult=0|originaltitle=Offen gesagt|primarytitle=Offen gesagt|runtimeminutes=30|startyear=1985|tconst=tt11098948|titletype=tvSeries|
+    endyear=1985|genres=Talk-Show|isadult=0|originaltitle=Offen gesagt|primarytitle=bad comment|runtimeminutes=30|startyear=1985|tconst=tt11098948|titletype=tvSeries|
+    endyear=1990|genres=Comedy|isadult=0|originaltitle=Las gatitas y ratones de Porcel|primarytitle=Las gatitas y ratones de Porcel|runtimeminutes=|startyear=1987|tconst=tt0347047|titletype=tvSeries|
+    endyear=|genres=Action,Adventure,Animation|isadult=0|originaltitle=The Big Wild North|primarytitle=The Big Wild North|runtimeminutes=13|startyear=2015|tconst=tt3898256|titletype=short|
+    endyear=|genres=Action,Adventure,Animation|isadult=0|originaltitle=The Big Wild North|primarytitle=The Bi|runtimeminutes=13|startyear=2015|tconst=tt3898256|titletype=short|
+    endyear=|genres=Action,Adventure,Comedy|isadult=0|originaltitle=Woody's Shrimp Addiction|primarytitle=Woody's Shrimp Addiction|runtimeminutes=|startyear=2022|tconst=tt22393914|titletype=tvEpisode|
+    endyear=|genres=Action,Adventure,Comedy|isadult=0|originaltitle=Woody's Shrimp Addiction|primarytitle=bad comment|runtimeminutes=|startyear=2022|tconst=tt22393914|titletype=tvEpisode|
+    endyear=|genres=Action,Animation,Comedy|isadult=0|originaltitle=Celloween: A FLIGHT OUT OF CELL|primarytitle=Celloween: A FLIGHT OUT OF CELL|runtimeminutes=|startyear=2014|tconst=tt32223476|titletype=tvEpisode|
+    endyear=|genres=Action,Animation,Comedy|isadult=0|originaltitle=Celloween: A FLIGHT OUT OF CELL|primarytitle=Cellow|runtimeminutes=|startyear=2014|tconst=tt32223476|titletype=tvEpisode|
+    endyear=|genres=Action,Animation,Comedy|isadult=0|originaltitle=Shy Noon/High School Abuse-ical|primarytitle=Shy Noon/High School Abuse-ical|runtimeminutes=21|startyear=2025|tconst=tt36206815|titletype=tvEpisode|
+    endyear=|genres=Action,Crime,Drama|isadult=0|originaltitle=149. Bölüm|primarytitle=149. BÖLÜM|runtimeminutes=|startyear=2012|tconst=tt6594014|titletype=tvEpisode|
+    endyear=|genres=Action,Crime,Drama|isadult=0|originaltitle=149. Bölüm|primarytitle=149. Bölüm|runtimeminutes=|startyear=2012|tconst=tt6594014|titletype=tvEpisode|
+    endyear=|genres=Action,Crime,Drama|isadult=0|originaltitle=Episode #1.8|primarytitle=Episode #1.8|runtimeminutes=53|startyear=2011|tconst=tt1912131|titletype=tvEpisode|
+    endyear=|genres=Action,Crime,Drama|isadult=0|originaltitle=Episode #1.8|primarytitle=Episod|runtimeminutes=53|startyear=2011|tconst=tt1912131|titletype=tvEpisode|
+    endyear=|genres=Action,Drama,Romance|isadult=0|originaltitle=Balada Si Roy|primarytitle=The Ballads of Roy|runtimeminutes=109|startyear=2022|tconst=tt13642366|titletype=movie|
+    endyear=|genres=Action,Drama,Romance|isadult=0|originaltitle=Balada Si Roy|primarytitle=bad comment|runtimeminutes=109|startyear=2022|tconst=tt13642366|titletype=movie|
+    endyear=|genres=Action,Drama,Romance|isadult=0|originaltitle=Episode #1.42|primarytitle=EPISODE #1.42|runtimeminutes=42|startyear=1983|tconst=tt11829084|titletype=tvEpisode|
+    endyear=|genres=Action,Drama,Romance|isadult=0|originaltitle=Episode #1.42|primarytitle=Episode #1.42|runtimeminutes=42|startyear=1983|tconst=tt11829084|titletype=tvEpisode|
+    endyear=|genres=Action,History,Music|isadult=0|originaltitle=Episode #1.7|primarytitle=Episode #1.7|runtimeminutes=|startyear=2014|tconst=tt30254642|titletype=tvEpisode|
+    endyear=|genres=Action|isadult=0|originaltitle=The Rise of the Guardian|primarytitle=THE RISE OF THE GUARDIAN|runtimeminutes=67|startyear=|tconst=tt49576791|titletype=movie|
