@@ -1,0 +1,9 @@
+dataset,mode,detection_bytes,detection_rounds,detection_cpu_src_ms,detection_cpu_ver_ms,repair_bytes,repair_rounds,repair_cpu_src_ms,repair_cpu_ver_ms,repair_wall_src_ms,repair_wall_ver_ms,rows_deleted,rows_inserted,residual_rowkey,residual_except_all
+FC_vs_FC_R_trunc_size3,pt_groupby,157391729,120,37160,42933.000,1985,5,10,49.000,NA,55.000,0,0,11172,11172
+FC_vs_FC_R_trunc_size3,pt_groupby_bitfix,157391729,120,37160,42933.000,15279354,11177,3990,824.000,NA,5495.000,5586,5586,0,0
+FC_vs_FC_R_duprows_size3,pt_groupby,157401635,120,38630,46903.000,1985,5,10,43.000,NA,50.000,0,0,5810,5810
+FC_vs_FC_R_duprows_size3,pt_groupby_bitfix,157401635,120,38630,46903.000,8264604,5815,2800,508.000,NA,4176.000,5810,0,0,0
+FC_vs_FC_R_trunc_size3,pt_groupby,157391731,120,42720,53793.000,1984,5,0,53.000,NA,63.000,0,0,11172,11172
+FC_vs_FC_R_trunc_size3,pt_groupby_bitfix,157391731,120,42720,53793.000,15279353,11177,4220,716.000,NA,5750.000,5586,5586,0,0
+FC_vs_FC_R_duprows_size3,pt_groupby,157401633,120,43550,52307.000,1983,5,10,36.000,NA,45.000,0,0,5810,5810
+FC_vs_FC_R_duprows_size3,pt_groupby_bitfix,157401633,120,43550,52307.000,8264602,5815,2700,410.000,NA,4357.000,5810,0,0,0
