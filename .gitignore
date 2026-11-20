@@ -17,3 +17,8 @@ docker_logs_1G
 docker_logs_4G
 docker_logs_7G
 __pycache__/
+# local configs with lab credentials, never commit
+config_scn*.json
+
+# separate side project, never commit
+thesis cursor/

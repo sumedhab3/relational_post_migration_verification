@@ -1,0 +1,65 @@
+Dataset: O_vs_O_R_scnC [MerkleBucketTree_RLH b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 9470 ms
+  Heap growth   : 669815040 B
+  RSS growth    : 675328000 B
+
+=== VERIFIER COST ===
+  CPU time      : 9407.76 ms
+  Heap growth   : 605523984 B
+  RSS growth    : 606732288 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 68873910 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 261 B
+    Round 6: src→ver 773 B, ver→src 517 B
+    Round 7: src→ver 1541 B, ver→src 1029 B
+    Round 8: src→ver 3077 B, ver→src 2053 B
+    Round 9: src→ver 6149 B, ver→src 4101 B
+    Round 10: src→ver 12293 B, ver→src 8197 B
+    Round 11: src→ver 24581 B, ver→src 16389 B
+    Round 12: src→ver 49157 B, ver→src 32749 B
+    Round 13: src→ver 98237 B, ver→src 63101 B
+    Round 14: src→ver 189293 B, ver→src 104989 B
+    Round 15: src→ver 314957 B, ver→src 145029 B
+    Round 16: src→ver 435077 B, ver→src 173229 B
+    Round 17: src→ver 519677 B, ver→src 95181 B
+    Round 18: src→ver 66571214 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (26200)
+    o_clerk=Clerk#000000081|o_comment=riously. ironic packages boost about the final accounts. quickly silent pinto |o_custkey=119122|o_orderdate=1997-04-21|o_orderkey=1782213|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=73968.25|
+    o_clerk=Clerk#000000473|o_comment=ers ha|o_custkey=120796|o_orderdate=1998-06-02|o_orderkey=4447367|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=97210.41|
+    o_clerk=Clerk#000000998|o_comment=BLITHELY DOLPHINS-- |o_custkey=143758|o_orderdate=1993-10-13|o_orderkey=2113284|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=18706.48|
+    o_clerk=Clerk#000000573|o_comment=y regular excuses maintain after the accounts. ironically|o_custkey=111208|o_orderdate=1995-06-10|o_orderkey=4048615|o_orderpriority=1-URGENT       |o_orderstatus=P|o_shippriority=0|o_totalprice=248488.89|
+    o_clerk=Clerk#000000535|o_comment=r. furiously silent dugouts affix blithely. carefully unusual ideas haggle |o_custkey=12986|o_orderdate=1996-04-20|o_orderkey=866407|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=106318.21|
+    o_clerk=Clerk#000000297|o_comment= close braids serve furiously slyly express pearls. spe|o_custkey=18061|o_orderdate=1992-03-21|o_orderkey=4615459|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=78731.29|
+    o_clerk=Clerk#000000647|o_comment= steal|o_custkey=128710|o_orderdate=1997-08-08|o_orderkey=862755|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=49857.12|
+    o_clerk=Clerk#000000956|o_comment=oss th|o_custkey=2299|o_orderdate=1997-09-30|o_orderkey=1044417|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=45159.63|
+    o_clerk=Clerk#000000305|o_comment=e bold, pending excuses: even foxes during the blithely s|o_custkey=70588|o_orderdate=1998-04-19|o_orderkey=2425378|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=109473.40|
+    o_clerk=Clerk#000000453|o_comment=yly un|o_custkey=10814|o_orderdate=1994-05-24|o_orderkey=320194|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=255818.12|
+    o_clerk=Clerk#000000146|o_comment=. blithely regular accounts are furiously about the|o_custkey=116498|o_orderdate=1998-01-02|o_orderkey=1520806|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=64311.56|
+    o_clerk=Clerk#000000260|o_comment=bad comment|o_custkey=61022|o_orderdate=1992-11-20|o_orderkey=4272675|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=273961.74|
+    o_clerk=Clerk#000000736|o_comment=ffily among the blithely final asymptotes. sl|o_custkey=19262|o_orderdate=1992-08-13|o_orderkey=4188037|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=290367.85|
+    o_clerk=Clerk#000000741|o_comment= special accounts haggle slyly|o_custkey=79703|o_orderdate=1995-08-21|o_orderkey=2300135|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=237255.62|
+    o_clerk=Clerk#000000307|o_comment=al requests x-ray fluffily? quic|o_custkey=99509|o_orderdate=1992-06-23|o_orderkey=5434726|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=129651.32|
+    o_clerk=Clerk#000000340|o_comment=riously bold deposits. carefully final ideas are slyly. slyly|o_custkey=74035|o_orderdate=1995-01-27|o_orderkey=1300902|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=143894.90|
+    o_clerk=Clerk#000000291|o_comment= carefully even foxes integrate. carefully even pinto beans |o_custkey=143213|o_orderdate=1996-04-10|o_orderkey=5542689|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=127623.92|
+    o_clerk=Clerk#000000739|o_comment=NUSUAL INSTRUCTIONS. BLITHELY IRONIC TITHES HAGGLE BUSILY|o_custkey=123457|o_orderdate=1993-05-01|o_orderkey=4218210|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=198320.71|
+    o_clerk=Clerk#000000908|o_comment=le slyly. carefully final accounts haggle furiousl|o_custkey=8116|o_orderdate=1995-11-30|o_orderkey=2952098|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=121234.09|
+    o_clerk=Clerk#000000454|o_comment=s. stealthily bold asymptotes cajo|o_custkey=50587|o_orderdate=1996-12-31|o_orderkey=5301345|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=46773.49|
+    o_clerk=Clerk#000000338|o_comment=ular, bold foxes sl|o_custkey=128575|o_orderdate=1997-04-22|o_orderkey=3968098|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=104520.03|

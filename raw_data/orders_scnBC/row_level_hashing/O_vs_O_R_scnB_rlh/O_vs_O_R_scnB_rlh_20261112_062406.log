@@ -1,0 +1,48 @@
+Dataset: O_vs_O_R_scnB [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 9486.34 ms
+  Heap growth   : 523128784 B
+  RSS growth    : 526618624 B
+
+=== VERIFIER COST ===
+  CPU time      : 9206.49 ms
+  Heap growth   : 505443904 B
+  RSS growth    : 500170752 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 12023948 B
+  Per-round breakdown:
+    Round 0: src→ver 12000004 B, ver→src 804 B
+    Round 1: src→ver 23140 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 250
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (250)
+    o_clerk=Clerk#000000375|o_comment= accounts haggle quickly along the quickly ironic frays-- sl|o_custkey=45745|o_orderdate=1996-04-23|o_orderkey=5264901|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=9229.17|
+    o_clerk=Clerk#000000449|o_comment=LY PACKAGES. REGULAR IDEAS DOZE SLYLY |o_custkey=140110|o_orderdate=1998-01-27|o_orderkey=5007456|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=37822.73|
+    o_clerk=Clerk#000000496|o_comment= blith|o_custkey=71668|o_orderdate=1995-10-07|o_orderkey=5433793|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=156421.74|
+    o_clerk=Clerk#000000448|o_comment=ove the theodolites. quickly regular depo|o_custkey=120607|o_orderdate=1992-11-08|o_orderkey=2849505|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=160336.49|
+    o_clerk=Clerk#000000355|o_comment=. depo|o_custkey=97717|o_orderdate=1998-01-12|o_orderkey=141957|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=158168.20|
+    o_clerk=Clerk#000000314|o_comment= the e|o_custkey=52346|o_orderdate=1996-12-30|o_orderkey=4643909|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=242372.68|
+    o_clerk=Clerk#000000709|o_comment= packa|o_custkey=130472|o_orderdate=1995-12-19|o_orderkey=1650402|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=253027.65|
+    o_clerk=Clerk#000000863|o_comment= PLATELETS HAGGLE CAREFULLY. FURIOUSLY REGULAR REQUESTS HAGGLE. |o_custkey=58540|o_orderdate=1996-05-26|o_orderkey=5683042|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=129274.93|
+    o_clerk=Clerk#000000705|o_comment=bad comment|o_custkey=136118|o_orderdate=1995-10-03|o_orderkey=5661091|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=237658.46|
+    o_clerk=Clerk#000000069|o_comment=es! sometimes pending |o_custkey=52439|o_orderdate=1995-10-31|o_orderkey=5780640|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=5657.86|
+    o_clerk=Clerk#000000069|o_comment=es! sometimes pending |o_custkey=52439|o_orderdate=1995-10-31|o_orderkey=5780640|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=5657.86|
+    o_clerk=Clerk#000000845|o_comment=bad comment|o_custkey=16429|o_orderdate=1995-12-13|o_orderkey=1628165|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=176456.13|
+    o_clerk=Clerk#000000073|o_comment=bad comment|o_custkey=64162|o_orderdate=1997-04-20|o_orderkey=1693092|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=208873.39|
+    o_clerk=Clerk#000000555|o_comment= haggle furiously even requests. always |o_custkey=132961|o_orderdate=1998-06-17|o_orderkey=4384993|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=45356.88|
+    o_clerk=Clerk#000000351|o_comment=LY. FLUFFILY SPECIAL DEPOSITS|o_custkey=12028|o_orderdate=1993-11-06|o_orderkey=4761344|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=260221.46|
+    o_clerk=Clerk#000000719|o_comment=dolite|o_custkey=72839|o_orderdate=1994-11-09|o_orderkey=4561761|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=227166.07|
+    o_clerk=Clerk#000000759|o_comment=bad comment|o_custkey=84424|o_orderdate=1998-01-15|o_orderkey=2225056|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=90119.47|
+    o_clerk=Clerk#000000559|o_comment=sleep |o_custkey=140296|o_orderdate=1997-10-08|o_orderkey=4311585|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=321736.58|
+    o_clerk=Clerk#000000766|o_comment=YMPTOTES DOUBT FURIOUSLY. FLUFFILY REGULAR F|o_custkey=45073|o_orderdate=1998-07-11|o_orderkey=2388481|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=251480.21|
+    o_clerk=Clerk#000000463|o_comment=ites. furiously unusual instructions against th|o_custkey=14564|o_orderdate=1994-03-10|o_orderkey=2744231|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=97544.82|
+    o_clerk=Clerk#000000968|o_comment= plate|o_custkey=10757|o_orderdate=1995-01-06|o_orderkey=4403815|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=330992.81|

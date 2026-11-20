@@ -1,0 +1,48 @@
+Dataset: O_vs_O_R_scnB [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 8232.8 ms
+  Heap growth   : 599596736 B
+  RSS growth    : 586858496 B
+
+=== VERIFIER COST ===
+  CPU time      : 10083.3 ms
+  Heap growth   : 598702016 B
+  RSS growth    : 581681152 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 3713311 B
+  Per-round breakdown:
+    Round 0: src→ver 1845054 B, ver→src 1845117 B
+    Round 1: src→ver 23140 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 174
+  False positives : 0
+  False negatives : 76
+  Precision       : 100.0%
+  Recall          : 69.6%
+
+  Differing rows (174)
+    o_clerk=Clerk#000000250|o_comment=ans. d|o_custkey=43988|o_orderdate=1998-06-03|o_orderkey=54112|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=216399.38|
+    o_clerk=Clerk#000000339|o_comment=bad comment|o_custkey=147949|o_orderdate=1994-08-20|o_orderkey=257669|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=261804.99|
+    o_clerk=Clerk#000000333|o_comment=ins ab|o_custkey=75076|o_orderdate=1994-05-24|o_orderkey=1334019|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=113123.05|
+    o_clerk=Clerk#000000845|o_comment=bad comment|o_custkey=16429|o_orderdate=1995-12-13|o_orderkey=1628165|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=176456.13|
+    o_clerk=Clerk#000000005|o_comment=bad comment|o_custkey=95050|o_orderdate=1994-07-02|o_orderkey=2040229|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=272979.12|
+    o_clerk=Clerk#000000037|o_comment=bad comment|o_custkey=37624|o_orderdate=1994-02-20|o_orderkey=2068225|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=163994.58|
+    o_clerk=Clerk#000000217|o_comment=kages.|o_custkey=6964|o_orderdate=1993-01-02|o_orderkey=2213831|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=52882.38|
+    o_clerk=Clerk#000000759|o_comment=bad comment|o_custkey=84424|o_orderdate=1998-01-15|o_orderkey=2225056|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=90119.47|
+    o_clerk=Clerk#000000885|o_comment=s nag |o_custkey=3440|o_orderdate=1997-08-30|o_orderkey=2882179|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=128542.90|
+    o_clerk=Clerk#000000484|o_comment=bad comment|o_custkey=14843|o_orderdate=1992-10-15|o_orderkey=2908609|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=211828.44|
+    o_clerk=Clerk#000000608|o_comment=QUESTS-- QUICKLY REGULAR PACKAGES ALONG THE FURIO|o_custkey=21917|o_orderdate=1995-06-17|o_orderkey=4010659|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=225614.99|
+    o_clerk=Clerk#000000968|o_comment= plate|o_custkey=10757|o_orderdate=1995-01-06|o_orderkey=4403815|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=330992.81|
+    o_clerk=Clerk#000000719|o_comment=dolite|o_custkey=72839|o_orderdate=1994-11-09|o_orderkey=4561761|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=227166.07|
+    o_clerk=Clerk#000000829|o_comment=uthles|o_custkey=78478|o_orderdate=1994-01-04|o_orderkey=5826819|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=58337.85|
+    o_clerk=Clerk#000000811|o_comment=theodo|o_custkey=9703|o_orderdate=1993-02-05|o_orderkey=1222|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=72907.53|
+    o_clerk=Clerk#000000355|o_comment=. depo|o_custkey=97717|o_orderdate=1998-01-12|o_orderkey=141957|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=158168.20|
+    o_clerk=Clerk#000000220|o_comment=ages. |o_custkey=99676|o_orderdate=1994-07-04|o_orderkey=288996|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=179653.20|
+    o_clerk=Clerk#000000518|o_comment=s. dol|o_custkey=62989|o_orderdate=1998-07-29|o_orderkey=620196|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=96173.57|
+    o_clerk=Clerk#000000709|o_comment= packa|o_custkey=130472|o_orderdate=1995-12-19|o_orderkey=1650402|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=253027.65|
+    o_clerk=Clerk#000000077|o_comment=r the |o_custkey=93077|o_orderdate=1997-06-19|o_orderkey=2079044|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=134159.06|
+    o_clerk=Clerk#000000279|o_comment=uction|o_custkey=144022|o_orderdate=1992-08-14|o_orderkey=2255943|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=149079.48|

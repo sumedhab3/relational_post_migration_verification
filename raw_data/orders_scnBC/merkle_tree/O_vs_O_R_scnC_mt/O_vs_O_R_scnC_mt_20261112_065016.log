@@ -1,0 +1,48 @@
+Dataset: O_vs_O_R_scnC [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 12465.2 ms
+  Heap growth   : 1207680704 B
+  RSS growth    : 1008816128 B
+
+=== VERIFIER COST ===
+  CPU time      : 12818.9 ms
+  Heap growth   : 652308656 B
+  RSS growth    : 1336885248 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 378540834 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 5998536 B
+    Round 1: src→ver 355765074 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 26200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (26200)
+    o_clerk=Clerk#000000001|o_comment= FURIOUSLY IRONIC PACKAGES|o_custkey=38722|o_orderdate=1995-01-21|o_orderkey=203936|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=133469.54|
+    o_clerk=Clerk#000000001|o_comment= furiously ironic packages|o_custkey=38722|o_orderdate=1995-01-21|o_orderkey=203936|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=133469.54|
+    o_clerk=Clerk#000000001|o_comment= regular accounts. furiously special |o_custkey=13562|o_orderdate=1993-03-06|o_orderkey=426884|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=280617.24|
+    o_clerk=Clerk#000000001|o_comment= regul|o_custkey=13562|o_orderdate=1993-03-06|o_orderkey=426884|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=280617.24|
+    o_clerk=Clerk#000000001|o_comment=ELY SLYLY UNUSUAL DEPOSITS. REQUESTS SLEEP FURIOUSLY FLUFFILY EVEN DEPEN|o_custkey=86329|o_orderdate=1993-02-05|o_orderkey=3075169|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=131965.68|
+    o_clerk=Clerk#000000001|o_comment=bad comment|o_custkey=101113|o_orderdate=1993-07-10|o_orderkey=400453|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=97380.09|
+    o_clerk=Clerk#000000001|o_comment=bad comment|o_custkey=130576|o_orderdate=1996-05-07|o_orderkey=4985536|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=33605.43|
+    o_clerk=Clerk#000000001|o_comment=bold excuses. carefully unusual pack|o_custkey=130576|o_orderdate=1996-05-07|o_orderkey=4985536|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=33605.43|
+    o_clerk=Clerk#000000001|o_comment=ely slyly unusual deposits. requests sleep furiously fluffily even depen|o_custkey=86329|o_orderdate=1993-02-05|o_orderkey=3075169|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=131965.68|
+    o_clerk=Clerk#000000001|o_comment=ges cajole furiously. furiously even pa|o_custkey=101113|o_orderdate=1993-07-10|o_orderkey=400453|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=97380.09|
+    o_clerk=Clerk#000000001|o_comment=ly. ironic pinto beans haggle furiously about|o_custkey=108424|o_orderdate=1998-06-10|o_orderkey=1096005|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=62510.71|
+    o_clerk=Clerk#000000002|o_comment= dolphins. slowly regular warhorses haggle fur|o_custkey=58544|o_orderdate=1993-02-14|o_orderkey=906371|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=36690.34|
+    o_clerk=Clerk#000000002|o_comment= instructions cajole carefully according to the even, bold asymptot|o_custkey=49420|o_orderdate=1998-02-02|o_orderkey=241954|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=189739.12|
+    o_clerk=Clerk#000000002|o_comment= instr|o_custkey=49420|o_orderdate=1998-02-02|o_orderkey=241954|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=189739.12|
+    o_clerk=Clerk#000000002|o_comment= the final packages. silent packages unwind slyly. asymptot|o_custkey=139315|o_orderdate=1992-12-04|o_orderkey=1713024|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=302133.95|
+    o_clerk=Clerk#000000002|o_comment=. blithely regular brai|o_custkey=94498|o_orderdate=1996-08-04|o_orderkey=4290372|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=130795.40|
+    o_clerk=Clerk#000000002|o_comment=AL FOXES. BLITHELY REGULAR DEPOS|o_custkey=40084|o_orderdate=1997-03-02|o_orderkey=5879590|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=151827.76|
+    o_clerk=Clerk#000000002|o_comment=ASYMPTOTES CAJOLE CAREFUL|o_custkey=140677|o_orderdate=1995-08-16|o_orderkey=4587651|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=39603.72|
+    o_clerk=Clerk#000000002|o_comment=ESS PACKAGES BOOST QUICKLY BLITHELY REGULAR REQUESTS. GROUCHES ACROSS |o_custkey=103831|o_orderdate=1998-07-02|o_orderkey=3814915|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=60995.23|
+    o_clerk=Clerk#000000002|o_comment=FLUFFILY FINAL THEODOLITES NAG SLYLY. QUICKLY BOLD |o_custkey=130960|o_orderdate=1995-05-18|o_orderkey=854214|o_orderpriority=3-MEDIUM       |o_orderstatus=P|o_shippriority=0|o_totalprice=198631.59|
+    o_clerk=Clerk#000000002|o_comment=LY EXPRESS DEPOSITS? BLITHELY FINAL ACCOUNTS BOOST BLIT|o_custkey=89318|o_orderdate=1995-09-15|o_orderkey=4996771|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=143755.81|

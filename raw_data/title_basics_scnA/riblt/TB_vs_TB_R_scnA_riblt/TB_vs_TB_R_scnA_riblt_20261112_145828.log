@@ -1,0 +1,51 @@
+Dataset: TB_vs_TB_R_scnA [RIBLT chunkSize=75 maxSymbols=4500]
+
+=== SOURCE COST ===
+  CPU time      : 90645.6 ms
+  Heap growth   : 4455070096 B
+  RSS growth    : 4236713984 B
+
+=== VERIFIER COST ===
+  CPU time      : 91196.1 ms
+  Heap growth   : 4454141616 B
+  RSS growth    : 4239757312 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 32426 B
+  Per-round breakdown:
+    Round 0: src→ver 1805 B, ver→src 1 B
+    Round 1: src→ver 1805 B, ver→src 1 B
+    Round 2: src→ver 1805 B, ver→src 1 B
+    Round 3: src→ver 1805 B, ver→src 1029 B
+    Round 4: src→ver 24174 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=|genres=Reality-TV|isadult=0|originaltitle=Our Mom and Dad|primarytitle=Our Mo|runtimeminutes=|startyear=2008|tconst=tt1272698|titletype=tvEpisode|
+    endyear=|genres=|isadult=0|originaltitle=Mort en play-back|primarytitle=MORT EN PLAY-BACK|runtimeminutes=|startyear=1986|tconst=tt1136429|titletype=tvEpisode|
+    endyear=|genres=Adventure,Comedy,Family|isadult=0|originaltitle=ROBLOX: Toy Store Tycoon|primarytitle=ROBLOX: TOY STORE TYCOON|runtimeminutes=9|startyear=2024|tconst=tt32809037|titletype=tvEpisode|
+    endyear=|genres=Reality-TV|isadult=0|originaltitle=Episode #1.1231|primarytitle=EPISODE #1.1231|runtimeminutes=|startyear=|tconst=tt40334423|titletype=tvEpisode|
+    endyear=|genres=Documentary|isadult=0|originaltitle=Martial Arts Dialogues|primarytitle=Martia|runtimeminutes=61|startyear=2015|tconst=tt4921288|titletype=movie|
+    endyear=|genres=Comedy,Drama,Romance|isadult=0|originaltitle=Episode #1.34|primarytitle=EPISODE #1.34|runtimeminutes=|startyear=2023|tconst=tt30796063|titletype=tvEpisode|
+    endyear=1985|genres=Talk-Show|isadult=0|originaltitle=Offen gesagt|primarytitle=bad comment|runtimeminutes=30|startyear=1985|tconst=tt11098948|titletype=tvSeries|
+    endyear=|genres=Drama|isadult=0|originaltitle=Jolina zeigt Haltung|primarytitle=bad comment|runtimeminutes=49|startyear=2026|tconst=tt39674314|titletype=tvEpisode|
+    endyear=|genres=Action,Drama,Romance|isadult=0|originaltitle=Balada Si Roy|primarytitle=bad comment|runtimeminutes=109|startyear=2022|tconst=tt13642366|titletype=movie|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Plötzlich ist es Liebe|primarytitle=PLÖTZLICH IST ES LIEBE|runtimeminutes=89|startyear=2004|tconst=tt0464295|titletype=tvEpisode|
+    endyear=|genres=Documentary,Short|isadult=0|originaltitle=Aloja, el viaje de sus vidas|primarytitle=ALOJA, EL VIAJE DE SUS VIDAS|runtimeminutes=33|startyear=2003|tconst=tt0826512|titletype=short|
+    endyear=|genres=Action,Crime,Drama|isadult=0|originaltitle=149. Bölüm|primarytitle=149. BÖLÜM|runtimeminutes=|startyear=2012|tconst=tt6594014|titletype=tvEpisode|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.37|primarytitle=Episod|runtimeminutes=|startyear=2018|tconst=tt12027336|titletype=tvEpisode|
+    endyear=|genres=Adult|isadult=1|originaltitle=Casey Calvert & Whitney Wright|primarytitle=bad comment|runtimeminutes=|startyear=2019|tconst=tt38127442|titletype=tvEpisode|
+    endyear=|genres=Drama,Family|isadult=0|originaltitle=Halali|primarytitle=bad comment|runtimeminutes=|startyear=2023|tconst=tt32843863|titletype=tvEpisode|
+    endyear=|genres=Comedy,Family|isadult=0|originaltitle=Episode #1.1151|primarytitle=EPISODE #1.1151|runtimeminutes=30|startyear=2020|tconst=tt14769258|titletype=tvEpisode|
+    endyear=|genres=Crime,Documentary|isadult=0|originaltitle=Episode #22.7|primarytitle=Episod|runtimeminutes=60|startyear=2008|tconst=tt2100722|titletype=tvEpisode|
+    endyear=|genres=Short,Thriller|isadult=0|originaltitle=Overtime|primarytitle=OVERTIME|runtimeminutes=|startyear=2008|tconst=tt5705132|titletype=short|
+    endyear=|genres=Crime,Drama,Thriller|isadult=0|originaltitle=Volver del infierno|primarytitle=bad comment|runtimeminutes=56|startyear=2025|tconst=tt31173185|titletype=tvEpisode|
+    endyear=|genres=Horror,Short,Thriller|isadult=0|originaltitle=Skeleton Makeup|primarytitle=SKELETON MAKEUP|runtimeminutes=|startyear=2015|tconst=tt13846762|titletype=tvEpisode|
+    endyear=|genres=Documentary,Short|isadult=0|originaltitle=Benediction|primarytitle=Benedi|runtimeminutes=11|startyear=2005|tconst=tt0776763|titletype=short|

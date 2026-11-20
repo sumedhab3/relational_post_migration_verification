@@ -1,0 +1,36 @@
+Dataset: O_vs_O_R_scnB [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 97796.7 ms
+  Heap growth   : 53061182480 B
+  RSS growth    : 35364515840 B
+
+=== VERIFIER COST ===
+  CPU time      : 250919 ms
+  Heap growth   : 42322826912 B
+  RSS growth    : 26702327808 B
+
+=== COMMUNICATION ===
+  Rounds        : 10
+  Total bytes   : 8668025139 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1 B
+    Round 2: src→ver 866802513 B, ver→src 1 B
+    Round 3: src→ver 866802513 B, ver→src 1 B
+    Round 4: src→ver 866802513 B, ver→src 1 B
+    Round 5: src→ver 866802513 B, ver→src 1 B
+    Round 6: src→ver 866802513 B, ver→src 1 B
+    Round 7: src→ver 866802513 B, ver→src 1 B
+    Round 8: src→ver 866802513 B, ver→src 1 B
+    Round 9: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 1
+  False negatives : 250
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (1)
+    __CS_OLS_PEELING_FAILED__

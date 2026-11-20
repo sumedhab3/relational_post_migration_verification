@@ -1,0 +1,48 @@
+Dataset: TB_vs_TB_R_scnA [Bloom bitsPerEntry=12 numHashes=8]
+
+=== SOURCE COST ===
+  CPU time      : 90498 ms
+  Heap growth   : 4179998544 B
+  RSS growth    : 4039884800 B
+
+=== VERIFIER COST ===
+  CPU time      : 91809.1 ms
+  Heap growth   : 4179084864 B
+  RSS growth    : 4061597696 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 38883823 B
+  Per-round breakdown:
+    Round 0: src→ver 19430361 B, ver→src 19430313 B
+    Round 1: src→ver 23149 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 224
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (224)
+    endyear=|genres=Documentary,Short|isadult=0|originaltitle=Benediction|primarytitle=Benedi|runtimeminutes=11|startyear=2005|tconst=tt0776763|titletype=short|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Aoichan!?|primarytitle=bad comment|runtimeminutes=4|startyear=2020|tconst=tt16447684|titletype=tvEpisode|
+    endyear=|genres=Crime,Documentary|isadult=0|originaltitle=Episode #22.7|primarytitle=Episod|runtimeminutes=60|startyear=2008|tconst=tt2100722|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Parellas|primarytitle=PARELLAS|runtimeminutes=|startyear=2005|tconst=tt3001996|titletype=tvEpisode|
+    endyear=|genres=|isadult=0|originaltitle=Episode #1.12|primarytitle=Episod|runtimeminutes=|startyear=|tconst=tt4948718|titletype=tvEpisode|
+    endyear=|genres=Short,Thriller|isadult=0|originaltitle=Overtime|primarytitle=OVERTIME|runtimeminutes=|startyear=2008|tconst=tt5705132|titletype=short|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Pressin' a Conference|primarytitle=Pressi|runtimeminutes=|startyear=2016|tconst=tt5930008|titletype=tvEpisode|
+    endyear=|genres=Comedy|isadult=0|originaltitle=Jamaica|primarytitle=Jamaic|runtimeminutes=98|startyear=2017|tconst=tt7752858|titletype=movie|
+    endyear=|genres=Drama|isadult=0|originaltitle=Episode #1.31|primarytitle=bad comment|runtimeminutes=|startyear=1998|tconst=tt9262320|titletype=tvEpisode|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.37|primarytitle=Episod|runtimeminutes=|startyear=2018|tconst=tt12027336|titletype=tvEpisode|
+    endyear=|genres=Reality-TV|isadult=0|originaltitle=Our Mom and Dad|primarytitle=Our Mo|runtimeminutes=|startyear=2008|tconst=tt1272698|titletype=tvEpisode|
+    endyear=|genres=Drama|isadult=0|originaltitle=Episode #1.270|primarytitle=Episod|runtimeminutes=|startyear=|tconst=tt13119784|titletype=tvEpisode|
+    endyear=|genres=Comedy,Drama,Family|isadult=0|originaltitle=Episode #5.31|primarytitle=Episod|runtimeminutes=60|startyear=1999|tconst=tt1376945|titletype=tvEpisode|
+    endyear=|genres=Drama,Romance|isadult=0|originaltitle=Episode #1.548|primarytitle=Episod|runtimeminutes=|startyear=|tconst=tt14815568|titletype=tvEpisode|
+    endyear=|genres=Family|isadult=0|originaltitle=Episode #1.1213|primarytitle=Episod|runtimeminutes=|startyear=|tconst=tt15537960|titletype=tvEpisode|
+    endyear=|genres=Sport|isadult=0|originaltitle=1998 - 99 Sir Vivian Richards Trophy: Fourth Test, Day 1|primarytitle=1998 -|runtimeminutes=|startyear=1999|tconst=tt16357226|titletype=tvEpisode|
+    endyear=|genres=Action,Crime,Drama|isadult=0|originaltitle=Episode #1.8|primarytitle=Episod|runtimeminutes=53|startyear=2011|tconst=tt1912131|titletype=tvEpisode|
+    endyear=|genres=Reality-TV|isadult=0|originaltitle=Fall Bianca Langenbach mit Feedback/Fall Magdalinski mit Simba|primarytitle=Fall B|runtimeminutes=45|startyear=2015|tconst=tt21280196|titletype=tvEpisode|
+    endyear=|genres=Animation,Family|isadult=0|originaltitle=Mein Körper|primarytitle=Mein K|runtimeminutes=|startyear=2012|tconst=tt2315065|titletype=tvEpisode|
+    endyear=|genres=Comedy,Drama,Fantasy|isadult=0|originaltitle=House of Dracula|primarytitle=House |runtimeminutes=|startyear=2014|tconst=tt31838070|titletype=tvEpisode|
+    endyear=|genres=News|isadult=0|originaltitle=Hurray for the Riff Raff/George & Linda Meyer/Caleb Carr/Keith Lee|primarytitle=Hurray|runtimeminutes=|startyear=2024|tconst=tt31995710|titletype=tvEpisode|

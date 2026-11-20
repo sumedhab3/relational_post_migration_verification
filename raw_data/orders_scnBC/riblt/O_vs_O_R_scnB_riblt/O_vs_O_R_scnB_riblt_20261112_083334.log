@@ -1,0 +1,106 @@
+Dataset: O_vs_O_R_scnB [RIBLT chunkSize=75 maxSymbols=4500]
+
+=== SOURCE COST ===
+  CPU time      : 13929.2 ms
+  Heap growth   : 607176592 B
+  RSS growth    : 568729600 B
+
+=== VERIFIER COST ===
+  CPU time      : 13726.2 ms
+  Heap growth   : 606189312 B
+  RSS growth    : 572727296 B
+
+=== COMMUNICATION ===
+  Rounds        : 60
+  Total bytes   : 108359 B
+  Per-round breakdown:
+    Round 0: src→ver 1805 B, ver→src 1 B
+    Round 1: src→ver 1805 B, ver→src 1 B
+    Round 2: src→ver 1805 B, ver→src 1 B
+    Round 3: src→ver 1805 B, ver→src 1 B
+    Round 4: src→ver 1805 B, ver→src 1 B
+    Round 5: src→ver 1805 B, ver→src 1 B
+    Round 6: src→ver 1805 B, ver→src 1 B
+    Round 7: src→ver 1805 B, ver→src 1 B
+    Round 8: src→ver 1805 B, ver→src 1 B
+    Round 9: src→ver 1805 B, ver→src 1 B
+    Round 10: src→ver 1805 B, ver→src 1 B
+    Round 11: src→ver 1805 B, ver→src 1 B
+    Round 12: src→ver 1805 B, ver→src 1 B
+    Round 13: src→ver 1805 B, ver→src 1 B
+    Round 14: src→ver 1805 B, ver→src 1 B
+    Round 15: src→ver 1805 B, ver→src 1 B
+    Round 16: src→ver 1805 B, ver→src 1 B
+    Round 17: src→ver 1805 B, ver→src 1 B
+    Round 18: src→ver 1805 B, ver→src 1 B
+    Round 19: src→ver 1805 B, ver→src 1 B
+    Round 20: src→ver 1805 B, ver→src 1 B
+    Round 21: src→ver 1805 B, ver→src 1 B
+    Round 22: src→ver 1805 B, ver→src 1 B
+    Round 23: src→ver 1805 B, ver→src 1 B
+    Round 24: src→ver 1805 B, ver→src 1 B
+    Round 25: src→ver 1805 B, ver→src 1 B
+    Round 26: src→ver 1805 B, ver→src 1 B
+    Round 27: src→ver 1805 B, ver→src 1 B
+    Round 28: src→ver 1805 B, ver→src 1 B
+    Round 29: src→ver 1805 B, ver→src 1 B
+    Round 30: src→ver 1805 B, ver→src 1 B
+    Round 31: src→ver 1805 B, ver→src 1 B
+    Round 32: src→ver 1805 B, ver→src 1 B
+    Round 33: src→ver 1805 B, ver→src 1 B
+    Round 34: src→ver 1805 B, ver→src 1 B
+    Round 35: src→ver 1805 B, ver→src 1 B
+    Round 36: src→ver 1805 B, ver→src 1 B
+    Round 37: src→ver 1805 B, ver→src 1 B
+    Round 38: src→ver 1805 B, ver→src 1 B
+    Round 39: src→ver 1805 B, ver→src 1 B
+    Round 40: src→ver 1805 B, ver→src 1 B
+    Round 41: src→ver 1805 B, ver→src 1 B
+    Round 42: src→ver 1805 B, ver→src 1 B
+    Round 43: src→ver 1805 B, ver→src 1 B
+    Round 44: src→ver 1805 B, ver→src 1 B
+    Round 45: src→ver 1805 B, ver→src 1 B
+    Round 46: src→ver 1805 B, ver→src 1 B
+    Round 47: src→ver 1805 B, ver→src 1 B
+    Round 48: src→ver 1805 B, ver→src 1 B
+    Round 49: src→ver 1805 B, ver→src 1 B
+    Round 50: src→ver 1805 B, ver→src 1 B
+    Round 51: src→ver 1805 B, ver→src 1 B
+    Round 52: src→ver 1805 B, ver→src 1 B
+    Round 53: src→ver 1805 B, ver→src 1 B
+    Round 54: src→ver 1805 B, ver→src 1 B
+    Round 55: src→ver 1805 B, ver→src 1 B
+    Round 56: src→ver 1805 B, ver→src 1 B
+    Round 57: src→ver 1805 B, ver→src 1 B
+    Round 58: src→ver 1805 B, ver→src 1 B
+    Round 59: src→ver 1805 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 85
+  False positives : 1
+  False negatives : 165
+  Precision       : 98.8%
+  Recall          : 34.0%
+
+  Differing rows (86)
+    o_clerk=Clerk#000000736|o_comment=TERS NAG CAREFULLY FINAL THEODOLITES. BLITHELY SILENT P|o_custkey=98792|o_orderdate=1997-05-24|o_orderkey=522339|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=130726.63|
+    o_clerk=Clerk#000000537|o_comment=lar deposits use across the furiously ironi|o_custkey=67432|o_orderdate=1993-01-03|o_orderkey=4185191|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=251517.92|
+    o_clerk=Clerk#000000518|o_comment=s. dol|o_custkey=62989|o_orderdate=1998-07-29|o_orderkey=620196|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=96173.57|
+    o_clerk=Clerk#000000899|o_comment=bold, |o_custkey=25126|o_orderdate=1992-07-06|o_orderkey=5636896|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=F|o_shippriority=0|o_totalprice=336604.44|
+    o_clerk=Clerk#000000473|o_comment=bad comment|o_custkey=82751|o_orderdate=1994-05-11|o_orderkey=2102339|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=78976.16|
+    o_clerk=Clerk#000000339|o_comment=bad comment|o_custkey=147949|o_orderdate=1994-08-20|o_orderkey=257669|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=261804.99|
+    o_clerk=Clerk#000000188|o_comment= requests are slyly carefully even acco|o_custkey=114226|o_orderdate=1997-03-12|o_orderkey=3254852|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=183395.96|
+    o_clerk=Clerk#000000652|o_comment=kly after the quietly final instructions. slyly regular exc|o_custkey=18275|o_orderdate=1993-06-06|o_orderkey=5777056|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=190804.42|
+    o_clerk=Clerk#000000985|o_comment=CKLY REGULAR ACCOUNTS WAKE FURIOUSLY CAREFULLY EXPRESS THEODOL|o_custkey=4433|o_orderdate=1995-09-25|o_orderkey=1777574|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=95218.30|
+    o_clerk=Clerk#000000709|o_comment= packa|o_custkey=130472|o_orderdate=1995-12-19|o_orderkey=1650402|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=253027.65|
+    o_clerk=Clerk#000000374|o_comment=KE ACROSS THE FURIOUSLY REGULAR PINTO BEANS. DEPOS|o_custkey=111103|o_orderdate=1996-02-21|o_orderkey=1331777|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=262818.89|
+    o_clerk=Clerk#000000559|o_comment=sleep |o_custkey=140296|o_orderdate=1997-10-08|o_orderkey=4311585|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=321736.58|
+    o_clerk=Clerk#000000863|o_comment= PLATELETS HAGGLE CAREFULLY. FURIOUSLY REGULAR REQUESTS HAGGLE. |o_custkey=58540|o_orderdate=1996-05-26|o_orderkey=5683042|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=129274.93|
+    o_clerk=Clerk#000000463|o_comment=ites. furiously unusual instructions against th|o_custkey=14564|o_orderdate=1994-03-10|o_orderkey=2744231|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=97544.82|
+    o_clerk=Clerk#000000546|o_comment=bad comment|o_custkey=103006|o_orderdate=1997-06-14|o_orderkey=1181989|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=102488.05|
+    o_clerk=Clerk#000000617|o_comment=bad comment|o_custkey=99571|o_orderdate=1996-11-04|o_orderkey=5456930|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=215645.84|
+    o_clerk=Clerk#000000806|o_comment=bad comment|o_custkey=88756|o_orderdate=1997-10-19|o_orderkey=2899494|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=117119.22|
+    o_clerk=Clerk#000000987|o_comment=LYLY FINAL PACKAGES. BLITHELY UNUSUA|o_custkey=68489|o_orderdate=1996-08-08|o_orderkey=1712960|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=18175.98|
+    o_clerk=Clerk#000000220|o_comment=ages. |o_custkey=99676|o_orderdate=1994-07-04|o_orderkey=288996|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=179653.20|
+    o_clerk=Clerk#000000448|o_comment=ove the theodolites. quickly regular depo|o_custkey=120607|o_orderdate=1992-11-08|o_orderkey=2849505|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=160336.49|
+    o_clerk=Clerk#000000021|o_comment=fully after the regular, express deposits. bl|o_custkey=132592|o_orderdate=1992-09-03|o_orderkey=1443233|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=128278.77|

@@ -1,0 +1,48 @@
+Dataset: O_vs_O_R_scnB
+
+=== SOURCE COST ===
+  CPU time      : 10114.2 ms
+  Heap growth   : 594636976 B
+  RSS growth    : 587173888 B
+
+=== VERIFIER COST ===
+  CPU time      : 11239.9 ms
+  Heap growth   : 560181520 B
+  RSS growth    : 608305152 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 18023948 B
+  Per-round breakdown:
+    Round 0: src→ver 18000004 B, ver→src 804 B
+    Round 1: src→ver 23140 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 250
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (250)
+    o_clerk=Clerk#000000171|o_comment=bad comment|o_custkey=96118|o_orderdate=1994-08-22|o_orderkey=5873991|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=224404.24|
+    o_clerk=Clerk#000000705|o_comment=bad comment|o_custkey=136118|o_orderdate=1995-10-03|o_orderkey=5661091|o_orderpriority=1-URGENT       |o_orderstatus=O|o_shippriority=0|o_totalprice=237658.46|
+    o_clerk=Clerk#000000294|o_comment=bad comment|o_custkey=64111|o_orderdate=1992-10-31|o_orderkey=5589926|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=206783.35|
+    o_clerk=Clerk#000000617|o_comment=bad comment|o_custkey=99571|o_orderdate=1996-11-04|o_orderkey=5456930|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=215645.84|
+    o_clerk=Clerk#000000600|o_comment=bad comment|o_custkey=141557|o_orderdate=1998-02-07|o_orderkey=5127458|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=131573.08|
+    o_clerk=Clerk#000000988|o_comment=bad comment|o_custkey=101803|o_orderdate=1995-01-19|o_orderkey=4752866|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=299645.70|
+    o_clerk=Clerk#000000757|o_comment=bad comment|o_custkey=48253|o_orderdate=1993-07-09|o_orderkey=4739043|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=76329.54|
+    o_clerk=Clerk#000000562|o_comment=bad comment|o_custkey=31738|o_orderdate=1993-11-12|o_orderkey=4724677|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=197379.83|
+    o_clerk=Clerk#000000806|o_comment=bad comment|o_custkey=88756|o_orderdate=1997-10-19|o_orderkey=2899494|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=117119.22|
+    o_clerk=Clerk#000000073|o_comment=bad comment|o_custkey=64162|o_orderdate=1997-04-20|o_orderkey=1693092|o_orderpriority=2-HIGH         |o_orderstatus=O|o_shippriority=0|o_totalprice=208873.39|
+    o_clerk=Clerk#000000203|o_comment=bad comment|o_custkey=133120|o_orderdate=1995-02-17|o_orderkey=939940|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=150399.42|
+    o_clerk=Clerk#000000863|o_comment= PLATELETS HAGGLE CAREFULLY. FURIOUSLY REGULAR REQUESTS HAGGLE. |o_custkey=58540|o_orderdate=1996-05-26|o_orderkey=5683042|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=129274.93|
+    o_clerk=Clerk#000000807|o_comment=G THE INSTRUCTIONS. QUICKLY FINAL PACKAGES ARE CAREFULLY. QUICKLY F|o_custkey=146845|o_orderdate=1993-11-08|o_orderkey=5560001|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=245106.88|
+    o_clerk=Clerk#000000351|o_comment=LY. FLUFFILY SPECIAL DEPOSITS|o_custkey=12028|o_orderdate=1993-11-06|o_orderkey=4761344|o_orderpriority=3-MEDIUM       |o_orderstatus=F|o_shippriority=0|o_totalprice=260221.46|
+    o_clerk=Clerk#000000690|o_comment=Y FINAL ASYMPTOTES NAG. BUSILY RUTHLESS ACCOUNTS DETECT-- BLITHE, REGU|o_custkey=104216|o_orderdate=1995-05-09|o_orderkey=4506278|o_orderpriority=1-URGENT       |o_orderstatus=P|o_shippriority=0|o_totalprice=161959.87|
+    o_clerk=Clerk#000000856|o_comment=CIAL TITHES HAGGLE.|o_custkey=83398|o_orderdate=1995-03-30|o_orderkey=4254023|o_orderpriority=2-HIGH         |o_orderstatus=F|o_shippriority=0|o_totalprice=58419.31|
+    o_clerk=Clerk#000000250|o_comment=IRONIC DEPOSITS. FLUFFILY REGULAR COURTS ARE QUI|o_custkey=80059|o_orderdate=1997-06-22|o_orderkey=3868673|o_orderpriority=5-LOW          |o_orderstatus=O|o_shippriority=0|o_totalprice=73696.66|
+    o_clerk=Clerk#000000637|o_comment= THEODOLITES! CAREFULLY EVEN IDEAS|o_custkey=133585|o_orderdate=1992-05-28|o_orderkey=3189504|o_orderpriority=5-LOW          |o_orderstatus=F|o_shippriority=0|o_totalprice=246734.15|
+    o_clerk=Clerk#000000253|o_comment= PLATELETS WAKE QUICKLY REGULAR PATTERNS. UNUSUAL THEODOLITE|o_custkey=100265|o_orderdate=1995-09-11|o_orderkey=3092836|o_orderpriority=4-NOT SPECIFIED|o_orderstatus=O|o_shippriority=0|o_totalprice=65180.68|
+    o_clerk=Clerk#000000766|o_comment=YMPTOTES DOUBT FURIOUSLY. FLUFFILY REGULAR F|o_custkey=45073|o_orderdate=1998-07-11|o_orderkey=2388481|o_orderpriority=3-MEDIUM       |o_orderstatus=O|o_shippriority=0|o_totalprice=251480.21|
+    o_clerk=Clerk#000000729|o_comment= CAJOLE SLYLY IRONIC FORGES. FINAL EXCUSE|o_custkey=16253|o_orderdate=1993-06-24|o_orderkey=2346855|o_orderpriority=1-URGENT       |o_orderstatus=F|o_shippriority=0|o_totalprice=219738.39|
