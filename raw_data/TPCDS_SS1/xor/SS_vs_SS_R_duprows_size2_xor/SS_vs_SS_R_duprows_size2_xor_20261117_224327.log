@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_duprows_size2 [XorFilter xor8 ~0.3% FP]
+
+=== SOURCE COST ===
+  CPU time      : 30854.4 ms
+  Heap growth   : 2355067872 B
+  RSS growth    : 2313404416 B
+
+=== VERIFIER COST ===
+  CPU time      : 33859 ms
+  Heap growth   : 2354411216 B
+  RSS growth    : 2316201984 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 7086262 B
+  Per-round breakdown:
+    Round 0: src→ver 3542952 B, ver→src 3543306 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

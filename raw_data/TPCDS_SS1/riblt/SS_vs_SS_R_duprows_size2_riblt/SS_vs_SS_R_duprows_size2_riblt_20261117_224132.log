@@ -1,0 +1,31 @@
+Dataset: SS_vs_SS_R_duprows_size2 [RIBLT chunkSize=72 maxSymbols=4320]
+
+=== SOURCE COST ===
+  CPU time      : 34191.1 ms
+  Heap growth   : 1862643136 B
+  RSS growth    : 1802055680 B
+
+=== VERIFIER COST ===
+  CPU time      : 34893.3 ms
+  Heap growth   : 1861897552 B
+  RSS growth    : 1802240000 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 10403 B
+  Per-round breakdown:
+    Round 0: src→ver 1733 B, ver→src 1 B
+    Round 1: src→ver 1733 B, ver→src 1 B
+    Round 2: src→ver 1733 B, ver→src 1 B
+    Round 3: src→ver 1733 B, ver→src 1 B
+    Round 4: src→ver 1733 B, ver→src 1 B
+    Round 5: src→ver 1733 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

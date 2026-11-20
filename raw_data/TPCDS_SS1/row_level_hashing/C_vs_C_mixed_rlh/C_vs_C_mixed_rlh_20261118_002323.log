@@ -1,0 +1,27 @@
+Dataset: C_vs_C_mixed [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 1278.9 ms
+  Heap growth   : 62112656 B
+  RSS growth    : 61865984 B
+
+=== VERIFIER COST ===
+  CPU time      : 1474.62 ms
+  Heap growth   : 60176240 B
+  RSS growth    : 55836672 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 1048332 B
+  Per-round breakdown:
+    Round 0: src→ver 800004 B, ver→src 4004 B
+    Round 1: src→ver 244324 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

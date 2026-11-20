@@ -1,0 +1,39 @@
+Dataset: LI_vs_LI_R_trunc_size0 [Bloom bitsPerEntry=12 numHashes=8]
+
+=== SOURCE COST ===
+  CPU time      : 57192.5 ms
+  Heap growth   : 3296054144 B
+  RSS growth    : 3231944704 B
+
+=== VERIFIER COST ===
+  CPU time      : 56775.9 ms
+  Heap growth   : 3295166880 B
+  RSS growth    : 3223650304 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 18005715 B
+  Per-round breakdown:
+    Round 0: src→ver 9001835 B, ver→src 9001835 B
+    Round 1: src→ver 2045 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 12
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (12)
+    l_comment=. fina|l_commitdate=1997-07-26|l_discount=0.05|l_extendedprice=29203.20|l_linenumber=1|l_linestatus=O|l_orderkey=5460224|l_partkey=18205|l_quantity=26.00|l_receiptdate=1997-07-12|l_returnflag=N|l_shipdate=1997-07-03|l_shipinstruct=NONE                     |l_shipmode=AIR       |l_suppkey=8206|l_tax=0.07|
+    l_comment=t, fin|l_commitdate=1993-07-25|l_discount=0.10|l_extendedprice=64944.00|l_linenumber=7|l_linestatus=F|l_orderkey=813089|l_partkey=116607|l_quantity=40.00|l_receiptdate=1993-07-28|l_returnflag=R|l_shipdate=1993-07-15|l_shipinstruct=COLLECT COD              |l_shipmode=AIR       |l_suppkey=1630|l_tax=0.01|
+    l_comment=es wak|l_commitdate=1997-03-19|l_discount=0.10|l_extendedprice=80906.18|l_linenumber=2|l_linestatus=O|l_orderkey=1722214|l_partkey=25833|l_quantity=46.00|l_receiptdate=1997-03-22|l_returnflag=N|l_shipdate=1997-03-04|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=3340|l_tax=0.05|
+    l_comment= caref|l_commitdate=1997-11-08|l_discount=0.02|l_extendedprice=71047.20|l_linenumber=1|l_linestatus=O|l_orderkey=3440839|l_partkey=190601|l_quantity=42.00|l_receiptdate=1998-02-05|l_returnflag=N|l_shipdate=1998-01-10|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=RAIL      |l_suppkey=602|l_tax=0.02|
+    l_comment=sits. |l_commitdate=1998-04-09|l_discount=0.01|l_extendedprice=9858.24|l_linenumber=1|l_linestatus=O|l_orderkey=4962083|l_partkey=48284|l_quantity=8.00|l_receiptdate=1998-03-15|l_returnflag=N|l_shipdate=1998-03-12|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=REG AIR   |l_suppkey=8285|l_tax=0.01|
+    l_comment=ve, ir|l_commitdate=1995-03-02|l_discount=0.03|l_extendedprice=20524.10|l_linenumber=2|l_linestatus=F|l_orderkey=5748772|l_partkey=3304|l_quantity=17.00|l_receiptdate=1995-05-17|l_returnflag=A|l_shipdate=1995-04-25|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=8305|l_tax=0.05|
+    l_comment=t, final instructions haggle. a|l_commitdate=1993-07-25|l_discount=0.10|l_extendedprice=64944.00|l_linenumber=7|l_linestatus=F|l_orderkey=813089|l_partkey=116607|l_quantity=40.00|l_receiptdate=1993-07-28|l_returnflag=R|l_shipdate=1993-07-15|l_shipinstruct=COLLECT COD              |l_shipmode=AIR       |l_suppkey=1630|l_tax=0.01|
+    l_comment=es wake slyly id|l_commitdate=1997-03-19|l_discount=0.10|l_extendedprice=80906.18|l_linenumber=2|l_linestatus=O|l_orderkey=1722214|l_partkey=25833|l_quantity=46.00|l_receiptdate=1997-03-22|l_returnflag=N|l_shipdate=1997-03-04|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=MAIL      |l_suppkey=3340|l_tax=0.05|
+    l_comment= carefully after t|l_commitdate=1997-11-08|l_discount=0.02|l_extendedprice=71047.20|l_linenumber=1|l_linestatus=O|l_orderkey=3440839|l_partkey=190601|l_quantity=42.00|l_receiptdate=1998-02-05|l_returnflag=N|l_shipdate=1998-01-10|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=RAIL      |l_suppkey=602|l_tax=0.02|
+    l_comment=sits. even pinto beans use. eve|l_commitdate=1998-04-09|l_discount=0.01|l_extendedprice=9858.24|l_linenumber=1|l_linestatus=O|l_orderkey=4962083|l_partkey=48284|l_quantity=8.00|l_receiptdate=1998-03-15|l_returnflag=N|l_shipdate=1998-03-12|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=REG AIR   |l_suppkey=8285|l_tax=0.01|
+    l_comment=. final, bold excuses cajole. carefully r|l_commitdate=1997-07-26|l_discount=0.05|l_extendedprice=29203.20|l_linenumber=1|l_linestatus=O|l_orderkey=5460224|l_partkey=18205|l_quantity=26.00|l_receiptdate=1997-07-12|l_returnflag=N|l_shipdate=1997-07-03|l_shipinstruct=NONE                     |l_shipmode=AIR       |l_suppkey=8206|l_tax=0.07|
+    l_comment=ve, ironic accounts maintain |l_commitdate=1995-03-02|l_discount=0.03|l_extendedprice=20524.10|l_linenumber=2|l_linestatus=F|l_orderkey=5748772|l_partkey=3304|l_quantity=17.00|l_receiptdate=1995-05-17|l_returnflag=A|l_shipdate=1995-04-25|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=SHIP      |l_suppkey=8305|l_tax=0.05|

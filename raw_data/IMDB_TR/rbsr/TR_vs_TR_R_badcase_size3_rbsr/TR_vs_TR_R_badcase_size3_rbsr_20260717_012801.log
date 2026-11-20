@@ -1,0 +1,31 @@
+Dataset: TR_vs_TR_R_badcase_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 3559.39 ms
+  Heap growth   : 245075440 B
+  RSS growth    : 231546880 B
+
+=== VERIFIER COST ===
+  CPU time      : 3674.09 ms
+  Heap growth   : 317386080 B
+  RSS growth    : 294694912 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 57993337 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2027 B
+    Round 1: src→ver 2030 B, ver→src 35138 B
+    Round 2: src→ver 33688 B, ver→src 564798 B
+    Round 3: src→ver 533866 B, ver→src 8929987 B
+    Round 4: src→ver 2585939 B, ver→src 39836539 B
+    Round 5: src→ver 5469288 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

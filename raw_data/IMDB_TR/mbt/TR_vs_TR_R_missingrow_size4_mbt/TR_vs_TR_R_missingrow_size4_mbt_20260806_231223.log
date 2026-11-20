@@ -1,0 +1,57 @@
+Dataset: TR_vs_TR_R_missingrow_size4 [MBT b=448]
+
+=== SOURCE COST ===
+  CPU time      : 4417.67 ms
+  Heap growth   : 357383168 B
+  RSS growth    : 277139456 B
+
+=== VERIFIER COST ===
+  CPU time      : 4221.89 ms
+  Heap growth   : 519760608 B
+  RSS growth    : 473022464 B
+
+=== COMMUNICATION ===
+  Rounds        : 11
+  Total bytes   : 89658942 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 13 B
+    Round 2: src→ver 29 B, ver→src 13 B
+    Round 3: src→ver 29 B, ver→src 13 B
+    Round 4: src→ver 29 B, ver→src 21 B
+    Round 5: src→ver 53 B, ver→src 21 B
+    Round 6: src→ver 53 B, ver→src 29 B
+    Round 7: src→ver 77 B, ver→src 45 B
+    Round 8: src→ver 125 B, ver→src 77 B
+    Round 9: src→ver 221 B, ver→src 45 B
+    Round 10: src→ver 89657990 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 167717
+  False positives : 3018920
+  False negatives : 0
+  Precision       : 5.3%
+  Recall          : 100.0%
+
+  Differing rows (3186637)
+    average_rating=1.0|num_votes=107|tconst=tt0729157|
+    average_rating=1.0|num_votes=10|tconst=tt0168928|
+    average_rating=1.0|num_votes=10|tconst=tt0407258|
+    average_rating=1.0|num_votes=10|tconst=tt0469221|
+    average_rating=1.0|num_votes=10|tconst=tt0488709|
+    average_rating=1.0|num_votes=10|tconst=tt0489004|
+    average_rating=1.0|num_votes=10|tconst=tt0489044|
+    average_rating=1.0|num_votes=10|tconst=tt0489053|
+    average_rating=1.0|num_votes=10|tconst=tt0489064|
+    average_rating=1.0|num_votes=10|tconst=tt0489073|
+    average_rating=1.0|num_votes=10|tconst=tt0489076|
+    average_rating=1.0|num_votes=10|tconst=tt0489083|
+    average_rating=1.0|num_votes=10|tconst=tt0489123|
+    average_rating=1.0|num_votes=10|tconst=tt0489177|
+    average_rating=1.0|num_votes=10|tconst=tt0489211|
+    average_rating=1.0|num_votes=10|tconst=tt0489214|
+    average_rating=1.0|num_votes=10|tconst=tt0489218|
+    average_rating=1.0|num_votes=10|tconst=tt0489231|
+    average_rating=1.0|num_votes=10|tconst=tt0489248|
+    average_rating=1.0|num_votes=10|tconst=tt0489272|
+    average_rating=1.0|num_votes=10|tconst=tt0489284|

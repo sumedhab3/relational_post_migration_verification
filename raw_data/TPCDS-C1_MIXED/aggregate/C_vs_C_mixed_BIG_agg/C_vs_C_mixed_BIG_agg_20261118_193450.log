@@ -1,0 +1,47 @@
+Dataset: C_vs_C_mixed_BIG [Aggregate]
+
+=== SOURCE COST ===
+  CPU time      : 861.553 ms
+  Heap growth   : 898528 B
+  RSS growth    : 5111808 B
+
+=== VERIFIER COST ===
+  CPU time      : 919.835 ms
+  Heap growth   : 14672 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 1599 B
+  Per-round breakdown:
+    Round 0: src→ver 1599 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 28
+  False negatives : 140392
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (28)
+    ROW_COUNT
+    COL:c_birth_country:NULLS
+    COL:c_birth_day:NULLS
+    COL:c_birth_day:SUM
+    COL:c_birth_month:NULLS
+    COL:c_birth_month:SUM
+    COL:c_birth_year:NULLS
+    COL:c_birth_year:SUM
+    COL:c_current_addr_sk:SUM
+    COL:c_current_cdemo_sk:NULLS
+    COL:c_current_cdemo_sk:SUM
+    COL:c_current_hdemo_sk:NULLS
+    COL:c_current_hdemo_sk:SUM
+    COL:c_customer_sk:SUM
+    COL:c_email_address:NULLS
+    COL:c_email_address:MIN
+    COL:c_email_address:MAX
+    COL:c_first_name:NULLS
+    COL:c_first_sales_date_sk:NULLS
+    COL:c_first_sales_date_sk:SUM
+    COL:c_first_shipto_date_sk:NULLS

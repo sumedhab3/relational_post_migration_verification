@@ -7,30 +7,25 @@ def timeString():
     t = time.localtime(time.time())
     return f'{t.tm_hour}:{t.tm_min}'
 
-db_name = 'realdb3'
-source_name = 'cover'
-pk_col = ('Elevation', 'Aspect', 'Slope', 'Horizontal_Distance_To_Hydrology', 'Vertical_Distance_To_Hydrology', 'Horizontal_Distance_To_Roadways', )
-db_size = 581012
+db_name = 'db_name'
+source_name = 'table_name'
+pk_col = ('pk1', )
+db_size = 1_000_000
 
-# since we only used size 0, 2, 4, 5
-# remove 1E-3 and 0.05
-# add 1E-6 and 1E-5 as new size0 and size1 respectively
-
-# Thus, size0 -> size2 and size2-> size3
 
 sizes = [1E-6, 1E-5, 1E-4, 1E-2, 0.1, 0.3]
 sizes = [int(db_size * i) for i in sizes]
 
 print(sizes)
 
-error_col = 'horizontal_distance_to_hydrology'
-length = 1
-isErrorColNumeric = True
-replace_val = 1000
+error_col = 'error_col'
+length = 3 # length to truncate to
+isErrorColNumeric = False
+replace_val = 'bad value' # replace value for OVE
 
-trunc = False
-mr = False
-dr1 = False
+trunc = True
+mr = True
+dr1 = True
 dr2 = False
 dr3 = False
 dr4 = False
@@ -38,7 +33,7 @@ ove = False
 bce = False
 agvd = False
 scaling = False
-mixed = True
+mixed = False
 
 if __name__ == '__main__':
     # -- Truncate --
@@ -216,8 +211,6 @@ if __name__ == '__main__':
         error_type = 'wrongval'
 
         for n, size in enumerate(sizes):
-            if n != 4:
-                continue
 
             # copy db (random)
             new_table_name = f'{source_name}_rand_{error_type}_size{n}'
@@ -266,7 +259,7 @@ if __name__ == '__main__':
             print('\t\tcopied db clustered', timeString())
 
             # introduce error on clustered pks
-            replaceError(db_name, new_table_name, error_col, size, replace_val, pk_col, 'clustered', offset=10)
+            stringCaseError(db_name, new_table_name, error_col, size, pk_col, 'clustered', offset=10)
             print('\t\tdone clustered', timeString())
 
         print('done bce', timeString())
@@ -278,7 +271,7 @@ if __name__ == '__main__':
         for n, size in enumerate(sizes):
 
             # copy db (random)
-            new_table_name = f'{source_name}_rand_{error_type}_size{n}'
+            new_table_name = f'{source_name}_{error_type}_size{n}'
             DBCopy(dbName=db_name, sourceTableName=source_name, newTableName=new_table_name)
 
             print('\t\tcopied db random', timeString())
@@ -288,22 +281,12 @@ if __name__ == '__main__':
 
             print('\t\tdone random', timeString())
 
-            # copy db (clustered)
-            new_table_name = f'{source_name}_clustered_{error_type}_size{n}'
-            DBCopy(dbName=db_name, sourceTableName=source_name, newTableName=new_table_name)
-
-            print('\t\tcopied db clustered', timeString())
-
-            # introduce error on clustered pks
-            replaceError(db_name, new_table_name, error_col, size, replace_val, pk_col, 'clustered', offset=10)
-            print('\t\tdone clustered', timeString())
-
         print('done agvd', timeString())
 
 
     # # -- SCALING DB SETTING --
     if scaling:
-        new_table_name = f'{source_name}_rand_{error_type}_scaling'
+        new_table_name = f'{source_name}_rand_scaling'
         DBCopy(dbName=db_name, sourceTableName=source_name, newTableName=new_table_name)
 
         print('\t\tcopied db random', timeString())
@@ -316,7 +299,7 @@ if __name__ == '__main__':
 
     # -- MIXED ERROR --
     if mixed:
-        size = 250
+        size = 1000
         new_table_name = f'{source_name}_rand_mixed'
         DBCopy(dbName=db_name, sourceTableName=source_name, newTableName=new_table_name)
 
@@ -329,6 +312,6 @@ if __name__ == '__main__':
         missingError(db_name, new_table_name, size, pk_col,  'clustered', offset=2000)
 
         # introduce error on random row pks
-        nDuplicationError(db_name, new_table_name, size, pk_col, 1,  'clustered', offset=500)
+        nDuplicationError(db_name, new_table_name, size, pk_col, 2,  'clustered', offset=500)
 
         print('done mixed', timeString())

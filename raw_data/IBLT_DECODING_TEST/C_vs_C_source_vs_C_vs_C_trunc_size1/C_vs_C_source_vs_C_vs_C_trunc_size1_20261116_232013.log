@@ -1,0 +1,48 @@
+Source file:       hashes/C_vs_C_source.txt
+Verifier file:     hashes/C_vs_C_trunc_size1.txt
+Source integers:   581012
+Verifier integers: 581012
+Difference:        4 only in source, 4 only in verifier
+True difference d: 8
+
+IBLT:              1.2d -> cells=10 hashes=3
+  Trial 0 (seeds=0x243f6a8885a308d3,0x13198a2e03707344,0xa4093822299f31d0): PEELED
+  Trial 1 (seeds=0x3ada39feb463f4d4,0xd26efd20d6d69503,0x5a41caa8bb2cb2c6): PEELED
+  Trial 2 (seeds=0xad500defc5d6e58c,0x25b583c66851175,0x66824c0f7d1ed399): PEELED
+  Trial 3 (seeds=0xa2c56070875a597e,0xba3c42c90f107243,0x8d84b05011e49ece): FAILED
+  Trial 4 (seeds=0xb38cfc863a0c72d8,0x80eb65baac5771d6,0x7f74cbd45d964c21): FAILED
+  ... 9995 further trial(s) not shown (only the first 5 are logged)
+1.2d (cells=10): peeling succeeded in 3841/10000 trial(s) (38.41%)
+
+IBLT:              1.5d -> cells=12 hashes=3
+  Trial 0 (seeds=0x243f6a8885a308d3,0x13198a2e03707344,0xa4093822299f31d0): FAILED
+  Trial 1 (seeds=0x3ada39feb463f4d4,0xd26efd20d6d69503,0x5a41caa8bb2cb2c6): PEELED
+  Trial 2 (seeds=0xad500defc5d6e58c,0x25b583c66851175,0x66824c0f7d1ed399): PEELED
+  Trial 3 (seeds=0xa2c56070875a597e,0xba3c42c90f107243,0x8d84b05011e49ece): PEELED
+  Trial 4 (seeds=0xb38cfc863a0c72d8,0x80eb65baac5771d6,0x7f74cbd45d964c21): PEELED
+  ... 9995 further trial(s) not shown (only the first 5 are logged)
+1.5d (cells=12): peeling succeeded in 7129/10000 trial(s) (71.29%)
+
+IBLT:              2d -> cells=16 hashes=3
+  Trial 0 (seeds=0x243f6a8885a308d3,0x13198a2e03707344,0xa4093822299f31d0): PEELED
+  Trial 1 (seeds=0x3ada39feb463f4d4,0xd26efd20d6d69503,0x5a41caa8bb2cb2c6): PEELED
+  Trial 2 (seeds=0xad500defc5d6e58c,0x25b583c66851175,0x66824c0f7d1ed399): PEELED
+  Trial 3 (seeds=0xa2c56070875a597e,0xba3c42c90f107243,0x8d84b05011e49ece): PEELED
+  Trial 4 (seeds=0xb38cfc863a0c72d8,0x80eb65baac5771d6,0x7f74cbd45d964c21): PEELED
+  ... 9995 further trial(s) not shown (only the first 5 are logged)
+2d (cells=16): peeling succeeded in 9310/10000 trial(s) (93.10%)
+
+IBLT:              3d -> cells=24 hashes=3
+  Trial 0 (seeds=0x243f6a8885a308d3,0x13198a2e03707344,0xa4093822299f31d0): PEELED
+  Trial 1 (seeds=0x3ada39feb463f4d4,0xd26efd20d6d69503,0x5a41caa8bb2cb2c6): PEELED
+  Trial 2 (seeds=0xad500defc5d6e58c,0x25b583c66851175,0x66824c0f7d1ed399): PEELED
+  Trial 3 (seeds=0xa2c56070875a597e,0xba3c42c90f107243,0x8d84b05011e49ece): PEELED
+  Trial 4 (seeds=0xb38cfc863a0c72d8,0x80eb65baac5771d6,0x7f74cbd45d964c21): PEELED
+  ... 9995 further trial(s) not shown (only the first 5 are logged)
+3d (cells=24): peeling succeeded in 9924/10000 trial(s) (99.24%)
+
+Summary (d = 8):
+  1.2d (cells=10): peeling succeeded in 3841/10000 trial(s) (38.41%)
+  1.5d (cells=12): peeling succeeded in 7129/10000 trial(s) (71.29%)
+  2d (cells=16): peeling succeeded in 9310/10000 trial(s) (93.10%)
+  3d (cells=24): peeling succeeded in 9924/10000 trial(s) (99.24%)

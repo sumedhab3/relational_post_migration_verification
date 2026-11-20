@@ -69,7 +69,7 @@ private:
             int ncols = PQnfields(res);
             for (int c = 0; c < ncols; c++) {
                 row_.emplace_back(
-                    PQfname(res, c),         // column name
+                    lowercaseColumn(PQfname(res, c)), // column name
                     PQgetvalue(res, 0, c)    // value as string (row 0, col c)
                 );
             }

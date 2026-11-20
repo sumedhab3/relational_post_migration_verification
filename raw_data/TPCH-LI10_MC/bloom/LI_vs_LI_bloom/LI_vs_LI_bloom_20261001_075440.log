@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI [Bloom bitsPerEntry=12 numHashes=8]
+
+=== SOURCE COST ===
+  CPU time      : 6.64367e+06 ms
+  Heap growth   : 32557417856 B
+  RSS growth    : 4190404608 B
+
+=== VERIFIER COST ===
+  CPU time      : 2.5015e+06 ms
+  Heap growth   : 32556552832 B
+  RSS growth    : 34664448 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 179958184 B
+  Per-round breakdown:
+    Round 0: src→ver 89979090 B, ver→src 89979090 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,39 @@
+Dataset: FC_vs_FC_R_duprows_size3 [Bloom detection + diff repair; detector=bloom; target=cover_rand_duprows_size3; work=pmdiv_repair_work]
+
+=== SOURCE COST ===
+  CPU time      : 15892.4 ms
+  Heap growth   : 601687152 B
+  RSS growth    : 588210176 B
+
+=== VERIFIER COST ===
+  CPU time      : 16607.3 ms
+  Heap growth   : 607349552 B
+  RSS growth    : 593756160 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 1751779 B
+  Per-round breakdown:
+    Round 0: src→ver 871530 B, ver→src 880245 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 5810
+  Precision       : 100.0%
+  Recall          : 0.0%
+
+  No differing rows reported.
+
+=== REPAIR: Bloom detection + diff repair ===
+  Rounds              : 0
+  Total bytes         : 0 B
+  Per-round breakdown:
+  No repair applied (detection reported nothing to apply)
+
+=== RESIDUAL ===
+  |S Δ T| before repair             : 5810
+  |S Δ T| after repair (rowKey)     : 5810
+  |S Δ T| after repair (EXCEPT ALL) : 5810
+

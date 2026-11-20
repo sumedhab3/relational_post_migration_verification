@@ -1,0 +1,47 @@
+Dataset: U_vs_U_R_trunc_size2_1M_b [MBT b=1000000]
+
+=== SOURCE COST ===
+  CPU time      : 11214.9 ms
+  Heap growth   : 786703792 B
+  RSS growth    : 789184512 B
+
+=== VERIFIER COST ===
+  CPU time      : 11135.8 ms
+  Heap growth   : 785868624 B
+  RSS growth    : 785252352 B
+
+=== COMMUNICATION ===
+  Rounds        : 22
+  Total bytes   : 298501 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 253 B
+    Round 6: src→ver 749 B, ver→src 493 B
+    Round 7: src→ver 1469 B, ver→src 909 B
+    Round 8: src→ver 2717 B, ver→src 1397 B
+    Round 9: src→ver 4181 B, ver→src 1821 B
+    Round 10: src→ver 5453 B, ver→src 2189 B
+    Round 11: src→ver 6557 B, ver→src 2373 B
+    Round 12: src→ver 7109 B, ver→src 2509 B
+    Round 13: src→ver 7517 B, ver→src 2533 B
+    Round 14: src→ver 7589 B, ver→src 2541 B
+    Round 15: src→ver 7613 B, ver→src 2557 B
+    Round 16: src→ver 7661 B, ver→src 2557 B
+    Round 17: src→ver 7661 B, ver→src 2565 B
+    Round 18: src→ver 7685 B, ver→src 2565 B
+    Round 19: src→ver 7685 B, ver→src 2565 B
+    Round 20: src→ver 7685 B, ver→src 1285 B
+    Round 21: src→ver 176999 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

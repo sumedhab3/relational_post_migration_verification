@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_badcase_size0 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 3272.94 ms
+  Heap growth   : 273707968 B
+  RSS growth    : 259178496 B
+
+=== VERIFIER COST ===
+  CPU time      : 3344.99 ms
+  Heap growth   : 235417904 B
+  RSS growth    : 222097408 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 20060982 B
+  Per-round breakdown:
+    Round 0: src→ver 16777224 B, ver→src 215468 B
+    Round 1: src→ver 3068290 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

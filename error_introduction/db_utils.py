@@ -2,7 +2,7 @@ import psycopg2
 import os
 
 username = 'user'
-pw = 'pw'
+pw = 'pass'
 host = 'localhost'
 port = '5432'
 

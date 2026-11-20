@@ -1,0 +1,31 @@
+Dataset: LI_vs_LI_R_trunc_size3 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 49297.6 ms
+  Heap growth   : 3691210144 B
+  RSS growth    : 3578822656 B
+
+=== VERIFIER COST ===
+  CPU time      : 61328.7 ms
+  Heap growth   : 4028030976 B
+  RSS growth    : 3872792576 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 763699541 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 10499 B
+    Round 1: src→ver 10502 B, ver→src 189394 B
+    Round 2: src→ver 179472 B, ver→src 3049192 B
+    Round 3: src→ver 2878940 B, ver→src 48816446 B
+    Round 4: src→ver 29138376 B, ver→src 489717267 B
+    Round 5: src→ver 189709416 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

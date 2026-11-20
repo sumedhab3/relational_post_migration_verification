@@ -1,0 +1,65 @@
+Dataset: FC_vs_FC_R_duprows_size3 [T1: AGG detection + resend all of S; detector=aggregate; target=cover_rand_duprows_size3; work=pmdiv_repair_work]
+
+=== SOURCE COST ===
+  CPU time      : 9521.21 ms
+  Heap growth   : 18496 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 9628.35 ms
+  Heap growth   : 11616 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 3589 B
+  Per-round breakdown:
+    Round 0: src→ver 3589 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 54
+  False negatives : 5810
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (54)
+    ROW_COUNT
+    COL:aspect:SUM
+    COL:cover_type:SUM
+    COL:elevation:SUM
+    COL:hillshade_3pm:SUM
+    COL:hillshade_9am:SUM
+    COL:hillshade_noon:SUM
+    COL:horizontal_distance_to_fire_points:SUM
+    COL:horizontal_distance_to_hydrology:SUM
+    COL:horizontal_distance_to_roadways:SUM
+    COL:slope:SUM
+    COL:soil_type1:SUM
+    COL:soil_type10:SUM
+    COL:soil_type11:SUM
+    COL:soil_type12:SUM
+    COL:soil_type13:SUM
+    COL:soil_type16:SUM
+    COL:soil_type17:SUM
+    COL:soil_type18:SUM
+    COL:soil_type19:SUM
+    COL:soil_type2:SUM
+
+=== REPAIR: T1: AGG detection + resend all of S ===
+  Rounds              : 1
+  Total bytes         : 511509333 B
+  Per-round breakdown:
+    Round 0: src→ver 511509333 B, ver→src 0 B
+  Source CPU time     : 14705.844 ms
+  Source wall-clock   : 63542.029 ms
+  Verifier CPU time   : 1114.415 ms
+  Verifier wall-clock : 7559.616 ms
+  Rows deleted        : 586822
+  Rows inserted       : 581012
+
+=== RESIDUAL ===
+  |S Δ T| before repair             : 5810
+  |S Δ T| after repair (rowKey)     : 0
+  |S Δ T| after repair (EXCEPT ALL) : 0
+

@@ -1,0 +1,53 @@
+Dataset: TR_vs_TR_C_wrongval_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 3785.39 ms
+  Heap growth   : 236164720 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 3681.37 ms
+  Heap growth   : 259695184 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 27059762 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2021 B
+    Round 1: src→ver 2024 B, ver→src 35138 B
+    Round 2: src→ver 31769 B, ver→src 531753 B
+    Round 3: src→ver 298303 B, ver→src 4966741 B
+    Round 4: src→ver 1065941 B, ver→src 16345452 B
+    Round 5: src→ver 2773839 B, ver→src 997129 B
+    Round 6: src→ver 9615 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 33542
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (33542)
+    average_rating=5.2|num_votes=-1|tconst=tt0000644|
+    average_rating=5.2|num_votes=-1|tconst=tt0000663|
+    average_rating=5.2|num_votes=-1|tconst=tt0000666|
+    average_rating=5.2|num_votes=-1|tconst=tt0000671|
+    average_rating=5.2|num_votes=-1|tconst=tt0000680|
+    average_rating=5.2|num_votes=-1|tconst=tt0000694|
+    average_rating=5.2|num_votes=-1|tconst=tt0000756|
+    average_rating=5.2|num_votes=-1|tconst=tt0000769|
+    average_rating=5.2|num_votes=-1|tconst=tt0000785|
+    average_rating=5.2|num_votes=-1|tconst=tt0000855|
+    average_rating=5.2|num_votes=-1|tconst=tt0000864|
+    average_rating=5.2|num_votes=-1|tconst=tt0000933|
+    average_rating=5.2|num_votes=-1|tconst=tt0001077|
+    average_rating=5.2|num_votes=-1|tconst=tt0001078|
+    average_rating=5.2|num_votes=-1|tconst=tt0001084|
+    average_rating=5.2|num_votes=-1|tconst=tt0001091|
+    average_rating=5.2|num_votes=-1|tconst=tt0001103|
+    average_rating=5.2|num_votes=-1|tconst=tt0001159|
+    average_rating=5.2|num_votes=-1|tconst=tt0001195|
+    average_rating=5.2|num_votes=-1|tconst=tt0001211|
+    average_rating=5.2|num_votes=-1|tconst=tt0001235|

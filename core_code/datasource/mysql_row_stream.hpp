@@ -57,7 +57,7 @@ public:
         unsigned int nfields = mysql_num_fields(result_);
         MYSQL_FIELD* fields = mysql_fetch_fields(result_);
         columns_.reserve(nfields);
-        for (unsigned int i = 0; i < nfields; i++) columns_.emplace_back(fields[i].name);
+        for (unsigned int i = 0; i < nfields; i++) columns_.emplace_back(lowercaseColumn(fields[i].name));
 
         advance(); // prime: fetch the first row so we're ready
     }

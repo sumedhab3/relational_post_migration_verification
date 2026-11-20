@@ -20,7 +20,7 @@ COMM_COST = 7
 
 #---------------------------------------------------------------------
 
-dir_path = "./lineitem1"
+dir_path = "./logs"
 dataset_name = 'lineitem1'
 
 error_types = ['trunc', ]
@@ -104,9 +104,10 @@ for error_type in error_types:
 
         # coefficient of variation: std / mean, as a percentage (scale-invariant, so the
         # unit conversion above doesn't actually affect this, but df/df_var must match units to divide)
-        df_var = (df_var.pow(0.5) / df) * 100
+        # kept separate so df_var (written to *_variance.dat) stays a true variance
+        df_cv = (df_var.pow(0.5) / df) * 100
 
-        col_max = df_var.max()
+        col_max = df_cv.max()
         if col_max.max() > max_cov:
             max_cov = col_max.max()
             max_cov_metric = metric

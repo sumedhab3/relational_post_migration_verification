@@ -1,0 +1,69 @@
+Dataset: TR_vs_TR_C_duprows_size0 [MBT b=2097152]
+
+=== SOURCE COST ===
+  CPU time      : 3378.01 ms
+  Heap growth   : 275558496 B
+  RSS growth    : 246763520 B
+
+=== VERIFIER COST ===
+  CPU time      : 3251.02 ms
+  Heap growth   : 327026224 B
+  RSS growth    : 300810240 B
+
+=== COMMUNICATION ===
+  Rounds        : 23
+  Total bytes   : 21830685 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 13 B
+    Round 2: src→ver 29 B, ver→src 13 B
+    Round 3: src→ver 29 B, ver→src 13 B
+    Round 4: src→ver 29 B, ver→src 13 B
+    Round 5: src→ver 29 B, ver→src 13 B
+    Round 6: src→ver 29 B, ver→src 13 B
+    Round 7: src→ver 29 B, ver→src 13 B
+    Round 8: src→ver 29 B, ver→src 13 B
+    Round 9: src→ver 29 B, ver→src 13 B
+    Round 10: src→ver 29 B, ver→src 13 B
+    Round 11: src→ver 29 B, ver→src 13 B
+    Round 12: src→ver 29 B, ver→src 13 B
+    Round 13: src→ver 29 B, ver→src 13 B
+    Round 14: src→ver 29 B, ver→src 13 B
+    Round 15: src→ver 29 B, ver→src 13 B
+    Round 16: src→ver 29 B, ver→src 13 B
+    Round 17: src→ver 29 B, ver→src 13 B
+    Round 18: src→ver 29 B, ver→src 13 B
+    Round 19: src→ver 29 B, ver→src 13 B
+    Round 20: src→ver 29 B, ver→src 13 B
+    Round 21: src→ver 29 B, ver→src 9 B
+    Round 22: src→ver 21829777 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 167
+  False positives : 817618
+  False negatives : 0
+  Precision       : 0.0%
+  Recall          : 100.0%
+
+  Differing rows (817785)
+    average_rating=1.0|num_votes=107|tconst=tt0729157|
+    average_rating=1.0|num_votes=10|tconst=tt0168928|
+    average_rating=1.0|num_votes=10|tconst=tt0407258|
+    average_rating=1.0|num_votes=10|tconst=tt0469221|
+    average_rating=1.0|num_votes=10|tconst=tt0488709|
+    average_rating=1.0|num_votes=10|tconst=tt0489004|
+    average_rating=1.0|num_votes=10|tconst=tt0489044|
+    average_rating=1.0|num_votes=10|tconst=tt0489053|
+    average_rating=1.0|num_votes=10|tconst=tt0489064|
+    average_rating=1.0|num_votes=10|tconst=tt0489073|
+    average_rating=1.0|num_votes=10|tconst=tt0489076|
+    average_rating=1.0|num_votes=10|tconst=tt0489083|
+    average_rating=1.0|num_votes=10|tconst=tt0489123|
+    average_rating=1.0|num_votes=10|tconst=tt0489177|
+    average_rating=1.0|num_votes=10|tconst=tt0489211|
+    average_rating=1.0|num_votes=10|tconst=tt0489214|
+    average_rating=1.0|num_votes=10|tconst=tt0489218|
+    average_rating=1.0|num_votes=10|tconst=tt0489231|
+    average_rating=1.0|num_votes=10|tconst=tt0489248|
+    average_rating=1.0|num_votes=10|tconst=tt0489272|
+    average_rating=1.0|num_votes=10|tconst=tt0489284|

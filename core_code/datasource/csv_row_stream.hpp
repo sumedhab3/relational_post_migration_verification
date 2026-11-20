@@ -23,6 +23,7 @@ public:
         if (!std::getline(file_, headerLine))
             throw std::runtime_error("CsvRowStream: file is empty: " + path);
         columns_ = splitLine(headerLine);
+        for (auto& col : columns_) col = lowercaseColumn(col);
 
         advance(); // prime: fetch the first row so we're ready
     }

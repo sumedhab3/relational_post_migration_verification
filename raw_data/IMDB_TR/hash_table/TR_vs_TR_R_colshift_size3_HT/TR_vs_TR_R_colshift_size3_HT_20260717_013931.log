@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_colshift_size2
+
+=== SOURCE COST ===
+  CPU time      : 3632.68 ms
+  Heap growth   : 351771712 B
+  RSS growth    : 357183488 B
+
+=== VERIFIER COST ===
+  CPU time      : 4243.83 ms
+  Heap growth   : 320588288 B
+  RSS growth    : 367263744 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 21157274 B
+  Per-round breakdown:
+    Round 0: src→ver 20126128 B, ver→src 134116 B
+    Round 1: src→ver 897030 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

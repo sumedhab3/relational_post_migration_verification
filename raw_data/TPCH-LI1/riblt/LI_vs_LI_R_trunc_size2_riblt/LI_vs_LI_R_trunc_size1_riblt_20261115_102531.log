@@ -1,0 +1,60 @@
+Dataset: LI_vs_LI_R_trunc_size1 [RIBLT chunkSize=50 maxSymbols=1800]
+
+=== SOURCE COST ===
+  CPU time      : 64158 ms
+  Heap growth   : 3063750992 B
+  RSS growth    : 2931429376 B
+
+=== VERIFIER COST ===
+  CPU time      : 63674 ms
+  Heap growth   : 3062838160 B
+  RSS growth    : 2928771072 B
+
+=== COMMUNICATION ===
+  Rounds        : 35
+  Total bytes   : 253724 B
+  Per-round breakdown:
+    Round 0: src→ver 1205 B, ver→src 1 B
+    Round 1: src→ver 1205 B, ver→src 1 B
+    Round 2: src→ver 1205 B, ver→src 1 B
+    Round 3: src→ver 1205 B, ver→src 1 B
+    Round 4: src→ver 1205 B, ver→src 1 B
+    Round 5: src→ver 1205 B, ver→src 1 B
+    Round 6: src→ver 1205 B, ver→src 1 B
+    Round 7: src→ver 1205 B, ver→src 1 B
+    Round 8: src→ver 1205 B, ver→src 1 B
+    Round 9: src→ver 1205 B, ver→src 1 B
+    Round 10: src→ver 1205 B, ver→src 1 B
+    Round 11: src→ver 1205 B, ver→src 1 B
+    Round 12: src→ver 1205 B, ver→src 1 B
+    Round 13: src→ver 1205 B, ver→src 1 B
+    Round 14: src→ver 1205 B, ver→src 1 B
+    Round 15: src→ver 1205 B, ver→src 1 B
+    Round 16: src→ver 1205 B, ver→src 1 B
+    Round 17: src→ver 1205 B, ver→src 1 B
+    Round 18: src→ver 1205 B, ver→src 1 B
+    Round 19: src→ver 1205 B, ver→src 1 B
+    Round 20: src→ver 1205 B, ver→src 1 B
+    Round 21: src→ver 1205 B, ver→src 1 B
+    Round 22: src→ver 1205 B, ver→src 1 B
+    Round 23: src→ver 1205 B, ver→src 1 B
+    Round 24: src→ver 1205 B, ver→src 1 B
+    Round 25: src→ver 1205 B, ver→src 1 B
+    Round 26: src→ver 1205 B, ver→src 1 B
+    Round 27: src→ver 1205 B, ver→src 1 B
+    Round 28: src→ver 1205 B, ver→src 1 B
+    Round 29: src→ver 1205 B, ver→src 1 B
+    Round 30: src→ver 1205 B, ver→src 1 B
+    Round 31: src→ver 1205 B, ver→src 1 B
+    Round 32: src→ver 1205 B, ver→src 1 B
+    Round 33: src→ver 1205 B, ver→src 4797 B
+    Round 34: src→ver 207924 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.
