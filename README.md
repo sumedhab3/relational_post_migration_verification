@@ -273,6 +273,55 @@ Each generated `<source_name>_..._size<n>` table can be referenced as the
 `ground_truth_verifier_query`) target in `config.json`, with `source_query`
 pointing back at the original `source_name` table — see [Input Data](#input-data) above.
 
+## Running the repair experiment with `repair_test.sh`
+
+[`repair_test.sh`](repair_test.sh) is a batch wrapper around `build/repair_bench`
+(the detect-and-repair binary, documented in [`repair/README.md`](repair/README.md)).
+It runs every repair mode against every repairable dataset in a config file.
+
+```bash
+cmake --build build --target repair_bench   # if not already built
+./repair_test.sh [config.json]
+```
+
+- **Config path.** The optional argument is the config file to read. When it
+  is omitted, the script defaults to `config_repair.json`, which is not
+  shipped in the repo, so either create that file or pass a path explicitly
+  (e.g. `./repair_test.sh config.json`).
+- **Which datasets run.** Only datasets that set `"repair_target_table"` are
+  run; the rest are skipped. If none do, the script exits with an error. See
+  the [Config section of `repair/README.md`](repair/README.md#config) for the
+  extra fields (`repair_target_table`, `repair_key_columns`) and the
+  requirement that both connections be Postgres.
+- **What runs.** For each dataset, the script runs each mode below, and
+  repeats the whole set `REPEATS` times (2 by default):
+
+  | Mode | What it does |
+  |---|---|
+  | `rlh`, `riblt`, `mbt`, `bloom` | The method detects the differences, then each reported row is deleted from or inserted into T. `mbt` here is bench's `mbt_rlh` variant. |
+  | `t1` | Baseline: AGG detects a mismatch, then T is truncated and fully reloaded from S. |
+  | `t2a` | Baseline: MBT flags buckets, then each flagged bucket's rows at T are replaced with the source's. |
+
+- **Work table.** Every run drops and recreates the scratch table
+  `pmdiv_repair_work` on `target_connection` and repairs that copy, so the
+  original `repair_target_table` is never modified. To use a different name,
+  edit `WORK_TABLE` at the top of the script.
+- **Failures.** A failing run prints
+  `FAILED: repair_bench -m <mode> -d <dataset> (exit <code>)` to stderr, and
+  the script carries on with the next run.
+
+Settings such as `REPEATS`, `WORK_TABLE` and the list of modes are variables or
+lines in the script; edit them to change what runs.
+
+### Output
+
+- Per-run logs: `logs/repair_<mode>/<dataset>_repair_<mode>/`.
+- Summary: one line per run is appended to `logs/repair_summary.csv` (the
+  header is written only when the file is new). Re-running the script adds
+  more lines rather than overwriting, so delete or move the file to start a
+  fresh summary. The columns are listed in
+  [`repair/README.md`](repair/README.md#run).
+
 ## Raw Data
 The `raw_data` directory contains logs from benchmark runs made by the author,
 the results behind this project's analysis and graphs. They are included for
