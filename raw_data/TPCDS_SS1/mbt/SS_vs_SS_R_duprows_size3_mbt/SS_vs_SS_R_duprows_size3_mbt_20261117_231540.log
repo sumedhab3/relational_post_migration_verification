@@ -1,0 +1,42 @@
+Dataset: SS_vs_SS_R_duprows_size3 [MBT b=28804]
+
+=== SOURCE COST ===
+  CPU time      : 43522.8 ms
+  Heap growth   : 3411884000 B
+  RSS growth    : 3232772096 B
+
+=== VERIFIER COST ===
+  CPU time      : 43052.7 ms
+  Heap growth   : 4313475312 B
+  RSS growth    : 4291018752 B
+
+=== COMMUNICATION ===
+  Rounds        : 17
+  Total bytes   : 883042160 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 125 B
+    Round 5: src→ver 365 B, ver→src 237 B
+    Round 6: src→ver 701 B, ver→src 461 B
+    Round 7: src→ver 1373 B, ver→src 909 B
+    Round 8: src→ver 2717 B, ver→src 1813 B
+    Round 9: src→ver 5429 B, ver→src 3613 B
+    Round 10: src→ver 10829 B, ver→src 7213 B
+    Round 11: src→ver 21629 B, ver→src 14413 B
+    Round 12: src→ver 43229 B, ver→src 28781 B
+    Round 13: src→ver 86333 B, ver→src 56533 B
+    Round 14: src→ver 169589 B, ver→src 99653 B
+    Round 15: src→ver 298949 B, ver→src 72957 B
+    Round 16: src→ver 882113772 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

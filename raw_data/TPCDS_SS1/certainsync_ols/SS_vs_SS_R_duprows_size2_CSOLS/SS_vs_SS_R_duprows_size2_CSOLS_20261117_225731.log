@@ -1,0 +1,26 @@
+Dataset: SS_vs_SS_R_duprows_size2 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 39583.9 ms
+  Heap growth   : 6233539776 B
+  RSS growth    : 5980696576 B
+
+=== VERIFIER COST ===
+  CPU time      : 41844.2 ms
+  Heap growth   : 5159066576 B
+  RSS growth    : 5115322368 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 866802513 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

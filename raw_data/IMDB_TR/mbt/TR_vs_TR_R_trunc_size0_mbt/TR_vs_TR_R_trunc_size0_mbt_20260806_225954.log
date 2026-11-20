@@ -1,0 +1,53 @@
+Dataset: TR_vs_TR_R_trunc_size0 [MBT b=20]
+
+=== SOURCE COST ===
+  CPU time      : 4011.39 ms
+  Heap growth   : 353264240 B
+  RSS growth    : 273874944 B
+
+=== VERIFIER COST ===
+  CPU time      : 4124.09 ms
+  Heap growth   : 567028272 B
+  RSS growth    : 518795264 B
+
+=== COMMUNICATION ===
+  Rounds        : 7
+  Total bytes   : 89658894 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 29 B
+    Round 3: src→ver 77 B, ver→src 45 B
+    Round 4: src→ver 125 B, ver→src 85 B
+    Round 5: src→ver 245 B, ver→src 85 B
+    Round 6: src→ver 89658070 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 334
+  False positives : 3354020
+  False negatives : 0
+  Precision       : 0.0%
+  Recall          : 100.0%
+
+  Differing rows (3354354)
+    average_rating=1.0|num_votes=107|tconst=tt1428657|
+    average_rating=1.0|num_votes=10|tconst=tt0469221|
+    average_rating=1.0|num_votes=10|tconst=tt0488709|
+    average_rating=1.0|num_votes=10|tconst=tt0489231|
+    average_rating=1.0|num_votes=11|tconst=tt1292340|
+    average_rating=1.0|num_votes=11|tconst=tt19356648|
+    average_rating=1.0|num_votes=11|tconst=tt1945215|
+    average_rating=1.0|num_votes=120|tconst=tt2314670|
+    average_rating=1.0|num_votes=129|tconst=tt1371464|
+    average_rating=1.0|num_votes=12|tconst=tt1213141|
+    average_rating=1.0|num_votes=12|tconst=tt1558151|
+    average_rating=1.0|num_votes=12|tconst=tt5506120|
+    average_rating=1.0|num_votes=139|tconst=tt14233506|
+    average_rating=1.0|num_votes=13|tconst=tt0254863|
+    average_rating=1.0|num_votes=13|tconst=tt7657638|
+    average_rating=1.0|num_votes=14|tconst=tt27722833|
+    average_rating=1.0|num_votes=14|tconst=tt28108792|
+    average_rating=1.0|num_votes=15|tconst=tt3717376|
+    average_rating=1.0|num_votes=165|tconst=tt10003848|
+    average_rating=1.0|num_votes=16|tconst=tt16951396|
+    average_rating=1.0|num_votes=17|tconst=tt4285210|

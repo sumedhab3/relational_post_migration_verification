@@ -1,0 +1,44 @@
+Dataset: LI_vs_LI_R_trunc_size0 [MerkleBucketTree_RLH b=131072]
+
+=== SOURCE COST ===
+  CPU time      : 50586.3 ms
+  Heap growth   : 3284282048 B
+  RSS growth    : 3329196032 B
+
+=== VERIFIER COST ===
+  CPU time      : 49658.2 ms
+  Heap growth   : 3281296880 B
+  RSS growth    : 3295150080 B
+
+=== COMMUNICATION ===
+  Rounds        : 19
+  Total bytes   : 1853220 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 69 B
+    Round 4: src→ver 197 B, ver→src 133 B
+    Round 5: src→ver 389 B, ver→src 253 B
+    Round 6: src→ver 749 B, ver→src 453 B
+    Round 7: src→ver 1349 B, ver→src 629 B
+    Round 8: src→ver 1877 B, ver→src 757 B
+    Round 9: src→ver 2261 B, ver→src 813 B
+    Round 10: src→ver 2429 B, ver→src 893 B
+    Round 11: src→ver 2669 B, ver→src 917 B
+    Round 12: src→ver 2741 B, ver→src 933 B
+    Round 13: src→ver 2789 B, ver→src 933 B
+    Round 14: src→ver 2789 B, ver→src 949 B
+    Round 15: src→ver 2837 B, ver→src 949 B
+    Round 16: src→ver 2837 B, ver→src 949 B
+    Round 17: src→ver 2837 B, ver→src 477 B
+    Round 18: src→ver 1814092 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

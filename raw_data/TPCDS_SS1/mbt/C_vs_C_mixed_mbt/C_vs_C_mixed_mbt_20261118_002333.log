@@ -1,0 +1,34 @@
+Dataset: C_vs_C_mixed [MBT b=100]
+
+=== SOURCE COST ===
+  CPU time      : 1421.57 ms
+  Heap growth   : 162799808 B
+  RSS growth    : 141922304 B
+
+=== VERIFIER COST ===
+  CPU time      : 1364.95 ms
+  Heap growth   : 204676960 B
+  RSS growth    : 199360512 B
+
+=== COMMUNICATION ===
+  Rounds        : 9
+  Total bytes   : 49013672 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 61 B
+    Round 4: src→ver 173 B, ver→src 109 B
+    Round 5: src→ver 317 B, ver→src 205 B
+    Round 6: src→ver 605 B, ver→src 405 B
+    Round 7: src→ver 1205 B, ver→src 405 B
+    Round 8: src→ver 49009916 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

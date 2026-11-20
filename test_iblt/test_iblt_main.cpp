@@ -3,7 +3,7 @@
 // Standalone peeling test for the IBLT in methods/iblt/iblt.hpp.
 //
 // Two lists of integers (a "source" list and a "verifier" list) are each
-// inserted (as decimal strings) into their own IBLT; the verifier IBLT is
+// inserted (as 64-bit values) into their own IBLT; the verifier IBLT is
 // subtracted from the source IBLT and the result is peeled.  The program
 // reports whether peeling finished (every cell drained to zero) or failed.
 //
@@ -27,8 +27,12 @@
 //             [--generate-only] [options]
 //
 // Options:
-//   --cells N      number of IBLT cells (required with files; with --dataset
-//                  it defaults to 2*d from the config, as in core_code/main.cpp)
+//   --cells N      run with exactly N IBLT cells (instead of --cell-factors)
+//   --cell-factors F1,F2,...
+//                  run once per factor with ceil(F * d) cells, where d is the
+//                  true difference (keys only in source + keys only in
+//                  verifier, computed from the two lists); default 1.2,1.5,2,3.
+//                  Used whenever --cells is not given.
 //   --hashes K     cell-index hash functions per key, 1..8 (default 3)
 //   --cell-seeds S0,S1,...
 //                  seeds of the cell-index hashes (CellSeeds in
@@ -40,7 +44,7 @@
 //   --trials T     repeat T times; trial t > 0 derives fresh cell seeds by
 //                  SplitMix64-mixing each given seed with t and its hash
 //                  index; trial 0 uses exactly the given seeds (default 1).
-//                  Only the first 100 trials are listed individually; the
+//                  Only the first 5 trials are listed individually; the
 //                  success count and percentage always cover all T trials.
 //
 // Every run writes a log of the per-trial results and the overall success
@@ -48,12 +52,14 @@
 // (under the current directory), where <label> is the dataset name or
 // "<source file stem>_vs_<verifier file stem>".
 //
-// Exit status: 0 if every trial peeled completely,
+// Exit status: 0 if every trial at every cell count peeled completely,
 //              2 if any trial failed to peel,
 //              1 on usage / input errors.
 
 #include <algorithm>
+#include <atomic>
 #include <cerrno>
+#include <cmath>
 #include <cstdint>
 #include <cstdlib>
 #include <filesystem>
@@ -63,6 +69,8 @@
 #include <memory>
 #include <sstream>
 #include <string>
+#include <thread>
+#include <utility>
 #include <vector>
 
 #include <json.hpp>
@@ -132,8 +140,11 @@ static FetchedDataset loadDataset(const std::string& configPath,
     nlohmann::json cfg;
     configFile >> cfg;
 
+    // A relative CSV path is resolved against the config file's directory,
+    // not the CWD (as in core_code/main.cpp).
+    const std::filesystem::path configDir = std::filesystem::path(configPath).parent_path();
     struct ConnInfo { std::string connStr; SourceKind kind; };
-    auto buildConn = [](const nlohmann::json& c, const std::string& label) -> ConnInfo {
+    auto buildConn = [&configDir](const nlohmann::json& c, const std::string& label) -> ConnInfo {
         std::string type = c.value("type", std::string("postgres"));
         if (type == "postgres" || type == "mysql") {
             const std::string cstr =
@@ -144,8 +155,11 @@ static FetchedDataset loadDataset(const std::string& configPath,
                 " port="     + c.at("port").get<std::string>();
             return { cstr, type == "postgres" ? SourceKind::Postgres : SourceKind::MySQL };
         }
-        if (type == "csv")
-            return { c.at("path").get<std::string>(), SourceKind::Csv };
+        if (type == "csv") {
+            std::filesystem::path p = c.at("path").get<std::string>();
+            if (p.is_relative()) p = configDir / p;
+            return { p.string(), SourceKind::Csv };
+        }
         throw std::runtime_error(label + ": unsupported type '" + type +
             "' (use \"postgres\", \"mysql\", or \"csv\")");
     };
@@ -193,6 +207,22 @@ static CellSeeds parseCellSeeds(const std::string& list) {
     return seeds;
 }
 
+// Parses "F1,F2,..." into positive cell-count multipliers of d.
+static std::vector<double> parseFactors(const std::string& list) {
+    std::vector<double> out;
+    std::istringstream ss(list);
+    std::string tok;
+    while (std::getline(ss, tok, ',')) {
+        char* end = nullptr;
+        double f = std::strtod(tok.c_str(), &end);
+        if (tok.empty() || *end != '\0' || !(f > 0))
+            throw std::runtime_error("--cell-factors: not a positive number: '" + tok + "'");
+        out.push_back(f);
+    }
+    if (out.empty()) throw std::runtime_error("--cell-factors needs at least one factor");
+    return out;
+}
+
 // SplitMix64 finalizer: a bijective 64-bit mixer whose outputs look
 // unrelated even for inputs that differ in a single bit.
 static uint64_t splitmix64(uint64_t x) {
@@ -232,7 +262,7 @@ static void usage(const char* argv0) {
               << "  " << argv0 << " --source-file A --verifier-file B [options]\n"
               << "  " << argv0 << " --dataset NAME [--config cfg.json] [--bad-kappa]\n"
               << "      [--write-source-file A] [--write-verifier-file B] [--generate-only] [options]\n"
-              << "Options: [--cells N] [--hashes K] [--cell-seeds S0,S1,... | --cell-seeds-file PATH] [--trials T]\n";
+              << "Options: [--cells N | --cell-factors F1,F2,...] [--hashes K] [--cell-seeds S0,S1,... | --cell-seeds-file PATH] [--trials T]\n";
 }
 
 int main(int argc, char* argv[]) {
@@ -247,6 +277,8 @@ int main(int argc, char* argv[]) {
     CellSeeds cellSeeds = CELL_SEEDS;
     bool   seedsGiven   = false;
     int    trials       = 1;
+    std::vector<double> cellFactors = {1.2, 1.5, 2.0, 3.0};
+    bool   factorsGiven = false;
 
     try {
         for (int i = 1; i < argc; ++i) {
@@ -270,6 +302,10 @@ int main(int argc, char* argv[]) {
                     throw std::runtime_error("give --cell-seeds or --cell-seeds-file, not both");
                 cellSeeds  = arg == "--cell-seeds" ? parseCellSeeds(next()) : readCellSeeds(next());
                 seedsGiven = true;
+            }
+            else if (arg == "--cell-factors") {
+                cellFactors  = parseFactors(next());
+                factorsGiven = true;
             }
             else if (arg == "--trials")                 trials    = std::stoi(next());
             else { usage(argv[0]); return 1; }
@@ -297,6 +333,10 @@ int main(int argc, char* argv[]) {
         std::cerr << "Error: --generate-only needs --write-source-file and --write-verifier-file\n";
         return 1;
     }
+    if (numCells != 0 && factorsGiven) {
+        std::cerr << "Error: give --cells or --cell-factors, not both\n";
+        return 1;
+    }
     if (numHashes < 1 || numHashes > 8 || trials < 1) {
         std::cerr << "Error: --hashes must be 1..8 and --trials >= 1\n";
         return 1;
@@ -304,14 +344,12 @@ int main(int argc, char* argv[]) {
 
     // ── Load the two integer lists ────────────────────────────────────────
     std::vector<uint64_t> src, ver;
-    int configD = 0;
     try {
         if (fromFiles) {
             src = readIntegers(sourceFile);
             ver = readIntegers(verifierFile);
         } else {
             FetchedDataset ds = loadDataset(configPath, dataset, badKappa);
-            configD = ds.d;
             std::cout << "Fetching source rows for dataset " << dataset << " ...\n";
             src = fetchRowHashes(ds.source);
             std::cout << "Fetching verifier rows for dataset " << dataset << " ...\n";
@@ -330,13 +368,6 @@ int main(int argc, char* argv[]) {
         return 1;
     }
     if (generateOnly) return 0;
-
-    // Same sizing rule as the iblt runs in core_code/main.cpp (2 * d).
-    if (numCells == 0) numCells = 2 * static_cast<size_t>(std::max(configD, 0));
-    if (numCells == 0) {
-        std::cerr << "Error: --cells is required (no positive d in the config to default from)\n";
-        return 1;
-    }
 
     // ── Log file ──────────────────────────────────────────────────────────
     // Named after the dataset, or "<source>_vs_<verifier>" for file input;
@@ -364,44 +395,111 @@ int main(int argc, char* argv[]) {
                      : "Dataset:           " + dataset + " (config " + configPath + ")");
     report("Source integers:   " + std::to_string(src.size()));
     report("Verifier integers: " + std::to_string(ver.size()));
-    report("IBLT:              cells=" + std::to_string(numCells) +
-           " hashes=" + std::to_string(numHashes));
 
-    // ── Run trials ────────────────────────────────────────────────────────
-    // Only the first MAX_LOGGED_TRIALS trials get a per-trial line; the
-    // summary below still counts every trial.
-    constexpr int MAX_LOGGED_TRIALS = 100;
-    int peeled = 0;
-    for (int t = 0; t < trials; ++t) {
-        CellSeeds trialSeeds = trialCellSeeds(cellSeeds, t);
+    // ── Cancel common keys up front ───────────────────────────────────────
+    // The IBLT is linear (count adds, keySum/hashSum XOR), so a key occurring
+    // a times in src and b times in ver contributes exactly what |a-b| copies
+    // on the side with more occurrences would.  Inserting only the multiset
+    // differences therefore gives a bit-identical subtracted IBLT, at the cost
+    // of |diff| inserts per trial instead of |src| + |ver|.
+    std::sort(src.begin(), src.end());
+    std::sort(ver.begin(), ver.end());
+    std::vector<uint64_t> srcOnly, verOnly;
+    std::set_difference(src.begin(), src.end(), ver.begin(), ver.end(),
+                        std::back_inserter(srcOnly));
+    std::set_difference(ver.begin(), ver.end(), src.begin(), src.end(),
+                        std::back_inserter(verOnly));
+    report("Difference:        " + std::to_string(srcOnly.size()) + " only in source, " +
+           std::to_string(verOnly.size()) + " only in verifier");
 
-        IBLT a(numCells, numHashes, trialSeeds);
-        IBLT b(numCells, numHashes, trialSeeds);
-        for (uint64_t v : src) a.insert(v);
-        for (uint64_t v : ver) b.insert(v);
-
-        a.subtract(b);
-        bool complete = a.list().complete;
-        if (complete) peeled++;
-
-        if (t >= MAX_LOGGED_TRIALS) continue;
-        std::ostringstream line;
-        line << "  Trial " << t << " (seeds=";
-        for (int h = 0; h < numHashes; ++h)
-            line << (h ? "," : "") << "0x" << std::hex << trialSeeds[h] << std::dec;
-        line << "): " << (complete ? "PEELED" : "FAILED");
-        report(line.str());
+    // True difference d: number of keys whose net count is nonzero, i.e.
+    // the number of entries the peel has to recover.
+    const size_t trueD = srcOnly.size() + verOnly.size();
+    report("True difference d: " + std::to_string(trueD));
+    if (trueD == 0 && numCells == 0) {
+        std::cerr << "Error: the lists are identical (d = 0); give --cells explicitly\n";
+        return 1;
     }
-    if (trials > MAX_LOGGED_TRIALS)
-        report("  ... " + std::to_string(trials - MAX_LOGGED_TRIALS) +
-               " further trial(s) not shown (only the first " +
-               std::to_string(MAX_LOGGED_TRIALS) + " are logged)");
 
-    std::ostringstream summary;
-    summary << "Peeling succeeded in " << peeled << "/" << trials << " trial(s) ("
-            << std::fixed << std::setprecision(2) << 100.0 * peeled / trials << "%)";
-    report(summary.str());
+    // Cell counts to test: --cells N, or ceil(f * d) for each --cell-factors f.
+    std::vector<std::pair<std::string, size_t>> cellSizes;   // (label, cells)
+    if (numCells != 0) {
+        cellSizes.push_back({"cells=" + std::to_string(numCells), numCells});
+    } else {
+        for (double f : cellFactors) {
+            std::ostringstream lbl;
+            lbl << f << "d";
+            cellSizes.push_back({lbl.str(), static_cast<size_t>(std::ceil(f * trueD))});
+        }
+    }
+
+    // Runs every trial for one cell count, in parallel (trials are
+    // independent); returns per-trial success.
+    auto runTrials = [&](size_t cells) {
+        std::vector<char> results(trials, 0);
+        std::atomic<int> nextTrial{0};
+        auto worker = [&] {
+            for (int t; (t = nextTrial.fetch_add(1)) < trials; ) {
+                CellSeeds trialSeeds = trialCellSeeds(cellSeeds, t);
+                IBLT a(cells, numHashes, trialSeeds);
+                IBLT b(cells, numHashes, trialSeeds);
+                for (uint64_t v : srcOnly) a.insert(v);
+                for (uint64_t v : verOnly) b.insert(v);
+                a.subtract(b);
+                results[t] = a.list().complete;
+            }
+        };
+        unsigned nThreads = std::max(1u, std::thread::hardware_concurrency());
+        nThreads = std::min<unsigned>(nThreads, static_cast<unsigned>(trials));
+        std::vector<std::thread> pool;
+        for (unsigned i = 0; i < nThreads; ++i) pool.emplace_back(worker);
+        for (auto& th : pool) th.join();
+        return results;
+    };
+
+    // Only the first MAX_LOGGED_TRIALS trials of each cell count get a
+    // per-trial line; the summaries still count every trial.
+    constexpr int MAX_LOGGED_TRIALS = 5;
+    std::vector<std::string> summaries;
+    bool allPeeled = true;
+    for (const auto& [sizeLabel, cells] : cellSizes) {
+        report("");
+        report("IBLT:              " + sizeLabel + " -> cells=" + std::to_string(cells) +
+               " hashes=" + std::to_string(numHashes));
+        std::vector<char> results = runTrials(cells);
+
+        int peeled = 0;
+        for (int t = 0; t < trials; ++t) {
+            bool complete = results[t];
+            if (complete) peeled++;
+
+            if (t >= MAX_LOGGED_TRIALS) continue;
+            CellSeeds trialSeeds = trialCellSeeds(cellSeeds, t);
+            std::ostringstream line;
+            line << "  Trial " << t << " (seeds=";
+            for (int h = 0; h < numHashes; ++h)
+                line << (h ? "," : "") << "0x" << std::hex << trialSeeds[h] << std::dec;
+            line << "): " << (complete ? "PEELED" : "FAILED");
+            report(line.str());
+        }
+        if (trials > MAX_LOGGED_TRIALS)
+            report("  ... " + std::to_string(trials - MAX_LOGGED_TRIALS) +
+                   " further trial(s) not shown (only the first " +
+                   std::to_string(MAX_LOGGED_TRIALS) + " are logged)");
+
+        std::ostringstream summary;
+        summary << sizeLabel << " (cells=" << cells << "): peeling succeeded in "
+                << peeled << "/" << trials << " trial(s) ("
+                << std::fixed << std::setprecision(2) << 100.0 * peeled / trials << "%)";
+        report(summary.str());
+        summaries.push_back(summary.str());
+        if (peeled != trials) allPeeled = false;
+    }
+
+    report("");
+    report("Summary (d = " + std::to_string(trueD) + "):");
+    for (const auto& s : summaries) report("  " + s);
     std::cout << "Log written to logs/iblt_peel_test/" << label << "/\n";
 
-    return peeled == trials ? 0 : 2;
+    return allPeeled ? 0 : 2;
 }

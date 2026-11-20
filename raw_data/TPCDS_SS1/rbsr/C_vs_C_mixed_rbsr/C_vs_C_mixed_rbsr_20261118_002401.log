@@ -1,0 +1,30 @@
+Dataset: C_vs_C_mixed [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 1389.19 ms
+  Heap growth   : 100493344 B
+  RSS growth    : 95326208 B
+
+=== VERIFIER COST ===
+  CPU time      : 1467.42 ms
+  Heap growth   : 109964848 B
+  RSS growth    : 115998720 B
+
+=== COMMUNICATION ===
+  Rounds        : 5
+  Total bytes   : 14295719 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 15257 B
+    Round 1: src→ver 15260 B, ver→src 270214 B
+    Round 2: src→ver 219992 B, ver→src 3761359 B
+    Round 3: src→ver 485676 B, ver→src 8236228 B
+    Round 4: src→ver 1291696 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

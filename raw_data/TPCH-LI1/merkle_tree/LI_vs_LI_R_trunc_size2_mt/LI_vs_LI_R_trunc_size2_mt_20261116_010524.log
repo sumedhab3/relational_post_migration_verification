@@ -1,0 +1,48 @@
+Dataset: LI_vs_LI_R_trunc_size2 [MerkleTree]
+
+=== SOURCE COST ===
+  CPU time      : 56215.1 ms
+  Heap growth   : 4627915472 B
+  RSS growth    : 3982749696 B
+
+=== VERIFIER COST ===
+  CPU time      : 55158.3 ms
+  Heap growth   : 3429875216 B
+  RSS growth    : 4457082880 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 626968175 B
+  Per-round breakdown:
+    Round 0: src→ver 67108872 B, ver→src 6454152 B
+    Round 1: src→ver 553405151 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 1200
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  Differing rows (1200)
+    l_comment= above the fluffil|l_commitdate=1992-11-23|l_discount=0.00|l_extendedprice=27979.56|l_linenumber=6|l_linestatus=F|l_orderkey=2863173|l_partkey=64368|l_quantity=21.00|l_receiptdate=1992-10-29|l_returnflag=A|l_shipdate=1992-10-22|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=6875|l_tax=0.02|
+    l_comment= above the slyly final accounts. unu|l_commitdate=1996-09-07|l_discount=0.01|l_extendedprice=28414.08|l_linenumber=1|l_linestatus=O|l_orderkey=2254598|l_partkey=109569|l_quantity=18.00|l_receiptdate=1996-07-24|l_returnflag=N|l_shipdate=1996-07-21|l_shipinstruct=COLLECT COD              |l_shipmode=SHIP      |l_suppkey=7100|l_tax=0.08|
+    l_comment= above|l_commitdate=1992-11-23|l_discount=0.00|l_extendedprice=27979.56|l_linenumber=6|l_linestatus=F|l_orderkey=2863173|l_partkey=64368|l_quantity=21.00|l_receiptdate=1992-10-29|l_returnflag=A|l_shipdate=1992-10-22|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=TRUCK     |l_suppkey=6875|l_tax=0.02|
+    l_comment= above|l_commitdate=1996-09-07|l_discount=0.01|l_extendedprice=28414.08|l_linenumber=1|l_linestatus=O|l_orderkey=2254598|l_partkey=109569|l_quantity=18.00|l_receiptdate=1996-07-24|l_returnflag=N|l_shipdate=1996-07-21|l_shipinstruct=COLLECT COD              |l_shipmode=SHIP      |l_suppkey=7100|l_tax=0.08|
+    l_comment= accounts wake about the |l_commitdate=1993-04-24|l_discount=0.09|l_extendedprice=45082.40|l_linenumber=2|l_linestatus=F|l_orderkey=5068000|l_partkey=164063|l_quantity=40.00|l_receiptdate=1993-03-31|l_returnflag=R|l_shipdate=1993-03-08|l_shipinstruct=COLLECT COD              |l_shipmode=TRUCK     |l_suppkey=4064|l_tax=0.01|
+    l_comment= accounts wake slyly acro|l_commitdate=1997-01-11|l_discount=0.02|l_extendedprice=6476.35|l_linenumber=2|l_linestatus=O|l_orderkey=4261988|l_partkey=125270|l_quantity=5.00|l_receiptdate=1997-02-03|l_returnflag=N|l_shipdate=1997-01-26|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=RAIL      |l_suppkey=2807|l_tax=0.06|
+    l_comment= accounts. furiously express requests lose|l_commitdate=1995-09-15|l_discount=0.01|l_extendedprice=44358.69|l_linenumber=1|l_linestatus=O|l_orderkey=4365123|l_partkey=17612|l_quantity=29.00|l_receiptdate=1995-07-23|l_returnflag=N|l_shipdate=1995-07-09|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=RAIL      |l_suppkey=7613|l_tax=0.07|
+    l_comment= accounts. furiously final instructions |l_commitdate=1992-06-20|l_discount=0.08|l_extendedprice=61092.24|l_linenumber=1|l_linestatus=F|l_orderkey=3688357|l_partkey=19469|l_quantity=44.00|l_receiptdate=1992-07-18|l_returnflag=R|l_shipdate=1992-07-13|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=REG AIR   |l_suppkey=1971|l_tax=0.05|
+    l_comment= accounts: orbits|l_commitdate=1998-08-20|l_discount=0.06|l_extendedprice=55028.88|l_linenumber=2|l_linestatus=O|l_orderkey=2237120|l_partkey=16280|l_quantity=46.00|l_receiptdate=1998-09-11|l_returnflag=N|l_shipdate=1998-08-12|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=RAIL      |l_suppkey=3784|l_tax=0.08|
+    l_comment= accou|l_commitdate=1992-06-20|l_discount=0.08|l_extendedprice=61092.24|l_linenumber=1|l_linestatus=F|l_orderkey=3688357|l_partkey=19469|l_quantity=44.00|l_receiptdate=1992-07-18|l_returnflag=R|l_shipdate=1992-07-13|l_shipinstruct=DELIVER IN PERSON        |l_shipmode=REG AIR   |l_suppkey=1971|l_tax=0.05|
+    l_comment= accou|l_commitdate=1993-04-24|l_discount=0.09|l_extendedprice=45082.40|l_linenumber=2|l_linestatus=F|l_orderkey=5068000|l_partkey=164063|l_quantity=40.00|l_receiptdate=1993-03-31|l_returnflag=R|l_shipdate=1993-03-08|l_shipinstruct=COLLECT COD              |l_shipmode=TRUCK     |l_suppkey=4064|l_tax=0.01|
+    l_comment= accou|l_commitdate=1995-09-15|l_discount=0.01|l_extendedprice=44358.69|l_linenumber=1|l_linestatus=O|l_orderkey=4365123|l_partkey=17612|l_quantity=29.00|l_receiptdate=1995-07-23|l_returnflag=N|l_shipdate=1995-07-09|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=RAIL      |l_suppkey=7613|l_tax=0.07|
+    l_comment= accou|l_commitdate=1997-01-11|l_discount=0.02|l_extendedprice=6476.35|l_linenumber=2|l_linestatus=O|l_orderkey=4261988|l_partkey=125270|l_quantity=5.00|l_receiptdate=1997-02-03|l_returnflag=N|l_shipdate=1997-01-26|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=RAIL      |l_suppkey=2807|l_tax=0.06|
+    l_comment= accou|l_commitdate=1998-08-20|l_discount=0.06|l_extendedprice=55028.88|l_linenumber=2|l_linestatus=O|l_orderkey=2237120|l_partkey=16280|l_quantity=46.00|l_receiptdate=1998-09-11|l_returnflag=N|l_shipdate=1998-08-12|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=RAIL      |l_suppkey=3784|l_tax=0.08|
+    l_comment= asymptotes. platelets haggle bli|l_commitdate=1996-12-13|l_discount=0.03|l_extendedprice=32977.16|l_linenumber=4|l_linestatus=O|l_orderkey=5594885|l_partkey=188647|l_quantity=19.00|l_receiptdate=1996-10-29|l_returnflag=N|l_shipdate=1996-10-06|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=8648|l_tax=0.05|
+    l_comment= asymp|l_commitdate=1996-12-13|l_discount=0.03|l_extendedprice=32977.16|l_linenumber=4|l_linestatus=O|l_orderkey=5594885|l_partkey=188647|l_quantity=19.00|l_receiptdate=1996-10-29|l_returnflag=N|l_shipdate=1996-10-06|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=SHIP      |l_suppkey=8648|l_tax=0.05|
+    l_comment= beans cajole busily carefully special soma|l_commitdate=1998-08-12|l_discount=0.04|l_extendedprice=45371.37|l_linenumber=1|l_linestatus=O|l_orderkey=4339521|l_partkey=133531|l_quantity=29.00|l_receiptdate=1998-10-23|l_returnflag=N|l_shipdate=1998-10-10|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=3532|l_tax=0.04|
+    l_comment= beans wake slyly arou|l_commitdate=1996-10-26|l_discount=0.05|l_extendedprice=34432.80|l_linenumber=2|l_linestatus=O|l_orderkey=4678662|l_partkey=173648|l_quantity=20.00|l_receiptdate=1996-09-29|l_returnflag=N|l_shipdate=1996-09-14|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=3649|l_tax=0.03|
+    l_comment= beans|l_commitdate=1996-10-26|l_discount=0.05|l_extendedprice=34432.80|l_linenumber=2|l_linestatus=O|l_orderkey=4678662|l_partkey=173648|l_quantity=20.00|l_receiptdate=1996-09-29|l_returnflag=N|l_shipdate=1996-09-14|l_shipinstruct=TAKE BACK RETURN         |l_shipmode=FOB       |l_suppkey=3649|l_tax=0.03|
+    l_comment= beans|l_commitdate=1998-08-12|l_discount=0.04|l_extendedprice=45371.37|l_linenumber=1|l_linestatus=O|l_orderkey=4339521|l_partkey=133531|l_quantity=29.00|l_receiptdate=1998-10-23|l_returnflag=N|l_shipdate=1998-10-10|l_shipinstruct=COLLECT COD              |l_shipmode=RAIL      |l_suppkey=3532|l_tax=0.04|
+    l_comment= busily. slyly silent instruc|l_commitdate=1997-08-09|l_discount=0.10|l_extendedprice=31538.16|l_linenumber=6|l_linestatus=O|l_orderkey=2462432|l_partkey=186082|l_quantity=27.00|l_receiptdate=1997-09-12|l_returnflag=N|l_shipdate=1997-08-26|l_shipinstruct=COLLECT COD              |l_shipmode=FOB       |l_suppkey=1119|l_tax=0.03|

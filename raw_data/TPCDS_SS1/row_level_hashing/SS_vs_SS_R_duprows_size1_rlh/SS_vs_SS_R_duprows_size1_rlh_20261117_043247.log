@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_duprows_size1 [RLH]
+
+=== SOURCE COST ===
+  CPU time      : 30876.9 ms
+  Heap growth   : 1694843632 B
+  RSS growth    : 1689288704 B
+
+=== VERIFIER COST ===
+  CPU time      : 31637.9 ms
+  Heap growth   : 1660410848 B
+  RSS growth    : 1662963712 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 23043244 B
+  Per-round breakdown:
+    Round 0: src→ver 23043236 B, ver→src 4 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

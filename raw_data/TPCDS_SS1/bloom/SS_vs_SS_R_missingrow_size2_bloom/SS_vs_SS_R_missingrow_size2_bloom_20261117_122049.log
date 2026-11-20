@@ -1,0 +1,27 @@
+Dataset: SS_vs_SS_R_missingrow_size2 [Bloom bitsPerEntry=12 numHashes=8]
+
+=== SOURCE COST ===
+  CPU time      : 31734.1 ms
+  Heap growth   : 2360324384 B
+  RSS growth    : 2326880256 B
+
+=== VERIFIER COST ===
+  CPU time      : 32282.5 ms
+  Heap growth   : 2358944080 B
+  RSS growth    : 2319077376 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 8778245 B
+  Per-round breakdown:
+    Round 0: src→ver 4320618 B, ver→src 4320186 B
+    Round 1: src→ver 137441 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

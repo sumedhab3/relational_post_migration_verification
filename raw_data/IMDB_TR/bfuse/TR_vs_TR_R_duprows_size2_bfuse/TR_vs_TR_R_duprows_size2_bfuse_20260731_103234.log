@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_duprows_size2 [BFuseFilter binary_fuse8 ~0.4% FP]
+
+=== SOURCE COST ===
+  CPU time      : 2595.64 ms
+  Heap growth   : 204082000 B
+  RSS growth    : 205938688 B
+
+=== VERIFIER COST ===
+  CPU time      : 4854.94 ms
+  Heap growth   : 204558304 B
+  RSS growth    : 203337728 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 3817548 B
+  Per-round breakdown:
+    Round 0: src→ver 1900580 B, ver→src 1916964 B
+    Round 1: src→ver 4 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 16771
+  Precision       : 100.0%
+  Recall          : 0.0%
+
+  No differing rows reported.

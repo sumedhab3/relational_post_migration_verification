@@ -1,0 +1,35 @@
+Dataset: C_vs_C_mixed [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 89269.5 ms
+  Heap growth   : 52447673776 B
+  RSS growth    : 34768257024 B
+
+=== VERIFIER COST ===
+  CPU time      : 251650 ms
+  Heap growth   : 41709095408 B
+  RSS growth    : 26107117568 B
+
+=== COMMUNICATION ===
+  Rounds        : 10
+  Total bytes   : 8668025139 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1 B
+    Round 1: src→ver 866802513 B, ver→src 1 B
+    Round 2: src→ver 866802513 B, ver→src 1 B
+    Round 3: src→ver 866802513 B, ver→src 1 B
+    Round 4: src→ver 866802513 B, ver→src 1 B
+    Round 5: src→ver 866802513 B, ver→src 1 B
+    Round 6: src→ver 866802513 B, ver→src 1 B
+    Round 7: src→ver 866802513 B, ver→src 1 B
+    Round 8: src→ver 866802513 B, ver→src 1 B
+    Round 9: src→ver 866802513 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

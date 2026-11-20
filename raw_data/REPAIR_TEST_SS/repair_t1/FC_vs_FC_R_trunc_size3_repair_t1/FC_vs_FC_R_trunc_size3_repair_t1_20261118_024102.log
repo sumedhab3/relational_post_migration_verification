@@ -1,0 +1,45 @@
+Dataset: FC_vs_FC_R_trunc_size3 [T1: AGG detection + resend all of S; detector=aggregate; target=cover_rand_trunc_size3; work=pmdiv_repair_work]
+
+=== SOURCE COST ===
+  CPU time      : 8802.1 ms
+  Heap growth   : 18800 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 8701.27 ms
+  Heap growth   : 7120 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 3589 B
+  Per-round breakdown:
+    Round 0: src→ver 3589 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 1
+  False negatives : 11172
+  Precision       : 0.0%
+  Recall          : 0.0%
+
+  Differing rows (1)
+    COL:horizontal_distance_to_hydrology:SUM
+
+=== REPAIR: T1: AGG detection + resend all of S ===
+  Rounds              : 1
+  Total bytes         : 511509333 B
+  Per-round breakdown:
+    Round 0: src→ver 511509333 B, ver→src 0 B
+  Source CPU time     : 14083.461 ms
+  Source wall-clock   : 17806.889 ms
+  Verifier CPU time   : 1206.755 ms
+  Verifier wall-clock : 7006.199 ms
+  Rows deleted        : 581012
+  Rows inserted       : 581012
+
+=== RESIDUAL ===
+  |S Δ T| before repair             : 11172
+  |S Δ T| after repair (rowKey)     : 0
+  |S Δ T| after repair (EXCEPT ALL) : 0
+

@@ -1,0 +1,27 @@
+Dataset: TR_vs_TR_R_wrongval_size0 [CertainSync-OLS order=36116771]
+
+=== SOURCE COST ===
+  CPU time      : 7762.61 ms
+  Heap growth   : 4007215248 B
+  RSS growth    : 3789803520 B
+
+=== VERIFIER COST ===
+  CPU time      : 10295.1 ms
+  Heap growth   : 2932598000 B
+  RSS growth    : 2917568512 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 866812773 B
+  Per-round breakdown:
+    Round 0: src→ver 866802513 B, ver→src 1341 B
+    Round 1: src→ver 8919 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -5,7 +5,6 @@
 #
 # Build (from test_iblt/):
 #   cmake -S . -B build && cmake --build build
-#   ./build/iblt_peel_test --help
 cmake_minimum_required(VERSION 3.16)
 project(IBLTPeelTest CXX)
 
@@ -39,9 +38,12 @@ target_include_directories(iblt_peel_test PRIVATE
 
 target_link_directories(iblt_peel_test PRIVATE ${PMDIV_ROOT}/lib)
 
+find_package(Threads REQUIRED)
+
 target_link_libraries(iblt_peel_test PRIVATE
     ${PostgreSQL_LIBRARIES}
     xxhash
+    Threads::Threads
 )
 
 if(MYSQL_INCLUDE_DIR AND MYSQL_LIBRARY)

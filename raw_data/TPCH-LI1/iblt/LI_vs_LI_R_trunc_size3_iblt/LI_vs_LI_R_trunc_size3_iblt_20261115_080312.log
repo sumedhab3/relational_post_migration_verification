@@ -1,0 +1,28 @@
+Dataset: LI_vs_LI_R_trunc_size3 [IBLT]
+
+=== SOURCE COST ===
+  CPU time      : 60736.2 ms
+  Heap growth   : 252429904 B
+  RSS growth    : 256598016 B
+
+=== VERIFIER COST ===
+  CPU time      : 61928.9 ms
+  Heap growth   : 125774720 B
+  RSS growth    : 125984768 B
+
+=== COMMUNICATION ===
+  Rounds        : 1
+  Total bytes   : 125760008 B
+  Per-round breakdown:
+    Round 0: src→ver 125760008 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 1
+  False positives : 1
+  False negatives : 1199719
+  Precision       : 50.0%
+  Recall          : 0.0%
+
+  Differing rows (2)
+    l_comment=nusual|l_commitdate=1993-07-11|l_discount=0.08|l_extendedprice=61355.35|l_linenumber=2|l_linestatus=F|l_orderkey=4906146|l_partkey=193159|l_quantity=49.00|l_receiptdate=1993-08-20|l_returnflag=R|l_shipdate=1993-08-19|l_shipinstruct=COLLECT COD              |l_shipmode=MAIL      |l_suppkey=8198|l_tax=0.00|
+    __IBLT_PEELING_FAILED__

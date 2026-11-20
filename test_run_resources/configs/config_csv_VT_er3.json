@@ -1,0 +1,16 @@
+{
+    "source_connection": {
+        "type": "csv",
+        "path": "csvs/customer.csv"
+    },
+    "target_connection": {
+        "type": "csv",
+        "path": "csvs/customer_r_trunc_er3.csv"
+    },
+    "datasets": [
+        {
+            "name": "customer_vs_customer_r_trunc_er3",
+            "d":    2000
+        }
+    ]
+}

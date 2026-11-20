@@ -2,6 +2,7 @@ import os
 import pandas as pd
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mtick
+import numpy as np
 
 plt.close("all")
 
@@ -62,11 +63,13 @@ table_folders = 'log_tables'
 # network bandwidth (bits per second) used to turn comm cost into transfer time
 # for the total time figure: source_time + target_time + comm_cost_bits / B + rounds * round_cost
 bandwidth_bps = 1e9
-round_cost = 12 # time cost per round (ms)
+# round_cost = 12 # time cost per round (ms)
+round_cost = 64 # time cost per round (ms)
 
 s_dollar_cost = 0.252 # dollars per hour
 t_dollar_cost = 0.252 # dollars per hour
-c_dollar_cost = 0.01 # dollar per gigabit
+# c_dollar_cost = 0.01 # dollar per gigabyte
+c_dollar_cost = 0.02 # dollar per gigabyte
 
 
 # datasets to graph; empty list for all
@@ -74,7 +77,10 @@ selected = ['lineitem1', ]
 
 #----------------------------------------------------------
 
-def plot_metric(ax, df, metric, var_df=None, show_variance=show_variance_bars):
+def plot_metric(ax, df, metric, var_df=None, show_variance=None):
+    # fall back to the global toggle at call time (not definition time)
+    if show_variance is None:
+        show_variance = show_variance_bars
     x_col = df.columns[0]
     for algo in df.columns[1:]:
         yerr = None
@@ -92,20 +98,21 @@ def plot_metric(ax, df, metric, var_df=None, show_variance=show_variance_bars):
 
     if x_col == 'error rate (%)':
         ax.set_xscale('log')
-        if metric in ('source_time', 'target_time', 'total_time'):
-            ax.set_yscale('log')
-            ax.yaxis.set_major_formatter(mtick.ScalarFormatter())
-            ax.yaxis.set_minor_locator(mtick.LogLocator(base=10, subs=(2, 3, 5, 7)))
-            ax.yaxis.set_minor_formatter(mtick.ScalarFormatter())
         ax.xaxis.set_major_formatter(mtick.LogFormatterMathtext(base=10))
-        ax.xaxis.set_major_locator(mtick.LogLocator(base=10, numticks=15))
+        # label only the odd decades (10 * 100^k = 10^-1, 10^1, ...); the
+        # skipped decades and in-between values stay as unlabeled minor ticks
+        ax.xaxis.set_major_locator(mtick.LogLocator(base=100, subs=(10.0,), numticks=15))
+        ax.xaxis.set_minor_locator(mtick.LogLocator(base=10, subs=range(1, 10), numticks=15))
+        ax.xaxis.set_minor_formatter(mtick.NullFormatter())
         x_col = 'error rate'
     else:
         ax.xaxis.set_major_locator(mtick.MaxNLocator(nbins=6))
         ax.xaxis.set_major_formatter(mtick.FuncFormatter(lambda val, pos: f'{val / 1e8:g}'))
         x_col = 'num of rows (1e8)'
-        if metric in ('source_max_heap', 'target_max_heap', 'comm_cost'):
-            ax.yaxis.set_major_formatter(mtick.FuncFormatter(lambda val, pos: f'{val / 1e3:g}'))
+
+    # sizes are stored in MB; show them in GB to match the axis label
+    if metric in ('source_max_heap', 'target_max_heap', 'comm_cost'):
+        ax.yaxis.set_major_formatter(mtick.FuncFormatter(lambda val, pos: f'{val / 1e3:g}'))
 
 
     ax.set_box_aspect(1)
@@ -186,27 +193,29 @@ for dataset in datasets:
                 round_time = rounds_df[algo] * round_cost / 1000 # ms to s
                 total_df[algo] = dfs['source_time'][algo] + dfs['target_time'][algo] + comm_bits / bandwidth_bps + round_time
 
+            if run != 'trunc':
+                continue
+
+            print(run)
             print(total_df)
 
             # dollar cost: source/target time are in s (rates are per hour),
             # comm_cost is in MB (rate is per gigabit)
             dollar_df = dfs['source_time'][[x_col]].copy()
             for algo in algos:
-                comm_gbits = dfs['comm_cost'][algo] * 8 / 1000
+                comm_gbytes = dfs['comm_cost'][algo] / 1000
                 dollar_df[algo] = (dfs['source_time'][algo] / 3600 * s_dollar_cost
                                    + dfs['target_time'][algo] / 3600 * t_dollar_cost
-                                   + comm_gbits * c_dollar_cost) * 1e3
+                                   + comm_gbytes * c_dollar_cost) * 1e3
 
-            # print(dollar_df)
+            print(dollar_df)
+
+            total_df.to_csv(f'{out_dir}/total_time.csv', index=False)
+            dollar_df.to_csv(f'{out_dir}/dollar_cost.csv', index=False)
 
             total_fig, total_ax = plt.subplots(figsize=(5, 4))
             plot_metric(total_ax, total_df, 'total_time', show_variance=False)
-            # total time spans several decades, so label only the decades
-            # (1, 10, 100, ...) and leave the minor ticks unlabeled
-            total_ax.yaxis.set_major_locator(mtick.LogLocator(base=10, numticks=15))
             total_ax.yaxis.set_major_formatter(mtick.FuncFormatter(lambda val, pos: f'{val:,g}'))
-            total_ax.yaxis.set_minor_locator(mtick.LogLocator(base=10, subs=range(2, 10), numticks=15))
-            total_ax.yaxis.set_minor_formatter(mtick.NullFormatter())
 
             bw_unit = next((u for u in [(1e9, 'Gbps'), (1e6, 'Mbps'), (1e3, 'Kbps')] if bandwidth_bps >= u[0]), (1, 'bps'))
             total_ax.set_title(f'Total Time ({bandwidth_bps / bw_unit[0]:g} {bw_unit[1]})')

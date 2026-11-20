@@ -1,0 +1,34 @@
+Dataset: U_vs_U_R_trunc_size2_100_b [MBT b=100]
+
+=== SOURCE COST ===
+  CPU time      : 12309.8 ms
+  Heap growth   : 1312667600 B
+  RSS growth    : 1208987648 B
+
+=== VERIFIER COST ===
+  CPU time      : 11914.6 ms
+  Heap growth   : 1862253504 B
+  RSS growth    : 1804722176 B
+
+=== COMMUNICATION ===
+  Rounds        : 9
+  Total bytes   : 456310938 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 21 B
+    Round 2: src→ver 53 B, ver→src 37 B
+    Round 3: src→ver 101 B, ver→src 61 B
+    Round 4: src→ver 173 B, ver→src 109 B
+    Round 5: src→ver 317 B, ver→src 205 B
+    Round 6: src→ver 605 B, ver→src 405 B
+    Round 7: src→ver 1205 B, ver→src 389 B
+    Round 8: src→ver 456307198 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_R_trunc_size1
+
+=== SOURCE COST ===
+  CPU time      : 56020.4 ms
+  Heap growth   : 3017080192 B
+  RSS growth    : 2988134400 B
+
+=== VERIFIER COST ===
+  CPU time      : 57761.7 ms
+  Heap growth   : 2881995328 B
+  RSS growth    : 3039772672 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 72222511 B
+  Per-round breakdown:
+    Round 0: src→ver 72014584 B, ver→src 4796 B
+    Round 1: src→ver 203131 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

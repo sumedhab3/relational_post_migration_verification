@@ -10,7 +10,7 @@ import matplotlib.ticker as mtick
 # Parses ./post_migration_data_integrity_verification/logs/<algo> (algo is
 # 'mbt' or 'mbt_rlh'), where each subdirectory is one run at a fixed bucket
 # count (e.g. TR_vs_TR_C_trunc_size5_1M_b_mbt -> bucket category "1M_b", the
-# second and third to last underscore-separated tokens in the directory name)
+# '<n>[k|M]_b' token in the directory name)
 # and holds several repeated-run log files. Plots precision (from the
 # CORRECTNESS section) against the number of buckets.
 
@@ -24,9 +24,9 @@ GRAPH_DIR = os.path.join(SCRIPT_DIR, '..', 'graphs', f'{ALGO}_precision_scaling'
 
 
 def category_label(dirname):
-    """Second and third to last underscore tokens, e.g. '..._1M_b_mbt' -> '1M_b'."""
-    tokens = dirname.split('_')
-    return '_'.join(tokens[-3:-1])
+    """Bucket-size token, e.g. '..._1M_b_mbt' -> '1M_b', '..._100_b_mbt_rlh' -> '100_b'."""
+    m = re.search(r'_(\d+[kM]?_b)_', dirname)
+    return m.group(1) if m else dirname
 
 
 def parse_log(path):
@@ -102,9 +102,11 @@ def make_plot(df):
     ax.errorbar(x, y, yerr=yerr, marker='o', color='#009bd0', capsize=3, elinewidth=1, capthick=1)
 
     ax.set_xscale('log')
-    xticks = [10 ** e for e in range(4, 9)]
-    ax.set_xticks(xticks)
-    ax.set_xticklabels([f'$10^{e}$' for e in range(4, 9)])
+    lo = int(np.floor(np.log10(x.min())))
+    hi = int(np.ceil(np.log10(x.max())))
+    exps = range(lo, hi + 1)
+    ax.set_xticks([10 ** e for e in exps])
+    ax.set_xticklabels([f'$10^{{{e}}}$' for e in exps])
     ax.xaxis.set_minor_locator(mtick.NullLocator())
 
     ax.set_ylim(0, 100)

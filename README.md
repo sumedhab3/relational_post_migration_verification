@@ -9,6 +9,12 @@
 | C++20 compiler (g++ or clang++) | `sudo apt install g++` | Xcode Command Line Tools |
 | libpq (PostgreSQL client) | `sudo apt install libpq-dev` | `brew install libpq` |
 | OpenSSL | `sudo apt install libssl-dev` | `brew install openssl` |
+| libmysqlclient (optional) | `sudo apt install libmysqlclient-dev` | `brew install mysql-client` |
+
+> **macOS note:** Homebrew's `libpq`, `openssl` and `mysql-client` are keg-only,
+> and `CMakeLists.txt` only adds `/opt/homebrew/opt/postgresql@14` to the search
+> path. If CMake can't find them, pass their prefixes explicitly, e.g.
+> `cmake -S . -B build -DCMAKE_PREFIX_PATH="$(brew --prefix libpq);$(brew --prefix openssl);$(brew --prefix mysql-client)"`.
 
 ### Native build
 
@@ -19,24 +25,30 @@ cmake --build build --parallel
 
 - `cmake -S . -B build` configures the project (see `CMakeLists.txt`) into a fresh
   `build/` directory, locating `libpq` and `OpenSSL` via `find_package` and
-  registering every method source under `methods/` and `core_code/` as part of
-  the single `bench` target.
-- `cmake --build build --parallel` compiles and links that target, using all
+  registering two targets: `bench` (every method source under `methods/` plus
+  `core_code/`) and `repair_bench` (the detect-and-repair experiment in
+  `repair/`, built from a subset of the methods).
+- `cmake --build build --parallel` compiles and links both targets, using all
   available cores.
-- Compilation uses `-O3 -march=native -Wall -Wextra` (set in `CMakeLists.txt`).
-  `-march=native` tunes codegen for the exact CPU you build on — the binary is
-  **not portable** to other machines; use the Docker build (which pins
-  `-march=x86-64-v2`) if you need to ship a binary that runs elsewhere.
+- Compilation uses `-O3 -march=native -Wall -Wextra` (set per target in
+  `CMakeLists.txt`). `-march=native` tunes codegen for the exact CPU you build
+  on, so the binary is **not portable** to other machines.
 
-The binary is written to `build/bench`. It expects `lib/` (bundled pre-built
-libraries, e.g. `minisketch`, `xxhash`) alongside it at runtime; the executable
-is linked with an `-Wl,-rpath,$ORIGIN/lib` flag, so as long as you run it from
-the repo root (where `lib/` lives next to `build/`), both paths resolve
-automatically without needing `LD_LIBRARY_PATH`.
+The binaries are written to `build/bench` and `build/repair_bench`. At runtime
+they need the bundled pre-built libraries in `lib/` (`minisketch`, `xxhash`).
+CMake writes the absolute path of the repo's `lib/` directory into the
+binary's RUNPATH, so a binary built in place finds them without
+`LD_LIBRARY_PATH`, whatever directory you run it from. The binary also carries
+an `$ORIGIN/lib` entry, but that resolves to `build/lib/`, which doesn't exist.
+If you move or copy the repo after building, either rebuild or set
+`LD_LIBRARY_PATH=<repo>/lib`.
 
 Once built, see [`LIST_DATASETS_GUIDE.md`](LIST_DATASETS_GUIDE.md) for how to
-run `bench` across every dataset in `config.json` (via the `list_datasets.sh`
-wrapper) or invoke it directly for a single method/dataset combination.
+run `bench` across every dataset in a config file (via the `list_datasets.sh`
+wrapper) or invoke it directly for a single method/dataset combination. Note
+that `list_datasets.sh` defaults to `config_csv_mixed.json` when no config path
+is given, and as shipped only the `bloom` method is enabled. Uncomment the
+other `run_bench` lines in the script to run more methods.
 
 ### Docker build
 
@@ -46,18 +58,32 @@ Docker is the recommended path — it pins the toolchain and avoids dependency c
 docker build -t pmdiv .
 ```
 
-The image uses a two-stage build: the builder stage compiles with `-march=x86-64-v2` (portable across modern x86-64 hosts) and the runtime stage copies only the binary and required shared libraries.
+The image uses a two-stage build: the builder stage compiles `bench` (with
+MySQL support, since it installs `libmysqlclient-dev`), and the runtime stage
+copies only `build/bench`, `lib/`, `list_datasets.sh` and `config.json`.
 
-To run with persistent logs and a config file:
+> **Portability caveat:** the Dockerfile passes
+> `-DCMAKE_CXX_FLAGS="-march=x86-64-v2"`, intending a portable binary, but
+> `CMakeLists.txt` adds `-march=native` per target. That flag appears later on
+> the compiler command line and wins. **The image is currently tuned to the CPU
+> of the machine that built it** and may crash with "illegal instruction" on
+> older CPUs. Build the image on the host (or the same CPU family) you will run
+> it on.
+
+The container's entrypoint is `list_datasets.sh`, and any arguments after the
+image name are passed to it. Pass the config path explicitly, because the
+script otherwise defaults to `config_csv_mixed.json`, which is not in the image.
+To run with persistent logs and your own config file:
 
 ```bash
 docker run --rm \
   -v $(pwd)/config.json:/app/config.json \
   -v $(pwd)/logs:/app/logs \
-  pmdiv
+  pmdiv config.json
 ```
 
-> **Note:** If you are building for a fixed host and want maximum performance, remove `-DCMAKE_CXX_FLAGS="-march=x86-64-v2"` from the Dockerfile `RUN cmake` line. The native build already uses `-march=native`.
+Config files that use `"type": "csv"` connections also need the CSV files
+mounted into the container at the paths the config names.
 
 ## Input Data
 To input data, create a ```config.json``` file of the following format:
@@ -181,26 +207,49 @@ Edit the variables at the top of `set_db.py`:
 | `pk_col` | Tuple of primary-key column name(s), e.g. `('id',)`. |
 | `replace_val` | The value to replace in the bad rows |
 | `db_size` | Approximate row count of `source_name`, used to scale error sizes. |
-| `sizes` | Fractions of `db_size` (e.g. `1E-4`, `0.05`, `0.3`) that determine how many rows are corrupted in each generated table. |
+| `sizes` | Fractions of `db_size` (currently `1E-6, 1E-5, 1E-4, 1E-2, 0.1, 0.3`) that determine how many rows are corrupted in each generated table. The index in this list becomes the `size<n>` suffix. |
 | `error_col` | Column to target for value-level errors (truncate, wrong value, bad case). |
 | `length` | Truncation length used by the `trunc` error type. |
 | `isErrorColNumeric` | Whether `error_col` should be treated as numeric when truncating. |
 
+Each error type is also gated by a boolean flag at the top of the file. Only
+the blocks whose flag is `True` run:
+
+| Flag | Error type (table-name token) |
+|---|---|
+| `trunc` | `trunc` |
+| `mr` | `missingrow` |
+| `dr1` / `dr2` / `dr3` / `dr4` | `duprows` / `pairduprows` / `tripleduprows` / `quadduprows` |
+| `ove` | `wrongval` |
+| `bce` | `badcase` |
+| `agvd` | `colshift` |
+| `scaling` | single `<source_name>_rand_scaling` table with 1000 random `replace_val` replacements |
+| `mixed` | single `<source_name>_rand_mixed` table (see below) |
+
+Set the flags you need before running.
+
 ### What it does
 
-For each entry in `sizes`, and for each error type below, the script:
+For each enabled per-size error type, and for each entry in `sizes`, the script:
 
 1. Copies `source_name` into a new table via `DBCopy` (drop-and-recreate),
-   named `<source_name>_<random|clustered>_<error_type>_size<n>`.
-2. Corrupts a subset of rows in the copy — either a **random** sample (rows
-   chosen uniformly) or a **clustered** sample (a contiguous block of
-   primary keys, offset by 10) — leaving the original `source_name` untouched.
+   named `<source_name>_<rand|clustered>_<error_type>_size<n>`.
+2. Corrupts a subset of rows in the copy, leaving the original `source_name`
+   untouched. The `rand` table uses a **random** sample (rows chosen by
+   `ORDER BY RANDOM()` with `SETSEED(0.5)`), and the `clustered` table uses a
+   **clustered** sample (a contiguous block of primary keys starting at
+   offset 10).
 
-Error types generated (see [`error.py`](error_introduction/error.py) for
-implementations): `trunc` (truncate a column's value), `missingrow` (delete
-rows), `duprows`/`pairduprows`/`tripleduprows`/`quadduprows` (duplicate rows
-1–4x), `wrongval` (replace a column's value: OVE), `badcase` (flip string case: emulates BCE),
-`colshift` (shift a column's values across rows: AGVD).
+Error types (see [`error.py`](error_introduction/error.py) for
+implementations): `trunc` (truncate a column's value to `length` characters),
+`missingrow` (delete rows), `duprows`/`pairduprows`/`tripleduprows`/`quadduprows`
+(insert 1–4 extra copies of each chosen row), `wrongval` (replace a column's
+value with `replace_val`: OVE), `badcase` (uppercase a string column: emulates
+BCE), `colshift` (shift a column's values down one row: AGVD).
+
+`mixed` applies three errors to one copy: 1000 random `replace_val`
+replacements, 1000 clustered deleted rows (offset 2000), and 1000 clustered
+rows duplicated twice (offset 500).
 
 ### Running
 
@@ -221,4 +270,10 @@ Each generated `<source_name>_..._size<n>` table can be referenced as the
 pointing back at the original `source_name` table — see [Input Data](#input-data) above.
 
 ## Raw Data
-All runs done are stored in the `raw_data` directory.
+The `raw_data` directory contains logs from benchmark runs made by the author,
+the results behind this project's analysis and graphs. They are included for
+reference and reproducibility. They are not produced by running the code
+yourself.
+
+Your own runs are written by `bench` to `logs/<method>/<dataset>/<dataset>_<timestamp>.log`
+(relative to the working directory, or `/app/logs` in Docker).

@@ -7,6 +7,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         g++ \
         libpq-dev \
         libssl-dev \
+        libmysqlclient-dev \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /src
@@ -24,6 +25,7 @@ FROM ubuntu:22.04
 RUN apt-get update && apt-get install -y --no-install-recommends \
         libpq5 \
         libssl3 \
+        libmysqlclient21 \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app

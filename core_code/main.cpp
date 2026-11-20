@@ -1,6 +1,7 @@
 // core_code/main.cpp
 #include <algorithm>
 #include <cmath>
+#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <unordered_set>
@@ -101,8 +102,11 @@ int main(int argc, char* argv[]) {
 
     // Builds a ConnInfo from a "source_connection"/"target_connection" object.
     //   type: "postgres" | "mysql" → host/dbname/user/password/port required
-    //   type: "csv"                → "path" required, query is ignored
-    auto buildConn = [](const nlohmann::json& c, const std::string& label) -> ConnInfo {
+    //   type: "csv"                → "path" required, query is ignored.
+    //                                A relative path is resolved against the
+    //                                config file's directory, not the CWD.
+    const std::filesystem::path configDir = std::filesystem::path(configPath).parent_path();
+    auto buildConn = [&configDir](const nlohmann::json& c, const std::string& label) -> ConnInfo {
         std::string type = c.value("type", std::string("postgres"));
         if (type == "postgres" || type == "mysql") {
             const std::string cstr =
@@ -113,8 +117,11 @@ int main(int argc, char* argv[]) {
                 " port="     + c.at("port").get<std::string>();
             return { cstr, type == "postgres" ? SourceKind::Postgres : SourceKind::MySQL };
         }
-        if (type == "csv")
-            return { c.at("path").get<std::string>(), SourceKind::Csv };
+        if (type == "csv") {
+            std::filesystem::path p = c.at("path").get<std::string>();
+            if (p.is_relative()) p = configDir / p;
+            return { p.string(), SourceKind::Csv };
+        }
 
         throw std::runtime_error(label + ": unsupported type '" + type +
             "' (use \"postgres\", \"mysql\", or \"csv\")");

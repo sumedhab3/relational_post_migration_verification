@@ -1,0 +1,81 @@
+Dataset: LI_vs_LI_R_trunc_size4 [RIBLT chunkSize=30000 maxSymbols=1800000]
+
+=== SOURCE COST ===
+  CPU time      : 71938.6 ms
+  Heap growth   : 3610219824 B
+  RSS growth    : 3461021696 B
+
+=== VERIFIER COST ===
+  CPU time      : 72453.2 ms
+  Heap growth   : 3591654592 B
+  RSS growth    : 3469185024 B
+
+=== COMMUNICATION ===
+  Rounds        : 56
+  Total bytes   : 252752110 B
+  Per-round breakdown:
+    Round 0: src→ver 720005 B, ver→src 1 B
+    Round 1: src→ver 720005 B, ver→src 1 B
+    Round 2: src→ver 720005 B, ver→src 1 B
+    Round 3: src→ver 720005 B, ver→src 1 B
+    Round 4: src→ver 720005 B, ver→src 1 B
+    Round 5: src→ver 720005 B, ver→src 1 B
+    Round 6: src→ver 720005 B, ver→src 1 B
+    Round 7: src→ver 720005 B, ver→src 1 B
+    Round 8: src→ver 720005 B, ver→src 1 B
+    Round 9: src→ver 720005 B, ver→src 1 B
+    Round 10: src→ver 720005 B, ver→src 1 B
+    Round 11: src→ver 720005 B, ver→src 1 B
+    Round 12: src→ver 720005 B, ver→src 1 B
+    Round 13: src→ver 720005 B, ver→src 1 B
+    Round 14: src→ver 720005 B, ver→src 1 B
+    Round 15: src→ver 720005 B, ver→src 1 B
+    Round 16: src→ver 720005 B, ver→src 1 B
+    Round 17: src→ver 720005 B, ver→src 1 B
+    Round 18: src→ver 720005 B, ver→src 1 B
+    Round 19: src→ver 720005 B, ver→src 1 B
+    Round 20: src→ver 720005 B, ver→src 1 B
+    Round 21: src→ver 720005 B, ver→src 1 B
+    Round 22: src→ver 720005 B, ver→src 1 B
+    Round 23: src→ver 720005 B, ver→src 1 B
+    Round 24: src→ver 720005 B, ver→src 1 B
+    Round 25: src→ver 720005 B, ver→src 1 B
+    Round 26: src→ver 720005 B, ver→src 1 B
+    Round 27: src→ver 720005 B, ver→src 1 B
+    Round 28: src→ver 720005 B, ver→src 1 B
+    Round 29: src→ver 720005 B, ver→src 1 B
+    Round 30: src→ver 720005 B, ver→src 1 B
+    Round 31: src→ver 720005 B, ver→src 1 B
+    Round 32: src→ver 720005 B, ver→src 1 B
+    Round 33: src→ver 720005 B, ver→src 1 B
+    Round 34: src→ver 720005 B, ver→src 1 B
+    Round 35: src→ver 720005 B, ver→src 1 B
+    Round 36: src→ver 720005 B, ver→src 1 B
+    Round 37: src→ver 720005 B, ver→src 1 B
+    Round 38: src→ver 720005 B, ver→src 1 B
+    Round 39: src→ver 720005 B, ver→src 1 B
+    Round 40: src→ver 720005 B, ver→src 1 B
+    Round 41: src→ver 720005 B, ver→src 1 B
+    Round 42: src→ver 720005 B, ver→src 1 B
+    Round 43: src→ver 720005 B, ver→src 1 B
+    Round 44: src→ver 720005 B, ver→src 1 B
+    Round 45: src→ver 720005 B, ver→src 1 B
+    Round 46: src→ver 720005 B, ver→src 1 B
+    Round 47: src→ver 720005 B, ver→src 1 B
+    Round 48: src→ver 720005 B, ver→src 1 B
+    Round 49: src→ver 720005 B, ver→src 1 B
+    Round 50: src→ver 720005 B, ver→src 1 B
+    Round 51: src→ver 720005 B, ver→src 1 B
+    Round 52: src→ver 720005 B, ver→src 1 B
+    Round 53: src→ver 720005 B, ver→src 1 B
+    Round 54: src→ver 720005 B, ver→src 4798885 B
+    Round 55: src→ver 208352896 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

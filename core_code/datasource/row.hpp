@@ -1,6 +1,7 @@
 // datasource/row.hpp
 #pragma once
 #include <algorithm>
+#include <cctype>
 #include <string>
 #include <vector>
 
@@ -12,6 +13,16 @@ using Row = std::vector<std::pair<std::string, std::string>>;
 // Which backend a DbConfig's connStr/query should be interpreted for.
 // See makeRowStream() in datasource/make_row_stream.hpp.
 enum class SourceKind { Postgres, MySQL, Csv };
+
+// Every backend passes column names through this before storing them in a
+// Row, so names compare equal across sources regardless of how each engine
+// (or a CSV header) cases identifiers — e.g. Postgres folds unquoted names to
+// lowercase while MySQL preserves the case written in the query/schema.
+inline std::string lowercaseColumn(std::string name) {
+    std::transform(name.begin(), name.end(), name.begin(),
+                   [](unsigned char ch){ return static_cast<char>(std::tolower(ch)); });
+    return name;
+}
 
 // A canonical string key for a row — used for hashing and comparison.
 // Concatenates all column values in a deterministic order.
@@ -54,9 +65,11 @@ inline std::string rowKey(const Row& row) {
 // values of its other columns — the result is unaffected by non-key column
 // changes, unlike rowKey().  Columns are looked up by name so the source and
 // verifier queries can list columns in different orders and still agree.
+// pkCols are lowercased before lookup to match the lowercased Row names.
 inline std::string pkKey(const Row& row, const std::vector<std::string>& pkCols) {
     std::string key;
-    for (const auto& col : pkCols) {
+    for (const auto& pk : pkCols) {
+        const std::string col = lowercaseColumn(pk);
         for (const auto& [c, val] : row) {
             if (c == col) { key += c + "=" + val + "|"; break; }
         }

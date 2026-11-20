@@ -1,0 +1,27 @@
+Dataset: LI_vs_LI_R_trunc_size3 [Bloom bitsPerEntry=12 numHashes=8]
+
+=== SOURCE COST ===
+  CPU time      : 56171.2 ms
+  Heap growth   : 3767398704 B
+  RSS growth    : 3723288576 B
+
+=== VERIFIER COST ===
+  CPU time      : 54565 ms
+  Heap growth   : 3770106560 B
+  RSS growth    : 3551657984 B
+
+=== COMMUNICATION ===
+  Rounds        : 2
+  Total bytes   : 220906462 B
+  Per-round breakdown:
+    Round 0: src→ver 9001835 B, ver→src 9001835 B
+    Round 1: src→ver 202902792 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 0
+  False positives : 0
+  False negatives : 0
+  Precision       : 100.0%
+  Recall          : 100.0%
+
+  No differing rows reported.

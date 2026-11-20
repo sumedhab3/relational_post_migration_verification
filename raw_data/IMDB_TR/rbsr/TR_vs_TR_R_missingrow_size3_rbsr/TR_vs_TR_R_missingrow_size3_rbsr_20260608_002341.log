@@ -1,0 +1,52 @@
+Dataset: TR_vs_TR_R_missingrow_size2 [RBSR splitFactor=16 leafThreshold=16]
+
+=== SOURCE COST ===
+  CPU time      : 3801.72 ms
+  Heap growth   : 242079328 B
+  RSS growth    : 0 B
+
+=== VERIFIER COST ===
+  CPU time      : 3796.56 ms
+  Heap growth   : 280078256 B
+  RSS growth    : 0 B
+
+=== COMMUNICATION ===
+  Rounds        : 6
+  Total bytes   : 48782886 B
+  Per-round breakdown:
+    Round 0: src→ver 37 B, ver→src 2013 B
+    Round 1: src→ver 2016 B, ver→src 35116 B
+    Round 2: src→ver 33680 B, ver→src 564698 B
+    Round 3: src→ver 529954 B, ver→src 8865798 B
+    Round 4: src→ver 1944180 B, ver→src 32521120 B
+    Round 5: src→ver 4284274 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True negatives  : 16771
+  False negatives : 0
+  False positives : 0
+  Negative predictive value       : 100.0%
+  Specificity          : 100.0%
+
+  Differing rows (16771)
+    average_rating=1.0|num_votes=118|tconst=tt8452990|
+    average_rating=1.0|num_votes=11|tconst=tt1325781|
+    average_rating=1.0|num_votes=11|tconst=tt7657472|
+    average_rating=1.0|num_votes=12|tconst=tt0363770|
+    average_rating=1.0|num_votes=139|tconst=tt1561295|
+    average_rating=1.0|num_votes=145|tconst=tt14598772|
+    average_rating=1.0|num_votes=18|tconst=tt13351884|
+    average_rating=1.0|num_votes=27|tconst=tt14274058|
+    average_rating=1.0|num_votes=30|tconst=tt3078640|
+    average_rating=1.0|num_votes=33|tconst=tt2632468|
+    average_rating=1.0|num_votes=5|tconst=tt35403122|
+    average_rating=1.0|num_votes=7|tconst=tt18688550|
+    average_rating=1.0|num_votes=8|tconst=tt0422601|
+    average_rating=1.0|num_votes=8|tconst=tt30310904|
+    average_rating=1.1|num_votes=13|tconst=tt7282260|
+    average_rating=1.1|num_votes=16|tconst=tt24328048|
+    average_rating=1.1|num_votes=16|tconst=tt25390218|
+    average_rating=1.1|num_votes=18|tconst=tt30486282|
+    average_rating=1.1|num_votes=32|tconst=tt4878632|
+    average_rating=1.2|num_votes=23|tconst=tt4399530|
+    average_rating=1.2|num_votes=30|tconst=tt14300368|

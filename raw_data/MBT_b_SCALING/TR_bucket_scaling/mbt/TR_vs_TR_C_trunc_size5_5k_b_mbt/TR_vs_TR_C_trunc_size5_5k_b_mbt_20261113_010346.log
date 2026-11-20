@@ -1,0 +1,61 @@
+Dataset: TR_vs_TR_C_trunc_size5_5k_b [MBT b=5000]
+
+=== SOURCE COST ===
+  CPU time      : 4690.19 ms
+  Heap growth   : 359864992 B
+  RSS growth    : 257921024 B
+
+=== VERIFIER COST ===
+  CPU time      : 4696.28 ms
+  Heap growth   : 528958064 B
+  RSS growth    : 443621376 B
+
+=== COMMUNICATION ===
+  Rounds        : 15
+  Total bytes   : 70791340 B
+  Per-round breakdown:
+    Round 0: src→ver 17 B, ver→src 13 B
+    Round 1: src→ver 29 B, ver→src 13 B
+    Round 2: src→ver 29 B, ver→src 21 B
+    Round 3: src→ver 53 B, ver→src 21 B
+    Round 4: src→ver 53 B, ver→src 21 B
+    Round 5: src→ver 53 B, ver→src 21 B
+    Round 6: src→ver 53 B, ver→src 21 B
+    Round 7: src→ver 53 B, ver→src 21 B
+    Round 8: src→ver 53 B, ver→src 21 B
+    Round 9: src→ver 53 B, ver→src 21 B
+    Round 10: src→ver 53 B, ver→src 21 B
+    Round 11: src→ver 53 B, ver→src 21 B
+    Round 12: src→ver 53 B, ver→src 21 B
+    Round 13: src→ver 53 B, ver→src 13 B
+    Round 14: src→ver 70790412 B, ver→src 0 B
+
+=== CORRECTNESS ===
+  True positives  : 1006306
+  False positives : 1649556
+  False negatives : 0
+  Precision       : 37.9%
+  Recall          : 100.0%
+
+  Differing rows (2655862)
+    average_rating=1.0|num_votes=10326|tconst=tt13423846|
+    average_rating=1.0|num_votes=103|tconst=tt12280046|
+    average_rating=1.0|num_votes=10|tconst=tt11715002|
+    average_rating=1.0|num_votes=10|tconst=tt11797780|
+    average_rating=1.0|num_votes=10|tconst=tt13775492|
+    average_rating=1.0|num_votes=110|tconst=tt13600346|
+    average_rating=1.0|num_votes=11|tconst=tt10154410|
+    average_rating=1.0|num_votes=11|tconst=tt12761596|
+    average_rating=1.0|num_votes=11|tconst=tt12905094|
+    average_rating=1.0|num_votes=11|tconst=tt12908022|
+    average_rating=1.0|num_votes=11|tconst=tt13873102|
+    average_rating=1.0|num_votes=125|tconst=tt12275426|
+    average_rating=1.0|num_votes=12|tconst=tt12152772|
+    average_rating=1.0|num_votes=12|tconst=tt13620940|
+    average_rating=1.0|num_votes=12|tconst=tt13860292|
+    average_rating=1.0|num_votes=133|tconst=tt11831198|
+    average_rating=1.0|num_votes=15|tconst=tt10127044|
+    average_rating=1.0|num_votes=15|tconst=tt12490914|
+    average_rating=1.0|num_votes=15|tconst=tt13550614|
+    average_rating=1.0|num_votes=165|tconst=tt10003848|
+    average_rating=1.0|num_votes=166|tconst=tt11372756|
