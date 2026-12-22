@@ -1,4 +1,7 @@
-# post_migration_data_integrity_verification
+# Relational Post-Migration Verification
+
+The source code and data for **From Row Counts to Set Reconciliation: An Empirical Study of Relational Post-Migration Verification**, SIGMOD 2027. Link: [Paper](https://doi.org/10.1145/XXXXXXX)
+
 ## Quickstart
 
 [Look Here.](QUICKSTART.md)
